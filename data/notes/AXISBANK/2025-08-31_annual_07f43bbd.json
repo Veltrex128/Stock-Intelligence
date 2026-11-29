@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf",
+ "note": {
+  "summary": "Axis Bank is a leading Indian financial services provider offering a wide range of banking products and services to retail, SME, and corporate customers. In FY25, the bank focused on digital payments leadership, expanding its branch network to 5,879 locations, and maintaining a disciplined risk-adjusted return on capital (RAROC) approach.",
+  "business": "Axis Bank provides banking and financial services including retail banking, corporate banking, SME lending, credit cards, and digital payment solutions.",
+  "plants": "The bank operates a network of 5,879 branches across 3,194 cities in India.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹79,605 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹72,336 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹42,105 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹37,123 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹26,373 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹24,861 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Comprises 60% of total advances, focusing on secured and unsecured retail loans."
+   },
+   {
+    "name": "Corporate Banking",
+    "comment": "Comprises 29% of total advances."
+   },
+   {
+    "name": "SME Banking",
+    "comment": "Comprises 11% of total advances."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Electric vehicle revenue share in 2W loan portfolio",
+    "target": "6% by fiscal 2027"
+   },
+   {
+    "item": "Electric vehicle revenue share in 4W passenger loan portfolio",
+    "target": "4% by fiscal 2027"
+   },
+   {
+    "item": "Women's representation in workforce",
+    "target": "30% by fiscal 2027"
+   },
+   {
+    "item": "Tree plantation",
+    "target": "8 million trees by 2030"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Scaling down exposure to carbon-intensive sectors, including coal and thermal power"
+  ],
+  "capex": "The bank invested in technology and human capital to support existing and new businesses, with depreciation on fixed assets at ₹1,699 Cr.",
+  "orderBook": "",
+  "demand": "Strong demand in SME advances (14% growth) and corporate advances (8% growth).",
+  "margins": "Net Interest Margin (NIM) was 3.98% in FY25 compared to 4.07% in FY24.",
+  "customers": [
+   "Retail customers",
+   "Small Banking Business (SBB) customers",
+   "SME entities",
+   "Corporate entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Retail unsecured portfolio (personal loans & credit cards)",
+   "Carbon-intensive sector exposure",
+   "Market volatility affecting asset prices"
+  ],
+  "themes": [
+   "Digital Payments Leadership",
+   "Bharat Banking strategy",
+   "ESG and Sustainability",
+   "Risk-Adjusted Return on Capital (RAROC)"
+  ]
+ }
+}

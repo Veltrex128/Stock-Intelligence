@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf",
+ "note": {
+  "summary": "Axis Bank is a major Indian financial services provider offering retail, corporate, and SME banking solutions. In fiscal 2026, the bank focused on scaling its MSME and corporate loan portfolios while maintaining asset quality and investing in digital transformation via its 'Siddhi' super app.",
+  "business": "Axis Bank provides a wide range of financial services including retail banking, corporate banking, SME lending, and digital banking solutions.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Operative revenue)",
+    "value": "₹82,179 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Operative revenue)",
+    "value": "₹79,605 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹42,817 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹42,105 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹24,457 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹26,373 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Focus on high-margin micro secured variants like Disha Home Loans and Shakti Micro LAP."
+   },
+   {
+    "name": "MSME",
+    "comment": "Targeting ticket sizes of ₹1 crore to 7 crores; diversified across education, healthcare, and hospitality."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Includes exposure to established small and medium enterprises with annual revenue below ₹250 crores."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "2W EV Loan Portfolio",
+    "target": "8% by fiscal 2027"
+   },
+   {
+    "item": "4W EV Loan Portfolio",
+    "target": "7% by fiscal 2027"
+   },
+   {
+    "item": "Tree Plantation",
+    "target": "8 million trees by fiscal 2030"
+   }
+  ],
+  "launches": [
+   "Direct channel for retail products",
+   "Dedicated RBG vertical for MSME"
+  ],
+  "exits": [
+   "Scaling down exposure to carbon-intensive sectors including coal and thermal power"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in MSME segment with 73% y-o-y growth.",
+  "margins": "Net interest margin (NIM) at 3.69% for FY26.",
+  "customers": [
+   "Retail customers",
+   "MSMEs",
+   "Corporate entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Original Equipment Manufacturers (OEMs)",
+   "Eight implementation agencies for tree plantation programs"
+  ],
+  "risks": [
+   "Less supportive global conditions",
+   "Potential domestic growth slowdown",
+   "Carbon-intensive sector exposure"
+  ],
+  "themes": [
+   "Digital transformation",
+   "ESG-aligned goals",
+   "Workforce diversity",
+   "Sustainable growth"
+  ]
+ }
+}

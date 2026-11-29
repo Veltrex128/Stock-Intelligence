@@ -2807,6 +2807,43 @@
   "file": "DMART"
  },
  {
+  "symbol": "AXISBANK",
+  "industry": "Financial Services",
+  "name": "Axis Bank Limited",
+  "oneLiner": "A leading private sector bank in India providing comprehensive retail, corporate, SME banking, and digital financial solutions.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Carbon Sector Exposure",
+    "kind": "neg"
+   },
+   {
+    "t": "Unsecured Loan Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "ESG Aligned Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Market Volatility",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795993043807,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AXISBANK"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

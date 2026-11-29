@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24255_AXISBANK_2023_2024_02072024133738.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24255_AXISBANK_2023_2024_02072024133738.pdf",
+ "note": {
+  "summary": "Axis Bank is a leading Indian financial services provider offering a comprehensive range of banking products and services. In FY24, the bank demonstrated strong financial growth, with net profit rising 160% to ₹24,861 Cr, driven by healthy expansion in retail advances and improved net interest margins.",
+  "business": "Axis Bank provides a wide range of financial services including retail banking, corporate banking, SME banking, and treasury operations, supported by a digital-first approach and a network of subsidiaries.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹72,336 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹59,089 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹37,123 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹32,049 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹24,861 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹9,580 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Focuses on retail advances and cards; contributed 72% of total fee income."
+   },
+   {
+    "name": "Wholesale Banking",
+    "comment": "Includes corporate and commercial banking; provides debt capital market services."
+   },
+   {
+    "name": "SME Banking",
+    "comment": "Focuses on small and medium enterprise lending."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by credit-funded capital investments and bank lending demand in the Indian economy.",
+  "margins": "Net interest margin (NIM) improved to 4.07% in FY24 from 4.02% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Axis Capital"
+  ],
+  "risks": [
+   "Credit risk",
+   "Operational risk",
+   "Compliance risk"
+  ],
+  "themes": [
+   "Digital banking",
+   "One Axis strategy",
+   "Technology investment"
+  ]
+ }
+}

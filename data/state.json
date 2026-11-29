@@ -1041,5 +1041,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:55:21+00:00"
+ },
+ "AXISBANK": {
+  "seen": {
+   "seq:106866433": "2026-11-19_presentation_3d393d25.json",
+   "seq:106829203": "2026-10-26_transcript_47f175d0.json",
+   "seq:106792149": "2026-09-24_presentation_0362d755.json",
+   "seq:106710529": "2026-07-24_transcript_05864265.json",
+   "seq:106702414": "2026-07-18_press_3022df4b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf": "2026-08-31_annual_1362a4bc.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf": "2025-08-31_annual_07f43bbd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24255_AXISBANK_2023_2024_02072024133738.pdf": "2024-08-31_annual_ebec7dff.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:57:15+00:00"
  }
 }

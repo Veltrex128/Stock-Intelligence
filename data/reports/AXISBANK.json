@@ -1,0 +1,356 @@
+{
+ "symbol": "AXISBANK",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795993043807,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_19112026175531_Schedule_of_Investor_Analyst_Meet_19112026Signed.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_26102026203250_SignedSEIntimationQ2FY27EarningsCallTranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-24",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_24092026191121_Schedule_of_Investor_Analyst_Meet_-_24th_Sep-_CLSA_Conference_signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29441_AXISBANK_2025_2026_A_11309490_25062026131025.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_24072026213407_SEIntimationQ1FY27EarningsCallTranscriptSigned.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q1 FY27",
+   "filed": "2026-07-18",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_18072026113524_PressRelease_IR_PPT_Q1FY27Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26622_AXISBANK_2024_2025_A_27062025104637.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24255_AXISBANK_2023_2024_02072024133738.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AXISBANK",
+  "name": "Axis Bank Limited",
+  "sector": "Financial Services · Banking",
+  "oneLiner": "A leading private sector bank in India providing comprehensive retail, corporate, SME banking, and digital financial solutions.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Profit After Tax",
+    "value": "₹7,114 Cr",
+    "sub": "Q1 FY27"
+   },
+   {
+    "label": "Net Interest Income",
+    "value": "₹14,646 Cr",
+    "sub": "Q1 FY27"
+   },
+   {
+    "label": "Total Deposits",
+    "value": "₹13,72,936 Cr",
+    "sub": "Q1 FY27"
+   },
+   {
+    "label": "Net Advances",
+    "value": "₹12,61,557 Cr",
+    "sub": "Q1 FY27"
+   },
+   {
+    "label": "Net Interest Margin",
+    "value": "3.46%",
+    "sub": "Q1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Axis Bank operates as a diversified financial services provider with a strong focus on retail, SME, and corporate banking. The bank leverages a digital-first strategy, including the 'Siddhi' super app, to drive customer acquisition and operational efficiency. It maintains a disciplined risk-adjusted return on capital (RAROC) approach while scaling its loan portfolios across various segments.",
+   "howMoney": "Revenue is primarily generated through net interest income from loans, fee-based income from retail and corporate services, and treasury operations.",
+   "customers": "Retail individuals, Small and Medium Enterprises (SMEs), and large corporate entities.",
+   "moat": "Extensive physical network of 5,879 branches, strong digital payment leadership, and a diversified 'One Axis' product ecosystem."
+  },
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "offerings": "Secured and unsecured loans, home loans (Disha), micro LAP (Shakti), credit cards",
+    "sharePct": 60,
+    "trend": "up",
+    "note": "Focus on high-margin micro secured variants and retail disbursements."
+   },
+   {
+    "name": "Corporate Banking",
+    "offerings": "Debt capital market services, corporate lending, wholesale banking",
+    "sharePct": 29,
+    "trend": "up",
+    "note": "Includes exposure to established SMEs with revenue below ₹250 Cr."
+   },
+   {
+    "name": "SME Banking",
+    "offerings": "SME lending, Small Business Banking (SBB)",
+    "sharePct": 11,
+    "trend": "up",
+    "note": "Strong growth in book; targeting ticket sizes of ₹1 Cr to 7 Cr."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Resource Mobilization",
+    "what": "Deposit collection",
+    "role": "in-house",
+    "players": "Retail and corporate depositors"
+   },
+   {
+    "stage": "Product Development",
+    "what": "Loan and financial product design",
+    "role": "in-house",
+    "players": "Internal product teams"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Branch network and digital channels",
+    "role": "in-house",
+    "players": "5,879 branches, Siddhi app"
+   },
+   {
+    "stage": "Credit Assessment",
+    "what": "Risk underwriting",
+    "role": "in-house",
+    "players": "Risk management department"
+   },
+   {
+    "stage": "Customer Service",
+    "what": "Banking operations and support",
+    "role": "in-house",
+    "players": "Customer support teams"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology vendors",
+    "Human capital"
+   ],
+   "customers": [
+    "Retail individuals",
+    "MSMEs",
+    "Corporate entities"
+   ],
+   "competitors": [
+    {
+     "name": "HDFC Bank",
+     "note": "Major private sector competitor"
+    },
+    {
+     "name": "ICICI Bank",
+     "note": "Major private sector competitor"
+    }
+   ],
+   "partners": [
+    "Axis Capital",
+    "Original Equipment Manufacturers (OEMs)",
+    "Tree plantation agencies"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Carbon Sector Exposure",
+    "kind": "neg"
+   },
+   {
+    "t": "Unsecured Loan Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "ESG Aligned Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Market Volatility",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 72336.0,
+    "ebitda": 37123.0,
+    "pat": 24861.0,
+    "ebitdaMargin": 51.3,
+    "highlights": [
+     "Net profit rose 160% YOY",
+     "NIM improved to 4.07%",
+     "Retail banking contributed 72% of fee income"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 79605.0,
+    "ebitda": 42105.0,
+    "pat": 26373.0,
+    "ebitdaMargin": 52.9,
+    "highlights": [
+     "Branch network expanded to 5,879 locations",
+     "NIM at 3.98%",
+     "Retail banking comprised 60% of total advances"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 82179.0,
+    "ebitda": 42817.0,
+    "pat": 24457.0,
+    "ebitdaMargin": 52.1,
+    "highlights": [
+     "MSME segment grew 73% YOY",
+     "NIM at 3.69%",
+     "Launched 'Siddhi' super app"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "General retail focus",
+    "to": "Specialized MSME and corporate growth",
+    "why": "Strategic pivot to capture higher growth in MSME segment and scale corporate loan portfolios"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Siddhi super app",
+    "detail": "Digital transformation platform"
+   },
+   {
+    "fy": "FY26",
+    "item": "Direct channel for retail products",
+    "detail": "Streamlined distribution"
+   },
+   {
+    "fy": "FY26",
+    "item": "Dedicated RBG vertical for MSME",
+    "detail": "Focused business unit"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY25",
+    "item": "Carbon-intensive sector exposure",
+    "detail": "Scaling down exposure to coal and thermal power"
+   }
+  ],
+  "winners": [
+   {
+    "item": "MSME Banking",
+    "why": "Achieved 73% YOY growth in FY26 and 25% YOY in Q1 FY27"
+   },
+   {
+    "item": "Corporate Banking",
+    "why": "Strong momentum with 38% YOY growth in Q1 FY27"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Net Interest Margin (NIM)",
+    "why": "Consistent compression from 4.07% in FY24 to 3.46% in Q1 FY27"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital Transformation",
+    "said": "Focus on scaling digital platforms like Siddhi",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset Quality",
+    "said": "Maintaining stable asset quality despite portfolio growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Institutional Investor Engagement",
+    "said": "Active participation in global summits to discuss strategic outlook",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "2W EV Loan Portfolio",
+    "target": "8% by FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "4W EV Loan Portfolio",
+    "target": "7% by FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Investments in technology and human capital; depreciation on fixed assets ₹1,699 Cr in FY25",
+   "balanceSheet": "Strong deposit growth of 18% YOY in Q1 FY27",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "NIM",
+    "why": "Indicator of core profitability and interest rate sensitivity"
+   },
+   {
+    "metric": "MSME Portfolio Growth",
+    "why": "Key driver of recent revenue expansion"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Retail unsecured portfolio (personal loans & credit cards)",
+    "sev": "high"
+   },
+   {
+    "risk": "Carbon-intensive sector exposure",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong growth in MSME and corporate segments combined with digital leadership and branch expansion provides a robust platform for market share gains.",
+  "bear": "Sustained compression in NIMs and potential credit risks in the unsecured retail portfolio could impact profitability in a slowing economic environment.",
+  "basis": "This report was built by an AI model from 8 filings including annual reports, quarterly transcripts, and investor presentations.",
+  "confidence": "high"
+ }
+}

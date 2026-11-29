@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106702414",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-07-18",
+ "url": "https://nsearchives.nseindia.in/corporate/AXISBANK1_18072026113524_PressRelease_IR_PPT_Q1FY27Signed.pdf",
+ "note": {
+  "summary": "Axis Bank reported a strong Q1 FY27 with a 23% YOY increase in Profit After Tax to ₹7,114 Cr. The bank achieved broad-based growth across deposits and advances, supported by stable asset quality and improved operating margins.",
+  "business": "Axis Bank is a financial services company providing banking, investment, and financial products including retail banking, corporate banking, SME lending, and wealth management services.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Profit After Tax",
+    "value": "₹7,114 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹14,646 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹11,659 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Core Operating Profit",
+    "value": "₹11,122 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹13,72,936 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Advances",
+    "value": "₹12,61,557 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Retail disbursements grew 18% YOY."
+   },
+   {
+    "name": "SME",
+    "comment": "SME book grew 25% YOY to ₹1,51,619 Cr."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Corporate loan book grew 38% YOY."
+   },
+   {
+    "name": "Small Business Banking (SBB)",
+    "comment": "Grew 18% YOY."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand across retail, SME, and corporate segments with 18% YOY growth in total deposits and 19% YOY growth in net advances.",
+  "margins": "Net Interest Margin (NIM) stood at 3.46% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digitalization",
+   "Asset Quality Improvement",
+   "Market Share Gains"
+  ]
+ }
+}

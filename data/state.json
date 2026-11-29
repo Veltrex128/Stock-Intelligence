@@ -1215,5 +1215,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:27:14+00:00"
+ },
+ "BALUFORGE": {
+  "seen": {
+   "seq:106861358": "2026-11-14_presentation_566ee9c2.json",
+   "seq:106861337": "2026-11-14_press_a8944c23.json",
+   "seq:106673187": "2026-06-24_presentation_09502209.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31732_BALUFORGE_2025_2026_A_9516036_07092026180649.pdf": "2026-08-31_annual_68a46afd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28441_BALUFORGE_2024_2025_A_5325486_04092025174703.pdf": "2025-08-31_annual_9911ea3e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26004_BALUFORGE_2023_2024_06092024171445.pdf": "2024-08-31_annual_36fb2efb.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:28:24+00:00"
  }
 }

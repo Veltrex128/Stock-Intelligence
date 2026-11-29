@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106673187",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-06-24",
+ "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_24062026184322_Submission.pdf",
+ "note": {
+  "summary": "Balu Forge is a precision engineering company specializing in high-value, complex closed-die forgings and machining for sectors like Defence, Aerospace, and Railways. The company has demonstrated strong financial growth in FY26, driven by capacity expansion and a strategic shift toward high-margin, value-added components.",
+  "business": "Manufacturer of precision-engineered components using 7-axis and 11-axis machining systems and heavy hydraulic forging hammers, serving industries including Defence, Aerospace, Railways, Commercial Vehicles, Agriculture, Oil & Gas, and Power Generation.",
+  "plants": "Machining capacity of 45,000 MTPA, with plans to expand to 80,000 MTPA. Facilities include a 25-ton hydraulic hammer for closed-die forgings.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,107.4 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹299.5 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹258.9 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "ROCE",
+    "value": "21.7%",
+    "period": "FY26"
+   },
+   {
+    "metric": "ROE",
+    "value": "19.6%",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence/Aerospace/Railway",
+    "comment": "36% of FY26 revenue"
+   },
+   {
+    "name": "Commercial Vehicles",
+    "comment": "20% of FY26 revenue"
+   },
+   {
+    "name": "Heavy Engineering & Industrial Machinery",
+    "comment": "16% of FY26 revenue"
+   },
+   {
+    "name": "Agriculture",
+    "comment": "13% of FY26 revenue"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "10% of FY26 revenue"
+   },
+   {
+    "name": "Power Generation",
+    "comment": "5% of FY26 revenue"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "Defence, Aerospace and Railways account for approximately 50% of the total order book.",
+  "demand": "Growing demand for precision machining and closed-die forgings, supported by China+1 and Europe+1 manufacturing trends.",
+  "margins": "EBITDA margin of 27.0% and PAT margin of 22.7% for FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainties",
+   "Regional conflicts",
+   "Fluctuating tariff regimes"
+  ],
+  "themes": [
+   "Industry 4.0 automation",
+   "China+1 and Europe+1 shift",
+   "High-value engineering transition"
+  ]
+ }
+}

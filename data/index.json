@@ -3333,6 +3333,43 @@
   "file": "BALRAMCHIN"
  },
  {
+  "symbol": "BALUFORGE",
+  "industry": "Capital Goods",
+  "name": "Balu Forge Industries Limited",
+  "oneLiner": "Manufacturer of high-precision forged and machined components for defence, aerospace, automotive, and industrial sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Defence Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Import Substitution",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Automation and Robotics",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795994911382,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BALUFORGE"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

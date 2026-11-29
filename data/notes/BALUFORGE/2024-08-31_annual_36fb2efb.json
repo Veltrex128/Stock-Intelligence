@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26004_BALUFORGE_2023_2024_06092024171445.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26004_BALUFORGE_2023_2024_06092024171445.pdf",
+ "note": {
+  "summary": "Balu Forge Industries Limited is a capital goods company specializing in precision forged components. The company experienced significant growth in FY24, driven by strong performance in both domestic and export markets, alongside cost-optimization measures.",
+  "business": "The company is engaged in the manufacturing of forged components, serving various sectors including automotive and defence.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹560 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹327 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹130 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹62 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹94 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹39 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Includes domestic and export sales for various vehicle segments."
+   },
+   {
+    "name": "Defence",
+    "comment": "Strategic growth area with increasing government budget allocations."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Driven by rising per capita GDP, middle-class income, and infrastructure development.",
+  "margins": "Net profit margin improved to 17% in FY24 from 12% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Foreign currency risk",
+   "Interest rate risk",
+   "Credit risk",
+   "Liquidity risk",
+   "Geopolitical challenges in Europe and West Asia"
+  ],
+  "themes": [
+   "Electrification",
+   "Defence indigenization",
+   "Cost-cutting measures"
+  ]
+ }
+}

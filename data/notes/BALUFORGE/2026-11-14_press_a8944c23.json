@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106861337",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_14112026212108_Submission.pdf",
+ "note": {
+  "summary": "Balu Forge reported record H1 FY27 revenue of ₹625 Cr, a 17% increase, with PAT growing 17% to ₹143 Cr. The company is expanding its forging and machining capacities while shifting its business mix toward high-value sectors like defence, aerospace, and railways.",
+  "business": "Precision engineering and manufacturing company providing forged and machined components for automotive, industrial, defence, aerospace, energy, and agricultural sectors.",
+  "plants": "Manufacturing facilities in Belgaum, Karnataka, spread over a 46+ acre campus. Forging capacity is being scaled from 100,000 MTPA to 168,000 MTPA and precision machining capacity from 58,000 MTPA to 80,000 MTPA.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹625.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹324.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹178.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹93.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹142.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹76.6 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence, Aerospace, and Railway",
+    "comment": "Contributing nearly 50% of the order book."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "25–30% for FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Promoter group committed up to ₹162 Cr through investments.",
+  "orderBook": "₹2,400 Cr",
+  "demand": "Strong demand in defence, aerospace, and railways.",
+  "margins": "Q2 EBITDA margin at 28.9%, up 130 bps sequentially.",
+  "customers": [
+   "Global OEMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Government actions",
+   "Local political or economic developments",
+   "Technological risks"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Defence production ramp-up",
+   "Operational excellence",
+   "Debt reduction"
+  ]
+ }
+}

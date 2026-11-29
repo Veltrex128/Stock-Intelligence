@@ -1,0 +1,344 @@
+{
+ "symbol": "BALUFORGE",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994911382,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-14",
+   "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_14112026213954_Submission.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-14",
+   "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_14112026212108_Submission.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31732_BALUFORGE_2025_2026_A_9516036_07092026180649.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-06-24",
+   "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_24062026184322_Submission.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28441_BALUFORGE_2024_2025_A_5325486_04092025174703.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26004_BALUFORGE_2023_2024_06092024171445.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BALUFORGE",
+  "name": "Balu Forge Industries Limited",
+  "sector": "Capital Goods · Industrial Machinery",
+  "oneLiner": "Manufacturer of high-precision forged and machined components for defence, aerospace, automotive, and industrial sectors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹324 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "28.9%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹77 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹2,400 Cr",
+    "sub": "As of Sep 2026"
+   },
+   {
+    "label": "Operating Cash Flow",
+    "value": "₹245 Cr",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Balu Forge is a precision engineering company transitioning from traditional automotive forging to high-value defence, aerospace, and railway components. The company utilizes advanced hydraulic hammers and multi-axis machining to serve global OEMs, supported by significant capacity expansion in Belgaum. Its business model focuses on import substitution and indigenization, underpinned by a strong order book and improving margins.",
+   "howMoney": "Revenue is generated through the sale of precision-forged and finished machined metal components, with pricing power derived from high-value, complex engineering contracts in defence and aerospace.",
+   "customers": "Global OEMs across defence, aerospace, oil & gas, and automotive sectors, including Indian Ordnance factories, a Czech armoured vehicle maker, and Brazil’s largest engine manufacturer.",
+   "moat": "High entry barriers due to specialized 7-axis/11-axis machining capabilities, heavy hydraulic forging infrastructure, and long-term qualification requirements for defence and aerospace contracts."
+  },
+  "segments": [
+   {
+    "name": "Defence, Aerospace, and Railway",
+    "offerings": "155mm ERFB munitions, 105mm empty shells, jet engine components, railway wheels",
+    "sharePct": 50,
+    "trend": "up",
+    "note": "Primary growth driver and largest contributor to order book."
+   },
+   {
+    "name": "Commercial Vehicles",
+    "offerings": "Crankshafts, chassis components, transmission and clutch parts",
+    "sharePct": 20,
+    "trend": "flat",
+    "note": "Provides balanced revenue contribution."
+   },
+   {
+    "name": "Heavy Engineering & Industrial",
+    "offerings": "Lifting hooks, towing accessories, turbine blades",
+    "sharePct": 16,
+    "trend": "flat",
+    "note": "Includes power generation and general industrial machinery."
+   },
+   {
+    "name": "Agriculture",
+    "offerings": "Forged parts under 1 meter",
+    "sharePct": 13,
+    "trend": "flat",
+    "note": "Focus on precision parts for agricultural machinery."
+   },
+   {
+    "name": "Oil & Gas",
+    "offerings": "Flow control components",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Includes components for US majors."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel and alloy procurement",
+    "role": "partner",
+    "players": "Steel mills"
+   },
+   {
+    "stage": "Forging",
+    "what": "Closed-die forging using hydraulic hammers",
+    "role": "in-house",
+    "players": "Balu Forge (Belgaum facility)"
+   },
+   {
+    "stage": "Precision Machining",
+    "what": "7-axis and 11-axis CNC machining",
+    "role": "in-house",
+    "players": "Balu Forge"
+   },
+   {
+    "stage": "Assembly/Finishing",
+    "what": "Final component assembly and testing",
+    "role": "in-house",
+    "players": "Balu Forge"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Supply to global OEMs",
+    "role": "partner",
+    "players": "Logistics providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Defence, Aerospace, Auto, Energy",
+    "role": "not present",
+    "players": "Global OEMs"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel manufacturers"
+   ],
+   "customers": [
+    "Indian Ordnance factories",
+    "US oil & gas major",
+    "Czech armoured vehicle maker",
+    "Brazil’s largest engine manufacturer"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic and global market participants",
+     "note": "General competition in forging and precision engineering."
+    }
+   ],
+   "partners": [
+    "Global OEMs"
+   ],
+   "regulators": [
+    "Ministry of Defence (India)",
+    "Government of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Defence Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Import Substitution",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Automation and Robotics",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 570.3,
+    "ebitda": 119.1,
+    "pat": 93.5,
+    "ebitdaMargin": 20.9,
+    "highlights": [
+     "Significant growth in domestic and export markets",
+     "Cost-optimization measures implemented",
+     "Focus on defence indigenization"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 923.6,
+    "ebitda": 251.1,
+    "pat": 203.9,
+    "ebitdaMargin": 27.2,
+    "highlights": [
+     "Significant volume growth",
+     "Strategic market expansion",
+     "EBITDA margin expansion to 27.2%"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1107.4,
+    "ebitda": 299.5,
+    "pat": 258.9,
+    "ebitdaMargin": 27.0,
+    "highlights": [
+     "Strategic shift toward high-value defence and aerospace",
+     "Capacity expansion in machining and forging",
+     "ROCE of 21.7% and ROE of 19.6%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Automotive-heavy component supplier",
+    "to": "High-precision defence, aerospace, and heavy engineering specialist",
+    "why": "Strategic pivot to high-margin, value-added components and government-led indigenization programs."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Defence Munitions",
+    "detail": "155mm ERFB BB/BT munitions, 155mm ERFB shells, and 105mm empty shells."
+   },
+   {
+    "fy": "FY27",
+    "item": "Aerospace Components",
+    "detail": "Jet engine components and ring rolling line products."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Defence/Aerospace/Railway segment",
+    "why": "Primary growth driver contributing 50% of the order book."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Power Generation",
+    "why": "Contributes only 5% of revenue as of FY26."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Defence indigenization",
+    "said": "Strong alignment with Aatmanirbhar Bharat and import substitution.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity expansion",
+    "said": "Scaling forging to 168,000 MTPA and machining to 80,000 MTPA.",
+    "status": "new"
+   },
+   {
+    "theme": "Debt reduction",
+    "said": "Focus on maintaining a low leverage model.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "25–30% for FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Defence share of revenue",
+    "target": "50% by FY30E",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹300 Cr allocated for heavy forging lines and defence capacity; ₹162 Cr promoter investment.",
+   "balanceSheet": "Focus on low leverage model.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Blended realization per kg",
+    "why": "Targeting ₹400/kg by FY30E to track value-add."
+   },
+   {
+    "metric": "Defence order book execution",
+    "why": "Critical for meeting the 50% revenue share target."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Execution risks for new capacity",
+    "sev": "high"
+   },
+   {
+    "risk": "Dependency on global OEM cycles",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful transition to high-margin defence and aerospace segments with significant capacity ramp-up and strong order book visibility.",
+  "bear": "High dependency on specific global OEM cycles and potential execution delays in large-scale defence capacity ramp-up.",
+  "basis": "Built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

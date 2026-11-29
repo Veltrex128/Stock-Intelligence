@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31732_BALUFORGE_2025_2026_A_9516036_07092026180649.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31732_BALUFORGE_2025_2026_A_9516036_07092026180649.pdf",
+ "note": {
+  "summary": "Balu Forge Industries Limited is a manufacturer of precision-engineered finished machined metal products. The company serves diverse sectors including agriculture, defence, aerospace, railways, oil and gas, power generation, heavy engineering, and commercial vehicles.",
+  "business": "Manufacturing and selling of steel forging products, specifically finished machined metal products.",
+  "plants": "The company operates manufacturing facilities in India, with recent capital expenditure focused on scaling machining and forging lines and advancing automation.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,107.37 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹923.62 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹299.54 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹251.11 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹258.89 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹203.86 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Steel Forging Products",
+    "comment": "The company operates under a single primary segment: manufacturing and selling steel forging products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company is investing in scaling machining and forging lines, advancing automation, and high-value defence and aerospace production.",
+  "orderBook": null,
+  "demand": "Demand is driven by sectors such as commercial vehicles, agriculture, railways, and energy, influenced by regulatory changes and cyclical trends.",
+  "margins": "EBITDA margin was 27.00% in FY26 compared to 27.20% in FY25.",
+  "customers": [
+   "One major customer in India contributing more than 10% of revenue"
+  ],
+  "competitors": [
+   "Domestic and global market participants"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Macroeconomic and market volatility",
+   "Competitive pressures",
+   "Supply chain tensions",
+   "Market demand fluctuations",
+   "Occupational health and safety"
+  ],
+  "themes": [
+   "Aatmanirbhar Bharat",
+   "Indigenisation in defence",
+   "Infrastructure and high-speed rail projects",
+   "Sustainability and energy efficiency"
+  ]
+ }
+}

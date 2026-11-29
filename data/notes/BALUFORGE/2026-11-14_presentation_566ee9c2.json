@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "seq:106861358",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/BALUFORGE_14112026213954_Submission.pdf",
+ "note": {
+  "summary": "Baluforge is a capital goods company specializing in high-precision forging for sectors like defence, aerospace, and heavy engineering. The company reported strong Q2 FY27 performance with revenue of ₹324 Cr and an EBITDA margin of 28.9%, driven by a strategic shift toward high-value defence and aerospace contracts.",
+  "business": "Manufacturer of high-precision forged components using advanced hydraulic hammers and mechanical presses, serving global OEMs in defence, aerospace, oil & gas, power generation, and heavy engineering.",
+  "plants": "Belgaum (Karnataka) facility with 46-acre campus featuring 25T, 16T, 10T hydraulic hammers and 8,000T mechanical press; new Ring Rolling line (18,000 MT capacity) commencing trials Dec 2026; automated empty-shell line (360,000 shells p.a.).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹324 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹94 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹77 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "value": "₹245 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence/Aerospace/Railway",
+    "comment": "Primary growth driver, contributing ~50% of the order book."
+   },
+   {
+    "name": "Commercial Vehicles",
+    "comment": "Provides balanced revenue contribution."
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "Includes components for US majors and global energy sector."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Focus on parts under 1 meter."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Blended realization per kg",
+    "target": "₹400/kg by FY30E"
+   },
+   {
+    "item": "Defence share of revenue",
+    "target": "50% by FY30E"
+   },
+   {
+    "item": "PAT Margin",
+    "target": "30-33% by FY30E"
+   }
+  ],
+  "launches": [
+   "155mm ERFB BB/BT munitions",
+   "155mm ERFB shells",
+   "105mm empty shells",
+   "Aerospace jet engine components",
+   "Ring rolling line products"
+  ],
+  "exits": [],
+  "capex": "₹300 Cr allocated from FCCB proceeds for heavy forging lines (ring rolling and hydraulic press) and defence ammunition capacity.",
+  "orderBook": "₹2,400 Cr as of 30th September 2026.",
+  "demand": "Strong demand for high-tech goods from 30+ global OEMs; significant import substitution for large rings in wind, nuclear, and marine sectors.",
+  "margins": "EBITDA margin of 28.9% in Q2 FY27; PAT margin of 23.6%.",
+  "customers": [
+   "Indian Ordnance factories",
+   "US oil & gas major",
+   "Czech armoured vehicle maker",
+   "Brazil’s largest engine manufacturer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Changes in equity and debt base affecting RoCE/RoE",
+   "Execution risks for new capacity",
+   "Dependency on global OEM cycles"
+  ],
+  "themes": [
+   "Defence indigenization",
+   "Backward integration",
+   "Automation and robotics",
+   "Import substitution"
+  ]
+ }
+}

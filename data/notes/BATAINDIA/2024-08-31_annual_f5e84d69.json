@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24494_BATAINDIA_2023_2024_15072024164528.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24494_BATAINDIA_2023_2024_15072024164528.pdf",
+ "note": {
+  "summary": "Bata India is a leading footwear retailer and manufacturer in India. The company focuses on enhancing customer experience in retail stores and distribution channels while investing in digital training and strategic initiatives.",
+  "business": "Bata India is engaged in the business of manufacturing, trading, and selling footwear and accessories through its retail and distribution network.",
+  "plants": "The company operates manufacturing plants and focuses on skill enhancement for its workforce; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,478.41 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,451.57 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹728.15 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹790.87 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹259.93 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹319.12 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Footwear and Accessories",
+    "comment": "The company operates as a single primary business segment focused on footwear and related accessories."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Dividend payout",
+    "target": "Up to 60% of Profit After Tax"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Funded through internal sources; includes investments in distribution, supply chain, technology, and strategic initiatives.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin was 22.52% in FY24 compared to 22.91% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price risk",
+   "Market fluctuations"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Retail expansion",
+   "Skill development"
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106738885",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_12082026145140_SE_Inv_PPT_Signed.pdf",
+ "note": {
+  "summary": "Bata India reported a revenue of ₹978.9 Cr for Q1 FY27, reflecting a 3.9% growth driven by volume and average selling price increases. The company focused on inventory efficiency, reducing stock by 37% compared to Q1 FY24, and expanded its retail footprint to over 2,000 stores.",
+  "business": "Bata India Limited is a footwear retailer and manufacturer, operating through a network of company-owned stores, franchises, and multi-brand outlets.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹978.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Underlying PBT growth",
+    "value": "22%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "₹536 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Operating Profit",
+    "value": "₹216.6 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Includes 2,000+ EBO stores, 750 franchise stores, and ZBM implementation."
+   },
+   {
+    "name": "Digital & eCommerce",
+    "comment": "Includes Bata.com, Bata App, and marketplace sales, contributing 14% to total turnover."
+   },
+   {
+    "name": "Distribution",
+    "comment": "Includes 17,000+ MBOs and 3,400+ KROs."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "KRO Count",
+    "target": "4,000+ by Q2 FY27"
+   }
+  ],
+  "launches": [
+   "Office Sneakers Collection",
+   "Smiley Collection",
+   "Cush-on Collection"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Driven by new collections and focused marketing campaigns like 'Make Your Way'.",
+  "margins": "Gross margin improved by 130 bps YoY.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "General economic conditions",
+   "Raw material prices",
+   "Industrial relations",
+   "Regulatory developments"
+  ],
+  "themes": [
+   "Inventory decluttering",
+   "Zero Base Merchandising",
+   "Digital transformation",
+   "Network expansion"
+  ]
+ }
+}

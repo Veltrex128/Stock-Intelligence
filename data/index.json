@@ -3555,6 +3555,43 @@
   "file": "MAHABANK"
  },
  {
+  "symbol": "BATAINDIA",
+  "industry": "Consumer Durables",
+  "name": "Bata India Limited",
+  "oneLiner": "Leading footwear retailer and manufacturer operating an extensive network of stores, franchises, and digital channels across India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Inventory decluttering",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Currency volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Omnichannel expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt-free status",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795995599000,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BATAINDIA"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

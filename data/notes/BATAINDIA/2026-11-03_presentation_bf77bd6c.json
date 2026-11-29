@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106842572",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_03112026184300_SE_Letter_Investor_Presentation_Signed.pdf",
+ "note": {
+  "summary": "Bata India reported a 7.5% YoY revenue growth in Q2 FY27, driven by strong digital expansion and inventory optimization. The company continues to focus on retail footprint expansion, reaching 2,043 stores and over 17,000 multi-brand outlets.",
+  "business": "Footwear retailer and manufacturer offering a wide range of shoes for men, women, and kids through retail stores, digital channels, and distribution networks.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹861.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted PBT",
+    "value": "₹36 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash Operating Profit",
+    "value": "₹158.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Reported PBT",
+    "value": "₹24.5 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "B2B",
+    "comment": "57.6% of digital channel turnover"
+   },
+   {
+    "name": "B2C",
+    "comment": "32.3% of digital channel turnover"
+   },
+   {
+    "name": "OMNI (Home Delivery)",
+    "comment": "10.1% of digital channel turnover"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "KRO Count",
+    "target": "5000+ by Q3 FY27"
+   }
+  ],
+  "launches": [
+   "Bata × Spider-Man",
+   "Ladies Movie Tie-in",
+   "Onam: Comfort is the Occasion"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Secondary sales growth in mid-twenties; I&D channel showing double-digit growth YoY.",
+  "margins": "Gross margin at 478 Cr (32% underlying growth); PBT margin at 4.2%.",
+  "customers": [
+   "15.8 million customers transacted annually"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Myntra",
+   "Lenny Pearce",
+   "Grazia"
+  ],
+  "risks": [
+   "General economic conditions",
+   "Raw material prices",
+   "Industrial relations",
+   "Regulatory developments"
+  ],
+  "themes": [
+   "Retail Footprint Expansion",
+   "Digital Scale-Up",
+   "Inventory Decluttering",
+   "Omnichannel Strategy"
+  ]
+ }
+}

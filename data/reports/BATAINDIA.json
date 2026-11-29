@@ -1,0 +1,352 @@
+{
+ "symbol": "BATAINDIA",
+ "industry": "Consumer Durables",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995599000,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-09",
+   "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_09112026162046_SE_Letter_Earnings_Call_Transcript_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_03112026184300_SE_Letter_Investor_Presentation_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29882_BATAINDIA_2025_2026_A_8059343_18072026000019.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-17",
+   "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_17082026185152_SELetter_EarningsCallTranscript_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-12",
+   "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_12082026145140_SE_Inv_PPT_Signed.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q4 FY26",
+   "filed": "2026-05-27",
+   "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_27052026192035_SE_Letter_Press_Release_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27020_BATAINDIA_2024_2025_A_18072025172647.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24494_BATAINDIA_2023_2024_15072024164528.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BATAINDIA",
+  "name": "Bata India Limited",
+  "sector": "Consumer Durables · Footwear",
+  "oneLiner": "Leading footwear retailer and manufacturer operating an extensive network of stores, franchises, and digital channels across India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹861.8 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Adjusted PBT",
+    "value": "₹36 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Cash Operating Profit",
+    "value": "₹158.8 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Revenue Growth",
+    "value": "7.5%",
+    "sub": "YoY Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bata India operates as a vertically integrated footwear retailer and manufacturer, leveraging a massive physical footprint of over 2,000 stores and 17,000 multi-brand outlets. The company is currently executing a premiumization strategy, shifting its product mix toward higher-margin labels like Hush Puppies and Power while optimizing inventory through Zero Base Merchandising. Growth is supported by a robust omnichannel strategy, integrating retail, franchise, and digital platforms to serve over 15 million annual customers.",
+   "howMoney": "Revenue is generated through the sale of footwear and accessories across three primary channels: Company-Owned Company-Operated (COCO) stores, franchise-operated stores, and digital/e-commerce platforms.",
+   "customers": "The company serves a diverse demographic, including Gen Z and mass-market consumers, with over 15.8 million customers transacting annually.",
+   "moat": "Extensive pan-India retail network, strong brand recall, and a deep distribution reach combined with a debt-free balance sheet and internal funding for all capital expenditure."
+  },
+  "segments": [
+   {
+    "name": "Retail",
+    "offerings": "Footwear and accessories sold via EBOs and franchise stores",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Focus on premiumization and store footfall growth."
+   },
+   {
+    "name": "Digital & eCommerce",
+    "offerings": "Bata.com, Bata App, and marketplace sales",
+    "sharePct": 14,
+    "trend": "up",
+    "note": "Includes B2B, B2C, and OMNI (Home Delivery) sub-channels."
+   },
+   {
+    "name": "Distribution",
+    "offerings": "Multi-brand outlets (MBOs) and KROs",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Expanding reach through 17,000+ MBOs and 4,000+ KROs."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Sourcing",
+    "what": "Raw materials and global sourcing",
+    "role": "in-house",
+    "players": "Bata Group"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Footwear production",
+    "role": "in-house",
+    "players": "Bata India manufacturing units"
+   },
+   {
+    "stage": "Inventory Management",
+    "what": "Zero Base Merchandising",
+    "role": "in-house",
+    "players": "Internal supply chain"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Logistics to stores and MBOs",
+    "role": "in-house",
+    "players": "Internal distribution network"
+   },
+   {
+    "stage": "Retail",
+    "what": "Sales to end customers",
+    "role": "in-house",
+    "players": "COCO stores and Franchise partners"
+   },
+   {
+    "stage": "Customer Service",
+    "what": "Omnichannel delivery",
+    "role": "in-house",
+    "players": "Bata.com and retail staff"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Bata Group"
+   ],
+   "customers": [
+    "Gen Z",
+    "Retail consumers",
+    "Non-retail customers"
+   ],
+   "competitors": [
+    {
+     "name": "Unorganized players",
+     "note": "Large segment of the Indian footwear market"
+    },
+    {
+     "name": "Large competitors",
+     "note": "General market competition"
+    }
+   ],
+   "partners": [
+    "Myntra",
+    "Lenny Pearce",
+    "Grazia",
+    "Wolverine World Wide, Inc."
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Inventory decluttering",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Currency volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Omnichannel expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt-free status",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 3478.4,
+    "ebitda": 728.1,
+    "pat": 259.9,
+    "ebitdaMargin": 20.9,
+    "highlights": [
+     "Digital transformation",
+     "Retail expansion",
+     "Skill development"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 3488.8,
+    "ebitda": 3032.1,
+    "pat": 330.7,
+    "ebitdaMargin": 86.9,
+    "highlights": [
+     "Licensing agreement renewal with Wolverine World Wide",
+     "Exceptional gain from land sale",
+     "Debt-free status"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 3515.5,
+    "ebitda": 2862.8,
+    "pat": 134.2,
+    "ebitdaMargin": 81.4,
+    "highlights": [
+     "Zero Base Merchandising (ZBM) strategy",
+     "Digital transformation",
+     "Premiumization"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional retail focus",
+    "to": "Omnichannel and franchise-led expansion",
+    "why": "To improve profitability and reach deeper market penetration"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Refined Hush Puppies portfolio",
+    "detail": "Casual sneakers, elevated loafers, and expanded women's range"
+   },
+   {
+    "fy": "FY27",
+    "item": "Bata × Spider-Man",
+    "detail": "Movie tie-in collection"
+   },
+   {
+    "fy": "FY27",
+    "item": "Office Sneakers Collection",
+    "detail": "Professional footwear line"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Premium Portfolio (Hush Puppies, Power)",
+    "why": "Outpacing overall growth and driving ASP increases"
+   },
+   {
+    "item": "Franchise Model",
+    "why": "Delivering partner ROI between 18% and 24%"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Core mass-market segments",
+    "why": "Facing pressure from unorganized players and shifting consumer preferences"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Premiumization",
+    "said": "Focus on higher price points to drive margins",
+    "status": "recurring"
+   },
+   {
+    "theme": "Zero Base Merchandising",
+    "said": "Inventory decluttering and freshness focus",
+    "status": "recurring"
+   },
+   {
+    "theme": "Festive calendar shift",
+    "said": "Impact on Q3 performance expectations",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "Double 2030 revenues",
+    "delivery": "pending"
+   },
+   {
+    "item": "KRO Count",
+    "target": "5000+ by Q3 FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Funded entirely through internal sources",
+   "balanceSheet": "Debt-free",
+   "dividends": "Up to 60% of PAT payout policy",
+   "mna": "None"
+  },
+  "watch": [
+   {
+    "metric": "Gross Margin",
+    "why": "Indicator of premiumization success and markdown control"
+   },
+   {
+    "metric": "Inventory levels",
+    "why": "Success of Zero Base Merchandising strategy"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material and commodity price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Currency devaluation",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful premiumization and franchise expansion lead to margin expansion and market share gains in the mid-premium segment.",
+  "bear": "Intense competition from unorganized players and persistent raw material inflation erode margins and volume growth.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

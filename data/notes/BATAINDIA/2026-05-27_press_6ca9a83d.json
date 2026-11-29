@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "seq:106644155",
+ "kind": "press",
+ "q": "Q4 FY26",
+ "filed": "2026-05-27",
+ "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_27052026192035_SE_Letter_Press_Release_Signed.pdf",
+ "note": {
+  "summary": "Bata India reported a 5% volume-led topline growth for Q4 FY26, marking its second consecutive quarter of accelerating growth. The company achieved an 18.2% increase in operating cash flow while continuing its focus on premiumisation and operational efficiency despite one-time VRS and forex costs.",
+  "business": "Largest footwear retailer and manufacturer in India, selling brands like Bata Red Label, Hush Puppies, and Power through an extensive retail network.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹827.6 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "value": "₹132.2 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "VRS Costs",
+    "value": "₹28.1 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Forex Loss",
+    "value": "₹22.4 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Total Dividend FY26",
+    "value": "₹115.68 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "E-commerce",
+    "comment": "Registered growth in the mid-twenties."
+   },
+   {
+    "name": "Premium Portfolio",
+    "comment": "Led by Hush Puppies and Power, continued to outpace overall growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sequential improvement in momentum throughout the quarter, with March performance stronger than January.",
+  "margins": "",
+  "customers": [
+   "Over 250,000 customers served every day"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situation causing currency devaluation"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Zero-based merchandising",
+   "Operational efficiency",
+   "Network penetration"
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106853455",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-09",
+ "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_09112026162046_SE_Letter_Earnings_Call_Transcript_signed.pdf",
+ "note": {
+  "summary": "Bata India reported a 7.5% revenue growth in Q2 FY27, marking its fourth consecutive quarter of positive growth. The performance was primarily driven by premiumization and increased average selling prices (ASP), with management focusing on inventory freshness and channel mix optimization to support margins.",
+  "business": "Footwear retailer and manufacturer",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Turnover",
+    "value": "₹0.0086 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted Profit Before Tax growth",
+    "value": "31%",
+    "period": "Q2 FY27 vs Q2 FY26"
+   },
+   {
+    "metric": "Adjusted Operating Cash Profit growth",
+    "value": "9%",
+    "period": "Q2 FY27 vs Q2 FY26"
+   },
+   {
+    "metric": "Gross Margin improvement",
+    "value": "8-10 basis points",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Focus on premiumization and store footfall growth."
+   },
+   {
+    "name": "Franchise",
+    "comment": "Strategic shift to franchise model to improve profitability."
+   },
+   {
+    "name": "E-commerce",
+    "comment": "Expected to impact Q3 performance due to festive calendar shift."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "Double 2030 revenues"
+   },
+   {
+    "item": "Profit",
+    "target": "Double profits by 2030"
+   }
+  ],
+  "launches": [
+   "New products mentioned as part of growth momentum"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Positive footfall growth despite market headwinds; demand for higher price points is strong.",
+  "margins": "Management remains cautious due to commodity and currency volatility; margins are expected to remain range-bound.",
+  "customers": [
+   "Gen Z"
+  ],
+  "competitors": [
+   "Large competitors",
+   "Small competitors"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material inflation",
+   "Currency volatility",
+   "Commodity price volatility",
+   "Market headwinds"
+  ],
+  "themes": [
+   "Premiumization",
+   "Inventory management",
+   "Channel mix shift",
+   "Festive calendar shift"
+  ]
+ }
+}

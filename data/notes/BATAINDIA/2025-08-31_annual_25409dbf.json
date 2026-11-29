@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27020_BATAINDIA_2024_2025_A_18072025172647.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27020_BATAINDIA_2024_2025_A_18072025172647.pdf",
+ "note": {
+  "summary": "Bata India is a leading footwear retailer and manufacturer in India, operating through an extensive retail network. The company recently renewed its exclusive licensing agreement with Wolverine World Wide, Inc. for the Hush Puppies brand and reported a net profit increase driven by an exceptional gain from a land sale.",
+  "business": "Bata India is engaged in the manufacturing, marketing, and distribution of footwear, apparel, and accessories.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Footwear, apparel and accessories",
+    "comment": "The company operates under a management structure where the Managing Director & CEO acts as the Chief Operating Decision Maker."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Funded entirely through internal sources; no bank borrowings.",
+  "orderBook": "null",
+  "demand": "null",
+  "margins": "EBITDA margin was 21.07% in FY25 compared to 22.52% in FY24; Net profit margin was 9.42% in FY25 compared to 7.5% in FY24.",
+  "customers": [
+   "Retail customers",
+   "Non-retail customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Wolverine World Wide, Inc."
+  ],
+  "risks": [
+   "Price fluctuation of raw materials and finished goods",
+   "Foreign exchange risk (USD and EURO)",
+   "Credit risk from trade receivables",
+   "Interest rate risk"
+  ],
+  "themes": [
+   "Licensing agreement renewal",
+   "Exceptional gain from land sale",
+   "Debt-free status"
+  ]
+ }
+}

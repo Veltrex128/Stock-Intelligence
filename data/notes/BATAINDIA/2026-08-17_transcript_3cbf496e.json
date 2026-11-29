@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106747353",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-17",
+ "url": "https://nsearchives.nseindia.in/corporate/BATAINDIA_17082026185152_SELetter_EarningsCallTranscript_Signed.pdf",
+ "note": {
+  "summary": "Bata India reported a 4% revenue growth to ₹979 Cr in Q1 FY27, supported by volume and price increases. The company achieved a milestone of 2,000 EBO stores and is focusing on premiumization and supply chain efficiencies to drive future margins.",
+  "business": "Footwear retailer and manufacturer operating through EBOs, franchises, and e-commerce channels.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Turnover",
+    "value": "₹979 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PBT growth",
+    "value": "22%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross margin expansion",
+    "value": "130 bps",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Ad spend growth",
+    "value": "25%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "COCO (Company Owned Company Operated)",
+    "comment": "775 stores contribute 80% of retail revenue."
+   },
+   {
+    "name": "Franchise",
+    "comment": "Growing channel with partner ROI between 18% and 24%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "null"
+   }
+  ],
+  "launches": [
+   "Rationalized NorthStar collection"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Broad-based growth across channels; high single-digit like-for-like growth.",
+  "margins": "Gross margins expanded by 130 bps driven by reduced markdowns and fresh sales, partially offset by channel mix.",
+  "customers": [],
+  "competitors": [
+   "Unorganized players"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material price increases",
+   "Cost push of 5-6%",
+   "Channel mix dilution"
+  ],
+  "themes": [
+   "Premiumization",
+   "Vendor consolidation",
+   "Store expansion",
+   "Marketing investment"
+  ]
+ }
+}

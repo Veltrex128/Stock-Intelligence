@@ -1291,5 +1291,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:38:37+00:00"
+ },
+ "BATAINDIA": {
+  "seen": {
+   "seq:106853455": "2026-11-09_transcript_87257cf9.json",
+   "seq:106842572": "2026-11-03_presentation_bf77bd6c.json",
+   "seq:106747353": "2026-08-17_transcript_3cbf496e.json",
+   "seq:106738885": "2026-08-12_presentation_f6cd83bb.json",
+   "seq:106644155": "2026-05-27_press_6ca9a83d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29882_BATAINDIA_2025_2026_A_8059343_18072026000019.pdf": "2026-08-31_annual_c08d33c5.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27020_BATAINDIA_2024_2025_A_18072025172647.pdf": "2025-08-31_annual_25409dbf.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24494_BATAINDIA_2023_2024_15072024164528.pdf": "2024-08-31_annual_f5e84d69.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:39:51+00:00"
  }
 }

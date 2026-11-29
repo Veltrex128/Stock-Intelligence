@@ -1,0 +1,15 @@
+{
+ "DIXON": {
+  "seen": {
+   "seq:106847469": "2026-11-05_transcript_333cb626.json",
+   "seq:106836561": "2026-10-30_presentation_ec95659c.json",
+   "seq:106727134": "2026-08-05_transcript_d0eaf448.json",
+   "seq:106719167": "2026-07-31_presentation_ab18d4ef.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31329_DIXON_2025_2026_A_15487496_03092026220551.pdf": "2026-08-31_annual_0df444c9.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29048_DIXON_2024_2025_A_14468137_15092025224042.pdf": "2025-08-31_annual_e4a63b08.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf": "2024-08-31_annual_4d32a5f9.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T18:20:05+00:00"
+ }
+}

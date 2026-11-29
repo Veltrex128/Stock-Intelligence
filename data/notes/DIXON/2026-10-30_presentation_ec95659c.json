@@ -1,0 +1,68 @@
+{
+ "v": 2,
+ "key": "seq:106836561",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
+ "note": {
+  "summary": "Dixon Technologies reported a consolidated revenue from operations of ₹21,862.37 crores for the quarter ended September 30, 2026, marking a 42% increase year-on-year. Net profit for the same period stood at ₹410.87 crores, reflecting a 45% decrease compared to the previous year.",
+  "business": "The company operates in the electronic goods manufacturing sector, encompassing IT hardware, mobile phones, consumer electronics, and home appliances through various subsidiaries and joint ventures.",
+  "plants": "A state-of-the-art facility has been established in Chennai for the IT hardware division.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Quarter ended 30.09.2026)",
+    "value": "₹21,863 crore",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBIDTA (Quarter ended 30.09.2026)",
+    "value": "₹666 crore",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PBT (Quarter ended 30.09.2026)",
+    "value": "₹532 crore",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT (Quarter ended 30.09.2026)",
+    "value": "₹411 crore",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from Operations (Half year ended 30.09.2026)",
+    "value": "₹37,938 crore",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electronics Goods",
+    "comment": "Single operating segment evaluated by the Chief Operating Decision Maker."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Asus",
+   "HP"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Signify Innovations India Limited"
+  ],
+  "risks": [],
+  "themes": [
+   "Consolidated financial results",
+   "Joint venture formation",
+   "Production Linked Incentive (PLI) scheme"
+  ]
+ }
+}

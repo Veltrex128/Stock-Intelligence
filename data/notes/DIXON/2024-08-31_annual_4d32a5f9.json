@@ -1,0 +1,142 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf",
+ "note": {
+  "summary": "Dixon Technologies (India) Limited is a prominent Indian consumer durables and electronic manufacturing services (EMS) company. In FY24, the company reported strong financial performance with total income reaching ₹17,713 crore and PAT at ₹375 crore, driven significantly by high growth in its mobile and EMS division.",
+  "business": "The company engages in Electronic Manufacturing Services (EMS), manufacturing consumer electronics, home appliances, lighting products, mobile phones and feature phones, security surveillance systems, telecom products, and IT hardware.",
+  "plants": "Plants located at Govindavaram panchayat, Tirupati; Plot no. 122 & 265, Central Hope Town, Selaqui, Dehradun; Headquarters in Noida, U.P. Lighting LED battens capacity: 20 Million units p.a. Washing machines: FATL installed capacity 0.6 million units annually; Semi-Automatic Washing Machine capacity 2.4 million units annually. Mobile phones: feature phones capacity 40 million units annually, smartphones capacity 50 million units annually. Security surveillance: CCTV capacity 2.15 million units p.a., expanding security surveillance system capacity from 12.25 Million to 21.6 Million units p.a.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹17,713 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹12,198 crore",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹720 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹518 crore",
+    "period": "FY23"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹375 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹255 crore",
+    "period": "FY23"
+   },
+   {
+    "metric": "Mobile and EMS division revenue",
+    "value": "₹10,919 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "Mobile and EMS division operating profit",
+    "value": "₹355 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "Joint Venture revenue (Padget Electronics Private Limited)",
+    "value": "₹362 crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "boAt partnership revenue",
+    "value": "₹747 crore",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Electronics",
+    "comment": "Includes LED TVs, AC PCB, Refrigerator"
+   },
+   {
+    "name": "Home Appliances",
+    "comment": "Includes washing machines (Semi-Automatic and Fully Automatic Top Load)"
+   },
+   {
+    "name": "Lighting Products",
+    "comment": "Includes LED bulbs, battens, downlighters, professional lighting"
+   },
+   {
+    "name": "Mobile Phones and EMS",
+    "comment": "Includes feature and smartphones, IT hardware, telecom products, hearables & wearables"
+   },
+   {
+    "name": "Security Systems",
+    "comment": "Includes CCTV cameras and digital video recorders (DVRs)"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Smartphones and feature phones production ramp-up",
+   "Expanded strip/rope lighting and professional lighting range"
+  ],
+  "exits": [],
+  "capex": "Incremental investments in mobile business and capacity enhancement in existing and new segments linked to core electronics business using available cash and absence of significant debt obligations.",
+  "orderBook": "Very strong order book for Telecom devices and healthy order book in hearables/wearables vertical.",
+  "demand": "Rising demand from exports and new brand launches.",
+  "margins": "Operating profit margin for mobile and EMS division is 3.3%; Operating profit margin overall is 3.9% in FY24; Net profit margin overall is 2.1% in FY24.",
+  "customers": [
+   "Panasonic",
+   "Lloyd",
+   "Voltbeko",
+   "Godrej",
+   "Reliance"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bharti group",
+   "boAt",
+   "AIL Dixon Technologies Private Limited",
+   "Rexxam Dixon Electronics Private Limited",
+   "Califonix Tech and Manufacturing Private Limited",
+   "Dixon Global Private Limited",
+   "Dixon Technologies Solutions Private Limited",
+   "Dixon Electro Appliances Private Limited",
+   "Dixtel Communications Private Limited",
+   "Padget Electronics Private Limited",
+   "Dixon Infotech Private Limited",
+   "Dixon Electro Manufacturing Private Limited",
+   "Dixtel Infocom Private Limited"
+  ],
+  "risks": [
+   "Geopolitical developments",
+   "Commodity price volatility",
+   "Technological developments",
+   "Economic downturns",
+   "Increased competition",
+   "Cybersecurity risks",
+   "Strategic risks",
+   "Sustainability risks",
+   "Operational risks",
+   "Sectoral risks",
+   "Compliance risk",
+   "Financial and reporting risks"
+  ],
+  "themes": [
+   "PLI Scheme",
+   "Backward Integration",
+   "Localization",
+   "Automation and Robotics",
+   "Research and Development"
+  ]
+ }
+}

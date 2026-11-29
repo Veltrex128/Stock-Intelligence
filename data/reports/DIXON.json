@@ -1,0 +1,386 @@
+{
+ "symbol": "DIXON",
+ "industry": "Consumer Durables",
+ "engine": "google:gemini-3.5-flash-lite",
+ "recipe": "lean-v2",
+ "savedAt": 1795976413865,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31329_DIXON_2025_2026_A_15487496_03092026220551.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026154314_OutcomewithPPTJuly26.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29048_DIXON_2024_2025_A_14468137_15092025224042.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "DIXON",
+  "name": "Dixon Technologies (India) Limited",
+  "sector": "Consumer Durables · Electronics Manufacturing Services",
+  "oneLiner": "Leading Indian electronic manufacturing services and original design manufacturing provider for consumer durables, mobile phones, lighting, and IT hardware.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹21,863 crore",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹666 crore",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹411 crore",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹37,938 crore",
+    "sub": "Half-year ended Sep 2026"
+   },
+   {
+    "label": "H1 FY27 Capex",
+    "value": "₹700 crore",
+    "sub": "Full year target ₹1,200 crore"
+   }
+  ],
+  "model": {
+   "summary": "Dixon Technologies operates as a premier Electronic Manufacturing Services (EMS) and Original Design Manufacturing (ODM) provider in India, scaling rapid growth across mobile phones, IT hardware, home appliances, consumer electronics, and lighting. The company leverages government PLI schemes, massive capacity expansions, and component backward integration to capture domestic and export demand. Through strategic joint ventures and state-of-the-art facilities, Dixon builds long-term partnerships with leading global and Indian brands.",
+   "howMoney": "Dixon generates revenue by contract manufacturing electronic products, mobile phones, consumer durables, and IT hardware on behalf of global and domestic brands, earning margins on assembly, manufacturing services, and backward integration of components.",
+   "customers": "Transsion Group, Vivo, Asus, HP, Panasonic, Lloyd, Voltbeko, Godrej, Reliance, boAt",
+   "moat": "Scale advantages in Indian EMS, deep integration of component manufacturing, extensive manufacturing footprint with specialized facilities, and strong alignment with government PLI schemes."
+  },
+  "segments": [
+   {
+    "name": "Mobile Phones and EMS",
+    "offerings": "Feature phones, smartphones, IT hardware, telecom products, hearables and wearables",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Key pillar of growth; scaling volumes and deepening relationships with global and Indian brand partners."
+   },
+   {
+    "name": "Home Appliances",
+    "offerings": "Semi-automatic washing machines and fully automatic top-load washing machines",
+    "sharePct": null,
+    "trend": "down",
+    "note": "Temporary margin compression from polymer prices, freight costs, transit times, and forex movements."
+   },
+   {
+    "name": "Lighting Products",
+    "offerings": "LED bulbs, battens, downlighters, smart lighting, professional and decorative lighting",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Challenging operating environment with subdued demand and pricing pressures."
+   },
+   {
+    "name": "Consumer Electronics",
+    "offerings": "LED TVs (32 to 98 inches), PCB & LCM panel assembly, smart TVs, monitors, commercial displays, refrigerators",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Industry demand soft in value and mid-range segments due to sharp input cost inflation and high memory prices."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material & Components Sourcing",
+    "what": "Procuring electronic components, semiconductors, printed circuit boards, polymers, and raw materials globally and locally.",
+    "role": "in-house",
+    "players": "Global semiconductor foundries and component suppliers"
+   },
+   {
+    "stage": "Component Backward Integration & SMT",
+    "what": "Surface mount technology assembly, display modules, and sub-component manufacturing.",
+    "role": "in-house",
+    "players": "Dixon facilities and specialized JVs (e.g., Q Tech, Rexxam)"
+   },
+   {
+    "stage": "Original Design & Engineering (ODM)",
+    "what": "Designing and engineering products such as lighting, washing machines, and mobile devices.",
+    "role": "in-house",
+    "players": "Dixon R&D teams"
+   },
+   {
+    "stage": "Contract Manufacturing & Assembly",
+    "what": "Large-scale assembly of mobile phones, IT hardware, TVs, washing machines, and lighting across facilities in Noida, Tirupati, and Chennai.",
+    "role": "in-house",
+    "players": "Dixon Technologies, Padget Electronics, Inventec JV"
+   },
+   {
+    "stage": "Quality Control & Testing",
+    "what": "Rigorous testing of finished electronics, cameras, and consumer durables for compliance and performance.",
+    "role": "in-house",
+    "players": "Dixon Quality Assurance"
+   },
+   {
+    "stage": "Distribution & Brand Delivery",
+    "what": "Delivering finished goods to brand customers, retail chains, and export destinations in the U.S., Germany, and other markets.",
+    "role": "partner",
+    "players": "Transsion Group, HP, Asus, Signify, retail partners"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global semiconductor and electronic component vendors",
+    "Polymer and raw material suppliers"
+   ],
+   "customers": [
+    "Transsion Group",
+    "Vivo",
+    "Asus",
+    "HP",
+    "Panasonic",
+    "Lloyd",
+    "Voltbeko",
+    "Godrej",
+    "Reliance",
+    "boAt"
+   ],
+   "competitors": [
+    {
+     "name": "Other Indian EMS providers",
+     "note": "Competing for domestic contract manufacturing orders and PLI incentives."
+    },
+    {
+     "name": "Global EMS players operating in India",
+     "note": "Rivaling in mobile and IT hardware manufacturing scale."
+    }
+   ],
+   "partners": [
+    "Inventec Corporation",
+    "Signify Innovations India Limited",
+    "Gemtek",
+    "Rexxam",
+    "Longcheer"
+   ],
+   "regulators": [
+    "Ministry of Electronics and Information Technology (MeitY)",
+    "Government of India (PLI Scheme authorities)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "PLI Scheme Participation",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Exports Ramp-up",
+    "kind": "pos"
+   },
+   {
+    "t": "Component Backward Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Polymer Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Input Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Subdued Lighting Demand",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 17713,
+    "ebitda": 720,
+    "pat": 375,
+    "ebitdaMargin": 4.07,
+    "highlights": [
+     "Total income reached INR 17,713 crore",
+     "Mobile and EMS division revenue reached INR 10,919 crore",
+     "Strong growth in security surveillance and washing machine manufacturing capacities"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 38880,
+    "ebitda": 1528,
+    "pat": 1233,
+    "ebitdaMargin": 3.93,
+    "highlights": [
+     "Robust financial growth with total income doubling to INR 38,880 crore",
+     "Significant contributions from mobile phones, consumer electronics, and home appliances",
+     "Continuous expansion of manufacturing capabilities and backward integration"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Volume-led expansion in mobile and EMS division",
+    "to": "Value-driven growth, component backward integration, and export scaling",
+    "why": "Maturing market requirements, expiring initial PLI schemes, and strategic focus on margin resilience through local value addition"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Smartphones and feature phones production ramp-up",
+    "detail": "Expanded production capabilities via subsidiaries like Padget Electronics."
+   },
+   {
+    "fy": "FY24",
+    "item": "Expanded strip/rope lighting and professional lighting range",
+    "detail": "Added advanced lighting SKUs to portfolio."
+   },
+   {
+    "fy": "FY25",
+    "item": "Smart lighting (Bluetooth mesh, Wi-Fi)",
+    "detail": "IoT enabled lighting solutions launched."
+   },
+   {
+    "fy": "FY25",
+    "item": "Solar lights, flood lights, desk lights, and decorative range",
+    "detail": "Broadened non-consumer lighting catalog."
+   },
+   {
+    "fy": "FY27",
+    "item": "Microwave backhaul radios",
+    "detail": "Manufactured for a large global brand in the telecom vertical."
+   },
+   {
+    "fy": "FY27",
+    "item": "SSDs and high-end gaming laptops",
+    "detail": "IT hardware scaling with global brands."
+   },
+   {
+    "fy": "FY27",
+    "item": "Optical transceivers, small factor-form pluggable, and BOSA",
+    "detail": "Manufactured via Gemtek JV."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Mobile and Other EMS Division",
+    "why": "Acting as the primary growth engine with massive volume scaling, new customer additions like Transsion and Vivo, and robust export pipelines."
+   },
+   {
+    "item": "IT Hardware and Telecom",
+    "why": "Transitioning rapidly from hybrid to global categories under IT PLI 2 with expanded capex commitments."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Lighting Products",
+    "why": "Challenging operating environment characterized by subdued domestic demand and pricing pressures."
+   },
+   {
+    "item": "Home Appliances (Short-term)",
+    "why": "Experiencing temporary margin compression due to volatile polymer prices, freight costs, and forex movements."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Exports ramp-up",
+    "said": "Scaling shipments to international markets including U.S., Germany, and Transsion Group brands.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Component backward integration",
+    "said": "Deepening local value addition to protect margins and offset sunset of early PLI incentives.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Display segment and JV investments",
+    "said": "Planning significant capital allocation toward display manufacturing and joint ventures like Inventec, Rexxam, and Gemtek.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year capex FY27",
+    "target": "INR 1,200 crores",
+    "delivery": "pending"
+   },
+   {
+    "item": "Display business revenue potential",
+    "target": "INR 6,000 crores to INR 7,000 crores in next couple of years",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Aggressive scaling with H1 FY27 capex at INR 700 crores and full-year target of INR 1,200 crores, covering IT PLI 2 upgrade (INR 500 cr), display segment (INR 1,000 cr planned), and Vivo JV.",
+   "balanceSheet": "Healthy position supported by low historical debt obligations, though cash burn of INR 280 crores noted in H1 due to intensive capex cycles.",
+   "dividends": "Not explicitly detailed in notes.",
+   "mna": "Forming and scaling strategic joint ventures with partners like Inventec, Rexxam, Gemtek, and Signify."
+  },
+  "watch": [
+   {
+    "metric": "Component and polymer price inflation",
+    "why": "Directly impacts operating margins in home appliances and consumer electronics."
+   },
+   {
+    "metric": "Execution of IT Hardware PLI 2 and Display JVs",
+    "why": "Represents the next large wave of structural revenue growth and capital deployment."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Fluctuations in polymer prices and global electronic component/memory costs",
+    "sev": "high"
+   },
+   {
+    "risk": "Rising freight costs, transit times, and unfavorable forex movements",
+    "sev": "med"
+   },
+   {
+    "risk": "Sunset of early-stage PLI incentives impacting short-term margin percentages",
+    "sev": "med"
+   }
+  ],
+  "bull": "Dixon is well-positioned as India's premier EMS champion, leveraging deep customer relationships with global giants (like Asus, HP, Transsion, Vivo), expanding aggressively into high-margin IT hardware, telecom, and display verticals, and executing backward integration to sustain market leadership.",
+  "bear": "Intense competitive pressures, vulnerability to global electronic component and polymer price volatility, and temporary margin compressions from logistics headwinds or policy incentive sunsets could constrain short-term profitability and free cash flow generation.",
+  "basis": "This company report was built by an AI model from 7 filings including annual reports and quarterly transcripts.",
+  "confidence": "high"
+ }
+}

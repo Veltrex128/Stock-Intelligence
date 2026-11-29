@@ -1,0 +1,140 @@
+{
+ "v": 2,
+ "key": "seq:106727134",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf",
+ "note": {
+  "summary": "Dixon reported revenues of INR 15,557 crores for the quarter ended June 30, 2026, with an EBITDA of INR 472 crores (excluding fair value gain). Operating margins experienced temporary compression due to the expiry of Mobile PLI 1 and pass-through of higher input costs, but the company anticipates profit growth and margin restoration driven by component backward integration and strong order books.",
+  "business": "Electronics manufacturing services (EMS) provider for consumer durables, lighting, mobile phones, home appliances, IT hardware, and telecom equipment.",
+  "plants": "New manufacturing facility in Chennai in a 60-40 JV with Inventec Corporation expected to be operational in Q4 FY27; expanded capacity in Noida facility for anchor customer; new facility in Chennai for Rexxam JV operational starting August 2026 with expanded capacity.",
+  "numbers": [
+   {
+    "metric": "Revenues",
+    "value": "INR 15,557 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA (excluding fair value gain)",
+    "value": "INR 472 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT after minority interest (excluding fair value gain)",
+    "value": "INR 218 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mobile and other EMS business revenue",
+    "value": "INR 14,179 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mobile and other EMS operating profit",
+    "value": "INR 373 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Home appliances revenue",
+    "value": "INR 382 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Home appliances operating profit",
+    "value": "INR 32 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer electronics revenues",
+    "value": "INR 987 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer electronics operating profit",
+    "value": "INR 58 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Current quarter export number",
+    "value": "INR 1,100 crores",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Smartphone shipment volumes",
+    "value": "7.5 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Telecom revenues expected for this fiscal",
+    "value": "INR 6,700 crores to INR 7,000 crores",
+    "period": "FY27"
+   },
+   {
+    "metric": "Telecom operating margin",
+    "value": "5.1%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mobile and other EMS business",
+    "comment": "Experienced structured evolution from volume-led expansion to value-driven growth; strong revenue growth due to higher input cost realization."
+   },
+   {
+    "name": "Home appliances",
+    "comment": "Delivered steady performance with INR 382 crores revenue."
+   },
+   {
+    "name": "Lighting",
+    "comment": "JV with Signify delivers robust revenue growth backed by indoor lighting portfolio; export deliveries to start to largest retail chains in U.S. and Germany."
+   },
+   {
+    "name": "Consumer electronics (LED TVs and refrigerators)",
+    "comment": "Industry demand remained soft in value and mid-range segments due to sharp input cost inflation and high memory prices."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Mobile volume growth quarter-on-quarter",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "Telecom revenue for the fiscal",
+    "target": "INR 6,700 crores to INR 7,000 crores"
+   }
+  ],
+  "launches": [
+   "Microwave backhaul radios for large global brand",
+   "Tablets in addition to laptops for existing customer in Noida facility",
+   "SSDs starting from Q3",
+   "Optical transceivers, small factor-form pluggable and BOSA via Gemtek JV",
+   "Launched almost 1,000 SKUs on the luminaire side"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "Healthy order book in telecom and mobile verticals.",
+  "demand": "Temporary demand contraction seen across broader smartphone market by 10% to 12%; LED TV industry demand soft in value and mid-range segments due to high memory prices.",
+  "margins": "Temporary compression on account of expiry of Mobile PLI 1 and increased selling prices driven by elevated input costs and supply chain inflation; expected to restore from next fiscal '27, '28.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Signify",
+   "Gemtek",
+   "Inventec Corporation",
+   "Rexxam",
+   "Longcheer"
+  ],
+  "risks": [
+   "Elevated global memory and component prices",
+   "Supply chain inflationary factors",
+   "Sunset of Mobile 1 incentives impacting short-term percentage profitability"
+  ],
+  "themes": [
+   "Component backward integration",
+   "Export growth",
+   "PLI schemes"
+  ]
+ }
+}

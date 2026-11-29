@@ -1,0 +1,87 @@
+{
+ "v": 2,
+ "key": "seq:106719167",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/DIXON_31072026154314_OutcomewithPPTJuly26.pdf",
+ "note": {
+  "summary": "Dixon Technologies reported a consolidated revenue of ₹16,076 crore for Q1 FY27, up 25% YoY, with a reported net profit (after NCI) of ₹663 crore. Adjusted PAT (excluding fair value gain on Aditya Infotech Ltd stake) stood at ₹218 crore, marking a 3% decrease YoY. The company experienced growth driven primarily by the Mobile & Other EMS Division.",
+  "business": "Electronics manufacturing services (EMS) provider manufacturing mobile phones, consumer electronics, home appliances, and lighting products.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Reported Revenue",
+    "value": "16,076",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "991",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported PAT (After NCI)",
+    "value": "663",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted Revenue",
+    "value": "15,557",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "472",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT (After NCI)",
+    "value": "218",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mobile & Other EMS Revenue",
+    "value": "14,179",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer Electronics & Appliances Revenue",
+    "value": "987",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Home Appliances Revenue",
+    "value": "382",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mobile & Other EMS Division",
+    "comment": "Revenue reached ₹14,179 crs in Q1 FY27 with an operating profit of ₹373 crs."
+   },
+   {
+    "name": "Consumer Electronics & Appliances (LED TV & Refrigerator)",
+    "comment": "Revenue reached ₹987 crs in Q1 FY27 with an operating profit of ₹58 crs."
+   },
+   {
+    "name": "Home Appliances",
+    "comment": "Revenue reached ₹382 crs in Q1 FY27 with an operating profit of ₹32 crs."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "335",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

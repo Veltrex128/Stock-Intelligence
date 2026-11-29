@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29250_ANANDRATHI_2025_2026_A_10849687_27042026203150.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29250_ANANDRATHI_2025_2026_A_10849687_27042026203150.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth Limited is a financial services company focused on wealth management for HNI and UHNI families. The company has demonstrated strong financial performance with a 30% CAGR in revenue and 32% CAGR in PAT over the last five years, driven by disciplined asset allocation and client-centric advisory services.",
+  "business": "The company provides wealth management services, including strategic asset allocation, portfolio management, and succession planning through private family trusts. It focuses on managing investable surpluses for HNI and UHNI clients.",
+  "plants": "Not applicable; the company operates as a financial services firm with offices in locations including Chennai, Gurugram, and Noida.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,198 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹980 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹386 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹301 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Private Wealth",
+    "comment": "Focuses on HNI and UHNI families with investable surpluses exceeding ₹5 Crores."
+   },
+   {
+    "name": "Mutual Fund Distribution",
+    "comment": "A growing segment representing 41% of total revenue in FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Net Profit Growth",
+    "target": "20% or more annually"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "Not applicable",
+  "demand": "Driven by rising financialisation of savings and increasing demand for professional wealth management services in India.",
+  "margins": "Return on Equity at 46.7% for FY26.",
+  "customers": [
+   "HNI families",
+   "UHNI families"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Evolving regulatory frameworks",
+   "Operational and technology risks",
+   "Reputational and advisory risks"
+  ],
+  "themes": [
+   "Wealth management",
+   "Financialisation of savings",
+   "Asset allocation",
+   "Succession planning"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106692487",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-07-09",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_09072026183052_InvestorPresentationSD.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth provides comprehensive wealth management services, focusing on the HNI segment with a strong emphasis on equity mutual funds and structured products. The company reported strong growth in Q1 FY27, with AUM reaching ₹1,06,300 Cr and PAT of ₹116 Cr, driven by consistent net inflows and market-agnostic performance.",
+  "business": "Financial services company specializing in private wealth management, offering holistic solutions including mutual funds, structured products, and IT-enabled financial services.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹322 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹116 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Assets Under Management (AUM)",
+    "value": "₹1,06,300 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Monthly SIP Inflows",
+    "value": "₹94 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mutual Funds (Equity & Debt)",
+    "comment": "Core segment contributing significantly to AUM and revenue."
+   },
+   {
+    "name": "Structured Products",
+    "comment": "Key investment product for HNI clients."
+   },
+   {
+    "name": "IT enabled services",
+    "comment": "Minor revenue contributor."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹1,415 Cr"
+   },
+   {
+    "item": "Profit after tax",
+    "target": "₹460 Cr"
+   },
+   {
+    "item": "Asset under management (AUM)",
+    "target": "₹1,20,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand for wealth management services among HNI segment, with increasing penetration of mutual funds in India.",
+  "margins": "PAT margin of 34.4% for Q1 FY27.",
+  "customers": [
+   "HNI (High Net-worth Individuals)",
+   "Mass Affluent"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "RM attrition",
+   "Regulatory changes"
+  ],
+  "themes": [
+   "Wealth Management",
+   "Digital Wealth",
+   "HNI Focus",
+   "Market Agnostic Performance"
+  ]
+ }
+}

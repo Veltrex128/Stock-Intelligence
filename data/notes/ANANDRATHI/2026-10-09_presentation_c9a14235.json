@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "seq:106812949",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-10-09",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_09102026183742_InvestorpresentationSD.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth provides comprehensive wealth management services, focusing on high-net-worth individuals through a technology-enabled platform. The company has demonstrated strong growth in AUM and profitability, driven by consistent net inflows and a diversified product portfolio including equity mutual funds and structured products.",
+  "business": "Wealth management services including distribution of financial products, portfolio management, and IT-enabled financial services.",
+  "plants": "Not applicable; the company operates through a network of offices and digital platforms.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹344 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹121.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AUM",
+    "value": "₹1,08,377 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Monthly SIP Inflows",
+    "value": "₹110 Cr",
+    "period": "Sep-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "MF – Equity & Debt",
+    "comment": "Core segment providing mutual fund distribution services."
+   },
+   {
+    "name": "Other financial products",
+    "comment": "Includes structured products and other investment offerings."
+   },
+   {
+    "name": "IT enabled services",
+    "comment": "Technology-driven financial service support."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand for equity mutual funds and structured products driven by HNI wealth creation.",
+  "margins": "PAT margin of 34.2% for Q2 FY27.",
+  "customers": [
+   "High-net-worth individuals (HNIs)",
+   "Mass affluent individuals"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Client attrition",
+   "Regulatory changes"
+  ],
+  "themes": [
+   "Digital Wealth",
+   "Wealth Management",
+   "Financialization of Savings"
+  ]
+ }
+}

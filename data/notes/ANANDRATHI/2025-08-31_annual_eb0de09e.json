@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26430_ANANDRATHI_2024_2025_A_30042025154108.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26430_ANANDRATHI_2024_2025_A_30042025154108.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth Limited is a prominent Indian private wealth management firm that provides financial solutions and investment services. The company focuses on a goal-based, data-driven model to serve high-net-worth individuals, achieving significant growth in revenue and assets under management through long-term client relationships.",
+  "business": "The company provides private wealth management services, including investment advisory, portfolio management, and financial planning for high-net-worth and ultra-high-net-worth individuals.",
+  "plants": "The company operates through a network of offices across various Indian cities including Ahmedabad, Bengaluru, Chennai, Chandigarh, Coimbatore, Gurugram, Hyderabad, Jabalpur, Jodhpur, Kolkata, Lucknow, Mumbai, Nagpur, Nashik, New Delhi, Noida, Pune, and Visakhapatnam.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹981 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹752 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹442 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹331 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹301 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹226 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "HNI Segment (₹5 Cr - ₹50 Cr)",
+    "comment": "Core target segment representing 53.3% of AUM, requiring a long-term approach for sustainable growth."
+   },
+   {
+    "name": "UHNI Segment (Above ₹50 Cr)",
+    "comment": "Represents 24.6% of AUM, consisting of clients who have evolved from HNI status."
+   },
+   {
+    "name": "Emerging Segment (₹50 Lakhs - ₹5 Cr)",
+    "comment": "Represents 22.1% of AUM, representing clients in the early stages of portfolio consolidation."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand driven by rising household financial savings and increasing formalization of the Indian economy.",
+  "margins": "Consolidated PBT margin of 41.28% and Net Profit margin of 30.67% for FY25.",
+  "customers": [
+   "High-net-worth individuals (HNIs)",
+   "Ultra-high-net-worth individuals (UHNIs)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global economic volatility",
+   "Trade and protectionist policies",
+   "Inflationary pressures",
+   "Market fluctuations impacting AUM"
+  ],
+  "themes": [
+   "Wealth management",
+   "Client retention",
+   "Digital platforms",
+   "Goal-based investing"
+  ]
+ }
+}

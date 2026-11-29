@@ -1,0 +1,336 @@
+{
+ "symbol": "ANANDRATHI",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795987366802,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-16",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_16102026122639_IntimationSD.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-10-09",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_09102026183742_InvestorpresentationSD.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29250_ANANDRATHI_2025_2026_A_10849687_27042026203150.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-15",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_15072026112736_IntimationSD.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-07-09",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_09072026183052_InvestorPresentationSD.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26430_ANANDRATHI_2024_2025_A_30042025154108.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24030_ANANDRATHI_2023_2024_24052024110008_05252024152626.zip"
+  }
+ ],
+ "a": {
+  "symbol": "ANANDRATHI",
+  "name": "Anand Rathi Wealth Limited",
+  "sector": "Financial Services · Wealth Management",
+  "oneLiner": "A wealth management firm providing investment advisory, portfolio management, and financial planning services to HNI and ultra-HNI clients.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Net Profit",
+    "value": "₹122 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Revenue",
+    "value": "₹357 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total AUM",
+    "value": "₹108,000 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Digital Wealth AUM",
+    "value": "₹2,531 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT Margin",
+    "value": "34.2%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Anand Rathi Wealth operates a goal-based, data-driven wealth management model focusing on HNI and UHNI families. The company leverages a technology-enabled platform and a network of relationship managers to provide comprehensive financial solutions. It maintains a consistent growth trajectory through high client retention and a diversified product portfolio including mutual funds and structured products.",
+   "howMoney": "Revenue is generated primarily through distribution fees on mutual funds, structured products, and advisory fees for portfolio management and financial planning services.",
+   "customers": "High-net-worth individuals (HNIs), ultra-high-net-worth individuals (UHNIs), and mass affluent individuals.",
+   "moat": "Strong client-centric advisory model, high retention rates, and a scalable technology-enabled platform that facilitates deep wallet penetration."
+  },
+  "segments": [
+   {
+    "name": "Private Wealth",
+    "offerings": "Investment advisory, portfolio management, succession planning, and mutual fund distribution for HNI/UHNI families.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Flagship business segment."
+   },
+   {
+    "name": "Digital Wealth",
+    "offerings": "B2B2C technology-enabled wealth management platform.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Serves 7,584 clients."
+   },
+   {
+    "name": "OFA",
+    "offerings": "SaaS platform for financial advisors.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "6,890 subscribers."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Product Sourcing",
+    "what": "Mutual funds, structured products, and other financial instruments.",
+    "role": "partner",
+    "players": "Asset Management Companies (AMCs)"
+   },
+   {
+    "stage": "Advisory & Planning",
+    "what": "Strategic asset allocation and goal-based financial planning.",
+    "role": "in-house",
+    "players": "Anand Rathi Relationship Managers"
+   },
+   {
+    "stage": "Technology Platform",
+    "what": "Digital interface for portfolio tracking and execution.",
+    "role": "in-house",
+    "players": "Anand Rathi IT Infrastructure"
+   },
+   {
+    "stage": "Execution",
+    "what": "Transaction processing and portfolio management.",
+    "role": "in-house",
+    "players": "Anand Rathi Wealth"
+   },
+   {
+    "stage": "Client Servicing",
+    "what": "Ongoing portfolio review and succession planning.",
+    "role": "in-house",
+    "players": "Anand Rathi Relationship Managers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "HNI and UHNI families.",
+    "role": "not present",
+    "players": "Individual Investors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Mutual Fund Houses",
+    "Financial Product Issuers"
+   ],
+   "customers": [
+    "HNI families",
+    "UHNI families",
+    "Mass affluent individuals"
+   ],
+   "competitors": [
+    {
+     "name": "Other Wealth Management Firms",
+     "note": "Increasing competition in the HNI segment."
+    }
+   ],
+   "partners": [
+    "Financial Advisors (OFA platform)"
+   ],
+   "regulators": [
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Consistent PAT growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital wealth focus",
+    "kind": "pos"
+   },
+   {
+    "t": "HNI client concentration",
+    "kind": "neu"
+   },
+   {
+    "t": "Regulatory framework changes",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity utilization",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 752.0,
+    "ebitda": 331.4,
+    "pat": 225.8,
+    "ebitdaMargin": 44.1,
+    "highlights": [
+     "Significant growth in AUM reaching ₹59,351 Cr",
+     "35% revenue growth",
+     "Strong focus on HNI segment"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 980.0,
+    "ebitda": 442.0,
+    "pat": 301.0,
+    "ebitdaMargin": 45.1,
+    "highlights": [
+     "Goal-based, data-driven model success",
+     "Strong demand from rising household financial savings"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1198.0,
+    "ebitda": null,
+    "pat": 386.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "30% CAGR in revenue and 32% CAGR in PAT over 5 years",
+     "Return on Equity at 46.7%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Product-centric distribution",
+    "to": "Goal-based, data-driven advisory model",
+    "why": "To improve client retention and sustainable long-term growth"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "UK Operations",
+    "detail": "Expansion of international footprint"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Equity Mutual Funds",
+    "why": "Highest ever quarterly net flow of ₹2,867 Cr in Q2 FY27"
+   },
+   {
+    "item": "Digital Wealth",
+    "why": "Scalable B2B2C model with 7,584 clients"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Concentration risk in lending (ARGFL)",
+    "why": "Identified as a specific risk factor in Q1 FY27"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity utilization of RMs",
+    "said": "Focus on optimizing existing relationship manager productivity",
+    "status": "recurring"
+   },
+   {
+    "theme": "GIFT City expansion",
+    "said": "Strategic move for international wealth management",
+    "status": "new"
+   },
+   {
+    "theme": "Market-agnostic growth",
+    "said": "Performance remains strong regardless of market volatility",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year Revenue",
+    "target": "₹1,415 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full-year PAT",
+    "target": "₹460 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹40 Cr (reinvestment target)",
+   "balanceSheet": "Strong focus on asset-light model",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Net Flows",
+    "why": "Key indicator of business momentum and client trust"
+   },
+   {
+    "metric": "RM Productivity",
+    "why": "Directly impacts capacity utilization and revenue growth"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Market volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Increasing competition",
+    "sev": "med"
+   },
+   {
+    "risk": "Regulatory changes",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong brand equity in the HNI segment, high ROE, and a scalable digital wealth platform that benefits from the financialization of Indian savings.",
+  "bear": "High sensitivity to market downturns impacting AUM-linked fees and potential attrition of key relationship managers.",
+  "basis": "This report was built by an AI model from 7 filings including annual reports, quarterly transcripts, and investor presentations.",
+  "confidence": "high"
+ }
+}

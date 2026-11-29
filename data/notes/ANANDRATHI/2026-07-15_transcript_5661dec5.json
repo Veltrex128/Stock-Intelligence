@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106698205",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-15",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_15072026112736_IntimationSD.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth reported a strong Q1 FY27 with a 24% year-on-year growth in profit after tax to ₹116 Cr and an 18% increase in revenue to ₹336 Cr. The company achieved 25% of its full-year PAT guidance and maintains a positive outlook driven by its four-pillar growth strategy including embedded returns, capacity utilization, new relationship managers, and deeper client penetration.",
+  "business": "Wealth management and financial services, including digital wealth (B2B2C) and OFA (SaaS platform for financial advisors).",
+  "plants": "Not applicable; the company operates as a financial services firm with relationship managers and digital platforms.",
+  "numbers": [
+   {
+    "metric": "Total AUM",
+    "value": "₹1,06,300 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Flows",
+    "value": "₹2,743 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹336 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹116 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Digital Wealth AUM",
+    "value": "₹2,526 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "OFA Platform Assets",
+    "value": "₹1,660 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Digital Wealth",
+    "comment": "B2B2C business with 7,320 clients."
+   },
+   {
+    "name": "OFA",
+    "comment": "SaaS platform for financial advisors with 6,890 subscribers."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full Year Revenue",
+    "target": "₹1,415 Cr"
+   },
+   {
+    "item": "Full Year PAT",
+    "target": "₹460 Cr"
+   }
+  ],
+  "launches": [
+   "Operations in UK"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Consistent demand despite market volatility; targeting 20%-25% annual AUM growth.",
+  "margins": "PAT margin at 34.4% for Q1 FY27 compared to 33% in Q1 FY26.",
+  "customers": [
+   "13,941 families",
+   "Platinum clients (approx 230)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Client attrition",
+   "Concentration risk in lending (ARGFL)"
+  ],
+  "themes": [
+   "Market-agnostic growth",
+   "Digital transformation",
+   "International expansion",
+   "Capacity utilization"
+  ]
+ }
+}

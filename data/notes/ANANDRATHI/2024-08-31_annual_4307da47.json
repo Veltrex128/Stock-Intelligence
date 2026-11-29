@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24030_ANANDRATHI_2023_2024_24052024110008_05252024152626.zip",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24030_ANANDRATHI_2023_2024_24052024110008_05252024152626.zip",
+ "note": {
+  "summary": "Anand Rathi Wealth Limited is a financial services company focused on wealth building and managing assets for its clients. In FY24, the company experienced significant growth, with consolidated revenue increasing by 35% and AUM reaching ₹59,351 Cr.",
+  "business": "Wealth building and financial services",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹751.97 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹558.91 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹331.43 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹248.93 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹225.82 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹168.60 Cr",
+    "period": "FY23 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Non-Principal Protected Structured Products",
+    "comment": "51% of Total AUM"
+   },
+   {
+    "name": "Debt Mutual Funds",
+    "comment": "24% of Total AUM"
+   },
+   {
+    "name": "Equity Mutual Funds",
+    "comment": "16% of Total AUM"
+   },
+   {
+    "name": "Other Products",
+    "comment": "9% of Total AUM"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated PBT Margin: 40.64% (FY24) and 40.86% (FY23); Consolidated Net profit Margin: 30.03% (FY24) and 30.17% (FY23)",
+  "customers": [
+   "Clients with investible assets ranging from ₹5 Crores to ₹50 Crores (representing 52.4% of clients)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "market risk",
+   "credit risk",
+   "liquidity risk",
+   "currency risk"
+  ],
+  "themes": []
+ }
+}

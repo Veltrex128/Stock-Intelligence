@@ -1701,6 +1701,43 @@
   "file": "AMBUJACEM"
  },
  {
+  "symbol": "ANANDRATHI",
+  "industry": "Financial Services",
+  "name": "Anand Rathi Wealth Limited",
+  "oneLiner": "A wealth management firm providing investment advisory, portfolio management, and financial planning services to HNI and ultra-HNI clients.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Consistent PAT growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital wealth focus",
+    "kind": "pos"
+   },
+   {
+    "t": "HNI client concentration",
+    "kind": "neu"
+   },
+   {
+    "t": "Regulatory framework changes",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity utilization",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795987366802,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ANANDRATHI"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

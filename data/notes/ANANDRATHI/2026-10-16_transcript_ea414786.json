@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106819864",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-16",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANDRATHI_16102026122639_IntimationSD.pdf",
+ "note": {
+  "summary": "Anand Rathi Wealth reported a strong Q2 FY27 with a 22% year-on-year increase in net profit to ₹122 Cr and a 16% revenue growth to ₹357 Cr. The company continues to focus on its four growth engines: client performance, capacity utilization, capacity creation, and wallet penetration, while maintaining a conservative approach to client acquisition.",
+  "business": "Financial services company primarily focused on private wealth management, offering investment products and advisory services to HNI and ultra-HNI clients.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "PAT (H1 FY27)",
+    "value": "₹238 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Revenue (H1 FY27)",
+    "value": "₹693 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Profit (Q2 FY27)",
+    "value": "₹122 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue (Q2 FY27)",
+    "value": "₹357 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total AUM",
+    "value": "₹108,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Digital Wealth AUM",
+    "value": "₹2,531 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Private Wealth",
+    "comment": "Flagship business focusing on HNI and ultra-HNI families."
+   },
+   {
+    "name": "Digital Wealth",
+    "comment": "B2B2C business model with 7,584 clients."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year Revenue",
+    "target": "₹1,415 Cr"
+   },
+   {
+    "item": "Full-year PAT",
+    "target": "₹460 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹40 Cr (reinvestment target)",
+  "orderBook": "",
+  "demand": "Strong demand for equity mutual funds, recording highest ever quarterly net flow of ₹2,867 Cr.",
+  "margins": "Management maintains a policy of not offering discounts on fees.",
+  "customers": [
+   "14,309 client families (Private Wealth)",
+   "7,584 clients (Digital Wealth)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Changing investor sentiment",
+   "Increasing competition",
+   "Mark-to-market losses on AUM"
+  ],
+  "themes": [
+   "Consistent PAT growth",
+   "Capacity utilization of RMs",
+   "Wallet share expansion",
+   "GIFT City expansion"
+  ]
+ }
+}

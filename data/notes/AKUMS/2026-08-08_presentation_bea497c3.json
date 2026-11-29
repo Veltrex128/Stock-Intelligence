@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106733318",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-08",
+ "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_08082026171637_AKUMSINVESTORPRESENTATION.pdf",
+ "note": {
+  "summary": "Akums Drugs and Pharmaceuticals reported a strong start to FY27 in Q1 with a revenue growth of over 13% and EBITDA increasing by more than 30%, primarily driven by double-digit volume growth in the CDMO segment and improving API prices. The company also announced the acquisition of Oriflame India's manufacturing business for ₹56 Cr to expand its footprint in skincare cosmetics and wellness products.",
+  "business": "Contract development and manufacturing organization (CDMO), manufacturing and commercializing pharmaceutical formulations, APIs, branded formulations, and trade generics.",
+  "plants": "Multiple manufacturing plants located in Haridwar, Kotdwar, Baddi, Noida, and Roorkee, including specialized facilities for oral solid dosage, oral liquids, sterile/injectables, hormones, cosmetics, ayurvedic/nutraceuticals, beta-lactams, steroids, and penems.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,167 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹175 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹101 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CDMO Revenue",
+    "value": "₹964 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic Branded Formulation Revenue",
+    "value": "₹115 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "International Branded Formulation Revenue",
+    "value": "₹35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "API Revenue",
+    "value": "₹32 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Trade Generics Revenue",
+    "value": "₹21 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CDMO",
+    "comment": "Accounted for 82.6% of revenue; characterized by double-digit volume growth and improved API prices."
+   },
+   {
+    "name": "Domestic Branded Formulation",
+    "comment": "Accounted for 9.9% of revenue; restarted growth journey with 7% revenue growth, though margins were impacted by increased field force strength."
+   },
+   {
+    "name": "International Branded Formulation",
+    "comment": "Accounted for 3.0% of revenue; had a muted quarter but expected to return to growth."
+   },
+   {
+    "name": "API",
+    "comment": "Accounted for 2.7% of revenue; continued journey towards becoming EBITDA positive with higher share of non-cepha products improving gross margins."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Accounted for 1.8% of revenue; remained EBITDA positive/broke even during the quarter."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Oriflame India acquisition products (skincare, personal care, hair care, colour cosmetics, wellness products)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand environment supported by client trust and double-digit volume growth in CDMO.",
+  "margins": "EBITDA margin stood at 15.0% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High volatility in API prices expected in Q2"
+  ],
+  "themes": [
+   "CDMO volume growth",
+   "Acquisition of Oriflame India manufacturing business",
+   "API margin improvement"
+  ]
+ }
+}

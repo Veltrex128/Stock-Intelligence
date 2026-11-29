@@ -1,0 +1,145 @@
+{
+ "v": 3,
+ "key": "seq:106847084",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_05112026150415_AKUMSEARNINGTRANSCRIPT.pdf",
+ "note": {
+  "summary": "Akums reported a strong Q2 FY27 with consolidated revenue growing 31.9% year-on-year to ₹1,342 Cr and EBITDA more than doubling to ₹195 Cr, driven by robust volume growth in the CDMO business and improved facility utilization. Profit after tax surged 168.3% year-on-year to ₹115 Cr. Management highlighted ongoing expansion initiatives, including a Zambia joint venture plant scheduled for commercial supplies in Q4 FY27 and operationalization of the Baddi facility.",
+  "business": "Akums Drugs & Pharmaceuticals Limited operates as a pharmaceutical contract development and manufacturing organization (CDMO), alongside manufacturing and selling domestic and international branded formulations, APIs, and trade generics.",
+  "plants": "Baddi facility (operationalizing in 3 phases; expected to deliver 10% to 15% of CDMO business in 3 years); plant in Zambia being set up in JV with the Zambia government, expected to be operational in 2029.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,342 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹195 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax (PAT)",
+    "value": "₹115 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CDMO Revenue",
+    "value": "₹1,115 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CDMO EBITDA",
+    "value": "₹168 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Domestic Branded Formulations Revenue",
+    "value": "₹132 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Domestic Branded Formulations EBITDA",
+    "value": "₹24 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "International Branded Formulations Revenue",
+    "value": "₹44 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "International Branded Formulations EBITDA",
+    "value": "₹9.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "API Revenue",
+    "value": "₹29 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "API EBITDA Loss",
+    "value": "₹5.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Trade Generics Revenue",
+    "value": "₹23 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Trade Generics EBITDA",
+    "value": "₹1.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash and cash equivalents",
+    "value": "₹1,680 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross block",
+    "value": "₹2,400 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "CDMO",
+    "comment": "Achieved volume growth of more than 20% on September net MAT basis; revenue increased by 38.6% year-on-year."
+   },
+   {
+    "name": "Domestic Branded Formulations",
+    "comment": "Steady quarter with 8.2% year-on-year revenue growth; gross margin maintained at 74% to 75%."
+   },
+   {
+    "name": "International Branded Formulations",
+    "comment": "Growth accelerated with revenue up 95.2% year-on-year; expected to be a key growth engine."
+   },
+   {
+    "name": "API",
+    "comment": "Revenue decreased 35.3% year-on-year; continuing journey toward EBITDA breakeven by focusing on higher gross margin products."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Remained EBITDA positive for the third consecutive quarter with ₹1.2 Cr EBITDA."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Domestic branded formulations segment growth by FY28",
+    "target": "On par with IPM"
+   },
+   {
+    "item": "Full year API losses",
+    "target": "Lower than last year"
+   },
+   {
+    "item": "Baddi facility contribution in 3 years",
+    "target": "10% to 15% of CDMO business"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Maintenance capex is roughly 5% of gross block (~₹100 Cr on a gross block of ₹2,400 Cr); oral solids typically observe 3x turn in gross block for revenue.",
+  "orderBook": "CDMO business has a strong order book with roughly 60-day order cycle visibility.",
+  "demand": "Healthy and encouraging demand across prescription-oriented customers, private label customers, and regional customers, with CDMO volume growth exceeding 20%.",
+  "margins": "Consolidated EBITDA margin stood at a healthy 14.5%.",
+  "customers": [],
+  "competeors": [],
+  "suppliers": [],
+  "partners": [
+   "Zambia government"
+  ],
+  "risks": [],
+  "themes": [
+   "CDMO Volume Growth",
+   "API Breakeven",
+   "International Expansion",
+   "Capacity Utilization"
+  ]
+ }
+}

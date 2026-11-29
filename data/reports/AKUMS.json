@@ -1,0 +1,357 @@
+{
+ "symbol": "AKUMS",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983288928,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-26",
+   "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_26112026075522_AKUMSSEINTIMATION.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_05112026150415_AKUMSEARNINGTRANSCRIPT.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29407_AKUMS_2025_2026_A_12534185_18062026174836.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_13082026144032_AKUMSTRANSCRIPT.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-08",
+   "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_08082026171637_AKUMSINVESTORPRESENTATION.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26600_AKUMS_2024_2025_A_24062025175343.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AKUMS",
+  "name": "Akums Drugs and Pharmaceuticals Limited",
+  "sector": "Healthcare · Pharmaceuticals",
+  "oneLiner": "Akums Drugs and Pharmaceuticals is a leading Indian pharmaceutical contract development and manufacturing organization (CDMO) and formulation manufacturer.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹1,342 Cr",
+    "sub": "Up 31.9% YoY"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹195 Cr",
+    "sub": "14.5% margin"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹115 Cr",
+    "sub": "Up 168.3% YoY"
+   },
+   {
+    "label": "CDMO Q2 FY27 Revenue",
+    "value": "₹1,115 Cr",
+    "sub": "Flagship segment"
+   },
+   {
+    "label": "Cash and Cash Equivalents",
+    "value": "₹1,680 Cr",
+    "sub": "As of Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Akums generates the majority of its revenue as a contract development and manufacturing organization (CDMO) serving domestic and global pharmaceutical clients. The business model combines high-volume contract manufacturing with proprietary domestic and international branded formulations, APIs, and trade generics. Growth is anchored by solid CDMO volume expansion, facility utilization, and strategic global footprint extensions.",
+   "howMoney": "Through contract manufacturing fees, product development services, and direct sales of branded formulations, trade generics, and APIs across domestic and international markets.",
+   "customers": "Over 1,700 global clients including top-tier domestic pharmaceutical players, private label customers, prescription-oriented clients, and regional entities.",
+   "moat": "Scale leadership with over 30% domestic CDMO market share, extensive manufacturing capacities across 13 operational plants, and specialized approvals including EU-GMP, Brazil ANVISA, and Russian regulators."
+  },
+  "segments": [
+   {
+    "name": "CDMO",
+    "offerings": "Hard gelatin capsules, soft gelatin capsules, tablets, powder (sachets), syrups/drops, suspensions, medicinal jellies, injectables, and nutraceuticals",
+    "sharePct": 83,
+    "trend": "up",
+    "note": "Flagship business commanding over 30% market share in the domestic CDMO market with volume growth exceeding 20%."
+   },
+   {
+    "name": "Domestic Branded Formulation",
+    "offerings": "Branded pharmaceutical formulations marketed via subsidiaries like Akumentis and Unosource",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Solid growth with gross margins maintained between 74% and 75%."
+   },
+   {
+    "name": "International Branded Formulation",
+    "offerings": "Branded formulations exported globally",
+    "sharePct": 3,
+    "trend": "up",
+    "note": "Rapid growth on a low base, accelerating as a key growth engine."
+   },
+   {
+    "name": "API",
+    "offerings": "Active Pharmaceutical Ingredients (non-cepha and other products)",
+    "sharePct": 2,
+    "trend": "down",
+    "note": "Sales reduced strategically to minimize losses and focus on higher gross margin products toward EBITDA breakeven."
+   },
+   {
+    "name": "Trade Generics",
+    "offerings": "Trade generic pharmaceutical products",
+    "sharePct": 2,
+    "trend": "down",
+    "note": "Sales moderated to minimize losses while remaining EBITDA positive."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Procurement",
+    "what": "Procuring active pharmaceutical ingredients (APIs), excipients, and packaging materials",
+    "role": "in-house",
+    "players": "MSMEs and small producers, in-house API production"
+   },
+   {
+    "stage": "Formulation Development & R&D",
+    "what": "Formulating drug delivery mechanisms, dosage optimization, and stability testing",
+    "role": "in-house",
+    "players": "Akums R&D teams"
+   },
+   {
+    "stage": "Manufacturing & Processing",
+    "what": "Producing solid oral doses, liquids, injectables, hormones, and topicals across facilities",
+    "role": "in-house",
+    "players": "Akums (13 operational plants including Haridwar, Kotdwar, Baddi, Noida, and Roorkee)"
+   },
+   {
+    "stage": "Quality Control & Regulatory Compliance",
+    "what": "Securing and maintaining certifications like EU-GMP, ANVISA, and Russian regulatory clearances",
+    "role": "in-house",
+    "players": "Akums quality assurance teams and international regulators"
+   },
+   {
+    "stage": "Marketing & Distribution",
+    "what": "Distributing formulations to domestic and international partners, hospitals, and pharmacies",
+    "role": "in-house",
+    "players": "Akumentis, Unosource, global distribution partners"
+   },
+   {
+    "stage": "End Consumer Delivery",
+    "what": "Dispensing medications to patients and consumers via retail channels and healthcare providers",
+    "role": "outsourced",
+    "players": "Hospitals, pharmacies, clinics, and retail end-consumers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "MSMEs and small raw material producers",
+    "API suppliers"
+   ],
+   "customers": [
+    "Top-tier domestic pharmaceutical players",
+    "Prescription-oriented customers",
+    "Private label and regional customers",
+    "1,700+ global clients"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic and global CDMO competitors",
+     "note": "Competing on scale, dosage complexity, and regulatory compliance"
+    }
+   ],
+   "partners": [
+    "Govt. of Zambia (manufacturing joint venture)"
+   ],
+   "regulators": [
+    "EU-GMP regulatory authorities",
+    "Brazil ANVISA",
+    "Russian regulators"
+   ]
+  },
+  "tags": [
+   {
+    "t": "CDMO Market Leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Regulatory Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "API Turnaround Focus",
+    "kind": "neu"
+   },
+   {
+    "t": "Capacity Scaling Baddi",
+    "kind": "pos"
+   },
+   {
+    "t": "High API Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Beyond Pharma BPC",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4178.2,
+    "ebitda": 3.7,
+    "pat": 0.8,
+    "ebitdaMargin": 0.1,
+    "highlights": [
+     "Reported revenue of ₹4,178.18 Cr with a subdued PAT of ₹0.79 Cr.",
+     "Adjusted EBITDA margin stood at 12.2%."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4118.2,
+    "ebitda": 460.6,
+    "pat": 343.8,
+    "ebitdaMargin": 11.2,
+    "highlights": [
+     "Revenue moderated slightly to ₹4,118.16 Cr.",
+     "PAT recovered sharply to ₹343.78 Cr.",
+     "Continued investment in specialised manufacturing like injectables and nutraceuticals."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4359.0,
+    "ebitda": 522.0,
+    "pat": 256.4,
+    "ebitdaMargin": 12.0,
+    "highlights": [
+     "Revenue grew to ₹4,359.02 Cr driven by the CDMO business.",
+     "EBITDA increased to ₹522.03 Cr.",
+     "CDMO contributed approximately 80% of total consolidated revenue."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Low profitability and high volatility in older periods",
+    "to": "Stable double-digit volume growth in CDMO and improving margins in FY27",
+    "why": "Driven by facility utilization, scaling up of high-margin formulations, and narrowing losses in the API segment."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Oriflame India acquisition products",
+    "detail": "Skincare, personal care, hair care, colour cosmetics, and wellness products via manufacturing business acquisition."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "CDMO Vertical",
+    "why": "Commanding over 30% market share in the domestic CDMO market with double-digit volume growth exceeding 20%."
+   },
+   {
+    "item": "International Branded Formulations",
+    "why": "Accelerating growth with high year-on-year revenue increases, emerging as a key growth engine."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "API Segment",
+    "why": "Suffering from EBITDA losses (e.g., ₹5.7 Cr loss in Q2 FY27), though losses are narrowing due to higher share of non-cepha products."
+   },
+   {
+    "item": "Trade Generics",
+    "why": "Sales reduced strategically to minimize losses, operating on thin margins."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "CDMO Volume Growth",
+    "said": "CDMO business is delivering double-digit volume growth above 20%, maintaining strong customer stickiness.",
+    "status": "recurring"
+   },
+   {
+    "theme": "API Breakeven",
+    "said": "API segment is progressing toward monthly EBITDA breakeven and overall profitability by FY28.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Global Expansion & Joint Ventures",
+    "said": "Setting up a manufacturing JV plant with the Zambia government and expanding EU-GMP certifications for European supplies.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Margins",
+    "target": "14% to 15%, inclining towards the upper bracket",
+    "delivery": "pending"
+   },
+   {
+    "item": "Zambia Order",
+    "target": "$25 million (~₹240 Cr) in H2 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "API Segment Profitability",
+    "target": "Monthly EBITDA positive by end of February-March (FY27), turning profitable overall by FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Maintenance capex is roughly 5% of gross block (~₹100 Cr on a gross block of ₹2,400 Cr); upcoming expansion at Baddi and acquisition of Oriflame India manufacturing business for ₹56 Cr.",
+   "balanceSheet": "Strong cash surplus of ₹1,680 Cr as of Q2 FY27.",
+   "dividends": "",
+   "mna": "Acquired Oriflame India's manufacturing business for ₹56 Cr."
+  },
+  "watch": [
+   {
+    "metric": "CDMO Volume Growth",
+    "why": "It is the core driver representing ~80% of revenues."
+   },
+   {
+    "metric": "API Segment Breakeven",
+    "why": "To track reduction in segment losses."
+   },
+   {
+    "metric": "Baddi Facility Operationalization",
+    "why": "Expected to contribute 10% to 15% of CDMO business within 3 years."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "High volatility in API procurement and prices",
+    "sev": "med"
+   },
+   {
+    "risk": "Competitive intensity and regulatory compliance risks across export markets",
+    "sev": "high"
+   }
+  ],
+  "bull": "Akums is India's leading CDMO player with over 30% domestic market share, backed by robust institutional clients, strong cash reserves of over ₹1,680 Cr, and aggressive international expansion into regulated markets like Europe and Africa via the Zambia JV and EU-GMP certifications.",
+  "bear": "The company faces persistent drag from loss-making segments like APIs, exposure to raw material price volatility, and execution risks associated with scaling new facilities like Baddi and overseas joint ventures.",
+  "basis": "This report was built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26600_AKUMS_2024_2025_A_24062025175343.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26600_AKUMS_2024_2025_A_24062025175343.pdf",
+ "note": {
+  "summary": "Akums Drugs and Pharmaceuticals Limited is India's leading contract development and manufacturing organization (CDMO), providing comprehensive pharmaceutical products and services. For FY25, the company reported consolidated revenue from operations of ₹4,118.16 Cr and a profit after tax of ₹343.78 Cr.",
+  "business": "Leading CDMO serving the pharmaceutical market with unmatched production capacity, technical expertise, and global branded formulation marketing.",
+  "plants": "Specialised manufacturing including injectables and nutraceuticals with continuous capacity expansion.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,118.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,178.18 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹343.78 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹0.79 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "12.04%",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "3.73%",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Contract Development and Manufacturing Organization (CDMO)",
+    "comment": "Leading CDMO service provider in India collaborating with domestic and international players."
+   },
+   {
+    "name": "Branded Formulations Global Export",
+    "comment": "Global marketing of branded formulations through subsidiaries such as Akumentis and Unosource."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Continuous capacity expansion and investment in specialised manufacturing (injectables, nutraceuticals).",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Adjusted EBITDA margin at 11.9% for FY25 and 12.2% for FY24.",
+  "customers": [
+   "Top-tier domestic pharmaceutical players",
+   "International pharmaceutical players"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "MSMEs and small producers"
+  ],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "India gains market share in global pharma",
+   "CDMO expansion",
+   "Specialised manufacturing"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29407_AKUMS_2025_2026_A_12534185_18062026174836.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29407_AKUMS_2025_2026_A_12534185_18062026174836.pdf",
+ "note": {
+  "summary": "Akums Drugs and Pharmaceuticals Limited is a major pharmaceutical company operating primarily in the Contract Development and Manufacturing Organisation (CDMO) space, along with branded formulations, API, and trade generics segments. For FY26, the company reported consolidated revenue from operations of ₹4,359.02 Cr, EBITDA of ₹522.03 Cr, and Profit After Tax of ₹256.40 Cr. The CDMO business remains its primary growth driver, contributing around 80% of total revenue.",
+  "business": "Manufactures and develops pharmaceutical formulations on a contract basis (CDMO), produces active pharmaceutical ingredients (APIs), domestic and international branded formulations, and trade generics.",
+  "plants": "14 state-of-the-art manufacturing units across multiple dosage forms.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹4,359.02 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹4,118.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹522.03 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹460.61 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹256.40 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹343.78 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CDMO",
+    "comment": "Contributed approximately 80% of consolidated revenue; segment results before depreciation were ₹4,669.3 million in FY26 and ₹4,538.9 million in FY25."
+   },
+   {
+    "name": "API",
+    "comment": "Segment results before depreciation were (₹401.0) million in FY26 and (₹438.0) million in FY25."
+   },
+   {
+    "name": "Domestic branded formulation",
+    "comment": "Segment results before depreciation were ₹898.0 million in FY26 and ₹767.3 million in FY25."
+   },
+   {
+    "name": "International branded formulation",
+    "comment": "Segment results before depreciation were ₹365.0 million in FY26 and ₹275.9 million in FY25."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Segment results before depreciation were (₹101.2) million in FY26 and (₹282.2) million in FY25."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Broad-based demand from existing customers across therapies and channels; double-digit volume growth in CDMO.",
+  "margins": "Consolidated EBITDA margin at 12.0% in FY26 (11.2% in FY25); PAT margin at 5.7% in FY26 (8.2% in FY25).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Economic Risk",
+   "Supply Chain, Trade & API Procurement Risk",
+   "Operational & Capacity Risk",
+   "Competitive Intensity Risk",
+   "Market risk (foreign exchange risk)",
+   "Credit risk",
+   "Liquidity risk"
+  ],
+  "themes": [
+   "Complex Dosage & Capability Expansion",
+   "Sustainable & Responsible Manufacturing",
+   "Global Market & Export Enablement"
+  ]
+ }
+}

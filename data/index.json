@@ -1405,6 +1405,43 @@
   "file": "AJANTPHARM"
  },
  {
+  "symbol": "AKUMS",
+  "industry": "Healthcare",
+  "name": "Akums Drugs and Pharmaceuticals Limited",
+  "oneLiner": "Akums Drugs and Pharmaceuticals is a leading Indian pharmaceutical contract development and manufacturing organization (CDMO) and formulation manufacturer.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "CDMO Market Leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Regulatory Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "API Turnaround Focus",
+    "kind": "neu"
+   },
+   {
+    "t": "Capacity Scaling Baddi",
+    "kind": "pos"
+   },
+   {
+    "t": "High API Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Beyond Pharma BPC",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983288928,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AKUMS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

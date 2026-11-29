@@ -551,5 +551,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:13:37+00:00"
+ },
+ "AKUMS": {
+  "seen": {
+   "seq:106871151": "2026-11-26_presentation_fe7a092f.json",
+   "seq:106847084": "2026-11-05_transcript_0741ac90.json",
+   "seq:106741486": "2026-08-13_transcript_a1ee7b0f.json",
+   "seq:106733318": "2026-08-08_presentation_bea497c3.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29407_AKUMS_2025_2026_A_12534185_18062026174836.pdf": "2026-08-31_annual_bfad05c1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26600_AKUMS_2024_2025_A_24062025175343.pdf": "2025-08-31_annual_2f866b5a.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:14:41+00:00"
  }
 }

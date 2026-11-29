@@ -1,0 +1,135 @@
+{
+ "v": 3,
+ "key": "seq:106871151",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-26",
+ "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_26112026075522_AKUMSSEINTIMATION.pdf",
+ "note": {
+  "summary": "Akums reported strong financial results for Q2 FY27 with revenue reaching ₹1,342 Cr and PAT at ₹115 Cr, driven by robust growth in its CDMO vertical. The company is actively expanding its global footprint through EU-GMP certifications, upcoming capex at Baddi, and international manufacturing partnerships including a JV in Zambia.",
+  "business": "Formulations CDMO, manufacturing pharmaceuticals, APIs, BPC (Beauty and Personal Care), nutraceuticals, and cosmetics.",
+  "plants": "13 operational plants with over 50 billion capacity; Plant 1 (oral solids) and Plant 2 (oral liquids) are EUGMP approved; Plant 3 (injectables) approved by Brazil ANVISA; Plant 4 (hormones) approved by Russian regulators; 2 plants acquired from Oriflame.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹1,342 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹195 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹115 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹2,509 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹369 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹216 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 CDMO Revenue",
+    "value": "₹1,115 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Domestic Branded Formulation Revenue",
+    "value": "₹132 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 International Branded Formulation Revenue",
+    "value": "₹44 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Trade Generics Revenue",
+    "value": "₹23 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 API Revenue",
+    "value": "₹29 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CDMO",
+    "comment": "Flagship business commanding over 30% market share in the domestic CDMO market."
+   },
+   {
+    "name": "Domestic Branded Formulation",
+    "comment": "Showed solid growth."
+   },
+   {
+    "name": "International Branded Formulation",
+    "comment": "Showed healthy growth on a low base."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Sales reduced to minimize losses."
+   },
+   {
+    "name": "API",
+    "comment": "Sales reduced to minimize losses."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EU GMP Certified Plants",
+    "target": "~5 plants by FY28"
+   },
+   {
+    "item": "European CDMO Contract Supplies",
+    "target": "Supplies expected from FY28 with commitments till 2032"
+   },
+   {
+    "item": "Zambia Plant Operations",
+    "target": "Commence operations during FY30 with USD 25 million per year supply commitments for FY28 and FY29"
+   }
+  ],
+  "launches": [
+   "Hard gelatin capsules",
+   "Soft gelatin capsules",
+   "Tablets",
+   "Powder (sachet)",
+   "Syrups/drops",
+   "Suspension",
+   "Medicinal jellies"
+  ],
+  "exits": [],
+  "capex": "Upcoming capex at Baddi to add capacity for the next leg of growth.",
+  "orderBook": "European contract, worth EUR 200 million+; supplies expected from FY28 with commitments till 2032.",
+  "demand": "Strong demand driven by growing need for quality CDMO partners and BPC category.",
+  "margins": "Q2 FY27 PAT Margin was 8.4%; H1 FY27 PAT Margin was 8.4%.",
+  "customers": [
+   "1,700+ clients globally"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Govt. of Zambia (manufacturing JV)"
+  ],
+  "risks": [],
+  "themes": [
+   "CDMO Market Leadership",
+   "Global Expansion in Regulated Markets",
+   "Beyond Pharma (Nutraceuticals and Cosmetics)",
+   "Sustainability"
+  ]
+ }
+}

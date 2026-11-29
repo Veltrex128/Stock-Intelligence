@@ -1,0 +1,118 @@
+{
+ "v": 3,
+ "key": "seq:106741486",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/NSEAKUMS10_13082026144032_AKUMSTRANSCRIPT.pdf",
+ "note": {
+  "summary": "Akums reported a healthy revenue growth of over 13% and EBITDA increase of over 30% in Q1 FY27, driven by strong double-digit volume growth in the CDMO segment and improving API prices. Operating revenue stood at ₹1,167 Cr with an operating EBITDA of ₹175 Cr and PAT of ₹101 Cr, while maintaining a strong cash surplus of ₹1,616 Cr.",
+  "business": "Healthcare, pharmaceutical contract development and manufacturing organization (CDMO), manufacturing formulations, APIs, and trade generics.",
+  "plants": "Oral tablets (capacities adding to go live by the end of this year)",
+  "numbers": [
+   {
+    "metric": "Operating Revenue",
+    "value": "₹1,167 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹175 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹101 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Surplus",
+    "value": "₹1,616 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CDMO Revenue",
+    "value": "₹964 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic Branded Formulation Revenue",
+    "value": "₹115 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "International Branded Formulation Revenue",
+    "value": "₹35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "API Revenue",
+    "value": "₹32 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Trade Generic Business Revenue",
+    "value": "₹21 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Zambia Order Revenue (Expected)",
+    "value": "₹240 Cr",
+    "period": "FY27 H2"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CDMO",
+    "comment": "Delivered healthy top-line growth of over 18% aided by volume growth and improved API prices."
+   },
+   {
+    "name": "Domestic Branded Formulations (Akumentis)",
+    "comment": "Restarted growth with 7% revenue growth; margins impacted by 15% increase in employee strength (200 field force)."
+   },
+   {
+    "name": "International Branded Formulations",
+    "comment": "Revenue stood at ₹35 crores, slight decline."
+   },
+   {
+    "name": "API",
+    "comment": "Continued journey toward becoming EBITDA positive; losses narrowed due to higher share of non-cepha products."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Remained EBITDA positive / at breakeven."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Margins",
+    "target": "14% to 15%, inclining towards the upper bracket"
+   },
+   {
+    "item": "Zambia Order",
+    "target": "$25 million (~₹240 Cr) in H2 FY27"
+   },
+   {
+    "item": "API Segment Profitability",
+    "target": "Monthly EBITDA positive by end of February-March (FY27), turning profitable overall by FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand environment with high teens volume growth in recent quarters continuing into Q2. Domestic and export marketing segments saw muted quarterly performances.",
+  "margins": "Operating EBITDA margins robust at 15% (improving 238 bps YoY). EBITDA including other income margin at 17.1%. Annual margins guided at 14% to 15%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "CDMO Growth",
+   "API Turnaround",
+   "Capacity Expansion",
+   "Field Force Investment"
+  ]
+ }
+}

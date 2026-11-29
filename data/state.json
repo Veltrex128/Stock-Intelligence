@@ -944,5 +944,17 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_27661_ATHERENERG_2024_2025_A_19162418_25082025182310.pdf": 1
   },
   "checked": "2026-11-29T22:43:22+00:00"
+ },
+ "ATLANTAELE": {
+  "seen": {
+   "seq:106851010": "2026-11-06_transcript_0f2c7432.json",
+   "seq:106838183": "2026-10-31_press_542e391a.json",
+   "seq:106838175": "2026-10-31_presentation_0503aa0a.json",
+   "seq:106711050": "2026-07-25_transcript_7577e0d6.json",
+   "seq:106704792": "2026-07-21_presentation_155fcd68.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30732_ATLANTAELE_2025_2026_A_9072888_27082026181925.pdf": "2026-08-31_annual_055a28d8.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:44:14+00:00"
  }
 }

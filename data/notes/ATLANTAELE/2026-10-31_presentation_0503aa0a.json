@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106838175",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_31102026160306_Investor_Presentation_31102026.pdf",
+ "note": {
+  "summary": "Atlanta Electricals reported a 23.1% YoY revenue growth to ₹390.1 Cr in Q2 FY27, despite operational challenges from heavy rainfall and high commodity prices. The company maintains a strong order book of ₹3,197 Cr and continues to expand its market presence in the power and renewable energy sectors.",
+  "business": "Manufacturer of power, auto, inverter duty, generator, and furnace transformers, ranging from 5 MVA / 11 kV up to 500 MVA / 765 kV.",
+  "plants": "5 manufacturing facilities with a total manufacturing area of 3,21,451.39 sq. ft.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹390.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹59.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹32.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹3,197 Cr",
+    "period": "As of 30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Transformer",
+    "comment": "69% of revenue mix"
+   },
+   {
+    "name": "Auto Transformer",
+    "comment": "13% of revenue mix"
+   },
+   {
+    "name": "Inverter Duty Transformer",
+    "comment": "4% of revenue mix"
+   },
+   {
+    "name": "Traction Transformers",
+    "comment": "4% of revenue mix"
+   },
+   {
+    "name": "Others",
+    "comment": "10% of revenue mix"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Focus on capacity expansion, backward integration, and infusion of capex in critical transformer components.",
+  "orderBook": "₹3,197 Cr",
+  "demand": "Sustained demand across key end markets including power grids, renewable energy generation, and EPC companies.",
+  "margins": "EBITDA margin of 15.3% in Q2 FY27, impacted by elevated commodity prices and firm-price contracts.",
+  "customers": [
+   "State electricity grids",
+   "National electricity grids",
+   "Private sector players",
+   "Renewable energy generation projects",
+   "EPC companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated commodity prices",
+   "Unusually heavy rainfall",
+   "Performance of Indian and international economies",
+   "Market competition",
+   "Execution delays on firm-price contracts"
+  ],
+  "themes": [
+   "Energy transition",
+   "Capacity expansion",
+   "Backward integration",
+   "Digital optimization"
+  ]
+ }
+}

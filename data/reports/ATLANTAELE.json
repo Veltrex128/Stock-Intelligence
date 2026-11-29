@@ -1,0 +1,342 @@
+{
+ "symbol": "ATLANTAELE",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992263093,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_06112026173658_Intimation_Transcript_final.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_31102026160306_Investor_Presentation_31102026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_31102026160726_Press_Release_30092026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30732_ATLANTAELE_2025_2026_A_9072888_27082026181925.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-25",
+   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_25072026162412_Submission_of_Transcript_final.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_21072026132524_Investor_Presentation_Final.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ATLANTAELE",
+  "name": "Atlanta Electricals Limited",
+  "sector": "Capital Goods · Electrical Equipment",
+  "oneLiner": "Manufacturer of power, auto, inverter duty, and special transformers for transmission, renewable energy, and industrial sectors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹390.1 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹59.6 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹32.1 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹3,197 Cr",
+    "sub": "As of 30 Sep 2026"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "15.3%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Atlanta Electricals manufactures a wide range of transformers from 5 MVA/11 kV to 500 MVA/765 kV. The company is currently scaling capacity through a new IDT facility and shifting its product mix toward higher-voltage EHV/UHV transformers. Growth is driven by India's grid modernization, renewable energy integration, and recent entry into the U.S. market.",
+   "howMoney": "Revenue is generated through the sale of power, auto, inverter duty, generator, furnace, and special duty transformers to utilities, renewable energy developers, and EPC contractors.",
+   "customers": "State and national electricity grids (e.g., GETCO, APTRANSCO, NHPC), private sector players, renewable energy generation projects, and EPC companies.",
+   "moat": "Strong order book visibility, technical capability in 400 kV/765 kV class transformers, and backward integration into critical components like tanks and radiators."
+  },
+  "segments": [
+   {
+    "name": "Power Transformer",
+    "offerings": "Power, auto, inverter duty, generator, furnace, and special duty transformers",
+    "sharePct": 69,
+    "trend": "up",
+    "note": "Core revenue driver; focus on higher voltage classes (400 kV and 765 kV)."
+   },
+   {
+    "name": "Auto Transformer",
+    "offerings": "Auto transformers for transmission networks",
+    "sharePct": 13,
+    "trend": "flat",
+    "note": "Essential for grid connectivity and voltage regulation."
+   },
+   {
+    "name": "Inverter Duty Transformer",
+    "offerings": "Transformers for renewable energy and solar applications",
+    "sharePct": 4,
+    "trend": "up",
+    "note": "Capacity expansion underway with new IDT facility."
+   },
+   {
+    "name": "Traction Transformers",
+    "offerings": "Transformers for railway and metro applications",
+    "sharePct": 4,
+    "trend": "flat",
+    "note": "Niche segment within the broader portfolio."
+   },
+   {
+    "name": "Others",
+    "offerings": "Reactors and other special duty transformers",
+    "sharePct": 10,
+    "trend": "flat",
+    "note": "Includes miscellaneous industrial transformer products."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "CRGO steel, copper, transformer oil",
+    "role": "partner",
+    "players": "Global and domestic commodity suppliers"
+   },
+   {
+    "stage": "Component Manufacturing",
+    "what": "Tanks, radiators, and core assembly",
+    "role": "in-house",
+    "players": "Atlanta Electricals"
+   },
+   {
+    "stage": "Transformer Assembly",
+    "what": "Winding, core-coil assembly, and tanking",
+    "role": "in-house",
+    "players": "Atlanta Electricals (5 facilities)"
+   },
+   {
+    "stage": "Testing & Quality",
+    "what": "High-voltage testing and performance validation",
+    "role": "in-house",
+    "players": "Atlanta Electricals"
+   },
+   {
+    "stage": "Logistics & Installation",
+    "what": "Transport to site and commissioning",
+    "role": "partner",
+    "players": "Logistics providers and EPC contractors"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Grid operation and power distribution",
+    "role": "not present",
+    "players": "State/National Utilities, Renewable Developers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "CRGO steel suppliers",
+    "Copper manufacturers",
+    "Transformer oil vendors"
+   ],
+   "customers": [
+    "GETCO",
+    "APTRANSCO",
+    "NHPC",
+    "State Electricity Boards",
+    "Private EPC firms"
+   ],
+   "competitors": [
+    {
+     "name": "TARIL",
+     "note": "Direct competitor in transformer manufacturing"
+    },
+    {
+     "name": "CG Power",
+     "note": "Major player in the power equipment space"
+    },
+    {
+     "name": "Transformer Rectifiers",
+     "note": "Competitor in specialized transformer segments"
+    }
+   ],
+   "partners": [
+    "EPC contractors",
+    "Logistics service providers"
+   ],
+   "regulators": [
+    "Ministry of Power",
+    "Central Electricity Authority (CEA)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "International Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Execution Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Backward Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Weather Disruptions",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 1244.2,
+    "ebitda": 193.6,
+    "pat": 118.7,
+    "ebitdaMargin": 15.6,
+    "highlights": [
+     "Post-IPO operational ramp-up",
+     "Focus on capacity expansion"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1851.5,
+    "ebitda": 344.4,
+    "pat": 201.8,
+    "ebitdaMargin": 18.6,
+    "highlights": [
+     "Record performance",
+     "Product mix shift toward higher-voltage transformers",
+     "BATIPL acquisition"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Standard distribution transformers",
+    "to": "Higher-voltage class (400 kV and 765 kV) transformers",
+    "why": "To capture higher margins and align with national grid modernization"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "315 MVA, 400 kV-class transformer",
+    "detail": "Manufacturing commenced in October 2026"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Power Transformers",
+    "why": "Strong demand from renewable energy integration and grid expansion"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Jambusar plant",
+    "why": "Low utilization rate of 7-8%"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity expansion",
+    "said": "Focus on new IDT facility and backward integration",
+    "status": "recurring"
+   },
+   {
+    "theme": "International expansion",
+    "said": "Successfully entered the U.S. market",
+    "status": "new"
+   },
+   {
+    "theme": "Operating leverage",
+    "said": "Expected to improve margins in H2 FY27",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "40% CAGR over 3 years",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "16% to 18% for FY27 and FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹193 Cr planned for IDT plant and component backward integration",
+   "balanceSheet": "Focus on debt reduction and working capital management",
+   "dividends": "null",
+   "mna": "BATIPL acquisition completed in FY26"
+  },
+  "watch": [
+   {
+    "metric": "Order Book",
+    "why": "Key indicator of revenue visibility and growth momentum"
+   },
+   {
+    "metric": "Commodity Prices",
+    "why": "Volatility in copper and CRGO steel impacts margins on firm-price contracts"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Execution delays on firm-price contracts",
+    "sev": "high"
+   },
+   {
+    "risk": "Geographic concentration in Gujarat",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong structural demand from renewable energy and grid modernization, combined with successful entry into the U.S. market and margin expansion via backward integration.",
+  "bear": "High dependence on state electricity utilities, vulnerability to raw material price spikes on fixed-price contracts, and potential overcapacity in the industry.",
+  "basis": "Built by an AI model from 6 filings including Q2 FY27 transcripts, presentations, press releases, and FY26 annual report.",
+  "confidence": "high"
+ }
+}

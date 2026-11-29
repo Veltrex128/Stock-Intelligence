@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106851010",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_06112026173658_Intimation_Transcript_final.pdf",
+ "note": {
+  "summary": "Atlanta Electricals reported a 23.1% YoY revenue growth in Q2 FY27 despite weather-related disruptions in Gujarat. The company is focused on capacity expansion, including a new IDT plant, and has successfully entered the U.S. market.",
+  "business": "Manufacturer of electrical transformers and transmission equipment.",
+  "plants": "Unit 1 (GIDC, 60% utilization), Unit 2 (GIDC, 40% utilization), Bangalore (90% utilization), Vadod (30% utilization), Jambusar (765 kVA plant, 7-8% utilization), and a new IDT facility under commissioning.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹390.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹59.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹32.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹3,196.97 Cr",
+    "period": "As of 30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission Projects",
+    "comment": "Focusing on higher voltage class projects including 400 kV and 220 kV classes."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "40% CAGR over 3 years"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "16% to 18% for FY27 and FY28"
+   },
+   {
+    "item": "Export Revenue",
+    "target": "15% of total revenue within 2 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹65 Cr for the new IDT plant; total planned capex mentioned as ₹193 Cr.",
+  "orderBook": "₹3,196.97 Cr",
+  "demand": "Healthy inquiry pipeline and customer interest despite temporary Q2 slowdown due to commodity price volatility.",
+  "margins": "EBITDA margin of 15.3% in Q2 FY27; expected to improve in H2 FY27 due to operating leverage and repriced orders.",
+  "customers": [],
+  "competitors": [
+   "TARIL"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price volatility (transformer oil, copper, steel)",
+   "Weather-related disruptions",
+   "Customer site readiness",
+   "Execution delays"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "International expansion (U.S. market)",
+   "Operating leverage",
+   "Working capital management"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106704792",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_21072026132524_Investor_Presentation_Final.pdf",
+ "note": {
+  "summary": "Atlanta Electricals reported a strong Q1 FY27 with consolidated revenue growing 48% YoY to ₹466.33 Cr and EBITDA rising 58.1% to ₹77.10 Cr. The company achieved an order book of ₹3,116.63 Cr, supported by robust demand in transmission, distribution, and renewable energy sectors.",
+  "business": "Manufacturer of power, auto, inverter duty, generator, and furnace transformers ranging from 5 MVA / 11 kV up to 500 MVA / 765 kV.",
+  "plants": "5 manufacturing facilities with a total manufacturing area of 321,451.39 sq. ft and a capacity of 63,060 MVA.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹466.33 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹77.10 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹46.84 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Basic EPS",
+    "value": "₹6.09",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Transformer",
+    "comment": "79% of revenue mix"
+   },
+   {
+    "name": "Auto Transformer",
+    "comment": "6% of revenue mix"
+   },
+   {
+    "name": "Inverter Duty Transformer",
+    "comment": "1% of revenue mix"
+   },
+   {
+    "name": "Others",
+    "comment": "14% of revenue mix"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Focus on infusing capex in critical transformer components and new projects.",
+  "orderBook": "₹3,116.63 Cr",
+  "demand": "Structural demand driven by transmission network expansion, renewable energy integration, battery energy storage systems, industrial electrification, and data centre development.",
+  "margins": "EBITDA margin of 16.5% for Q1 FY27.",
+  "customers": [
+   "GETCO",
+   "NHPC",
+   "State and national electricity grids",
+   "Private sector players",
+   "Renewable energy generation projects",
+   "EPC companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Industry competition",
+   "Ability to implement strategy",
+   "Technological changes",
+   "Market risks"
+  ],
+  "themes": [
+   "Transmission & Distribution",
+   "Renewable Energy",
+   "Backward Integration",
+   "EHV/UHV Transformer Development"
+  ]
+ }
+}

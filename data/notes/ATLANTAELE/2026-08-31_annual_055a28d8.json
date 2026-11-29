@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30732_ATLANTAELE_2025_2026_A_9072888_27082026181925.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30732_ATLANTAELE_2025_2026_A_9072888_27082026181925.pdf",
+ "note": {
+  "summary": "Atlanta Electricals Limited is a capital goods manufacturer specializing in transformers, which achieved record performance in FY26 following its IPO. The company significantly expanded its revenue and profitability through the ramp-up of new manufacturing units and a product mix shift toward higher-voltage transformers.",
+  "business": "The company manufactures six categories of transformers: power, auto, inverter duty, generator, furnace, and reactors/special duty transformers.",
+  "plants": "Five manufacturing facilities: Anand (Unit I & II), Bengaluru (Unit III), Vadod (Unit IV), and Ankhi (Unit V/Atlanta Trafo Limited). Total manufacturing area is 19.99 lakh sq. ft. with an installed capacity of 63,060 MVA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,851.52 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,244.18 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹344.44 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹193.58 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹201.77 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹118.65 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transformer Manufacturing",
+    "comment": "Includes power, auto, inverter duty, generator, furnace, and reactors/special duty transformers."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹197.55 Cr (Standalone, FY26)",
+  "orderBook": "",
+  "demand": "Driven by India's grid build-out towards 500 GW of non-fossil capacity, RDSS distribution capex, grid modernisation, and emerging demand from data centres, EV-charging networks, railways, and metros.",
+  "margins": "EBITDA margin 18.60% (Consolidated, FY26); PAT margin 10.90% (Consolidated, FY26).",
+  "customers": [
+   "State electricity utilities",
+   "Public-sector undertakings (PSUs)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High revenue concentration in state electricity utilities and PSUs",
+   "Volatility in key input costs (CRGO electrical steel and copper)",
+   "Working-capital intensity",
+   "Sector cyclicality and dependence on government policy",
+   "Manufacturing concentration in a single Gujarat cluster",
+   "Execution and integration risk on recent capacity additions and the BATIPL acquisition"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Product mix shift to UHV products",
+   "Debt reduction",
+   "Renewable energy integration"
+  ]
+ }
+}

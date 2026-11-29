@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106838183",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_31102026160726_Press_Release_30092026.pdf",
+ "note": {
+  "summary": "Atlanta Electricals reported a 23.1% YoY revenue growth to ₹390.1 Cr in Q2 FY27, despite operational headwinds from weather-related disruptions and elevated commodity prices. The company secured its first order from the United States and maintains a robust order book of ₹3,196.97 Cr, providing strong revenue visibility.",
+  "business": "Manufacturer and supplier of power transformers ranging from 5 MVA/11 kV up to 500 MVA/765 kV, including auto, inverter duty, furnace, generator, and special duty transformers.",
+  "plants": "Five facilities located in Gujarat and Karnataka; new Inverter Duty Transformer facility adding ~5,000 MVA capacity targeted for Q3 FY27 commissioning.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹390.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹59.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹32.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹856.4 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹136.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹79.0 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission & Distribution",
+    "comment": "Key demand driver for transformer products."
+   },
+   {
+    "name": "Renewable Energy",
+    "comment": "Key demand driver for transformer products."
+   },
+   {
+    "name": "Industrial Applications",
+    "comment": "Key demand driver for transformer products."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "315 MVA, 400 kV-class transformer (manufacturing commenced Oct 2026)"
+  ],
+  "exits": [],
+  "capex": "Investments in higher-voltage transformer capabilities (400 kV and 765 kV) and backward integration for tanks and radiators.",
+  "orderBook": "₹3,196.97 Cr",
+  "demand": "Strong demand across transmission & distribution, renewable energy, and industrial applications; enquiry pipeline of ₹19,464 Cr.",
+  "margins": "EBITDA margin 15.3% in Q2 FY27 (down 201 bps YoY) and 16.0% in H1 FY27.",
+  "customers": [
+   "APTRANSCO"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated commodity prices",
+   "Weather-related disruptions",
+   "Firm-price contract cost pressures"
+  ],
+  "themes": [
+   "International expansion",
+   "Backward integration",
+   "Capacity expansion"
+  ]
+ }
+}

@@ -2511,6 +2511,43 @@
   "file": "ATHERENERG"
  },
  {
+  "symbol": "ATLANTAELE",
+  "industry": "Capital Goods",
+  "name": "Atlanta Electricals Limited",
+  "oneLiner": "Manufacturer of power, auto, inverter duty, and special transformers for transmission, renewable energy, and industrial sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "International Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Execution Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Backward Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Weather Disruptions",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992263093,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ATLANTAELE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

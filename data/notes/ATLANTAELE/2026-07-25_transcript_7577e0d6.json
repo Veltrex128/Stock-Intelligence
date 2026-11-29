@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106711050",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-25",
+ "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_25072026162412_Submission_of_Transcript_final.pdf",
+ "note": {
+  "summary": "Atlanta Electricals reported strong Q1 FY27 performance driven by volume growth and expanded manufacturing capacity, despite a seasonal quarter-on-quarter decline. The company achieved its highest-ever quarterly order inflow of ₹972.42 Cr and maintains a positive outlook with a 40% revenue CAGR target.",
+  "business": "Manufacturer of power transformers, including 220 kV and 400 kV class transformers, reactors, auto transformers, and inverter duty transformers for transmission, distribution, renewable energy, and industrial sectors.",
+  "plants": "Manufacturing facilities with expanded production capacity; specific capacity figures not disclosed.",
+  "numbers": [
+   {
+    "metric": "Gross Profit",
+    "value": "₹127.20 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹77.10 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹46.84 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order Inflow",
+    "value": "₹972.42 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Outstanding Order Book",
+    "value": "₹3,116.63 Cr",
+    "period": "As of 30-Jun-2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Transformers",
+    "comment": "Contributed nearly 79% of revenue."
+   },
+   {
+    "name": "Transmission and Distribution",
+    "comment": "Contributed approximately 66% of revenue."
+   },
+   {
+    "name": "Renewable Energy",
+    "comment": "Contributed approximately 19% of revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "40% CAGR for 3 years"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "Stable (around 16.5%)"
+   },
+   {
+    "item": "Export Revenue",
+    "target": "15% of total revenue in 3 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "₹3,116.63 Cr",
+  "demand": "Robust demand across transmission, distribution, renewable energy, and industrial applications.",
+  "margins": "Gross margin at 27.3%; EBITDA margin at 16.5%.",
+  "customers": [],
+  "competitors": [
+   "CG Power",
+   "Transformer Rectifiers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Potential future overcapacity in the industry",
+   "Volatility in raw material pricing"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Shift to higher-value EHV products",
+   "Export market development",
+   "Backward integration"
+  ]
+ }
+}

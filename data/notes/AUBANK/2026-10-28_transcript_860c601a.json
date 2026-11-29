@@ -1,0 +1,157 @@
+{
+ "v": 3,
+ "key": "seq:106833073",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/SUMIT1_28102026192812_Investor_call_transcript_SE_Submission.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank reported strong performance for Q2 FY27 with deposits growing 29% YoY and loan portfolio increasing 25% YoY. Profit after tax grew 53% YoY to ₹858 Cr, supported by expanding margins, stable asset quality, and normalization in unsecured businesses.",
+  "business": "Small finance bank providing retail banking, commercial banking, deposit services, loans (wheels, mortgages, gold loans, personal loans, microfinance), credit cards, and transaction banking.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Deposit Growth (YoY)",
+    "value": "29%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Deposit Growth (QoQ)",
+    "value": "8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CASA Ratio",
+    "value": "29.5%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Loan Portfolio Growth (YoY)",
+    "value": "25%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Margin (NIM)",
+    "value": "5.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Core PPoP",
+    "value": "₹1,480 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Provisions",
+    "value": "₹359 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "GNPA Ratio",
+    "value": "1.99%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Credit Cost (including guarantee premium)",
+    "value": "0.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹858 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Return on Assets (RoA)",
+    "value": "1.7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Return on Equity (RoE)",
+    "value": "16.1%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit After Tax (PAT)",
+    "value": "₹1,654 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Wheels Book",
+    "value": "~₹51,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gold Loan Business",
+    "value": "~₹4,700 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Commercial Banking Portfolio",
+    "value": "~₹35,300 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Secured Assets",
+    "comment": "Comprises Wheels, Mortgages, and Gold Loan; forms 66% of portfolio; grew 22% YoY and 5% QoQ."
+   },
+   {
+    "name": "Wheels",
+    "comment": "Crossed ₹50,000 crore milestone, reaching ~₹51,000 crore, up 27% YoY and 6% QoQ driven by strong demand in new vehicle segment."
+   },
+   {
+    "name": "Gold Loan",
+    "comment": "Grew 102% YoY and 4% QoQ to ~₹4,700 crore."
+   },
+   {
+    "name": "Mortgages",
+    "comment": "Grew 12% YoY and 2% QoQ, led largely by MBL business where disbursements are up 17% YoY."
+   },
+   {
+    "name": "Commercial Banking",
+    "comment": "Grew 39% YoY and 8% QoQ to ~₹35,300 crore with broad-based growth across sub-verticals."
+   },
+   {
+    "name": "Digital Unsecured Portfolio",
+    "comment": "Reported strong growth of 23% YoY and 14% QoQ; personal loans grew 81% YoY and 31% QoQ."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost-to-assets ratio",
+    "target": "Expect to improve YoY on a full year basis."
+   },
+   {
+    "item": "Deposit growth",
+    "target": "Expected to continue growing faster than or in line with loan growth, targeting around 25%+."
+   },
+   {
+    "item": "Credit cost",
+    "target": "90 basis points for the whole year"
+   }
+  ],
+  "launches": [
+   "UPI Sponsorship Services under the ASBA framework for IPOs and Public Issues"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Domestic activity and credit demand remained healthy with strong demand in the new vehicle segment.",
+  "margins": "Net Interest Margin (NIM) expanded 33 bps YoY, though sequentially declined by 9 bps to 5.8% driven by higher share of investments to total assets and seasonality.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Implications on liquidity, deposit pricing, and loan yields",
+   "Competitive intensity in the affordable housing segment"
+  ],
+  "themes": [
+   "Deposit growth",
+   "Asset quality improvement",
+   "Digital and branch expansion",
+   "Unsecured portfolio normalization"
+  ]
+ }
+}

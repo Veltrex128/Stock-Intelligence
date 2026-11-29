@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26967_AUBANK_2024_2025_A_16072025164507.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26967_AUBANK_2024_2025_A_16072025164507.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank delivered a resilient performance in FY25, highlighted by the successful merger with erstwhile Fincare Small Finance Bank effective 1st April 2024. The bank recorded a 32% increase in Profit After Tax to ₹2,106 Crore, driven by strong growth in net interest income and a granular, retail-centric asset model.",
+  "business": "Small Finance Bank offering retail banking, deposits, loans (wheels, secured business loans, micro/secured business loans, home loans, gold loans, commercial banking, credit cards, and personal loans), treasury operations, and digital financial services.",
+  "plants": "Not applicable for financial institutions; operates through touchpoints and branches (2,383 touchpoints post-merger across multiple regions in India).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹18,590 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹12,230 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Pre-Provision Operating Profit)",
+    "value": "₹5,166 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Pre-Provision Operating Profit)",
+    "value": "₹3,362 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹2,106 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1,535 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Assets",
+    "comment": "Includes wheels, mortgage-backed loans (MBL/HL), and gold loans; gross loan portfolio reached ₹76,616 Crore in FY25."
+   },
+   {
+    "name": "Commercial Banking",
+    "comment": "Includes business banking, agri banking, EEFI, and REG; gross loan portfolio reached ₹24,219 Crore in FY25."
+   },
+   {
+    "name": "Microfinance",
+    "comment": "Gross loan portfolio stood at ₹6,670 Crore in FY25."
+   },
+   {
+    "name": "Credit Cards & Personal Loans",
+    "comment": "Credit cards portfolio at ₹2,464 Crore and Personal Loans at ₹826 Crore in FY25."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Successful merger of erstwhile Fincare Small Finance Bank into AU Small Finance Bank"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Net Interest Margin (NIM) of 5.9% in FY25; RoA at 1.5% and RoE at 13.1%.",
+  "customers": [
+   "Microfinance customers (25+ Lakh)",
+   "Retail borrowers",
+   "Corporates",
+   "Start-ups",
+   "MSMEs",
+   "Salaried and self-employed homebuyers"
+  ],
+  "competitors": [
+   "Other Small Finance Banks",
+   "Commercial Banks in India"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Fintechs for Cash Management Services (CMS)"
+  ],
+  "risks": [
+   "Credit Risk",
+   "Operational Risk and Fraud Risk",
+   "Market & Liquidity Risk",
+   "Information & Cyber Security Risk",
+   "Reputational Risk",
+   "Compliance Risk",
+   "Elevated interest rates and tight liquidity"
+  ],
+  "themes": [
+   "Merger and Consolidation",
+   "Inclusive Growth",
+   "Digital Capabilities",
+   "Retail-Centric Business Model"
+  ]
+ }
+}

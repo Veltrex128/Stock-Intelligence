@@ -1,0 +1,158 @@
+{
+ "v": 3,
+ "key": "seq:106827539",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-24",
+ "url": "https://nsearchives.nseindia.in/corporate/SUMIT1_24102026152913_Press_Release.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank reported strong financial results for Q2 FY27 and H1 FY27, with Q2 PAT growing 53% YoY to ₹858 Cr and Net Interest Income increasing by 32% to ₹2,820 Cr. The bank also received in-principle approval from the RBI to transition into a Universal Bank.",
+  "business": "Financial services and banking",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Core PPoP",
+    "value": "₹1,480 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹858 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Core PPoP",
+    "value": "₹2,906 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹1,654 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Net Interest Income (NII)",
+    "value": "₹2,820 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Core other income",
+    "value": "₹736 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Deposit book",
+    "value": "₹1,70,460 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CASA deposits",
+    "value": "₹50,289 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross loan portfolio (GLP)",
+    "value": "₹1,53,769 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross advances",
+    "value": "₹1,50,291 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Opex",
+    "value": "₹2,077 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Provisions",
+    "value": "₹359 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Net Interest Income (NII)",
+    "value": "₹5,516 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Current account deposits",
+    "value": "₹11,693 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Savings deposits",
+    "value": "₹38,595 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total assets size",
+    "value": "₹2,11,804 Cr",
+    "period": "As on 30th September 2026"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [
+   "Gold Loan Agentic LOS",
+   "UPI Sponsorship Services under ASBA framework"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": [
+   {
+    "metric": "Q2 FY27 RoA",
+    "value": "1.7%"
+   },
+   {
+    "metric": "Q2 FY27 RoE",
+    "value": "16.1%"
+   },
+   {
+    "metric": "H1 FY27 RoA",
+    "value": "1.7%"
+   },
+   {
+    "metric": "H1 FY27 RoE",
+    "value": "15.8%"
+   },
+   {
+    "metric": "Net Interest Margin (NIM) Q2 FY27",
+    "value": "5.8%"
+   },
+   {
+    "metric": "Cost of Funds (CoF) Q2 FY27",
+    "value": "6.41%"
+   },
+   {
+    "metric": "CASA ratio Q2 FY27",
+    "value": "29.5%"
+   },
+   {
+    "metric": "GNPA ratio Q2 FY27",
+    "value": "1.99%"
+   },
+   {
+    "metric": "NNPA ratio Q2 FY27",
+    "value": "0.81%"
+   },
+   {
+    "metric": "Provision Coverage Ratio (PCR)",
+    "value": "83%"
+   }
+  ],
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital Adoption",
+   "AI-Native Bank",
+   "Financial Inclusion",
+   "Transition to Universal Bank"
+  ]
+ }
+}

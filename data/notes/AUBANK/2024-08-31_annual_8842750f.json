@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24310_AUBANK_2023_2024_04072024202154.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24310_AUBANK_2023_2024_04072024202154.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank Limited is a scheduled commercial bank providing retail and corporate banking services, which successfully completed the merger of Fincare SFB during FY23-24 to expand its footprint, particularly in South India. The bank achieved strong deposit and asset growth while maintaining robust asset quality and capital adequacy ratios.",
+  "business": "Banking and financial services, including retail banking, wholesale banking, treasury operations, and micro business loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹12,301 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹9,240 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA (Profit before Depreciation, Provisions and Tax)",
+    "value": "₹2,664 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Profit before Depreciation, Provisions and Tax)",
+    "value": "₹2,205 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,535 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,428 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Assets",
+    "comment": "Includes flagship products like Micro Business Loans (MBL) and vehicle loans."
+   },
+   {
+    "name": "Deposits",
+    "comment": "Comprises Current Account, Savings Account (CASA), and Term Deposits."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "AU0101 Business App"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Jan Dhan Yojana beneficiaries",
+   "MSMEs",
+   "Proprietorships",
+   "Small and Marginal Farmers"
+  ],
+  "competitors": [
+   "Other Small Finance Banks",
+   "Scheduled Commercial Banks"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit Risk",
+   "Market and Liquidity Risk",
+   "Operational Risk",
+   "IT and Cyber Security Risk",
+   "Compliance Risk",
+   "Enhanced regulatory focus on customer protection and KYC/AML requirements"
+  ],
+  "themes": [
+   "Merger and Acquisition",
+   "Digital Banking",
+   "Financial Inclusion",
+   "Green Asset Lending"
+  ]
+ }
+}

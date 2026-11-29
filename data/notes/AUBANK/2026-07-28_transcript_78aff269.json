@@ -1,0 +1,116 @@
+{
+ "v": 3,
+ "key": "seq:106714230",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AUBANK_28072026193720_20260728_Q1_Concall_Transcript_SE.pdf",
+ "note": {
+  "summary": "AUBANK reported a strong operational performance in Q1 FY27 with deposits growing 24% year-on-year to ₹1.58 lakh Cr and loan portfolio growing 23% year-on-year. Profit after tax increased by 37% year-on-year to ₹796 Cr, driven by core PPOP growth and improved net interest margins of 5.9%. Asset quality remained robust with slippages declining and credit costs improving significantly.",
+  "business": "Financial services and banking, operating as a small finance bank offering retail banking, commercial banking, deposits, and digital loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Deposit base",
+    "value": "₹1,58,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit for the quarter (PAT)",
+    "value": "₹796 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net interest margin (NIM)",
+    "value": "5.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Slippages",
+    "value": "₹798 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wheels book",
+    "value": "₹48,600 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gold loan business",
+    "value": "₹4,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Commercial banking business",
+    "value": "₹32,800 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "1.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "15.6%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail secured assets",
+    "comment": "Forms 67% of the portfolio, grew 23% YoY and 4% QoQ"
+   },
+   {
+    "name": "Commercial banking",
+    "comment": "Grew 34% YoY and 6% QoQ to reach ₹32,800 Cr"
+   },
+   {
+    "name": "Inclusive banking (MFI)",
+    "comment": "Grew 15% YoY and 5% QoQ with 99.5% collection efficiency"
+   },
+   {
+    "name": "Digital unsecured portfolio",
+    "comment": "Grew 3% YoY and 7% QoQ led by personal loans"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Compound growth rate",
+    "target": "2x to 2.5x of India's nominal GDP growth rate"
+   },
+   {
+    "item": "Branch additions",
+    "target": "100+ branches this year"
+   }
+  ],
+  "launches": [
+   "Unified lead management platform",
+   "Zero forex margin and zero bank charges international remittance offering",
+   "Gold loan product expanded to 400-plus existing branches"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand in new vehicle segment and increasing traction across newer geographies",
+  "margins": "Net interest margin increased by 47 basis points year-on-year to 5.9%",
+  "customers": [
+   "Retail customers",
+   "Liability customers",
+   "Asset customers"
+  ],
+  "competitors": [
+   "Private sector banks in India"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Evolving external risks and volatile macro environment"
+  ],
+  "themes": [
+   "AI-led transformation",
+   "Data analytics integration",
+   "Digital infrastructure scaling"
+  ]
+ }
+}

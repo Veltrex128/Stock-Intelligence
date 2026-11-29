@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106792466",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-09-24",
+ "url": "https://nsearchives.nseindia.in/corporate/AUBANK_24092026230354_Revised_Investor_Presentation_SE.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank presented its investor presentation for Q1 FY27, detailing robust business growth, a diversified asset portfolio, a strong granular liability franchise, and strategic levers for profitability including potential universal bank transition benefits.",
+  "business": "Financial services, banking, retail assets, commercial assets, rural assets, deposits, and wealth management.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Loan Portfolio",
+    "value": "₹144,000 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Deposits",
+    "value": "₹116,000 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "NII",
+    "value": "₹2,000 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹800 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "2.1%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "NNPA",
+    "value": "0.8%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "RoA",
+    "value": "1.7%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "RoE",
+    "value": "15.6%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "CASA ratio",
+    "value": "29%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Cost of Funds",
+    "value": "6.5%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "CD Ratio",
+    "value": "88%",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Assets",
+    "comment": "Includes Mortgages, Auto (Cars, 2W), Credit Cards, PL, BL; total ₹66,000 Cr as of 30th Jun'26."
+   },
+   {
+    "name": "Commercial Assets",
+    "comment": "Includes Commercial Vehicles, Business Banking (MSME), EE&FI, REG, Renewable Energy; total ₹56,000 Cr as of 30th Jun'26."
+   },
+   {
+    "name": "Rural Assets",
+    "comment": "Includes MFI, Tractor finance, Gold loan; total ₹18,000 Cr as of 30th Jun'26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Sustainable loan growth",
+    "target": "2.0 – 2.5x Nominal GDP"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "NRI",
+   "Senior citizens",
+   "Housewives",
+   "Enterprise Salary",
+   "TASC"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "16 Insurance Partners"
+  ],
+  "risks": [
+   "Geopolitical uncertainty and crude prices",
+   "Macro factors – Inflation, Rate hike",
+   "Weather related disruption",
+   "Changes in policy framework"
+  ],
+  "themes": [
+   "Universal Banking transition",
+   "Digital Channels and AI-led enablement",
+   "Phygital and Omnichannel approach",
+   "Granular and stable liability franchise"
+  ]
+ }
+}

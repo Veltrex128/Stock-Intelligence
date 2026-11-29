@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30341_AUBANK_2025_2026_A_22660544_13082026202900.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30341_AUBANK_2025_2026_A_22660544_13082026202900.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank Limited delivered strong financial and operational performance in FY2025-26, supported by 23% growth in deposits and 21% growth in its gross loan portfolio. Profit after tax grew by 25% year-on-year to ₹2,641 Crore, driven by operating discipline, improved credit quality, and stable asset metrics.",
+  "business": "AU Small Finance Bank Limited operates as a small finance bank providing retail banking, commercial banking, digital unsecured lending, microfinance, and deposit products to over 1.2 crore customers across urban, semi-urban, and rural markets.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹21,614 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Total Income)",
+    "value": "₹18,590 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (PPoP)",
+    "value": "₹5,109 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (PPoP)",
+    "value": "₹4,581 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,641 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,106 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Secured Assets",
+    "comment": "Comprises Wheels, Mortgages (MBL and HL), and Gold Loan"
+   },
+   {
+    "name": "Commercial Banking",
+    "comment": "Comprises Business Banking, Renewables, EE&FI, and REG"
+   },
+   {
+    "name": "Inclusive Banking",
+    "comment": "Comprises MFI, FPO & SMF"
+   },
+   {
+    "name": "Digital Unsecured",
+    "comment": "Comprises Credit Card and Personal Loans"
+   },
+   {
+    "name": "Others & SME",
+    "comment": "Other commercial and SME lending"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Over 1.2 Crore customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Prolonged conflict impacting global growth",
+   "Disruption to global energy supplies or trade routes leading to recessionary conditions"
+  ],
+  "themes": [
+   "Financial Inclusion",
+   "Digital Transformation",
+   "Credit Quality Improvement"
+  ]
+ }
+}

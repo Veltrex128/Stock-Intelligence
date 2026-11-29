@@ -143,5 +143,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:21:03+00:00"
+ },
+ "AUBANK": {
+  "seen": {
+   "seq:106833073": "2026-10-28_transcript_860c601a.json",
+   "seq:106827551": "2026-10-24_presentation_0fa065d4.json",
+   "seq:106827539": "2026-10-24_press_d56c43f5.json",
+   "seq:106792466": "2026-09-24_presentation_4345539b.json",
+   "seq:106714230": "2026-07-28_transcript_78aff269.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30341_AUBANK_2025_2026_A_22660544_13082026202900.pdf": "2026-08-31_annual_7b1890ff.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26967_AUBANK_2024_2025_A_16072025164507.pdf": "2025-08-31_annual_80d222ba.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24310_AUBANK_2023_2024_04072024202154.pdf": "2024-08-31_annual_8842750f.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:23:14+00:00"
  }
 }

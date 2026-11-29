@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106827551",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-24",
+ "url": "https://nsearchives.nseindia.in/corporate/SUMIT1_24102026153558_Investor_Presentation.pdf",
+ "note": {
+  "summary": "AU Small Finance Bank reported strong financial performance for Q2 FY27 with a Net Profit of ₹858 Cr, up 53% YoY, and Net Interest Income (NII) growing 32% YoY to ₹2,820 Cr. The bank saw robust growth in gross advances and deposits, reaching ₹1.54 lac cr and ~₹1.70 lac cr respectively, alongside improving asset quality metrics with GNPA at 1.99% and NNPA at 0.81%.",
+  "business": "AU Small Finance Bank provides banking and financial services, including retail and commercial loans, unsecured loans, deposits, credit cards, transaction banking, and forex services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Net Profit",
+    "value": "₹858 Cr",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Q2 FY27 Net Interest Income (NII)",
+    "value": "₹2,820 Cr",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Q2 FY27 Operating expenses",
+    "value": "₹2,077 Cr",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Q2 FY27 Core Other income",
+    "value": "₹736 Cr",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Deposits as of 30th Sep 2026",
+    "value": "₹1,70,460 Cr",
+    "period": "30th Sep'26"
+   },
+   {
+    "metric": "Advances as of 30th Sep 2026",
+    "value": "₹1,48,508 Cr",
+    "period": "30th Sep'26"
+   },
+   {
+    "metric": "Tier-I Capital Ratio",
+    "value": "16.8%",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Total CRAR",
+    "value": "18.5%",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "1.99%",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "Net NPA",
+    "value": "0.81%",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "RoA",
+    "value": "1.7%",
+    "period": "Q2'FY27"
+   },
+   {
+    "metric": "RoE",
+    "value": "16.1%",
+    "period": "Q2'FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Secured business (Retail + Commercial)",
+    "comment": "Grew 26% YoY and 5% QoQ"
+   },
+   {
+    "name": "Unsecured business",
+    "comment": "Grew 23% YoY and 8% QoQ"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "5.8% (NIM)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Financial Services",
+   "Small Finance Bank",
+   "Digital Adoption",
+   "Asset Quality Improvement"
+  ]
+ }
+}

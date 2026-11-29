@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106841532",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/walimbelk_03112026132221_BajajFinservInvestorPresentationQ2FY20262027_1.pdf",
+ "note": {
+  "summary": "Bajaj Finserv reported a consolidated revenue of ₹43,416 Cr for Q2 FY2027, representing a 16.7% growth over the previous year. The company's performance was marked by strong growth in health and motor insurance segments, despite challenges from volatile equity markets and high NATCAT claims impacting general insurance profitability.",
+  "business": "Bajaj Finserv is a diversified financial services holding company with subsidiaries operating in lending (Bajaj Finance), life insurance (Bajaj Life), general insurance (Bajaj General), and housing finance (Bajaj Housing Finance).",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Total Revenue (Consolidated)",
+    "value": "₹43,416 Cr",
+    "period": "Q2 FY2027"
+   },
+   {
+    "metric": "Profit after Tax (Consolidated)",
+    "value": "₹5,952 Cr",
+    "period": "Q2 FY2027"
+   },
+   {
+    "metric": "Bajaj General Insurance GWP",
+    "value": "₹7,056 Cr",
+    "period": "Q2 FY2027"
+   },
+   {
+    "metric": "Bajaj General Insurance Combined Ratio",
+    "value": "104.5%",
+    "period": "Q2 FY2027"
+   }
+  ],
+  "segments": [
+   {
+    "name": "General Insurance",
+    "comment": "Includes motor, health, fire, marine, engineering, liability, and crop insurance."
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Focuses on retail and group life insurance products."
+   },
+   {
+    "name": "Lending",
+    "comment": "Operated through Bajaj Finance and Bajaj Housing Finance."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in Health (31.5% growth) and Motor (18.3% growth) segments; tactical reduction in Crop segment due to weak pricing.",
+  "margins": "Combined ratio for General Insurance at 104.5% in Q2 FY2027 compared to 102.3% in Q2 FY2026.",
+  "customers": [
+   "Retail customers",
+   "Corporate clients"
+  ],
+  "competitors": [
+   "General insurance industry players"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Individual Agents",
+   "Corporate Agents (Banks)",
+   "Brokers",
+   "Web Aggregators",
+   "CSC",
+   "IMF",
+   "POSP",
+   "MISP"
+  ],
+  "risks": [
+   "Volatile equity markets",
+   "NATCAT claims",
+   "Macro environment",
+   "Fierce market competition"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Sustainable growth",
+   "ESG integration"
+  ]
+ }
+}

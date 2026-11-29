@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106854221",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-10",
+ "url": "https://nsearchives.nseindia.in/corporate/walimbelk_10112026161626_Earning_Call_Transcript.pdf",
+ "note": {
+  "summary": "Bajaj Finserv reported strong consolidated performance for Q2 FY27 with a 25% growth in profit after tax to ₹5,952 Cr. The company's diverse portfolio across lending, general insurance, life insurance, and asset management continues to show robust growth, supported by strategic capital raises and operational expansions.",
+  "business": "A diversified financial services holding company with subsidiaries in lending (Bajaj Finance, Bajaj Housing Finance), general insurance, life insurance, asset management, and digital marketplaces.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹43,416 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax",
+    "value": "₹5,952 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj Finance AUM",
+    "value": "₹584,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj Housing Finance AUM",
+    "value": "₹150,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj Life AUM",
+    "value": "₹146,322 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj General AUM",
+    "value": "₹36,313 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bajaj General Insurance",
+    "comment": "GWP grew 10% to ₹7,056 Cr; combined ratio elevated at 104.5% due to NATCAT claims."
+   },
+   {
+    "name": "Bajaj Life Insurance",
+    "comment": "VNB grew 40% to ₹512 Cr; NBM expanded to 21.6%."
+   },
+   {
+    "name": "Bajaj Finance",
+    "comment": "PAT grew 29% to ₹6,367 Cr; AUM grew 26%."
+   },
+   {
+    "name": "Bajaj Housing Finance",
+    "comment": "AUM crossed ₹1.5 lakh Cr milestone; NII grew 10% to ₹1,055 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bajaj Markets Breakeven",
+    "target": "Q4 FY27"
+   }
+  ],
+  "launches": [
+   "Bajaj Life operations in GIFT City",
+   "New annuity products"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand across lending and insurance segments; focus on protection and annuity products in life insurance.",
+  "margins": "Life insurance NBM expanded to 21.6%; Bajaj Markets revenue growth at 45%.",
+  "customers": [
+   "Retail customers",
+   "Institutional clients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IndusInd Bank"
+  ],
+  "risks": [
+   "NATCAT claims",
+   "Pricing pressures in non-par segment",
+   "Macroeconomic environment"
+  ],
+  "themes": [
+   "Sustainable and profitable growth",
+   "Digital transformation",
+   "Capital adequacy",
+   "Protection-led insurance strategy"
+  ]
+ }
+}

@@ -3111,6 +3111,43 @@
   "file": "BAJFINANCE"
  },
  {
+  "symbol": "BAJAJFINSV",
+  "industry": "Financial Services",
+  "name": "Bajaj Finserv Limited",
+  "oneLiner": "A diversified financial services holding company operating in lending, life and general insurance, and asset management.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "NATCAT claims",
+    "kind": "neg"
+   },
+   {
+    "t": "Protection-led strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainable growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory pressure",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795994400735,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJAJFINSV"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

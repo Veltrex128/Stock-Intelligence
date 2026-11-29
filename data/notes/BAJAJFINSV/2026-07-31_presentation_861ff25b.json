@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106719672",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJFINSV_31072026180854_BFSInvestorPresentation.pdf",
+ "note": {
+  "summary": "Bajaj Finserv is a diversified financial services conglomerate with a strong presence in lending, general insurance, life insurance, and housing finance. The company reported record consolidated revenue and profit after tax for FY2026, driven by robust growth across its core subsidiaries.",
+  "business": "Financial services holding company with subsidiaries in consumer lending (Bajaj Finance), general insurance, life insurance, housing finance, and healthcare ecosystem services.",
+  "plants": "Not applicable; the company operates through a network of branches, digital platforms, and healthcare touchpoints including hospitals, doctors, and diagnostic labs.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue FY26",
+    "value": "₹1,592,800 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Consolidated PAT FY26",
+    "value": "₹103,700 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Consolidated AUM FY26",
+    "value": "₹7,468,700 Cr",
+    "period": "FY2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending (Bajaj Finance)",
+    "comment": "Largest and most profitable NBFC in India."
+   },
+   {
+    "name": "General Insurance",
+    "comment": "2nd largest private general insurer in India."
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "2nd largest non-bank backed private life insurer in India."
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "2nd largest and amongst most profitable HFC in India."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bajaj Life VNB Growth",
+    "target": "18-20%"
+   },
+   {
+    "item": "Bajaj Life Topline Growth",
+    "target": "~2X the industry"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Retail (mass, mass affluent & HNI)",
+   "Commercial segments",
+   "Corporate segments (SME & MSMEs)"
+  ],
+  "competitors": [
+   "Private Insurers",
+   "PSU Insurers",
+   "SAHI (Standalone Health Insurers)"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Multiline agents",
+   "Bancassurance partners",
+   "Motor dealers",
+   "Brokers"
+  ],
+  "risks": [
+   "High abuse risk in retail health insurance",
+   "Competitive market pressure"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Customer obsession",
+   "Prudent underwriting",
+   "Multi-channel distribution"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106726248",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJFINSV_05082026150009_BFSTranscriptSE.pdf",
+ "note": {
+  "summary": "Bajaj Finserv reported a strong Q1 FY27 with consolidated total income growing 19% to ₹42,037 Cr and PAT rising 18% to ₹6,297 Cr. The company's diverse portfolio across general insurance, life insurance, lending, and asset management showed resilient growth despite challenging macro conditions and lower capital gains.",
+  "business": "A diversified financial services holding company operating through subsidiaries in general insurance, life insurance, consumer lending, mortgages, and asset management.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹42,037 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹6,297 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bajaj General GWP",
+    "value": "₹5,789 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bajaj Life VNB",
+    "value": "₹271 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bajaj Finance AUM",
+    "value": "₹5,46,944 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bajaj Asset Management AUM",
+    "value": "₹31,444 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bajaj General Insurance",
+    "comment": "GWP grew 11.3%; combined ratio elevated at 104.7% due to fire segment de-growth and government health business loss ratios."
+   },
+   {
+    "name": "Bajaj Life Insurance",
+    "comment": "Retail weighted received premium grew 17.5%; New Business Margin expanded to 15.9%."
+   },
+   {
+    "name": "Bajaj Finance",
+    "comment": "AUM grew 24%; PAT grew 27.6% to ₹6,081 Cr with improved asset quality."
+   },
+   {
+    "name": "Bajaj Housing Finance",
+    "comment": "AUM grew 24%; operating revenue grew 32% to ₹107 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "PMS products",
+   "Real estate AIF (planned)",
+   "AI AIF (planned)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand across lending segments; insurance demand impacted by pricing pressures in motor and industry-wide fire segment de-growth.",
+  "margins": "Bajaj Life New Business Margin expanded to 15.9% from 11.1% YoY despite GST impact.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated pricing pressures in motor insurance",
+   "High health loss ratios in government health business",
+   "Challenging external macro environment affecting capital gains",
+   "Persistency dips in life insurance cohorts"
+  ],
+  "themes": [
+   "Sustainable and profitable growth",
+   "Digital customer journey enhancements",
+   "Shift toward selling risk-based products",
+   "Normalization of ROE following capital reduction"
+  ]
+ }
+}

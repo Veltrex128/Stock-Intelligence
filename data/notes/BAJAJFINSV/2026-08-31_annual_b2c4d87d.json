@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf",
+ "note": {
+  "summary": "Bajaj Finserv is a diversified financial services holding company operating through subsidiaries in lending, insurance (life and general), and wealth management. The company reported strong growth in consolidated assets under management and profitability for FY2026.",
+  "business": "Holding company for financial services including consumer lending, mortgages, life insurance, general insurance, and asset management.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹150,504 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹132,943 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "EBITDA (Pre-provisioning operating profit)",
+    "value": "₹35,548 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "EBITDA (Pre-provisioning operating profit)",
+    "value": "₹29,150 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹19,669 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹17,558 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending (Bajaj Finance)",
+    "comment": "Consumer, rural, SME, commercial, mortgage, and gold loans."
+   },
+   {
+    "name": "General Insurance",
+    "comment": "Provides various general insurance products including health and crop insurance."
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Provides retail term, ULIP, and participating insurance products."
+   },
+   {
+    "name": "Broking",
+    "comment": "Bajaj Financial Securities Ltd provides stock broking and ESOP financing."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "ESOP financing (Bajaj Financial Securities Ltd)"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong growth in AUM across all lending verticals, particularly gold loans and CV/tractor finance.",
+  "margins": "Consolidated ROA 4.26%, ROE 18.05% for FY2026.",
+  "customers": [
+   "Retail consumers",
+   "MSMEs",
+   "Corporate borrowers"
+  ],
+  "competitors": [
+   "Private sector general insurers",
+   "Public sector general insurers",
+   "Life Insurance Corporation of India (LIC)",
+   "Private sector life insurers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility affecting fair value changes",
+   "Credit risk (NPA management)",
+   "Regulatory changes in insurance and lending sectors",
+   "Volatility in tender-driven government insurance schemes"
+  ],
+  "themes": [
+   "Financial inclusion",
+   "Digital transformation",
+   "Diversified financial services"
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf",
+ "note": {
+  "summary": "Bajaj Finserv is a diversified financial services holding company operating through subsidiaries in lending, insurance, and asset management. The company reported strong growth in FY2024, driven by significant expansion in its lending portfolio and insurance premiums.",
+  "business": "Bajaj Finserv operates as a holding company for financial services businesses, including consumer and SME lending (Bajaj Finance), general insurance (Bajaj Allianz General Insurance), life insurance (Bajaj Allianz Life Insurance), and securities broking.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹110,382 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹82,071 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8,148 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,417 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending",
+    "comment": "Operated by Bajaj Finance Ltd, covering consumer, SME, commercial, and rural lending."
+   },
+   {
+    "name": "General Insurance",
+    "comment": "Operated by Bajaj Allianz General Insurance, offering health, motor, and other general insurance products."
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Operated by Bajaj Allianz Life Insurance, offering life insurance and investment products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand across retail and corporate segments, particularly in lending and insurance.",
+  "margins": "Standalone operating profit margin 88.6% in FY24 vs 85.0% in FY23.",
+  "customers": [
+   "83.64 million customer franchise (Bajaj Finance)"
+  ],
+  "competitors": [
+   "Private sector insurers",
+   "Public sector insurers",
+   "Standalone health insurers",
+   "Life Insurance Corporation of India (LIC)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "NATCAT losses in insurance",
+   "Market volatility affecting fair value changes",
+   "Credit risk in lending portfolio"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Portfolio diversification"
+  ]
+ }
+}

@@ -1140,5 +1140,18 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf": 1
   },
   "checked": "2026-11-29T23:15:00+00:00"
+ },
+ "BAJAJFINSV": {
+  "seen": {
+   "seq:106854221": "2026-11-10_transcript_8663438e.json",
+   "seq:106841532": "2026-11-03_presentation_3a9bfb0d.json",
+   "seq:106726248": "2026-08-05_transcript_5f65362e.json",
+   "seq:106719672": "2026-07-31_presentation_861ff25b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf": "2026-08-31_annual_b2c4d87d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf": "2025-08-31_annual_7fa7ed2c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf": "2024-08-31_annual_4b87f7de.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:18:34+00:00"
  }
 }

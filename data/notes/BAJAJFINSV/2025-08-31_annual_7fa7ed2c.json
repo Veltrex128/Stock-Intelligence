@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf",
+ "note": {
+  "summary": "Bajaj Finserv is a leading Indian financial services conglomerate with a diversified portfolio spanning lending, insurance, and wealth management. The company operates through key subsidiaries including Bajaj Finance, Bajaj Allianz General Insurance, Bajaj Allianz Life Insurance, and Bajaj Housing Finance.",
+  "business": "Bajaj Finserv is a holding company that operates through its subsidiaries in the financial services sector, including consumer and SME lending, general insurance, life insurance, and stockbroking.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹133,821 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹110,382 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8,872 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8,148 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending",
+    "comment": "Operated by Bajaj Finance Ltd and Bajaj Housing Finance Ltd, covering consumer, SME, commercial, and mortgage lending."
+   },
+   {
+    "name": "General Insurance",
+    "comment": "Operated by Bajaj Allianz General Insurance Company Ltd (BAGIC)."
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Operated by Bajaj Allianz Life Insurance Company Ltd (BALIC)."
+   },
+   {
+    "name": "Broking",
+    "comment": "Operated by Bajaj Financial Securities Ltd (BFinsec)."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Revamped customer app and communication protocol (BALIC)"
+  ],
+  "exits": [
+   "Divestment of equity shares in Bajaj Housing Finance Ltd via IPO"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in consumer B2C, SME lending, and gold loans; buoyant equity markets driving ULIP growth.",
+  "margins": "Operating profit margin 89.1% (standalone)",
+  "customers": [
+   "Retail consumers",
+   "SME businesses",
+   "Corporate entities"
+  ],
+  "competitors": [
+   "Life Insurance Corporation of India (LIC)",
+   "Private sector insurers",
+   "Standalone health insurers (SAHI)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility affecting insurance investment portfolios",
+   "Credit risk in lending portfolios",
+   "Regulatory changes in insurance and financial services"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Market share expansion in insurance"
+  ]
+ }
+}

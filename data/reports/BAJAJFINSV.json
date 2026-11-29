@@ -1,0 +1,369 @@
+{
+ "symbol": "BAJAJFINSV",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994400735,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-10",
+   "url": "https://nsearchives.nseindia.in/corporate/walimbelk_10112026161626_Earning_Call_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/walimbelk_03112026132221_BajajFinservInvestorPresentationQ2FY20262027_1.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29660_BAJAJFINSV_2025_2026_A_18661813_08072026172332.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJFINSV_05082026150009_BFSTranscriptSE.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJFINSV_31072026180854_BFSInvestorPresentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26694_BAJAJFINSV_2024_2025_A_02072025205929.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24206_BAJAJFINSV_2023_2024_27062024192051.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BAJAJFINSV",
+  "name": "Bajaj Finserv Limited",
+  "sector": "Financial Services · Financial Services",
+  "oneLiner": "A diversified financial services holding company operating in lending, life and general insurance, and asset management.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Total Income",
+    "value": "₹43,416 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹5,952 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Bajaj Finance AUM",
+    "value": "₹584,000 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Bajaj Housing Finance AUM",
+    "value": "₹150,000 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Bajaj Life AUM",
+    "value": "₹146,322 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Bajaj General AUM",
+    "value": "₹36,313 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bajaj Finserv operates as a holding company for a robust financial services conglomerate. It generates revenue through interest income from lending subsidiaries, insurance premiums, and fee-based income from asset management and broking. The company leverages a massive customer franchise and digital platforms to cross-sell diverse financial products.",
+   "howMoney": "Interest income from consumer/SME/mortgage loans, insurance premiums, investment income from insurance floats, and brokerage/advisory fees.",
+   "customers": "Retail consumers (mass, mass affluent, HNI), MSMEs, and corporate entities.",
+   "moat": "Strong brand equity, deep cross-selling capabilities across a massive customer base, and a diversified multi-channel distribution network."
+  },
+  "segments": [
+   {
+    "name": "Lending",
+    "offerings": "Consumer, rural, SME, commercial, mortgage, and gold loans",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Operated via Bajaj Finance and Bajaj Housing Finance; primary profit driver."
+   },
+   {
+    "name": "General Insurance",
+    "offerings": "Health, motor, fire, marine, engineering, liability, and crop insurance",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Combined ratio elevated at 104.5% due to NATCAT claims."
+   },
+   {
+    "name": "Life Insurance",
+    "offerings": "Retail term, ULIP, participating, and annuity products",
+    "sharePct": null,
+    "trend": "up",
+    "note": "VNB grew 40% to ₹512 Cr; NBM expanded to 21.6%."
+   },
+   {
+    "name": "Broking",
+    "offerings": "Stock broking and ESOP financing",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Operated by Bajaj Financial Securities Ltd."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Debt and equity funding",
+    "role": "in-house",
+    "players": "Bajaj Finserv Treasury"
+   },
+   {
+    "stage": "Product Development",
+    "what": "Designing loan, insurance, and investment products",
+    "role": "in-house",
+    "players": "Subsidiary product teams"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Sales and customer acquisition",
+    "role": "partner",
+    "players": "Agents, Banks, Brokers, Web Aggregators, Motor Dealers"
+   },
+   {
+    "stage": "Underwriting",
+    "what": "Risk assessment for loans and insurance",
+    "role": "in-house",
+    "players": "Bajaj Finance, BAGIC, BALIC"
+   },
+   {
+    "stage": "Servicing",
+    "what": "Customer support and claims processing",
+    "role": "in-house",
+    "players": "Digital apps, branch network"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Retail and corporate clients",
+    "role": "not present",
+    "players": "Retail consumers, MSMEs, Corporates"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology vendors",
+    "Reinsurance partners",
+    "Data providers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "MSMEs",
+    "Corporate borrowers"
+   ],
+   "competitors": [
+    {
+     "name": "LIC",
+     "note": "Competitor in Life Insurance"
+    },
+    {
+     "name": "Private Insurers",
+     "note": "Competitors in Life and General Insurance"
+    },
+    {
+     "name": "PSU Insurers",
+     "note": "Competitors in General Insurance"
+    },
+    {
+     "name": "SAHI",
+     "note": "Standalone Health Insurers"
+    }
+   ],
+   "partners": [
+    "IndusInd Bank",
+    "Individual Agents",
+    "Corporate Agents",
+    "Brokers",
+    "Web Aggregators",
+    "Motor Dealers"
+   ],
+   "regulators": [
+    "RBI",
+    "IRDAI",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "NATCAT claims",
+    "kind": "neg"
+   },
+   {
+    "t": "Protection-led strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainable growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory pressure",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 110382.0,
+    "ebitda": null,
+    "pat": 8148.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Strong growth in lending portfolio and insurance premiums",
+     "Customer franchise reached 83.64 million"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 132943.0,
+    "ebitda": 29150.0,
+    "pat": 17558.0,
+    "ebitdaMargin": 21.9,
+    "highlights": [
+     "Strong demand in consumer B2C and SME lending",
+     "Buoyant equity markets drove ULIP growth"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 150504.0,
+    "ebitda": 35548.0,
+    "pat": 19669.0,
+    "ebitdaMargin": 23.6,
+    "highlights": [
+     "Record consolidated revenue and profit",
+     "Consolidated ROA 4.26%, ROE 18.05%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Holding company focus",
+    "to": "Diversified financial conglomerate",
+    "why": "Strategic expansion into housing finance, asset management, and digital marketplaces"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "ESOP financing",
+    "detail": "Launched by Bajaj Financial Securities Ltd"
+   },
+   {
+    "fy": "FY25",
+    "item": "Revamped customer app",
+    "detail": "New communication protocol for BALIC"
+   },
+   {
+    "fy": "FY27",
+    "item": "GIFT City operations",
+    "detail": "Bajaj Life operations in GIFT City"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY25",
+    "item": "Bajaj Housing Finance Ltd",
+    "detail": "Divestment of equity shares via IPO"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Bajaj Finance",
+    "why": "Largest and most profitable NBFC in India with consistent AUM growth"
+   },
+   {
+    "item": "Bajaj Life Insurance",
+    "why": "Strong VNB growth and margin expansion to 21.6%"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Bajaj General Insurance",
+    "why": "Elevated combined ratio (104.5%) due to NATCAT claims and pricing pressures"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital transformation",
+    "said": "Focus on digital customer journey enhancements and marketplace growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Protection-led insurance",
+    "said": "Strategic shift toward protection and annuity products",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bajaj Markets Breakeven",
+    "target": "Q4 FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "N/A",
+   "balanceSheet": "Strong capital adequacy maintained across subsidiaries",
+   "dividends": "Not stated",
+   "mna": "Divestment of Bajaj Housing Finance via IPO"
+  },
+  "watch": [
+   {
+    "metric": "Combined Ratio (General Insurance)",
+    "why": "Impacted by NATCAT claims and competitive pricing"
+   },
+   {
+    "metric": "New Business Margin (Life Insurance)",
+    "why": "Key indicator of profitability in insurance segment"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "NATCAT claims and market volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Regulatory changes in lending/insurance",
+    "sev": "med"
+   }
+  ],
+  "bull": "Diversified revenue streams across lending and insurance provide resilience; strong market position in high-growth segments like housing and health insurance.",
+  "bear": "High sensitivity to NATCAT events in general insurance and potential credit quality deterioration in the lending portfolio during macro downturns.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

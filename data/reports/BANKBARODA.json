@@ -1,0 +1,368 @@
+{
+ "symbol": "BANKBARODA",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995274617,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_04112026175646_SEQ2MMAMT.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_30102026163504_SEPRESENTATION.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_30072026181329_SETranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_24072026170431_SEPRESENTATION.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26252_BANKBARODA_2023_2024_2609202410320.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BANKBARODA",
+  "name": "Bank of Baroda",
+  "sector": "Financial Services · Banking",
+  "oneLiner": "A public sector bank providing retail, agricultural, MSME, and corporate banking services along with international operations and financial subsidiaries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Operating Profit",
+    "value": "₹11,430 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Profit",
+    "value": "₹6,532 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Global Advances Growth",
+    "value": "18.3%",
+    "sub": "YoY"
+   },
+   {
+    "label": "Total Deposits Growth",
+    "value": "16.4%",
+    "sub": "YoY"
+   },
+   {
+    "label": "Net Interest Margin",
+    "value": "2.74%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "CET-1 Ratio",
+    "value": "14.20%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bank of Baroda is a major public sector bank operating through a vast network of 8,242 branches. It generates revenue primarily through net interest income from lending activities and fee-based income from financial services. The bank is currently focused on scaling its RAM (Retail, Agriculture, MSME) portfolio while accelerating digital transformation.",
+   "howMoney": "Interest income from loans (Retail, Corporate, MSME, Agriculture) and treasury operations, supplemented by fee-based income from digital services and subsidiaries.",
+   "customers": "Retail individuals, MSMEs, corporate entities, and agricultural borrowers.",
+   "moat": "Extensive physical branch network, strong brand legacy as a public sector bank, and diversified subsidiary ecosystem including insurance and asset management."
+  },
+  "segments": [
+   {
+    "name": "Retail",
+    "offerings": "Home loans, auto loans, gold loans, education loans, personal loans",
+    "sharePct": 28.6,
+    "trend": "up",
+    "note": "Organic retail book grew by 18.6% YoY."
+   },
+   {
+    "name": "Agriculture",
+    "offerings": "Agricultural credit and rural banking services",
+    "sharePct": 17.0,
+    "trend": "up",
+    "note": "Agricultural loans grew by 19% YoY."
+   },
+   {
+    "name": "Corporate",
+    "offerings": "Large-scale credit, trade finance, supply chain finance, TReDs",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Mid-corporate growth at 26%."
+   },
+   {
+    "name": "MSME",
+    "offerings": "Credit facilities for micro, small, and medium enterprises",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Organic MSME book grew by 21.3% YoY."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Resource Mobilization",
+    "what": "Deposit collection from retail and corporate clients",
+    "role": "in-house",
+    "players": "Bank branches, digital channels"
+   },
+   {
+    "stage": "Credit Assessment",
+    "what": "Risk evaluation and loan underwriting",
+    "role": "in-house",
+    "players": "Internal credit teams, Tejas platform"
+   },
+   {
+    "stage": "Product Structuring",
+    "what": "Designing loan products and financial solutions",
+    "role": "in-house",
+    "players": "Product development teams"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Branch network and digital banking",
+    "role": "in-house",
+    "players": "8,242 branches, mobile app, web portal"
+   },
+   {
+    "stage": "Servicing",
+    "what": "Loan repayment management and customer support",
+    "role": "in-house",
+    "players": "Customer service centers"
+   },
+   {
+    "stage": "Subsidiary Integration",
+    "what": "Insurance, asset management, and credit cards",
+    "role": "in-house",
+    "players": "BOBCARD, BOBCAPS, Baroda BNP Paribas, IndiaFirst"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Retail depositors",
+    "Institutional depositors"
+   ],
+   "customers": [
+    "Retail individuals",
+    "MSMEs",
+    "Corporate entities"
+   ],
+   "competitors": [
+    {
+     "name": "State Bank of India",
+     "note": "Public sector peer"
+    },
+    {
+     "name": "HDFC Bank",
+     "note": "Private sector peer"
+    },
+    {
+     "name": "ICICI Bank",
+     "note": "Private sector peer"
+    }
+   ],
+   "partners": [
+    "KFW",
+    "IREDA",
+    "BNP Paribas Asset Management Asia Ltd"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Highest quarterly profit",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong asset quality",
+    "kind": "pos"
+   },
+   {
+    "t": "Upsized growth guidance",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Liquidity cost pressure",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 59217.0,
+    "ebitda": 30965.0,
+    "pat": 17789.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Strong growth in retail, agriculture, and MSME segments",
+     "Launch of Tejas platform for MSME loans",
+     "Global NIM at 3.18%"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 62306.0,
+    "ebitda": 32435.0,
+    "pat": 19581.0,
+    "ebitdaMargin": 52.1,
+    "highlights": [
+     "Focus on digital transformation and risk management",
+     "Network of 8,242 branches",
+     "Subsidiary operations in asset management and insurance"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 63439.0,
+    "ebitda": 32259.0,
+    "pat": 20021.0,
+    "ebitdaMargin": 50.9,
+    "highlights": [
+     "Credit growth of SCBs improved to 16.1%",
+     "Global NIM at 2.89%",
+     "Focus on mid-corporate advances and supply chain finance"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional branch-led banking",
+    "to": "Digital-first banking ecosystem",
+    "why": "To improve customer experience and operational efficiency through digital sanctions and platforms like Tejas"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Tejas platform",
+    "detail": "MSME loan journey digitization"
+   },
+   {
+    "fy": "FY27",
+    "item": "Services Fund NFO",
+    "detail": "Asset management product launch"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "NSE shares",
+    "detail": "Sale of equity stake to book one-time gain"
+   }
+  ],
+  "winners": [
+   {
+    "item": "RAM Advances",
+    "why": "Consistent double-digit growth in retail, agriculture, and MSME segments"
+   },
+   {
+    "item": "Digital Sanctions",
+    "why": "Rapid adoption and scaling of digital loan processing"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Net Interest Margin (NIM)",
+    "why": "Consistent compression from 3.31% in FY23 to 2.74% in Q2 FY27 due to deposit cost pressures"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital Transformation",
+    "said": "Accelerating digital sanctions and payment channels",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset Quality",
+    "said": "Maintaining robust asset quality metrics despite macro headwinds",
+    "status": "recurring"
+   },
+   {
+    "theme": "Upsized Growth Guidance",
+    "said": "Increased credit growth target to 13-15% for FY27",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Credit Growth",
+    "target": "13-15%",
+    "delivery": "pending"
+   },
+   {
+    "item": "NIM",
+    "target": "2.75-2.95%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "N/A",
+   "balanceSheet": "CET-1 Ratio at 14.20% as of Q2 FY27",
+   "dividends": "N/A",
+   "mna": "N/A"
+  },
+  "watch": [
+   {
+    "metric": "CD Ratio",
+    "why": "Monitoring liquidity and deposit mobilization efficiency"
+   },
+   {
+    "metric": "Credit Cost",
+    "why": "Key indicator of asset quality health"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Interest rate volatility and liquidity constraints",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical headwinds impacting global operations",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong RAM segment growth and digital leadership position the bank for market share gains in a high-credit-demand environment.",
+  "bear": "Margin compression due to rising cost of deposits and potential asset quality deterioration in a volatile interest rate cycle.",
+  "basis": "Built by an AI model from 7 filings including annual reports and quarterly transcripts.",
+  "confidence": "high"
+ }
+}

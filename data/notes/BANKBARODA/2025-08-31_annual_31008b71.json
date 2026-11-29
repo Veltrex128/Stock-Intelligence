@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf",
+ "note": {
+  "summary": "Bank of Baroda is a major Indian public sector bank providing a wide range of financial services including retail, corporate, and wholesale banking. The bank operates through an extensive network of 8,242 branches and maintains a robust risk management framework to ensure sustainable growth.",
+  "business": "The bank provides banking services including retail banking (loans up to ₹7.5 Cr), corporate/wholesale banking (loans ₹7.5 Cr and above), treasury operations, and digital banking. It also operates through subsidiaries in credit cards (BOBCARD), capital markets (BOBCAPS), asset management (Baroda BNP Paribas), and life insurance (IndiaFirst).",
+  "plants": "The bank operates 8,242 branches and a specialized integrated treasury branch as of March 31, 2025.",
+  "numbers": [
+   {
+    "metric": "Net Profit (Standalone)",
+    "value": "₹50.61 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Net Profit (Standalone)",
+    "value": "₹47.10 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Corporate/Wholesale Banking",
+    "comment": "Lending activities for borrowers with exposure of ₹7.5 Cr and above."
+   },
+   {
+    "name": "Retail Banking",
+    "comment": "Lending activities for borrower accounts with exposure up to ₹7.5 Cr, including Digital Banking Units."
+   },
+   {
+    "name": "Domestic Operations",
+    "comment": "Branches and offices operating within India."
+   },
+   {
+    "name": "Foreign Operations",
+    "comment": "Branches and offices operating outside India and offshore banking units."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "BNP Paribas Asset Management Asia Ltd"
+  ],
+  "risks": [
+   "Credit Risk",
+   "Market Risk",
+   "Operational Risk",
+   "Compliance Risk"
+  ],
+  "themes": [
+   "Digital Transformation",
+   "Risk Management",
+   "Customer Experience",
+   "Financial Inclusion"
+  ]
+ }
+}

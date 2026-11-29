@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "seq:106717669",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_30072026181329_SETranscript.pdf",
+ "note": {
+  "summary": "Bank of Baroda reported a strong Q1 FY27 with global business growth of 15.4% YoY and advances growth of 17.4%. Despite a one-time exceptional item impacting net profit to ₹1,278 Cr, the bank maintained robust operating profit and asset quality metrics, with management reiterating its existing guidance across key financial parameters.",
+  "business": "Public sector bank providing retail, corporate, MSME, and international banking services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Global Business",
+    "value": "₹305,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹8,127 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹1,278 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Treasury Income",
+    "value": "₹893 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Floating Provision",
+    "value": "₹2,500 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Organic retail book grew by 18.4% YoY."
+   },
+   {
+    "name": "MSME",
+    "comment": "Organic MSME growth was 20.3% YoY."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Corporate loan growth was 15.3% YoY."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Credit Growth",
+    "target": "12-14%"
+   },
+   {
+    "item": "Deposit Growth",
+    "target": "10-12%"
+   },
+   {
+    "item": "CD Ratio",
+    "target": "84-86%"
+   },
+   {
+    "item": "NIM",
+    "target": "2.75-2.95%"
+   },
+   {
+    "item": "Credit Cost",
+    "target": "Below 0.6%"
+   },
+   {
+    "item": "Slippage Ratio",
+    "target": "1-1.25%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand across retail segments including home, auto, and mortgage loans.",
+  "margins": "Global NIM at 2.77% and domestic NIM at 2.93%; margins under pressure due to faster growth in assets relative to NII.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical liquidity issues",
+   "Interest rate volatility",
+   "Exceptional items impacting profitability"
+  ],
+  "themes": [
+   "Asset quality",
+   "Digital banking",
+   "Capital adequacy",
+   "Margin management"
+  ]
+ }
+}

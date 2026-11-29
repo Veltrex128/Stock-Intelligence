@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "seq:106709908",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_24072026170431_SEPRESENTATION.pdf",
+ "note": {
+  "summary": "Bank of Baroda reported a consolidated profit after tax of ₹1,783 Cr for Q1 FY27, reflecting a 48.6% decline year-on-year. The bank continues to focus on digital transformation, financial inclusion, and expanding its renewable energy financing portfolio.",
+  "business": "Bank of Baroda is a financial services company providing banking, retail loans, digital payment solutions, and investment services.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Gross Domestic Advances",
+    "value": "₹11,50,906 Cr",
+    "period": "Jun'26"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹10,583 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after Tax",
+    "value": "₹1,783 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹16,61,941 Cr",
+    "period": "Jun'26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Loans",
+    "comment": "28.4% share of gross domestic advances."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "16.7% share of gross domestic advances."
+   },
+   {
+    "name": "NBFC",
+    "comment": "13.2% share of gross domestic advances."
+   },
+   {
+    "name": "Power",
+    "comment": "6.9% share of gross domestic advances."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "KFW",
+   "IREDA"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital Transformation",
+   "Financial Inclusion",
+   "Renewable Energy Financing"
+  ]
+ }
+}

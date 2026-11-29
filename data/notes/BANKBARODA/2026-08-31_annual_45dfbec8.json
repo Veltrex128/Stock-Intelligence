@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf",
+ "note": {
+  "summary": "Bank of Baroda is a major Indian public sector bank providing a wide range of financial services including retail, corporate, and MSME banking. In FY26, the bank demonstrated steady growth in advances and deposits, while maintaining a focus on risk management and digital expansion.",
+  "business": "The bank provides financial services including deposits, credit (retail, corporate, MSME), trade finance, supply chain finance, and payment solutions like POS terminals.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Operating Income)",
+    "value": "₹63,439 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Operating Income)",
+    "value": "₹62,306 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Operating Profit)",
+    "value": "₹32,259 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Operating Profit)",
+    "value": "₹32,435 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹20,021 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹19,581 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Corporate Banking",
+    "comment": "Focuses on mid-corporate advances and emerging products like TReDs, Supply Chain Finance, and BPP/LAP."
+   },
+   {
+    "name": "Retail Banking",
+    "comment": "Includes home loans, auto loans, gold loans, education loans, and personal loans."
+   },
+   {
+    "name": "MSME",
+    "comment": "Core MSME segment and PMMY scheme lending."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Credit growth of SCBs improved to 16.1% in FY26 compared with 11% in FY25.",
+  "margins": "Net Interest Margin (Global) stood at 2.89% in FY26 vs 3.08% in FY25.",
+  "customers": [
+   "Retail individuals",
+   "Corporate entities",
+   "MSMEs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Market risk",
+   "Country risk",
+   "Operational risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Retail asset growth",
+   "Risk management framework"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "seq:106836616",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_30102026163504_SEPRESENTATION.pdf",
+ "note": {
+  "summary": "Bank of Baroda reported a gross domestic advance of ₹11,87,944 Cr for Q2 FY27, with a focus on retail and agricultural lending. The bank continues to accelerate its digital transformation, showing significant growth in digital sanctions and digital payment channels.",
+  "business": "Bank of Baroda is a public sector bank providing financial services including retail, corporate, and agricultural banking, along with subsidiaries in life insurance, asset management, and shared services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Domestic Advances",
+    "value": "₹11,87,944 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Capital",
+    "value": "₹1,80,873 Cr",
+    "period": "Sep 2026"
+   },
+   {
+    "metric": "Total Digital Sanctions",
+    "value": "₹7,711 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Renewable Energy Project Financing Outstanding",
+    "value": "₹31,945 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Loans",
+    "comment": "₹3,39,866 Cr (28.6% share)"
+   },
+   {
+    "name": "Agriculture",
+    "comment": "₹2,01,946 Cr (17.0% share)"
+   },
+   {
+    "name": "NBFC",
+    "comment": "₹1,50,092 Cr (12.6% share)"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Services Fund NFO"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "KFW",
+   "IREDA"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital Transformation",
+   "Financial Inclusion",
+   "Sustainability/Renewable Energy Financing"
+  ]
+ }
+}

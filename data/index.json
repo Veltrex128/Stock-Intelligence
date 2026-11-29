@@ -3444,6 +3444,43 @@
   "file": "BANDHANBNK"
  },
  {
+  "symbol": "BANKBARODA",
+  "industry": "Financial Services",
+  "name": "Bank of Baroda",
+  "oneLiner": "A public sector bank providing retail, agricultural, MSME, and corporate banking services along with international operations and financial subsidiaries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Highest quarterly profit",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong asset quality",
+    "kind": "pos"
+   },
+   {
+    "t": "Upsized growth guidance",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Liquidity cost pressure",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795995274617,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BANKBARODA"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

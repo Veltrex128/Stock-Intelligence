@@ -1250,5 +1250,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:32:19+00:00"
+ },
+ "BANKBARODA": {
+  "seen": {
+   "seq:106845008": "2026-11-04_transcript_22af58d3.json",
+   "seq:106836616": "2026-10-30_presentation_a1a9ecbc.json",
+   "seq:106717669": "2026-07-30_transcript_438c09a3.json",
+   "seq:106709908": "2026-07-24_presentation_ef2823cf.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29293_BANKBARODA_2025_2026_A_13264438_29052026181017.pdf": "2026-08-31_annual_45dfbec8.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27775_BANKBARODA_2024_2025_A_8558242_28082025103634.pdf": "2025-08-31_annual_31008b71.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26252_BANKBARODA_2023_2024_2609202410320.pdf": "2024-08-31_annual_176b7b4f.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:34:28+00:00"
  }
 }

@@ -1,0 +1,107 @@
+{
+ "v": 3,
+ "key": "seq:106845008",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_04112026175646_SEQ2MMAMT.pdf",
+ "note": {
+  "summary": "Bank of Baroda reported its highest-ever quarterly operating profit of ₹11,430 Cr and net profit of ₹6,532 Cr for Q2 FY27, driven by strong growth in RAM advances and a one-time gain from the sale of NSE shares. The bank has upsized its full-year credit growth guidance to 13-15% and deposit growth guidance to 11-13% while maintaining a robust capital position.",
+  "business": "Public sector bank providing retail, agricultural, MSME, and corporate banking services, along with international operations.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Operating Profit (Q2 FY27)",
+    "value": "₹11,430 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit (Q2 FY27)",
+    "value": "₹6,532 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Global Advances Growth (YoY)",
+    "value": "18.3%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Deposits Growth (YoY)",
+    "value": "16.4%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Margin (NIM)",
+    "value": "2.74%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CET-1 Ratio",
+    "value": "14.20%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Organic retail book grew by 18.6% YoY, led by auto loans (27.8%) and mortgages (20.3%)."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Grew by 6.3% YoY, with mid-corporate growth at 26%."
+   },
+   {
+    "name": "MSME",
+    "comment": "Organic MSME book grew by 21.3% YoY."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Agricultural loans grew by 19% YoY."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Credit Growth",
+    "target": "13-15%"
+   },
+   {
+    "item": "Deposit Growth",
+    "target": "11-13%"
+   },
+   {
+    "item": "NIM",
+    "target": "2.75-2.95%"
+   },
+   {
+    "item": "ROE",
+    "target": "15-16%"
+   },
+   {
+    "item": "Credit Cost",
+    "target": "0.6%"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Sale of NSE shares"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand across RAM (Retail, Agriculture, MSME) segments; bank expects busy season performance in Q3 and Q4.",
+  "margins": "NIM at 2.74% for the quarter; bank aims for the higher end of the 2.75-2.95% guidance range.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical headwinds",
+   "Liquidity scenario impacting cost of deposits"
+  ],
+  "themes": [
+   "Highest ever quarterly profit",
+   "Strong asset quality",
+   "Upsized growth guidance",
+   "Prudent liquidity management"
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26252_BANKBARODA_2023_2024_2609202410320.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26252_BANKBARODA_2023_2024_2609202410320.pdf",
+ "note": {
+  "summary": "Bank of Baroda is a major Indian public sector bank providing a wide range of financial services including retail, agriculture, MSME, and corporate banking. In FY24, the bank demonstrated strong growth in its business, net profit, and operating income, while maintaining a focus on digital transformation and emerging product segments.",
+  "business": "The bank provides financial services including deposits, loans, treasury operations, and digital banking services to retail, agricultural, MSME, and corporate customers.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Operating Income",
+    "value": "₹59,217 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating Income",
+    "value": "₹51,382 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹30,965 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹26,864 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹17,789 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹14,110 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Includes personal banking and retail advances."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Focuses on agricultural credit and rural banking."
+   },
+   {
+    "name": "MSME",
+    "comment": "Provides credit to micro, small, and medium enterprises, supported by the 'Tejas' platform."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Provides large-scale credit and banking services to corporate entities."
+   },
+   {
+    "name": "Treasury",
+    "comment": "Involves trading operations and management of the investment portfolio."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Tejas platform for MSME loan journey"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust growth in credit portfolio driven by retail, agriculture, and MSME segments.",
+  "margins": "Global Net Interest Margin (NIM) was 3.18% in FY24 compared to 3.31% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global economic divergence",
+   "Fluctuations in interest rates",
+   "Inflationary pressures",
+   "Market volatility affecting treasury operations"
+  ],
+  "themes": [
+   "Digitalization",
+   "Financial Inclusion",
+   "Asset Quality Management"
+  ]
+ }
+}

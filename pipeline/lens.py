@@ -471,6 +471,99 @@ def qtext_max(notes):
     fy = (n - 1) // 4
     return f"Q{n - fy * 4} FY{fy % 100:02d}"
 
+# =============================================================== yearly financials (no AI)
+def _num(v):
+    if isinstance(v, (int, float)):
+        return float(v)
+    m = re.search(r"-?[\d,]+(?:\.\d+)?", str(v or ""))
+    if not m:
+        return None
+    x = float(m.group(0).replace(",", ""))
+    t = str(v).lower()
+    if "lakh" in t:
+        x /= 100
+    elif "million" in t or re.search(r"\bmn\b", t):
+        x /= 10
+    elif "billion" in t or re.search(r"\bbn\b", t):
+        x *= 100
+    return x
+
+METRIC = [("revenue", re.compile(r"revenue from operations|net sales|total revenue|^revenue|turnover", re.I)),
+          ("revenue2", re.compile(r"total income", re.I)),
+          ("ebitda", re.compile(r"ebitda|operating profit", re.I)),
+          ("pat", re.compile(r"profit after tax|\bpat\b|net profit|profit for the (?:year|period)", re.I))]
+
+def build_years(notes):
+    """FY -> {revenue, ebitda, pat, ebitdaMargin} from the numbers in annual-report notes
+    (each report gives the current and the previous year). Consolidated wins over standalone;
+    the most recent report wins for a year it restates."""
+    best = {}
+    for c in sorted((c for c in notes if c["kind"] == "annual"), key=lambda c: c.get("filed", "")):
+        for x in (c.get("note") or {}).get("numbers") or []:
+            label, period = f'{x.get("metric", "")} {x.get("period", "")}', str(x.get("period", ""))
+            fy = re.search(r"FY\s*'?(\d{2,4})", period, re.I) or re.search(r"FY\s*'?(\d{2,4})", label, re.I)
+            if not fy:
+                continue
+            y = int(fy.group(1)) % 100
+            val = _num(x.get("value"))
+            if val is None or val <= 0 and "pat" not in label.lower():
+                continue
+            cons = 2 if "consolidated" in label.lower() else (0 if "standalone" in label.lower() else 1)
+            for key, rx in METRIC:
+                if rx.search(str(x.get("metric", ""))):
+                    k = "revenue" if key == "revenue2" else key
+                    clean = 0 if (key == "ebitda" and re.search(r"before|pbt|tax", str(x.get("metric", "")), re.I)) else 1
+                    rank = (clean, cons, 0 if key == "revenue2" else 1, c.get("filed", ""))
+                    slot = best.setdefault(f"FY{y:02d}", {})
+                    if k not in slot or rank >= slot[k][1]:
+                        slot[k] = (val, rank)
+                    break
+    out = {}
+    for fy, d in best.items():
+        r = {k: round(v[0], 1) for k, v in d.items()}
+        if r.get("revenue") and r.get("ebitda"):
+            r["ebitdaMargin"] = round(r["ebitda"] / r["revenue"] * 100, 1)
+        out[fy] = r
+    return out
+
+def merge_years(model_years, notes):
+    found = build_years(notes)
+    if not found:
+        return model_years or []
+    fys = sorted(found, key=lambda f: int(f[2:]))[-3:]
+    by = {str(y.get("fy", "")).replace(" ", "").upper(): y for y in (model_years or [])}
+    rows = []
+    for fy in fys:
+        y = dict(by.get(fy, {"fy": fy, "highlights": []}))
+        y["fy"] = fy
+        for k in ("revenue", "ebitda", "pat", "ebitdaMargin"):
+            if found[fy].get(k) is not None:
+                y[k] = found[fy][k]
+            elif not isinstance(y.get(k), (int, float)) or y.get(k) == 0:
+                y[k] = _num(y.get(k)) or None
+        rows.append(y)
+    extra = [y for k, y in by.items() if k not in fys and not re.match(r"FY\d{2}$", k)]  # e.g. H1 FY27
+    return rows + extra
+
+def repair_reports():
+    """Refill yearly financials of saved reports from their notes (free, no AI calls)."""
+    fixed = 0
+    for f in os.listdir(os.path.join(DATA, "reports")) if os.path.isdir(os.path.join(DATA, "reports")) else []:
+        path = os.path.join(DATA, "reports", f)
+        r = load(path, None)
+        if not r or r.get("engine") == "claude":
+            continue
+        ndir = os.path.join(DATA, "notes", f[:-5])
+        notes = [load(os.path.join(ndir, n), None) for n in sorted(os.listdir(ndir))] if os.path.isdir(ndir) else []
+        notes = [n for n in notes if n and n.get("v") == NOTE_VERSION]
+        new = merge_years((r.get("b") or {}).get("years"), notes)
+        if new and new != (r.get("b") or {}).get("years"):
+            r.setdefault("b", {})["years"] = new
+            dump(path, r)
+            fixed += 1
+    if fixed:
+        log(f"Filled yearly financials in {fixed} saved report(s)")
+
 # =============================================================== per company
 def safe(s):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", s)[:80] or hashlib.md5(s.encode()).hexdigest()
@@ -534,10 +627,7 @@ def process(sym, ind, nse, ai, state, today, force=False):
     a = ai.json(pa, 4096, report=True)
     b = ai.json(pb, 4096, report=True)
     a["symbol"] = sym
-    for y in b.get("years") or []:
-        for k in ("revenue", "ebitda", "pat", "ebitdaMargin"):
-            if not isinstance(y.get(k), (int, float)) or y.get(k) == 0:
-                y[k] = None
+    b["years"] = merge_years(b.get("years"), notes)
     a["asOfQuarter"] = b["asOfQuarter"] = q or a.get("asOfQuarter", "")
     rep = {"symbol": sym, "industry": ind, "engine": "google:" + ai.model, "notesModel": "google", "recipe": RECIPE, "savedAt": int(time.time() * 1000),
            "quarter": q, "docsUsed": [{"kind": c["kind"], "q": c.get("q", ""), "filed": c.get("filed", ""), "url": c.get("url", "")} for c in use],
@@ -604,6 +694,7 @@ def main():
         todo.sort(key=lambda s: state.get(s, {}).get("checked", ""))  # never checked first, then oldest
     ai = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000")))
     log(f"{len(todo)} companies queued | budget {a.minutes:.0f} min")
+    repair_reports()
     nse = NSE()
     status = load(os.path.join(DATA, "status.json"), {})
     done, errors, stop = 0, [], ""

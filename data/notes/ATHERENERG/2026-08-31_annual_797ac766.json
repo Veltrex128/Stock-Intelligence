@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf",
+ "note": {
+  "summary": "Ather Energy is a leading Indian electric two-wheeler manufacturer that experienced significant growth in FY26, with revenue increasing by 63% to ₹3,671.76 Cr. The company successfully narrowed its net losses by 36% through operational leverage, increased sales volume, and strategic network expansion.",
+  "business": "Ather Energy is engaged in the automotive segment, specifically the design, manufacturing, and sale of electric two-wheelers (scooters) and related software/digital services, including the AtherStack Pro platform.",
+  "plants": "Current manufacturing capacity at Hosur is 4.2 lakh units annually. The new Factory 3.0 in Bidkin, AURIC, Chhatrapati Sambhajinagar, Maharashtra, is under development with Phase 1 targeting 5 lakh units of annual capacity in FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,671.76 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,255.01 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Loss)",
+    "value": "₹257.04 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Loss)",
+    "value": "₹530.64 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Loss)",
+    "value": "₹517.17 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Loss)",
+    "value": "₹812.28 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "The company operates within a single operating segment focused on electric two-wheelers and associated services."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Ather Rizta"
+  ],
+  "exits": [],
+  "capex": "Investments in property, plant and equipment, leases and capitalized intangible assets related to manufacturing scale-up and R&D pipelines.",
+  "orderBook": "",
+  "demand": "Strong demand in the convenience segment, particularly for the Ather Rizta model.",
+  "margins": "Gross margin and EBITDA margin improved due to operating leverage, cost management, and scale.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ather Insurance Limited (subsidiary)",
+   "Insurance partners for EV-focused insurance solutions"
+  ],
+  "risks": [
+   "Geopolitical tensions",
+   "Commodity market volatility",
+   "Inflation",
+   "Supply chain disruptions (e.g., rare earth magnet export restrictions)",
+   "Tighter global financial conditions"
+  ],
+  "themes": [
+   "Scale and operational efficiency",
+   "Software monetization",
+   "Distribution network expansion",
+   "Manufacturing capacity building"
+  ]
+ }
+}

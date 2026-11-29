@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106721956",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_03082026153145_investorpptfinal.pdf",
+ "note": {
+  "summary": "Ather Energy reported strong Q1 FY27 performance with an 81% YoY increase in vehicle sales and a 1,650 bps improvement in EBITDA margin. The company is scaling production capacity through its Hosur and Auric Phase 1 facilities, with a new EL scooter launch scheduled for August 2026.",
+  "business": "Ather Energy is an electric vehicle manufacturer specializing in electric two-wheelers and associated ecosystem services like AtherStack Pro.",
+  "plants": "Hosur (4.2L annual capacity), Auric Phase 1 (5L annual capacity), Auric Phase 2 (planned 5L annual capacity), and Factory 3.0 in Chhatrapati Sambhaji Nagar (on track for Q3 FY27).",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹1,260 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Vehicles Sold",
+    "value": "83,000",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "0.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted Gross Margin",
+    "value": "22.4%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sale of Vehicles",
+    "comment": "Contributed 86% to total revenue."
+   },
+   {
+    "name": "Sale of Non-Vehicles",
+    "comment": "Contributed 14% to total revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Manufacturing Capacity",
+    "target": "60,000 units per month"
+   }
+  ],
+  "launches": [
+   "EL Scooter (August 2026)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "150k pre-orders",
+  "demand": "Strong demand with 707k enquiries and 150k pre-orders in Q1 FY27.",
+  "margins": "Adjusted Gross Margin at 22.4%; EBITDA margin at 0.8%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia conflict disruption to crude oil supply",
+   "Anti-involution campaigns in China",
+   "Mining license cuts spiking lithium prices",
+   "AI data center growth spiking demand for copper and aluminium"
+  ],
+  "themes": [
+   "Transport electrification",
+   "Rising petrol prices",
+   "Policy support (Delhi EV Policy, PM E-Drive)"
+  ]
+ }
+}

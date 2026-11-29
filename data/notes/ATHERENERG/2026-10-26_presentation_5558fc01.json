@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106828440",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_26102026152258_Touploadinvestorpresentationsigned.pdf",
+ "note": {
+  "summary": "Ather Energy reported strong Q2 FY27 performance with a 63% YoY growth in revenue to ₹1,464 Cr and a positive EBITDA margin of 5%. The company is aggressively expanding its manufacturing capacity in Hosur and Auric to meet surging demand, while maintaining a high 94% attach rate for its software services.",
+  "business": "Ather Energy is an electric two-wheeler manufacturer that produces scooters and develops an integrated ecosystem including charging infrastructure and software services.",
+  "plants": "Hosur plant and Auric Phase 1 plant; total annual capacity projected to reach 1.14 Mn units by Q2 FY28.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,464 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹74 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted Gross Margin",
+    "value": "24%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Vehicles Sold",
+    "value": "93,000",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sale of Vehicles",
+    "comment": "Contributed 85% of revenue."
+   },
+   {
+    "name": "Sale of Non-Vehicles",
+    "comment": "Contributed 15% of revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total Annual Capacity",
+    "target": "1.14 Mn units by Q2 FY28"
+   }
+  ],
+  "launches": [
+   "450",
+   "Rizta",
+   "Konarc"
+  ],
+  "exits": [],
+  "capex": "₹58 Cr investment in Hosur and ₹64 Cr in Auric Phase 1",
+  "orderBook": "",
+  "demand": "Ather enquiries grew 109% YoY and pre-orders grew 108% YoY in Q2 FY27.",
+  "margins": "Adjusted Gross Margin at 24%; EBITDA margin at 5%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Rising commodity prices (Aluminium, Copper, Plastics)",
+   "Supply chain disruptions in West Asia and China",
+   "Shortage of non-AI memory and PCBs",
+   "Energy costs"
+  ],
+  "themes": [
+   "E2W penetration growth",
+   "AI data center impact on supply chain",
+   "Ecosystem expansion via AtherStack Pro"
+  ]
+ }
+}

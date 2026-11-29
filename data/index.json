@@ -2474,6 +2474,43 @@
   "file": "ASTRAL"
  },
  {
+  "symbol": "ATHERENERG",
+  "industry": "Automobile and Auto Components",
+  "name": "Ather Energy",
+  "oneLiner": "Manufacturer of high-performance electric scooters and provider of integrated software, charging infrastructure, and digital ecosystem services.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "E2W penetration growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Software-led revenue",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Supply chain disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992209884,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ATHERENERG"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

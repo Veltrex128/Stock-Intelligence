@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "seq:106731945",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_07082026182640_EarningscallQ1FY27.pdf",
+ "note": {
+  "summary": "Ather Energy reported strong Q1 FY27 results with an 81% increase in wholesale volumes and achieved its first-ever positive EBITDA of ₹9 Cr. The company is aggressively expanding its manufacturing capacity through the AURIC plant to meet surging demand while navigating commodity-related margin headwinds.",
+  "business": "Manufacturer of electric two-wheelers and associated software and charging infrastructure.",
+  "plants": "Hosur plant (capacity 35,000 units/month); AURIC plant (current 4.2 lakh units/annum, expanding to 9.2 lakh units/annum later this calendar year; potential Phase-2 expansion to 14.2 lakh units/annum).",
+  "numbers": [
+   {
+    "metric": "Wholesale Volume",
+    "value": "83,000 units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Retail Registrations",
+    "value": "90,000 units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted Gross Margin",
+    "value": "22.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Raise",
+    "value": "₹2,500 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Non-vehicle revenue",
+    "comment": "Includes AtherStack Pro software, accessories, and service revenues; currently 14% of operating revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total Capacity",
+    "target": "9.2 lakh units per annum by end of calendar year"
+   }
+  ],
+  "launches": [
+   "EL scooter platform"
+  ],
+  "exits": [],
+  "capex": "Not specified for AURIC Phase-2; funded by recent ₹2,500 Cr cash raise.",
+  "orderBook": "",
+  "demand": "Strong demand growth with industry registrations up 68% and Ather retail registrations up 102% YoY.",
+  "margins": "Adjusted Gross Margin at 22.4% in Q1 FY27, impacted by 5.6% commodity inflation; EBITDA margin at 0.8%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price inflation",
+   "Global supply chain crisis"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Premiumization",
+   "Software-led revenue growth"
+  ]
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "symbol": "ATHERENERG",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992209884,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY26",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_30102026150952_EarningscallQ2FY26signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_26102026152258_Touploadinvestorpresentationsigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_07082026182640_EarningscallQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_03082026153145_investorpptfinal.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q4 FY26",
+   "filed": "2026-05-04",
+   "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_04052026121057_SEintimationpressrelease.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ATHERENERG",
+  "name": "Ather Energy",
+  "sector": "Automobile and Auto Components · Electric Two-Wheelers",
+  "oneLiner": "Manufacturer of high-performance electric scooters and provider of integrated software, charging infrastructure, and digital ecosystem services.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue from Operations",
+    "value": "₹1,464 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹74 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Vehicles Sold",
+    "value": "93,000",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Adjusted Gross Margin",
+    "value": "24%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total Annual Capacity Target",
+    "value": "1.14 Mn units",
+    "sub": "by Q2 FY28"
+   }
+  ],
+  "model": {
+   "summary": "Ather Energy designs and manufactures premium electric two-wheelers while building a proprietary software-led ecosystem. The company generates revenue primarily through vehicle sales, supplemented by high-margin software subscriptions (AtherStack Pro), charging services, and accessories. It is currently scaling manufacturing capacity across its Hosur and AURIC facilities to capture rising E2W penetration.",
+   "howMoney": "Primary revenue from vehicle sales (85%) and secondary revenue from non-vehicle services including AtherStack Pro software, charging, spares, and accessories (15%).",
+   "customers": "Retail consumers across India, with increasing demand penetration in Tier 2 cities.",
+   "moat": "Integrated ecosystem approach combining proprietary hardware with AtherStack Pro software, a fast-charging network (Ather Grid), and a strong brand presence in the premium electric scooter segment."
+  },
+  "segments": [
+   {
+    "name": "Sale of Vehicles",
+    "offerings": "Electric scooters including 450 series, Rizta, Konarc, and EL platform.",
+    "sharePct": 85,
+    "trend": "up",
+    "note": "Core revenue driver experiencing strong growth in Tier 2 cities."
+   },
+   {
+    "name": "Sale of Non-Vehicles",
+    "offerings": "AtherStack Pro software subscriptions, Ather Grid charging, accessories, and spares.",
+    "sharePct": 15,
+    "trend": "up",
+    "note": "Includes high-margin software services (80-90% margin) and accessories/spares."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Design",
+    "what": "Product engineering and software development",
+    "role": "in-house",
+    "players": "Ather R&D"
+   },
+   {
+    "stage": "Sourcing",
+    "what": "Raw materials (Aluminium, Copper, Plastics) and components (PCBs, magnets)",
+    "role": "partner",
+    "players": "Global and domestic suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Assembly of electric scooters",
+    "role": "in-house",
+    "players": "Hosur plant, AURIC plant"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Retail and service network",
+    "role": "in-house",
+    "players": "700+ Experience Centres"
+   },
+   {
+    "stage": "Charging Infrastructure",
+    "what": "Fast-charging network",
+    "role": "in-house",
+    "players": "Ather Grid"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Sales and after-sales support",
+    "role": "in-house",
+    "players": "Direct to consumer"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global commodity suppliers",
+    "PCB and semiconductor manufacturers"
+   ],
+   "customers": [
+    "Retail consumers"
+   ],
+   "competitors": [
+    {
+     "name": "Other E2W manufacturers",
+     "note": "General market competition in the electric two-wheeler space"
+    }
+   ],
+   "partners": [
+    "Ather Insurance Limited",
+    "Insurance partners"
+   ],
+   "regulators": [
+    "Government of India",
+    "State transport departments"
+   ]
+  },
+  "tags": [
+   {
+    "t": "E2W penetration growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Software-led revenue",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Supply chain disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 2255.0,
+    "ebitda": 530.6,
+    "pat": 812.3,
+    "ebitdaMargin": 23.5,
+    "highlights": [
+     "Base year for comparison",
+     "High operational losses"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 3671.8,
+    "ebitda": 257.0,
+    "pat": 517.2,
+    "ebitdaMargin": 7.0,
+    "highlights": [
+     "63% YoY revenue growth",
+     "36% reduction in net losses",
+     "Launch of Ather Rizta"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Loss-making startup phase",
+    "to": "Operational leverage and positive EBITDA phase",
+    "why": "Scale-up of manufacturing and software monetization"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Ather Rizta",
+    "detail": "Family-focused electric scooter"
+   },
+   {
+    "fy": "FY27",
+    "item": "Konarc",
+    "detail": "New scooter platform"
+   },
+   {
+    "fy": "FY27",
+    "item": "EL Scooter",
+    "detail": "New platform launched August 2026"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "AtherStack Pro",
+    "why": "High attach rate of 94% and high margins"
+   },
+   {
+    "item": "Rizta",
+    "why": "Strong demand in the convenience segment"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Manufacturing capacity",
+    "why": "Historical constraints leading to supply-demand mismatch"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity expansion",
+    "said": "Aggressive scaling at Hosur and AURIC to reach 1.14 Mn units",
+    "status": "recurring"
+   },
+   {
+    "theme": "Software-led revenue",
+    "said": "AtherStack Pro contributing significantly to non-vehicle revenue",
+    "status": "recurring"
+   },
+   {
+    "theme": "AI data center impact",
+    "said": "Supply chain pressure on copper and aluminium",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total Annual Capacity",
+    "target": "1.14 Mn units by Q2 FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹58 Cr (Hosur) and ₹64 Cr (AURIC Phase 1) in Q2 FY27",
+   "balanceSheet": "₹2,500 Cr cash raise in Q1 FY27",
+   "dividends": "None",
+   "mna": "None"
+  },
+  "watch": [
+   {
+    "metric": "EBITDA Margin",
+    "why": "Indicator of operational leverage and scale"
+   },
+   {
+    "metric": "Non-vehicle revenue share",
+    "why": "High-margin software and service contribution"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity price inflation (Aluminium, Copper, Plastics)",
+    "sev": "high"
+   },
+   {
+    "risk": "Supply chain disruptions (West Asia/China)",
+    "sev": "med"
+   }
+  ],
+  "bull": "Rapid scaling of manufacturing capacity combined with high-margin software services (AtherStack) leads to sustained profitability.",
+  "bear": "Intense competition and supply chain volatility (especially for critical components like PCBs) erode margins and market share.",
+  "basis": "Built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

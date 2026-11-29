@@ -930,5 +930,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:41:36+00:00"
+ },
+ "ATHERENERG": {
+  "seen": {
+   "seq:106836389": "2026-10-30_transcript_f40b768d.json",
+   "seq:106828440": "2026-10-26_presentation_5558fc01.json",
+   "seq:106731945": "2026-08-07_transcript_9fbae25e.json",
+   "seq:106721956": "2026-08-03_presentation_3084f589.json",
+   "seq:106607941": "2026-05-04_press_f771a69d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf": "2026-08-31_annual_797ac766.json"
+  },
+  "fails": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_27661_ATHERENERG_2024_2025_A_19162418_25082025182310.pdf": 1
+  },
+  "checked": "2026-11-29T22:43:22+00:00"
  }
 }

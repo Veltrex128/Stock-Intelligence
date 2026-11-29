@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106836389",
+ "kind": "transcript",
+ "q": "Q2 FY26",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_30102026150952_EarningscallQ2FY26signed.pdf",
+ "note": {
+  "summary": "Ather Energy reported strong Q2 FY27 performance with a 42% year-on-year growth in wholesale volumes to 93,000 units and a significant improvement in EBITDA margins to 4.9%. The company is aggressively expanding manufacturing capacity at Hosur and AURIC plants to reach 11.4 lakh units annually by Q2 FY28 to meet rising demand.",
+  "business": "Manufacturer of electric two-wheelers and provider of associated software (AtherStack) and services.",
+  "plants": "Hosur (35,000 units/month capacity, expanding by 6,000 units/month); AURIC Phase 1 (under construction, target 42,000 units/month plus 12,000 units/month incremental).",
+  "numbers": [
+   {
+    "metric": "Wholesale volume",
+    "value": "93,000 units",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "4.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "24%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Preorders",
+    "value": "1.8 lakh",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Inquiries",
+    "value": "10 lakh",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Vehicle Sales",
+    "comment": "Core revenue driver with strong growth in Tier 2 cities."
+   },
+   {
+    "name": "Non-vehicle revenue",
+    "comment": "Accounts for 15% of revenue, including AtherStack Pro (80-90% margin), accessories (30-40% margin), and spares (40-45% margin)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total installed capacity",
+    "target": "11.4 lakh units by Q2 FY28"
+   }
+  ],
+  "launches": [
+   "Konarc (phased rollout)",
+   "SR1 (planned)"
+  ],
+  "exits": [],
+  "capex": "AURIC Phase 1 installation to be completed by Q4 FY27.",
+  "orderBook": "1.8 lakh preorders in Q2 FY27.",
+  "demand": "Broad-based growth across all zones; E2W penetration reached 11.2% in Q2 FY27.",
+  "margins": "Gross margins at 24%; EBITDA margin improved 1,450 bps YoY to 4.9%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity inflation",
+   "Supply-demand mismatch",
+   "Capacity constraints"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Operating leverage",
+   "Tier 2 city penetration",
+   "Software-led revenue growth"
+  ]
+ }
+}

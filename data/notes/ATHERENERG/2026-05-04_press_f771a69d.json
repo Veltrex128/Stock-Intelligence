@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106607941",
+ "kind": "press",
+ "q": "Q4 FY26",
+ "filed": "2026-05-04",
+ "url": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_04052026121057_SEintimationpressrelease.pdf",
+ "note": {
+  "summary": "Ather Energy achieved record performance in FY26 with 262,942 units sold, a 69% YoY increase, and total income of ₹3,823 Cr. The company significantly improved its financial health, narrowing EBITDA losses to ₹257 Cr and expanding its retail footprint to 700 Experience Centres.",
+  "business": "Ather Energy is an electric two-wheeler manufacturer that designs and produces high-performance electric scooters and operates the Ather Grid fast-charging network.",
+  "plants": "Factory 3.0 at AURIC (under development)",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹3,823 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹1,214 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹-257 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹-30 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹-517 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Vehicle Revenue",
+    "comment": "Primary revenue driver from electric scooter sales."
+   },
+   {
+    "name": "Non-vehicle Revenue",
+    "comment": "Comprises software subscriptions, charging, accessories, spares, and service; 13% of total income in FY26."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Ather 450 series",
+   "Ather Rizta"
+  ],
+  "exits": [],
+  "capex": "Investments in Factory 3.0 at AURIC",
+  "orderBook": null,
+  "demand": "Strong demand driven by geographic expansion, retail network scaling, and the Rizta family scooter.",
+  "margins": "Adjusted Gross Margin reached 24% in FY26 and 25% in Q4 FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity cost volatility",
+   "Geopolitical factors affecting supply chain"
+  ],
+  "themes": [
+   "Electric mobility",
+   "Software-led ecosystem",
+   "Retail network expansion",
+   "Unit economics improvement"
+  ]
+ }
+}

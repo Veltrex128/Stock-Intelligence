@@ -1,0 +1,73 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_32142_KAYNES_2025_2026_A_15182676_06102026111513.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_32142_KAYNES_2025_2026_A_15182676_06102026111513.pdf",
+ "note": {
+  "summary": "Kaynes Technology India Limited reported a 24% increase in profit after tax to ₹3,639 Mn for FY 2025-26 compared to ₹2,934 Mn in FY 2024-25. The company operates in the capital goods sector with various domestic and international subsidiaries, facing supply chain and import dependence risks.",
+  "business": "Electronics manufacturing and capital goods, providing design, manufacturing, and related services through various subsidiaries.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,639 Mn",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,934 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Gross Profit Margin",
+    "value": "34.6%",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Gross Profit Margin",
+    "value": "30.2%",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "15.8%",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "15.1%",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Net Profit Margin",
+    "value": "10.0%",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Net Profit Margin",
+    "value": "10.8%",
+    "period": "FY 2024-25"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Customer A"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supply Chain Disruptions, Import Dependence and Single-Sourcing"
+  ],
+  "themes": []
+ }
+}

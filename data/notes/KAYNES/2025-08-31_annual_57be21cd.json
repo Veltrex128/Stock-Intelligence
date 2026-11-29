@@ -1,0 +1,107 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27506_KAYNES_2024_2025_A_19082025183406.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27506_KAYNES_2024_2025_A_19082025183406.pdf",
+ "note": {
+  "summary": "Kaynes Technology India Limited is an end-to-end and IoT solutions enabled integrated electronics manufacturing company. During FY25, the company expanded its operations into high-potential, high-volume sectors, reporting a revenue of ₹2,721.8 crore (27,218 Mn) and a profit after tax of ₹293.4 crore (2,934 Mn).",
+  "business": "Electronics System Design and Manufacturing (ESDM), including PCB design, fabrication, component sourcing, OSAT, HDI PCB units, and assembly services.",
+  "plants": "Capacity expansions including OSAT and HDI PCB units.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "27,218 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "4,107 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Profit after Tax",
+    "value": "2,934 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "28,373 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "6,813 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Order Book",
+    "value": "65,969 Mn",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Net Profit Margin",
+    "value": "10.8%",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "15.1%",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "ROE",
+    "value": "19.4%",
+    "period": "FY 2024-25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial and EV",
+    "comment": "56%"
+   },
+   {
+    "name": "Automotive",
+    "comment": "26%"
+   },
+   {
+    "name": "IoT/IT, Consumer and Others",
+    "comment": "8%"
+   },
+   {
+    "name": "Railways",
+    "comment": "7%"
+   },
+   {
+    "name": "Medical",
+    "comment": "2%"
+   },
+   {
+    "name": "Aerospace, Outer-space, and Strategic Electronics",
+    "comment": "1%"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "65,969 Mn",
+  "demand": "Boosted by demand for power electronics, smart metering, and process automation systems alongside the move towards Industry 4.0 and policy support under the PLI scheme.",
+  "margins": "Net Profit Margin: 10.8%, EBITDA Margin: 15.1% for FY 2024-25.",
+  "customers": [
+   "Customer A",
+   "Customer B"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "OSAT and HDI PCB units",
+   "PLI Scheme",
+   "Industry 4.0",
+   "ESDM"
+  ]
+ }
+}

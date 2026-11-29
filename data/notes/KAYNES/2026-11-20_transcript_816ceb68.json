@@ -1,0 +1,119 @@
+{
+ "v": 2,
+ "key": "seq:106867393",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-20",
+ "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_20112026152655_TranscriptoftheEarningAnnouncement.pdf",
+ "note": {
+  "summary": "Kaynes reported Q2 FY27 consolidated revenue of INR9,525 million with an EBITDA of INR1,256 million (13.2% margin) and PAT of INR398 million. Management consciously moderated the smart meter business to prioritize balance sheet strength, causing a sharp decline in meter revenue while the core EMS business grew by over 34%. The company maintains a robust order book and targets revenue growth at double the market rate for FY27.",
+  "business": "Electronics manufacturing services (EMS), OSAT, and PCB manufacturing, including smart meters, aerospace, railways, and medical equipment.",
+  "plants": "Capacity operational for new OSAT and PCB businesses, with 75% to 90% of capacity allocated to Vishay and the rest for existing committed customers.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue (Q2 FY27)",
+    "value": "INR9,525 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA (Q2 FY27)",
+    "value": "INR1,256 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin (Q2 FY27)",
+    "value": "13.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax (Q2 FY27)",
+    "value": "INR398 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue (H1 FY27)",
+    "value": "INR18,987 million",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA (H1 FY27)",
+    "value": "INR2,681 million",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin (H1 FY27)",
+    "value": "14.1%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "INR106,252 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Smart Meter Revenue (H1 FY27)",
+    "value": "INR270 crore",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Incremental Capex Added (H1 FY27)",
+    "value": "INR221 crores",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Smart Metering",
+    "comment": "Revenue declined by 80% in Q2 FY27 as management prioritized balance sheet and disciplined, profitable growth."
+   },
+   {
+    "name": "EMS Business",
+    "comment": "Grew consistently by over 34%, offsetting the decline in smart meter revenue."
+   },
+   {
+    "name": "Aerospace",
+    "comment": "Grew by more than 70%, improving the business mix."
+   },
+   {
+    "name": "Railways",
+    "comment": "Grew by more than 50%, improving the business mix."
+   },
+   {
+    "name": "Medical",
+    "comment": "New area of focus contributing to high-margin segment growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Electronic business growth for FY27",
+    "target": "More than 30% (double the market growth)"
+   },
+   {
+    "item": "Export revenue by 2030 (Mission 30)",
+    "target": "25% plus"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Incremental capex of INR221 crores added between Q1 and Q2 FY27 (INR115 crores in Semicon, INR140 crores in circuits, INR21 crores in EMS).",
+  "orderBook": "INR106,252 million",
+  "demand": "Robust demand in core EMS, aerospace, railways, and medical segments; global customers view Kaynes as a credible long-term supplier.",
+  "margins": "Q2 FY27 EBITDA margin at 13.2% and H1 FY27 at 14.1%; expected to be stronger in the second half.",
+  "customers": [
+   "Vishay"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global conflicts impacting growth in North America via August Electronics",
+   "End-product validation timelines"
+  ],
+  "themes": [
+   "Balance sheet priority",
+   "Export growth",
+   "Product mix optimization",
+   "VAVE cost improvement initiatives"
+  ]
+ }
+}

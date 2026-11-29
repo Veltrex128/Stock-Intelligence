@@ -23,5 +23,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T18:21:05+00:00"
+ },
+ "KAYNES": {
+  "seen": {
+   "seq:106867393": "2026-11-20_transcript_816ceb68.json",
+   "seq:106861597": "2026-11-15_presentation_dd6b48ac.json",
+   "seq:106739252": "2026-08-12_transcript_eaeae380.json",
+   "seq:106732428": "2026-08-07_presentation_1c9e6757.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_32142_KAYNES_2025_2026_A_15182676_06102026111513.pdf": "2026-08-31_annual_e36b8418.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27506_KAYNES_2024_2025_A_19082025183406.pdf": "2025-08-31_annual_57be21cd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24996_KAYNES_2023_2024_1708202418229.pdf": "2024-08-31_annual_834335d5.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T18:22:22+00:00"
  }
 }

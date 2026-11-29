@@ -1,0 +1,127 @@
+{
+ "v": 2,
+ "key": "seq:106732428",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_07082026205202_IntimationEarningsPresentation.pdf",
+ "note": {
+  "summary": "Kaynes Technology reported its Q1 FY27 financial performance with consolidated revenue from operations reaching ₹9,460 million and a net profit after tax of ₹564 million. The company operates multiple manufacturing and design facilities across India, providing electronics manufacturing services.",
+  "business": "Electronics Manufacturing Services (EMS), including printed circuit board assembly (PCBA), box build, ODM, product engineering, and IoT solutions.",
+  "plants": "Manufacturing units located in Himachal Pradesh, Manesar (2), NCR region, Chennai, Krishnagiri, Gujarat, Bangalore (2 units and design facility), Mysore (2 units, R&D, KIDM unit), and Chamarajanagar.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue from operations",
+    "value": "₹9,460 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Revenue from operations",
+    "value": "₹6,735 million",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹1,476 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 EBITDA",
+    "value": "₹1,130 million",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Net profit after tax (PAT)",
+    "value": "₹564 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Net profit after tax (PAT)",
+    "value": "₹746 million",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Order Book",
+    "value": "₹89,038 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Order Book",
+    "value": "₹74,011 million",
+    "period": "Q1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial (Incl. EV)",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 55%"
+   },
+   {
+    "name": "Automotive",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 26%"
+   },
+   {
+    "name": "IT, IoT, Consumer & others",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 9%"
+   },
+   {
+    "name": "Railways",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 6%"
+   },
+   {
+    "name": "Medical",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 2%"
+   },
+   {
+    "name": "Aerospace, Outer Space & Strategic Electronics",
+    "comment": "Vertical Wise Q1 FY27 revenue share: 2%"
+   },
+   {
+    "name": "OEM - Turnkey PCBA",
+    "comment": "Segment Wise Q1 FY27 share: 51%"
+   },
+   {
+    "name": "OEM - Turnkey - Boxbuild",
+    "comment": "Segment Wise Q1 FY27 share: 23%"
+   },
+   {
+    "name": "ODM, Prod. Engg. IoT Solutions",
+    "comment": "Segment Wise Q1 FY27 share: 25%"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹89,038 million (Q1 FY27)",
+  "demand": "Strong demand in server and data-centre sector creating crowd-out effects for memory and wafer capacity.",
+  "margins": "Q1 FY27 EBITDA margin: 15.6%, Q1 FY27 Net profit margin: 6.0%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "Infineon",
+   "TI",
+   "Murata",
+   "Samsung EM",
+   "YAGEO",
+   "TE",
+   "Molex",
+   "Amphenol"
+  ],
+  "partners": [],
+  "risks": [
+   "Trade Policy Uncertainties",
+   "West Asia Conflict",
+   "Rupee depreciation",
+   "Higher imported inflation",
+   "Component availability tightens due to supply chain disruption",
+   "AI / data-centre crowd-out"
+  ],
+  "themes": [
+   "Macro Economic Conditions",
+   "Global Growth Moderation",
+   "Inflation Trends",
+   "Global EMS Market Outlook"
+  ]
+ }
+}

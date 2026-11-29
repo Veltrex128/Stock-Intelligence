@@ -1,0 +1,120 @@
+{
+ "v": 2,
+ "key": "seq:106861597",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-15",
+ "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_15112026215600_IRpresentation.pdf",
+ "note": {
+  "summary": "Kaynes Technology reported financial results for Q2 and H1 FY27, showcasing revenue growth alongside margin pressures due to macroeconomic conditions, rising raw material costs, and global component shortages. The company advanced its manufacturing capabilities, including trial productions at its new circuits unit starting October 1, 2026.",
+  "business": "Electronics Manufacturing Services (EMS) provider offering ODM, product engineering, IoT solutions, OEM turnkey box-build, and PCBA.",
+  "plants": "Manufacturing units located in Parwanoo (Himachal Pradesh), Manesar (NCR region, 2 units), Chennai, and a unit in USA.",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "1,898.7",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "268.1",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "85.2",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "952.5",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "125.6",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "39.8",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "10,563.5",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "Industrial incl EV",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "Aerospace, Outer-space & Strategic Electronics",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "Medical",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "Railways",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "IoT / IT, Cons and Others",
+    "comment": "Vertical-wise segment"
+   },
+   {
+    "name": "OEM - Turnkey - Boxbuild",
+    "comment": "Segment-wise"
+   },
+   {
+    "name": "OEM - Turnkey PCBA",
+    "comment": "Segment-wise"
+   },
+   {
+    "name": "ODM, Prod. Engg. IoT Solutions",
+    "comment": "Segment-wise"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "10563.5",
+  "demand": "Demand impacted by global uncertainties, AI/data-centre crowd-out, and panic ordering leading to a bullwhip effect.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "Infineon",
+   "TI",
+   "Murata",
+   "Samsung EM",
+   "YAGEO",
+   "TE",
+   "Molex",
+   "Amphenol"
+  ],
+  "partners": [],
+  "risks": [
+   "West Asia conflict",
+   "US-Iran conflict",
+   "Rupee exchange rate volatility and imported component costs",
+   "High inflation and multi-year high commodity prices for copper and aluminium",
+   "Longer supplier lead times and component shortages"
+  ],
+  "themes": [
+   "AI / Data Centre Boom",
+   "Global Supply Chain Disruption",
+   "Macroeconomic Tightening"
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "v": 2,
+ "key": "seq:106739252",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_12082026164943_TranscriptoftheEarningAnnouncement.pdf",
+ "note": {
+  "summary": "Kaynes reported a Q1 FY27 total revenue of INR946 crore, marking a 40% year-on-year growth driven largely by the EMS business. EBITDA reached INR147.6 crore with a margin of 15.6%, and the company maintained a robust order book of around INR9,000 crore.",
+  "business": "Electronics manufacturing services (EMS), including printed circuit boards (PCBs), OSAT, and smart metering (GridCrest).",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "INR946 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "INR147.6 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "15.6%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "INR9,000 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EMS Business Revenue (including GST)",
+    "value": "INR854 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GridCrest Metering Sales",
+    "value": "INR240 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EMS Business Revenue",
+    "value": "INR639 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Overseas Entities Revenue",
+    "value": "INR102 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Metering Business Sales",
+    "value": "INR204 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Full Year Revenue Target for OSAT and PCB",
+    "value": "INR450 to INR500 crore",
+    "period": "FY27"
+   },
+   {
+    "metric": "Capex Spent",
+    "value": "INR180 crore",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EMS Business",
+    "comment": "Grew strongly, driving overall revenue growth with standalone EMS growing 53%."
+   },
+   {
+    "name": "GridCrest (Metering Business)",
+    "comment": "Experienced a decline with sales down 12% to INR204 crore; production and supplies temporarily stopped to manage cash flow."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "2x of market growth"
+   },
+   {
+    "item": "OSAT and PCB full year revenue",
+    "target": "INR450 to INR500 crore starting from Q3"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "INR300 crores for OSAT, INR300 crores for PCB, and INR250 crores for EMS business planned for the year.",
+  "orderBook": "INR9,000 crores",
+  "demand": "Market growth at 17% in the first quarter.",
+  "margins": "EBITDA margin at 15.6% for Q1 FY27.",
+  "customers": [
+   "Honeywell",
+   "Otis",
+   "Eaton"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Working capital and inventory pressures",
+   "Increasing input costs like CCL and other commodities affecting global PCB margins"
+  ],
+  "themes": [
+   "EMS Growth",
+   "Working Capital Management",
+   "OSAT and PCB Expansion"
+  ]
+ }
+}

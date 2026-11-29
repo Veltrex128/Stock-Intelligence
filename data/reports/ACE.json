@@ -1,0 +1,341 @@
+{
+ "symbol": "ACE",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980978927,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-17",
+   "url": "https://nsearchives.nseindia.in/corporate/ACE_17112026145618_TRANSCRIPTQ2FY2027.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30558_ACE_2025_2026_A_9806892_24082026175158.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/ACE_24072026161042_Concall_Transcrpt_21072026_F.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ACE_20072026181044_ACE_EARNINGQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-05-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ACE_20052026203710_Earning_presentation.PDF"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27285_ACE_2024_2025_A_05082025174117.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24800_ACE_2023_2024_03082024174529.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ACE",
+  "name": "Action Construction Equipment Limited",
+  "sector": "Industrials · Capital Goods",
+  "oneLiner": "Leading manufacturer of cranes, material handling, construction equipment, and agricultural machinery in India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Revenue",
+    "value": "₹932 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Normalized EBITDA",
+    "value": "₹180 Cr",
+    "sub": "Q2 FY27 (19.31% margin)"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹164.3 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total Income (H1)",
+    "value": "₹1,772 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Normalized EBITDA (H1)",
+    "value": "₹352.5 Cr",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Action Construction Equipment Limited is India's premier material handling and construction equipment manufacturer, holding a dominant position in mobile and pick-and-carry cranes. The company generates revenue primarily through the sale of heavy machinery, specialized defense equipment, and agricultural tractors across domestic and international markets. Backed by strategic joint ventures like Kato Works and ongoing capacity expansions, ACE capitalizes on India's infrastructure and industrial growth.",
+   "howMoney": "By manufacturing and selling a diverse portfolio of heavy machinery including pick & carry cranes, tower cranes, crawler cranes, backhoe loaders, tractors, and harvesters, alongside aftermarket support and specialized defense equipment.",
+   "customers": "Infrastructure developers, construction contractors, manufacturing units, logistics and warehousing operators, rental fleet owners, agricultural buyers, and the defense sector.",
+   "moat": "Unrivaled market leadership as the world's largest pick-and-carry crane manufacturer, extensive domestic manufacturing footprint, and strong technological collaborations such as the 50:50 JV with Kato Works Co., Ltd."
+  },
+  "segments": [
+   {
+    "name": "Cranes, Material Handling and Construction Equipment",
+    "offerings": "Pick and carry cranes, tower cranes, crawler cranes, truck mounted cranes, lorry loaders, backhoe loaders, vibratory rollers, motor graders, forklifts, access platforms, telehandlers, and defense machinery.",
+    "sharePct": 89,
+    "trend": "up",
+    "note": "Core revenue driver, registering ₹788 Cr in Q2 FY27 with robust sales volumes."
+   },
+   {
+    "name": "Agri Segment",
+    "offerings": "Tractors and harvesters.",
+    "sharePct": 6,
+    "trend": "flat",
+    "note": "Contributed ₹47.49 Cr in Q2 FY27, supporting agricultural mechanization."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procurement of steel, specialized metals, rubber, engines, and electronic components.",
+    "role": "outsourced",
+    "players": "Global and domestic raw material and component suppliers"
+   },
+   {
+    "stage": "Component Manufacturing & Machining",
+    "what": "Fabrication of structural parts, gears, hydraulic cylinders, and chassis components.",
+    "role": "in-house",
+    "players": "ACE manufacturing facilities including Dudhola Palwal and Plant 9"
+   },
+   {
+    "stage": "Assembly & Quality Control",
+    "what": "Final assembly of heavy machinery, integration of AI-assisted tools, and rigorous testing.",
+    "role": "in-house",
+    "players": "ACE production plants"
+   },
+   {
+    "stage": "Distribution & Dealer Network",
+    "what": "Transporting machinery to dealers, stockists, and rental fleets across regions.",
+    "role": "partner",
+    "players": "Authorized dealers and logistics partners"
+   },
+   {
+    "stage": "After-Sales & Maintenance",
+    "what": "Providing spare parts, servicing, and technical maintenance for deployed machinery.",
+    "role": "in-house",
+    "players": "ACE service network and authorized service centers"
+   },
+   {
+    "stage": "End User Operation",
+    "what": "Deployment in infrastructure, real estate, manufacturing, defense, and agriculture.",
+    "role": "not present",
+    "players": "Contractors, rental companies, farmers, defense forces"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel and raw material providers",
+    "Engine and hydraulic component manufacturers"
+   ],
+   "customers": [
+    "Rental segment",
+    "Infrastructure contractors",
+    "Defense sector",
+    "Agricultural buyers"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese manufacturers",
+     "note": "Global competitors in heavy machinery and construction equipment"
+    },
+    {
+     "name": "Agile domestic companies",
+     "note": "Local capital goods and equipment manufacturers"
+    }
+   ],
+   "partners": [
+    "KATO WORKS CO., LTD."
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI",
+    "Environmental and Pollution Control Authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Infrastructure Development",
+    "kind": "pos"
+   },
+   {
+    "t": "Make in India",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic Joint Venture",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Compliance",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2913.8,
+    "ebitda": 480.4,
+    "pat": 328.2,
+    "ebitdaMargin": 16.5,
+    "highlights": [
+     "Consolidated total income surged by 36% to ₹2,991 Cr",
+     "EBITDA soared by 83% to ₹480 Cr",
+     "PAT grew by 90% to ₹328 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 3327.1,
+    "ebitda": 606.1,
+    "pat": 409.2,
+    "ebitdaMargin": 18.2,
+    "highlights": [
+     "Demonstrated resilience amidst high interest rates and CEV Stage V emission norms implementation",
+     "Cranes, Material Handling & Construction Equipment segment revenue reached ₹3,090 Cr"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 3280.4,
+    "ebitda": 614.0,
+    "pat": 415.1,
+    "ebitdaMargin": 18.7,
+    "highlights": [
+     "Achieved total income of ₹3,390.5 Cr",
+     "Entered into a strategic 50:50 JV with Kato Works Co., Ltd. for the premium heavy crane segment",
+     "World's largest pick and carry crane manufacturer"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Domestic-focused standard crane manufacturing",
+    "to": "Diversified product mix including defense manufacturing, AI-assisted intelligent equipment, and a strategic JV with Kato Works for heavy cranes",
+    "why": "To capture premium heavy crane segments, expand into defense and exports, and leverage new-age technologies."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Intelligent equipment with AI-assisted tools",
+    "detail": "Enhanced performance, reliability, and safety"
+   },
+   {
+    "fy": "FY27",
+    "item": "New generation pick-and-carry segment equipment",
+    "detail": "Higher capacity, technologically advanced, and application-specific equipment"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Cranes, Construction Equipment and Material Handling segment",
+    "why": "Continues to be the primary revenue driver, contributing around 89% of total revenue with robust volume growth."
+   },
+   {
+    "item": "Agri Equipment division",
+    "why": "Shows steady growth with positive margin contributions (e.g., ₹4.34 Cr in Q1 FY27)."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Global / export segments relative to domestic",
+    "why": "Subject to volatility from international geopolitical tensions and shipping choke points."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Make in India",
+    "said": "Driving indigenous manufacturing and defense participation.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Infrastructure Development",
+    "said": "Government-led capex in roads, railways, and urban infrastructure supports core demand.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Expansion",
+    "said": "Ongoing expansion including Plant 9 and land acquisitions to scale up revenue capacity to ₹5,500 Cr - ₹6,000 Cr.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Revenue Growth",
+    "target": "18% - 20%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹200 Cr to ₹250 Cr planned for FY27, including land takeover, Plant 9, robotics, automation, and routine maintenance.",
+   "balanceSheet": "Strong balance sheet supporting ongoing expansion and land registration payments.",
+   "dividends": "Not specified in detail beyond normal distribution practices.",
+   "mna": "Strategic 50:50 JV with Kato Works Co., Ltd."
+  },
+  "watch": [
+   {
+    "metric": "Capacity utilization of Plant 9 and new infrastructure",
+    "why": "Critical for meeting the ₹5,500 Cr to ₹6,000 Cr revenue capacity target."
+   },
+   {
+    "metric": "EBITDA margins",
+    "why": "To monitor the effectiveness of price increases against commodity volatility."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity price volatility and inflation",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical tensions and global shipping choke points",
+    "sev": "med"
+   },
+   {
+    "risk": "Customer and dealer credit risk",
+    "sev": "med"
+   }
+  ],
+  "bull": "ACE is the world's largest pick and carry crane manufacturer with dominant domestic market share, strong pricing power to offset commodity inflation, and structural tailwinds from government infrastructure spending, Make in India, and defense expansion, supported by strategic partnerships like Kato Works.",
+  "bear": "Vulnerability to commodity price volatility (such as steel and crude oil), risks from global geopolitical escalations, and potential slowdowns in government or private sector capital expenditure could pressure margins and volume growth.",
+  "basis": "This company report was built by an AI model from 7 filings including annual reports, investor presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

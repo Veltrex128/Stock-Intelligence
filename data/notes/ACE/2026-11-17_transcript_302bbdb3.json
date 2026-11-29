@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106863620",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-17",
+ "url": "https://nsearchives.nseindia.in/corporate/ACE_17112026145618_TRANSCRIPTQ2FY2027.pdf",
+ "note": {
+  "summary": "Action Construction Equipment Limited reported its best-ever Q2 performance for FY27 with total revenue growing by 20.5% year-on-year to ₹932 Cr and a normalized EBITDA margin of 19.31%. Management anticipates 18%-20% revenue growth for FY27, driven by government-led capital expenditure, infrastructure development, and increasing mechanization adoption.",
+  "business": "Manufactures cranes, material handling, construction equipment, and agricultural machinery.",
+  "plants": "Current capacity supports up to ₹5,500 Cr to ₹6,000 Cr of revenue.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹932 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalized EBITDA",
+    "value": "₹180 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (PBT)",
+    "value": "₹167 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹164.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cranes, Material Handling and Construction Equipment Segment Revenue",
+    "value": "₹788 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Agri Segment Revenue",
+    "value": "₹47.49 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Income (H1)",
+    "value": "₹1,772 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Normalized EBITDA (H1)",
+    "value": "₹352.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (H1)",
+    "value": "₹325.3 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Material Handling and Construction Equipment",
+    "comment": "Contributed 89% of total revenue with sales of 2,812 units, registering revenue of ₹788 Cr."
+   },
+   {
+    "name": "Agri Segment",
+    "comment": "Contributed around 6% of total revenue with a revenue of ₹47.49 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Revenue Growth",
+    "target": "18% - 20%"
+   }
+  ],
+  "launches": [
+   "New generation pick-and-carry segment equipment",
+   "Higher capacity, technologically advanced, and application-specific equipment"
+  ],
+  "exits": [],
+  "capex": "₹80 Cr to ₹100 Cr plus an additional ~₹130 Cr for land registration/final payments and potentially ~₹400 Cr for increasing tower crane capacity",
+  "orderBook": "",
+  "demand": "Strong demand driven by government-led capex, logistics modernization, Make in India initiative, private sector participation, and growing mechanization adoption.",
+  "margins": "Normalized EBITDA margin expanded by 143 basis points to 19.31% in Q2 FY27.",
+  "customers": [
+   "Rental segment"
+  ],
+  "competitors": [
+   "Chinese manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Cost pressures and inflation",
+   "Challenging global scenario"
+  ],
+  "themes": [
+   "Make in India",
+   "Infrastructure Development",
+   "Capacity Expansion"
+  ]
+ }
+}

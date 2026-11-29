@@ -1,0 +1,135 @@
+{
+ "v": 3,
+ "key": "seq:106709791",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/ACE_24072026161042_Concall_Transcrpt_21072026_F.pdf",
+ "note": {
+  "summary": "Action Construction Equipment reported its best-ever Q1 performance in FY27, with total stand-alone income growing 19% year-on-year to ₹836 Cr and EBITDA margins expanding to 20.40%. Management highlighted disciplined cost execution, ongoing capacity expansion including Plant 9, and growth drivers focused on exports, defense, and inorganic opportunities.",
+  "business": "Manufactures and sells cranes, construction equipment, material handling equipment, and agri equipment.",
+  "plants": [
+   {
+    "name": "Plant 9",
+    "capacity": "Turnover capacity of close to ₹500 Cr dedicated for defense manufacturing and special machines"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Stand-alone total income",
+    "value": "₹836 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹170.58 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹156.79 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹118.59 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "20.40%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PBT margin",
+    "value": "18.75%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT margin",
+    "value": "14.18%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cranes, Construction Equipment and Metal Handling segment revenue",
+    "value": "₹738.37 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Agri Equipment division revenue",
+    "value": "₹42.67 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Agri Equipment division margin",
+    "value": "₹4.34 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Construction Equipment and Metal Handling",
+    "comment": "Clocked revenue of ₹738.37 Cr with a 22% increase year-on-year; volumes grew 17.25%."
+   },
+   {
+    "name": "Agri Equipment",
+    "comment": "Clocked revenue of ₹42.67 Cr with a margin of ₹4.34 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year revenue growth target",
+    "target": "To be provided around the end of September"
+   },
+   {
+    "item": "Export contribution",
+    "target": "6% to 7% or more for the full year"
+   },
+   {
+    "item": "Defense contribution",
+    "target": "5% to 6% for the full year"
+   },
+   {
+    "item": "Segment mix target (Manufacturing and Logistics)",
+    "target": "40% to 45%"
+   },
+   {
+    "item": "Segment mix target (Infrastructure and Construction)",
+    "target": "40% to 45%"
+   },
+   {
+    "item": "Segment mix target (Real Estate)",
+    "target": "10% to 12%"
+   },
+   {
+    "item": "Segment mix target (Agri)",
+    "target": "6% to 7%"
+   },
+   {
+    "item": "Full year Capex",
+    "target": "₹200 Cr to ₹250 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹200 Cr to ₹250 Cr for the full year, including INR130 Cr to INR140 Cr for land takeover, INR40 Cr to INR50 Cr for Plant 9, and INR50 Cr to INR60 Cr for upgradation, robotics, automation, and routine maintenance",
+  "orderBook": "",
+  "demand": "Core demand supported by industrial areas, pick and carry machines (Hydra), infrastructure, and construction activity, with emerging contributions from data centers.",
+  "margins": "EBITDA margin stood at 20.40% in Q1 FY27; price increases of 9% to 10% implemented so far with potential expectation around 11% to 12% due to commodity volatility.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity market volatility",
+   "Global unforeseen events like the Iran war escalating and choke points being created"
+  ],
+  "themes": [
+   "Disciplined execution",
+   "Operational excellence",
+   "Cost optimization",
+   "Inorganic growth",
+   "Export growth"
+  ]
+ }
+}

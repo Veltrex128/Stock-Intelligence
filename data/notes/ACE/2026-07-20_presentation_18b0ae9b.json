@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106703748",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ACE_20072026181044_ACE_EARNINGQ1FY27.pdf",
+ "note": {
+  "summary": "Action Construction Equipment Limited reported its best-ever Q1 revenues and margins for Q1 FY27, with total income growing by 19.5% YoY to ₹840 Cr and PAT increasing by 22.3% YoY to ₹120 Cr. The company maintains leadership in mobile and tower cranes with strong domestic market shares and diversified exposure across manufacturing, logistics, infrastructure, and agriculture.",
+  "business": "Manufactures and supplies construction equipment, material handling equipment, agricultural equipment, and heavy machinery including pick and carry cranes, tower cranes, crawler cranes, truck mounted cranes, lorry loaders, backhoe loaders, vibratory rollers, motor graders, forklifts, access platforms, telehandlers, tractors, and harvesters.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹840 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹173 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹120 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Diluted EPS",
+    "value": "₹10.04",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹3,391 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹614 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹415 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Construction Equipment & Material Handling Equipment",
+    "comment": "Robust growth with segment growing by 21.96% YoY and margins at 18.16%; sales volume stood at 2,740 units in Q1 FY27."
+   },
+   {
+    "name": "Agricultural Equipment",
+    "comment": "Sales volume stood at 440 units in Q1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New-age technology intelligent equipment with AI-assisted tools"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong structural growth drivers from government emphasis on infrastructure creation, higher investments in roads, railways, urban infrastructure, manufacturing, and logistics.",
+  "margins": "EBITDA margin at 20.53% and PAT margin at 14.22% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Escalation of geopolitical tensions in West Asia",
+   "Elevated crude oil and commodity prices",
+   "Supply chain disruptions",
+   "Sharp inflation creating a challenging operating environment"
+  ],
+  "themes": [
+   "Infrastructure",
+   "Construction",
+   "Logistics",
+   "Manufacturing",
+   "Defence",
+   "Agri"
+  ]
+ }
+}

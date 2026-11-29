@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30558_ACE_2025_2026_A_9806892_24082026175158.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30558_ACE_2025_2026_A_9806892_24082026175158.pdf",
+ "note": {
+  "summary": "Action Construction Equipment Limited (ACE) operates in the capital goods sector, manufacturing material handling, construction, and agricultural equipment. For FY26, the company reported consolidated revenue of ₹3,280.44 Cr and a PAT of ₹415.10 Cr, driven by improved operating efficiencies and product mix.",
+  "business": "Manufactures and sells cranes, material handling and construction equipment, and agricultural equipment.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹3,280.44 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹3,327.05 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹614.01 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹606.08 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹415.10 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹409.24 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹3,273.68 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹3,320.32 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Standalone)",
+    "value": "₹622.36 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Standalone)",
+    "value": "₹599.33 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹425.42 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹403.64 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Material handling & Construction Equipment",
+    "comment": "FY26 revenue of ₹2,946 Cr (down 4.7% from ₹3,090 Cr in FY25)"
+   },
+   {
+    "name": "Agri Equipment",
+    "comment": "FY26 revenue of ₹251 Cr (up 9.0% from ₹230 Cr in FY25)"
+   },
+   {
+    "name": "Others",
+    "comment": "FY26 revenue of ₹77 Cr"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand expected from infrastructure development, manufacturing growth, defense modernization, logistics expansion, agricultural mechanization, export opportunities, and technology adoption.",
+  "margins": "Consolidated EBITDA margin at 18.11% in FY26 vs 17.68% in FY25; Consolidated PAT margin at 12.24% in FY26 vs 11.94% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Cyber threats",
+   "Regulatory and compliance changes in laws, taxation, environmental requirements, product standards, and safety norms",
+   "Customer and dealer credit risk",
+   "Land acquisition complexities, approval timelines, and construction cost fluctuations"
+  ],
+  "themes": [
+   "Automation",
+   "Infrastructure development",
+   "Manufacturing capacity expansion",
+   "Logistics modernization"
+  ]
+ }
+}

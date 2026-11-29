@@ -240,5 +240,23 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:34:42+00:00"
+ },
+ "ABBOTINDIA": {
+  "seen": {},
+  "fails": {},
+  "checked": "2026-11-29T19:34:54+00:00"
+ },
+ "ACE": {
+  "seen": {
+   "seq:106863620": "2026-11-17_transcript_302bbdb3.json",
+   "seq:106709791": "2026-07-24_transcript_ee22fc10.json",
+   "seq:106703748": "2026-07-20_presentation_18b0ae9b.json",
+   "seq:106632428": "2026-05-20_presentation_418ab2b4.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30558_ACE_2025_2026_A_9806892_24082026175158.pdf": "2026-08-31_annual_4d593c1e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27285_ACE_2024_2025_A_05082025174117.pdf": "2025-08-31_annual_7bfb62a5.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24800_ACE_2023_2024_03082024174529.pdf": "2024-08-31_annual_4b342535.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:36:11+00:00"
  }
 }

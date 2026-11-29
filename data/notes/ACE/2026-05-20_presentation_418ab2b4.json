@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106632428",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-05-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ACE_20052026203710_Earning_presentation.PDF",
+ "note": {
+  "summary": "Action Construction Equipment Limited reported its Q4 FY26 and full year FY26 financial results, achieving a total income of ₹3,390.5 Cr and PAT of ₹415.1 Cr for FY26. The company remains the world's largest pick and carry crane manufacturer and entered into a strategic 50:50 JV with Kato Works Co., Ltd. to strengthen its presence in the premium heavy crane segment.",
+  "business": "Manufactures and offers cranes, material handling, construction equipment, and agricultural equipment including pick & carry cranes, tower cranes, crawler cranes, truck mounted cranes, lorry loaders, backhoe loaders, vibratory rollers, motor graders, forklifts, access platforms, telehandlers, tractors, and harvesters.",
+  "plants": "Dudhola Palwal (Haryana)",
+  "numbers": [
+   {
+    "metric": "FY26 Total Income",
+    "value": "₹3,390.5 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY26 EBITDA",
+    "value": "₹614 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY26 PAT",
+    "value": "₹415.1 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Q4-FY26 Total Income",
+    "value": "₹1,023.4 Cr",
+    "period": "Q4-FY26"
+   },
+   {
+    "metric": "Q4-FY26 EBITDA",
+    "value": "₹166.3 Cr",
+    "period": "Q4-FY26"
+   },
+   {
+    "metric": "Q4-FY26 PAT",
+    "value": "₹110.9 Cr",
+    "period": "Q4-FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Construction Equipment & Material Handling Equipment",
+    "comment": "Major revenue contributor; sales volume of 10,853 units in FY26"
+   },
+   {
+    "name": "Agricultural Equipment",
+    "comment": "Sales volume of 2,770 units in FY26"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Intelligent equipment with AI-assisted tools for enhanced performance, reliability and safety"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "FY26 EBITDA margin at 18.11%, PAT margin at 12.24%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "KATO WORKS CO., LTD."
+  ],
+  "risks": [
+   "Geopolitical volatility",
+   "Input cost volatility"
+  ],
+  "themes": [
+   "Infra and Construction growth",
+   "Strategic JV",
+   "New-age technology with AI-assisted tools"
+  ]
+ }
+}

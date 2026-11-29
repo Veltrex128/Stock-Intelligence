@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24800_ACE_2023_2024_03082024174529.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24800_ACE_2023_2024_03082024174529.pdf",
+ "note": {
+  "summary": "Action Construction Equipment Limited reported strong financial growth for FY24, with consolidated total income surging by 36% to ₹2,991 Cr, EBITDA soaring by 83% to ₹480 Cr, and Profit after Tax growing by 90% to ₹328 Cr. The company operates primarily in four segments: Cranes, Construction Equipment, Material Handling, and Agri Equipment.",
+  "business": "Manufacture and sale of construction equipment, material handling equipment, agricultural machinery, and various types of cranes.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,913.80 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,159.68 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹480.35 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹262.04 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹328.20 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹172.99 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes",
+    "comment": "Revenues increased by 37.75% to ₹2,104.59 crores; EBIT increased by 75.80% to ₹342.96 crores."
+   },
+   {
+    "name": "Construction Equipment",
+    "comment": "Revenues increased by 54.82% to ₹386.21 crores; EBIT increased by 110.93% to ₹49.59 crores."
+   },
+   {
+    "name": "Material Handling",
+    "comment": "Revenues increased by 8.60% to ₹183.69 crores; EBIT increased by 16.31% to ₹24.25 crores."
+   },
+   {
+    "name": "Agri Equipment",
+    "comment": "Revenues increased by 12.06% to ₹237.05 crores; EBIT increased by 64.88% to ₹8.92 crores."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Evolving regulations",
+   "Interest rate risk",
+   "Liquidity risk"
+  ],
+  "themes": [
+   "Make in India",
+   "Infrastructure",
+   "Logistics and Warehousing",
+   "Farm Mechanization"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27285_ACE_2024_2025_A_05082025174117.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27285_ACE_2024_2025_A_05082025174117.pdf",
+ "note": {
+  "summary": "Action Construction Equipment Limited (ACE) reported consolidated revenue from operations of ₹3,327.05 Cr for FY25, up from ₹2,913.80 Cr in FY24. EBITDA reached ₹606 Cr and Profit After Tax grew to ₹409 Cr, demonstrating resilience amidst high interest rates, supply chain shifts, and CEV Stage V emission norms implementation.",
+  "business": "Manufacture and sale of cranes, material handling equipment, construction equipment, and agricultural equipment.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,327.05 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,913.80 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹606 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹480.35 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹409 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹328.20 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cranes, Material Handling & Construction Equipment",
+    "comment": "Segment revenue of ₹3,090 Cr in FY25 compared to ₹2,674 Cr in FY24"
+   },
+   {
+    "name": "Agriculture Equipment",
+    "comment": "Segment revenue of ₹230 Cr in FY25 compared to ₹237 Cr in FY24"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Demand expected to remain strong in metropolitan areas and industrial hubs, driven by infrastructure development and industrial activity.",
+  "margins": "EBITDA margin of 17.68% for FY25 (standalone basis); PAT margin of 11.94% for FY25 (standalone basis)",
+  "customers": [],
+  "competitors": [
+   "global and domestic manufacturers",
+   "established international players and agile domestic companies"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Volatility in raw material prices, particularly steel and other key inputs",
+   "Stringent environmental regulations such as Stage V emission norms and carbon tax proposals",
+   "Fluctuations in demand for construction and agricultural equipment influenced by monsoon variability and government policy changes",
+   "Intensifying competition from established international players and agile domestic companies"
+  ],
+  "themes": [
+   "Infrastructure spending",
+   "CEV Stage V emission norms",
+   "Export demand growth"
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106859430",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_13112026183003_InvestorPresentation13112026.pdf",
+ "note": {
+  "summary": "AXISCADES Technologies reported strong growth in its retained portfolio for Q2 and H1 FY27, driven by Defence and XIDA segments. Total H1 FY27 revenue reached ₹705.7 Cr, with retained revenue representing 54% of the total group revenue. The company continues to focus on its core growth verticals including Defence, Aerospace, XIDA, and upcoming Space programmes.",
+  "business": "Provides technology, engineering solutions, and products primarily focused on Defence, Aerospace Manufacturing, XIDA, and Space sectors.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹705.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Retained Revenue",
+    "value": "₹378.9 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹39.3 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PBT",
+    "value": "~₹70.8 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "~₹32.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹359.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Retained Revenue",
+    "value": "₹195.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹11.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "~₹47.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Defence H1 FY27 Revenue",
+    "value": "₹252.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "XIDA H1 FY27 Revenue",
+    "value": "₹97.9 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Cloud Wave Q2 FY27 Revenue",
+    "value": "₹16.5 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "H1 revenue up 46% YoY to ₹252.7 Cr; Q2 EBITDA of ₹22.5 Cr at 17.6% margin."
+   },
+   {
+    "name": "XIDA",
+    "comment": "H1 revenue up 55% YoY to ₹97.9 Cr; restructuring completes in Q3 FY27."
+   },
+   {
+    "name": "Aerospace",
+    "comment": "Aerospace H1 revenue reported at ₹23.1 Cr including Cloud Wave."
+   },
+   {
+    "name": "Space",
+    "comment": "First revenue expected in FY28."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Space revenue",
+    "target": "First revenue expected in FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "16 new defence orders worth ₹80.3 Cr (~₹730 Cr production potential) since Q1 results",
+  "demand": "Growing demand in Defence, XIDA, and Aerospace sectors",
+  "margins": "",
+  "customers": [
+   "DRDO",
+   "PSU",
+   "MoD",
+   "OEM"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Defence Growth",
+   "Portfolio Restructuring",
+   "Cloud Wave Consolidation"
+  ]
+ }
+}

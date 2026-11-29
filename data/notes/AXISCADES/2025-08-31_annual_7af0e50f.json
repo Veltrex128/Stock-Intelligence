@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28212_AXISCADES_2024_2025_A_4993432_02092025194322.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28212_AXISCADES_2024_2025_A_4993432_02092025194322.pdf",
+ "note": {
+  "summary": "AXISCADES delivered a robust performance in FY25, achieving 8% year-over-year growth in consolidated revenue from operations and a significant increase in profitability. The company is strategically expanding in high-growth areas such as tool design, tool manufacturing, and Maintenance, Repair & Overhaul (MRO), with India's most advanced MRO hub under development at Devanahalli.",
+  "business": "AXISCADES is a technology solutions provider focused on engineering design services, product engineering, electronics, semiconductor, and artificial intelligence systems, serving core verticals like Aerospace, Defence, and ESAI (Electronics, Semiconductor & Artificial Intelligence).",
+  "plants": "India's most advanced MRO hub under development at Devanahalli.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,031 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹955 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹156 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹133 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹75.3 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹33.4 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Delivered steady growth and maintained healthy margins, with revenue reaching ₹303 Cr in FY25 (up 16% YoY) and EBITDA of ₹45 Cr."
+   },
+   {
+    "name": "Defence",
+    "comment": "Sustained strong revenue momentum with revenue at ₹322 Cr in FY25 and EBITDA at ₹45 Cr, driven by production revenues across fighter aircraft, surveillance systems, and radar programs."
+   },
+   {
+    "name": "Electronics, Semiconductor & Artificial Intelligence (ESAI)",
+    "comment": "Posted resilient performance with revenues bouncing back to ₹145 Cr in FY25 (up 16% YoY) and EBITDA of ₹32 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "ESAI vertical revenue target",
+    "target": "Become a ₹500-crore vertical before FY2027"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong AI demand and rising semiconductor capex in India.",
+  "margins": "Consolidated EBITDA margin stood at approximately 15.1% in FY25 (with adjusted EBITDA at ₹156 Cr excluding ₹13.7 crore of one-off expenses); PAT margin at 7.2% for FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Human Resource Risk (increase in attrition rate)",
+   "Competition Risk (competition from other players)",
+   "Compliance Risk (changes in laws, regulations, and policies)"
+  ],
+  "themes": [
+   "Atmanirbhar Bharat",
+   "Semiconductor capex in India",
+   "Artificial Intelligence"
+  ]
+ }
+}

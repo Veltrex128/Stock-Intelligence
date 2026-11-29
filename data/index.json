@@ -308,6 +308,43 @@
   "file": "AWL"
  },
  {
+  "symbol": "AXISCADES",
+  "industry": "Capital Goods",
+  "name": "AXISCADES Technologies Limited",
+  "oneLiner": "AXISCADES provides technology solutions, engineering services, and manufacturing products focusing on defense, aerospace, electronics, semiconductor, and AI sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Defense Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Portfolio Restructuring",
+    "kind": "neu"
+   },
+   {
+    "t": "Manufacturing Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Cloud Wave Consolidation",
+    "kind": "pos"
+   },
+   {
+    "t": "High Leverage Debt",
+    "kind": "neg"
+   },
+   {
+    "t": "Loss-making Unit Exit",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795980407261,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AXISCADES"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

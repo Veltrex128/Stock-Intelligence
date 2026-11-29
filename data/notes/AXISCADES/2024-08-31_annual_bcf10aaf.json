@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25143_AXISCADES_2023_2024_260820241326.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25143_AXISCADES_2023_2024_260820241326.pdf",
+ "note": {
+  "summary": "AXISCADES delivered consolidated revenue from operations of ₹952 Cr in FY24, a 17% increase YoY, driven by strong performances in the aerospace, automotive, and energy verticals. Net profit for FY24 stood at ₹33 Cr compared to a loss of ₹5 Cr in FY23, while EBITDA reached ₹130 Cr.",
+  "business": "Technology-focused engineering solutions provider catering to aerospace, defence, automotive, energy, heavy engineering, and semiconductor sectors.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹952 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹814 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹130 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹124 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹33 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "-₹5 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Accounted for 30% of total revenue in FY24, growing 28% to ₹285 Cr."
+   },
+   {
+    "name": "Defence",
+    "comment": "Products & Solutions (Defence) segment revenue reached ₹258 Cr, up 8% YoY."
+   },
+   {
+    "name": "Automotive",
+    "comment": "Revenue reached ₹103 Cr, growing significantly from ₹35 Cr in FY23."
+   },
+   {
+    "name": "Energy",
+    "comment": "Revenue grew 79% to ₹33 Cr, bolstered by the acquisition of EPCOGEN."
+   },
+   {
+    "name": "Heavy Engineering",
+    "comment": "Revenue declined 11% to ₹152 Cr due to slowdown in the US region."
+   },
+   {
+    "name": "Semiconductors / Product Engineering Services",
+    "comment": "Revenue decreased by 2% to ₹125 Cr due to customer-end inventory buildup."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Semiconductor vertical revenue",
+    "target": "May be flat until H1 FY25, after which growth is expected to normalise"
+   }
+  ],
+  "launches": [
+   "Autonomous aerial robotics controllers",
+   "Edge AI rocks",
+   "Man Portable Counter Drone System"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹749 Cr",
+  "demand": "Strong order pipeline and export opportunities in defence; slowdown in heavy engineering in the US region",
+  "margins": "EBITDA margin at 13.7% in FY24; Net profit margin at 3% in FY24",
+  "customers": [
+   "Indian Army",
+   "World's largest phone and consumer electronics manufacturer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Technology changes",
+   "Cyber security risk",
+   "Human resource risk (attrition rate)",
+   "Competition risk"
+  ],
+  "themes": [
+   "Engineering Services",
+   "Defence Production",
+   "Acquisitions"
+  ]
+ }
+}

@@ -171,5 +171,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:25:21+00:00"
+ },
+ "AXISCADES": {
+  "seen": {
+   "seq:106867372": "2026-11-20_transcript_9ce67fa8.json",
+   "seq:106859430": "2026-11-13_presentation_2ed26e18.json",
+   "seq:106751145": "2026-08-20_transcript_80e61a17.json",
+   "seq:106741960": "2026-08-13_presentation_9dc3f89a.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31545_AXISCADES_2025_2026_A_27281175_05092026164206.pdf": "2026-08-31_annual_676e3212.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28212_AXISCADES_2024_2025_A_4993432_02092025194322.pdf": "2025-08-31_annual_7af0e50f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25143_AXISCADES_2023_2024_260820241326.pdf": "2024-08-31_annual_bcf10aaf.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:26:38+00:00"
  }
 }

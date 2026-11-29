@@ -1,0 +1,124 @@
+{
+ "v": 3,
+ "key": "seq:106867372",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-20",
+ "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_20112026150512_TranscriptQ2FY27.pdf",
+ "note": {
+  "summary": "AXISCADES reported a consolidated Q2 FY27 revenue of ₹359.1 Cr, up 20% year-on-year, driven by strong performances in defense and XiDA verticals, alongside the strategic acquisition and consolidation of Cloud Wave. The company is advancing through phases of the Akkodis divestment, which has brought significant guaranteed payouts and debt reduction plans. Management guided for sequential revenue growth in Q3 and Q4, targeting an EBITDA margin of around 15% in Q3 and 20% in Q4 for the continuing business.",
+  "business": "Technology solutions, engineering, and product development services provider focusing on defense, aerospace, and digital solutions.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Consolidated revenue",
+    "value": "₹359.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Retained business revenue",
+    "value": "₹195.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cloud Wave revenue contribution",
+    "value": "₹16.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated revenue (H1)",
+    "value": "₹705.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Retained revenue (H1)",
+    "value": "₹378.9 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Defense H1 revenue",
+    "value": "₹252.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Defense Q2 EBITDA",
+    "value": "₹52.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "XiDA H1 revenue",
+    "value": "₹97.9 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Aerospace H1 revenue",
+    "value": "₹23.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Reported profit after tax",
+    "value": "₹47.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross borrowing",
+    "value": "₹624 Cr",
+    "period": "As of 30th September 2026"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹556 Cr",
+    "period": "As of 30th September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "Grew H1 revenue 46% to ₹252.7 Cr, with Q2 EBITDA of ₹52.5 Cr at a 17.6% margin."
+   },
+   {
+    "name": "XiDA",
+    "comment": "Grew H1 revenue 55% to ₹97.9 Cr at a 27.6% EBITDA margin, with Q2 revenue up 47% on new customer wins."
+   },
+   {
+    "name": "Aerospace",
+    "comment": "Delivered ₹23.1 Cr of revenue in the first half."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Q3 EBITDA margin",
+    "target": "15-16%"
+   },
+   {
+    "item": "Q4 EBITDA margin",
+    "target": "20%"
+   },
+   {
+    "item": "Defense forecast visibility",
+    "target": "₹5,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Akkodis divestment (Phase 1 closed, Phase 2 in progress)",
+   "ADD Solutions offered for solvent liquidation"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand driven by defense, XiDA, and aerospace verticals with high visibility.",
+  "margins": "Targeting 20% EBITDA margin at vertical levels (XiDA, defense, and aerospace) from Q3 FY27 onwards.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Akkodis"
+  ],
+  "risks": [],
+  "themes": [
+   "Divestment and restructuring",
+   "Acquisitions and integration",
+   "Debt reduction"
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "seq:106741960",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_13082026165732_ACTLQ1FY27InvestorPresentation_Signed.pdf",
+ "note": {
+  "summary": "AXISCADES reported a record overall revenue of ₹346.7 crore for Q1 FY27, up 42.2% year-on-year, driven by strong growth in retained operations and ongoing structural transformations. The company is advancing its transition into Aerospace Manufacturing, Defence Systems, XIDA, and Spacetech, supported by the divestment of its engineering services business to Akkodis.",
+  "business": "Technology and engineering solutions provider focusing on aerospace, defence, XIDA (electronics, AI and semiconductor equipment), and space sectors.",
+  "plants": "CAM (Center for Advanced Manufacturing): 240,000 sq ft facility on a 20-acre campus at Devanahalli.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹346.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Retained Revenue",
+    "value": "₹183.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalised EBITDA",
+    "value": "₹41.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalised EBITDA Margin",
+    "value": "11.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalised PBT",
+    "value": "₹23.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalised PAT",
+    "value": "₹20.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Discontinued Operations Revenue",
+    "value": "₹163.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Defence Solutions Revenue",
+    "value": "₹125.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "XiDA Revenue",
+    "value": "₹49.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Aerospace Revenue",
+    "value": "₹6.1 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence Solutions",
+    "comment": "Revenue more than doubled year-on-year to ₹125.0 Cr; underlying EBITDA margin at 9.7%."
+   },
+   {
+    "name": "XiDA (formerly ESAI)",
+    "comment": "Best-performing stream with revenue of ₹49.5 Cr and an EBITDA margin of 29.7%."
+   },
+   {
+    "name": "Aerospace",
+    "comment": "New reconstituted stream with ₹6.1 Cr revenue and build phase ahead of scale."
+   },
+   {
+    "name": "Add Solutions",
+    "comment": "Remains loss-making with an EBITDA loss of ₹4.84 Cr and a PAT loss of ₹6.72 Cr; action plan under way."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Proforma annualised revenue for FY27",
+    "target": "₹1,377 Cr"
+   },
+   {
+    "item": "Proforma annualised EBITDA for FY27",
+    "target": "₹270 Cr"
+   },
+   {
+    "item": "Aerospace Platform annualised run rate by Q4 FY27",
+    "target": "₹375+ Cr revenue and ₹84 Cr EBITDA"
+   }
+  ],
+  "launches": [
+   "Space division"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Normalised EBITDA margin of 11.8% for Q1 FY27",
+  "customers": [
+   "world's largest semiconductor equipment manufacturing company",
+   "world's largest AI and hyperscale technology company"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Akkodis"
+  ],
+  "risks": [
+   "Add Solutions remaining loss-making drag"
+  ],
+  "themes": [
+   "Divestment and Restructuring",
+   "Aerospace and Defence Expansion",
+   "XIDA and Spacetech Growth"
+  ]
+ }
+}

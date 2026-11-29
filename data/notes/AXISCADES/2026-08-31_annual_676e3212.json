@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31545_AXISCADES_2025_2026_A_27281175_05092026164206.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31545_AXISCADES_2025_2026_A_27281175_05092026164206.pdf",
+ "note": {
+  "summary": "AXISCADES reported a consolidated revenue of ₹1,158.95 crore for FY2026, marking a 12.4% increase over FY2025. EBITDA grew by 24.6% to ₹177.51 crore with margin expansion, though profit after tax slightly declined to ₹72.07 crore due to higher tax expenses and exceptional items.",
+  "business": "Provides technology services and solutions, engineering capabilities, and defense systems.",
+  "plants": "Satellite bus manufacturing facilities.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,158.95 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,030.72 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹177.51 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹142.44 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹72.07 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹75.28 Cr",
+    "period": "FY2025"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Revenue increased by 24.7% to ₹377.70 crore; segment result grew by 90.9% to ₹82.86 crore with a margin of 21.9%."
+   },
+   {
+    "name": "Technology Services and Solutions (TSS)",
+    "comment": "Revenue increased by 7.3% to ₹781.30 crore; segment result contracted by 8.0% to ₹66.36 crore yielding a margin of 8.5%."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹134 crore",
+  "orderBook": "",
+  "demand": "Demand remains supported by large aircraft backlogs and fleet utilisation.",
+  "margins": "EBITDA margin expanded 150 basis points to 15.32% in FY2026 from 13.82% in FY2025.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global supply-chain, energy-price and weather risks",
+   "Customer qualification and execution dependence",
+   "Monetary conditions, higher expected policy rate paths, and rising long-term sovereign yields"
+  ],
+  "themes": [
+   "Defence indigenisation",
+   "Power 930 roadmap",
+   "Portfolio restructuring and divestments"
+  ]
+ }
+}

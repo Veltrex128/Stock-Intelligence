@@ -1,0 +1,389 @@
+{
+ "symbol": "AXISCADES",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980407261,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-20",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_20112026150512_TranscriptQ2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_13112026183003_InvestorPresentation13112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31545_AXISCADES_2025_2026_A_27281175_05092026164206.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-20",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_20082026171131_TranscriptQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_13082026165732_ACTLQ1FY27InvestorPresentation_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28212_AXISCADES_2024_2025_A_4993432_02092025194322.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25143_AXISCADES_2023_2024_260820241326.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AXISCADES",
+  "name": "AXISCADES Technologies Limited",
+  "sector": "Capital Goods · Aerospace & Defense / Technology Solutions",
+  "oneLiner": "AXISCADES provides technology solutions, engineering services, and manufacturing products focusing on defense, aerospace, electronics, semiconductor, and AI sectors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹359.1 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Retained Business Revenue",
+    "value": "₹195.6 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Reported PAT",
+    "value": "₹47.3 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Defense H1 Revenue",
+    "value": "₹252.7 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "XiDA H1 Revenue",
+    "value": "₹97.9 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Gross Borrowing",
+    "value": "₹624 Cr",
+    "sub": "As of 30th Sep 2026"
+   }
+  ],
+  "model": {
+   "summary": "AXISCADES is transitioning into a manufacturing-heavy model following the divestment of its core engineering services business to Akkodis. The company focuses on high-growth segments including Defense, Aerospace, and XiDA (Electronics, AI, and Semiconductor equipment), alongside planned Space sector programs. Revenue is driven by specialized product engineering, embedded solutions, and defense production contracts.",
+   "howMoney": "Monetizes through product engineering services, defense systems manufacturing, electronic design, and digital technology solutions under structured contracts and production orders.",
+   "customers": "Serves defense establishments, PSUs, ministries, global OEMs, aerospace primes, and major technology and semiconductor enterprises.",
+   "moat": "Deep domain expertise in mission-critical defense systems, specialized aerospace engineering, advanced electronics, and proprietary intellectual property in edge AI and counter-drone systems."
+  },
+  "segments": [
+   {
+    "name": "Defense",
+    "offerings": "Defense systems, surveillance systems, radar programs, fighter aircraft components, Man Portable Counter Drone Systems",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Delivered strong H1 FY27 revenue of ₹252.7 Cr with high visibility and recurring new order wins."
+   },
+   {
+    "name": "XiDA (formerly ESAI)",
+    "offerings": "Electronics, Semiconductor Equipment, Artificial Intelligence, Edge AI rocks",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Headquartered in the US; recorded robust H1 FY27 revenue of ₹97.9 Cr with strong EBITDA margins."
+   },
+   {
+    "name": "Aerospace",
+    "offerings": "Aerospace manufacturing, tool design, tool manufacturing, MRO services, Autonomous aerial robotics controllers",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Includes Cloud Wave contribution; building scale via the Center for Advanced Manufacturing (CAM) at Devanahalli."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material & Component Sourcing",
+    "what": "Procuring specialized electronics, semiconductor components, and aerospace-grade materials.",
+    "role": "in-house",
+    "players": "Global semiconductor and electronics suppliers"
+   },
+   {
+    "stage": "Design & Engineering R&D",
+    "what": "Product engineering, embedded electronics design, tool design, and AI software development.",
+    "role": "in-house",
+    "players": "AXISCADES R&D teams, Mistral"
+   },
+   {
+    "stage": "Manufacturing & Assembly",
+    "what": "Producing defense systems, satellite buses, aerospace components, and electronic hardware.",
+    "role": "in-house",
+    "players": "Center for Advanced Manufacturing (CAM) at Devanahalli"
+   },
+   {
+    "stage": "Testing & Integration",
+    "what": "Quality assurance, compliance, and systems integration for defense and aerospace deployment.",
+    "role": "in-house",
+    "players": "AXISCADES testing facilities"
+   },
+   {
+    "stage": "Maintenance, Repair & Overhaul (MRO)",
+    "what": "Lifecycle support and advanced MRO services for aerospace and defense equipment.",
+    "role": "in-house",
+    "players": "Devanahalli MRO hub"
+   },
+   {
+    "stage": "End Distribution & Deployment",
+    "what": "Delivery of finished products to defense forces, PSUs, and global technology OEMs.",
+    "role": "partner",
+    "players": "MoD, Indian Army, global OEMs"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global semiconductor manufacturers",
+    "Raw material providers"
+   ],
+   "customers": [
+    "DRDO",
+    "PSU",
+    "MoD",
+    "OEM",
+    "Indian Army",
+    "World's largest semiconductor equipment manufacturing company",
+    "World's largest AI and hyperscale technology company",
+    "World's largest phone and consumer electronics manufacturer"
+   ],
+   "competitors": [
+    {
+     "name": "Other engineering and defense technology solution providers",
+     "note": "Competes in defense contracting and product engineering services."
+    }
+   ],
+   "partners": [
+    "Akkodis"
+   ],
+   "regulators": [
+    "Ministry of Defence (MoD)",
+    "SEBI",
+    "Stock Exchanges (NSE/BSE)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Defense Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Portfolio Restructuring",
+    "kind": "neu"
+   },
+   {
+    "t": "Manufacturing Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Cloud Wave Consolidation",
+    "kind": "pos"
+   },
+   {
+    "t": "High Leverage Debt",
+    "kind": "neg"
+   },
+   {
+    "t": "Loss-making Unit Exit",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 955.0,
+    "ebitda": 133.0,
+    "pat": 33.4,
+    "ebitdaMargin": 13.9,
+    "highlights": [
+     "Revenue grew 17% YoY driven by aerospace, automotive, and energy verticals.",
+     "Turned profitable with PAT of ₹33 Cr compared to a loss in FY23.",
+     "Aerospace accounted for 30% of total revenue growing 28% to ₹285 Cr."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1030.7,
+    "ebitda": 142.4,
+    "pat": 75.3,
+    "ebitdaMargin": 13.8,
+    "highlights": [
+     "Consolidated revenue grew 8% YoY with strong performance in Aerospace and Defence.",
+     "Defence revenue reached ₹322 Cr driven by fighter aircraft, surveillance systems, and radar programs.",
+     "PAT more than doubled to ₹75.3 Cr."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1159.0,
+    "ebitda": 177.5,
+    "pat": 72.1,
+    "ebitdaMargin": 15.3,
+    "highlights": [
+     "Consolidated revenue increased 12.4% YoY to ₹1,158.95 Cr.",
+     "Defence revenue increased 24.7% to ₹377.70 Cr.",
+     "EBITDA margin expanded to 15.32% while PAT slightly declined due to higher tax expenses and exceptional items."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional engineering services and diversified engineering provider",
+    "to": "Manufacturing-heavy model focusing on Aerospace Manufacturing, Defence Systems, XIDA, and Space sectors",
+    "why": "Divestment of core engineering services business to Akkodis and strategic pivot towards high-value manufacturing and defense production under Power 930 roadmap."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Autonomous aerial robotics controllers",
+    "detail": "Launched as part of technology solutions expansion."
+   },
+   {
+    "fy": "FY24",
+    "item": "Edge AI rocks",
+    "detail": "Product engineering solutions release."
+   },
+   {
+    "fy": "FY24",
+    "item": "Man Portable Counter Drone System",
+    "detail": "New product offering in the defense portfolio."
+   },
+   {
+    "fy": "Q1 FY27",
+    "item": "Space division",
+    "detail": "New segment established with first revenue expected in FY28."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "Q1 FY27",
+    "item": "Engineering Services business",
+    "detail": "Divested to Akkodis and accounted for as discontinued operations under Ind AS 105."
+   },
+   {
+    "fy": "Q1 FY27",
+    "item": "ADD Solutions",
+    "detail": "Non-core European unit targeted for solvent liquidation due to ongoing losses."
+   }
+  ],
+  "winners": [
+   {
+    "item": "Defence Vertical",
+    "why": "Delivered stellar growth with H1 FY27 revenue up 46% YoY to ₹252.7 Cr and strong order inflows backed by ₹5,000 Cr forecast visibility."
+   },
+   {
+    "item": "XiDA (formerly ESAI)",
+    "why": "Emerged as the best-performing stream with H1 FY27 revenue up 55% YoY to ₹97.9 Cr at high EBITDA margins exceeding 27-33%."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "ADD Solutions",
+    "why": "European unit suffered persistent operational losses and EBITDA drag before being scheduled for solvent liquidation."
+   },
+   {
+    "item": "Heavy Engineering / US segment",
+    "why": "Experienced demand softness and slowdown in the US region."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Divestment and restructuring",
+    "said": "Progressing through phases of the Akkodis divestment and liquidating non-core loss-making European operations like ADD Solutions.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Defence Growth & Power 930",
+    "said": "Scaling up manufacturing capacities with massive multi-year defense order books and robust targets towards FY30.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Cloud Wave Acquisition",
+    "said": "Successfully consolidated Cloud Wave to bolster aerospace and digital solutions revenue contributions.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Proforma Annualised Revenue",
+    "target": "₹1,377 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY30 PAT target (Power 930)",
+    "target": "₹960 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "ESAI/XiDA vertical revenue",
+    "target": "Become a ₹500-crore vertical before FY2027",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Broadly mentioned ₹1,600 crore for facilities and ₹600 crore for acquisition cost under the Power 930 roadmap; PPE rose by ₹40 Cr in Q1 FY27.",
+   "balanceSheet": "Gross borrowing of ₹624 Cr and net debt of ₹556 Cr as of September 30, 2026, alongside ₹81 Cr of cash in Q1 FY27.",
+   "dividends": "Not specified in the research notes.",
+   "mna": "Strategic acquisition and consolidation of Cloud Wave completed; divestment of Engineering Services to Akkodis."
+  },
+  "watch": [
+   {
+    "metric": "Retained vs Discontinued Operations Performance",
+    "why": "To track the underlying growth and margin profile of the new manufacturing-heavy core business post-Akkodis divestment."
+   },
+   {
+    "metric": "Defence Order Execution and Inflows",
+    "why": "Key driver of long-term revenue visibility given the large ₹5,000 Cr defense pipeline."
+   },
+   {
+    "metric": "Debt and Borrowing Levels",
+    "why": "Monitoring gross borrowings (₹624 Cr) and net debt reduction plans utilizing Akkodis divestment payouts."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Unwinding balance sheet positions and hedge provisions due to Ind AS 105 restructuring.",
+    "sev": "high"
+   },
+   {
+    "risk": "Customer qualification, execution dependencies, and global supply chain disruptions.",
+    "sev": "med"
+   },
+   {
+    "risk": "Human resource risk relating to talent retention and attrition rates.",
+    "sev": "med"
+   }
+  ],
+  "bull": "AXISCADES is successfully transforming into a high-margin, manufacturing-led entity focusing on high-growth sectors like Defence, XiDA, Aerospace, and Spacetech. Backed by a massive ₹5,000 Cr defense forecast visibility, strong double-digit growth in XiDA, guaranteed payouts from the Akkodis divestment for debt reduction, and state-of-the-art facilities like the Devanahalli campus, the company is poised for aggressive scale and margin expansion.",
+  "bear": "The company carries significant debt (gross borrowings of ₹624 Cr) and is undergoing complex corporate restructuring under Ind AS 105 following the Akkodis divestment. Past drags from loss-omatous non-core units like ADD Solutions, execution risks on aggressive long-term targets like Power 930, and high customer concentration in defense and PSUs could weigh on near-term profitability.",
+  "basis": "This company report was built by an AI model from 7 filings including annual reports (FY24, FY25, FY26) and quarterly transcripts/presentations (Q1 FY27, Q2 FY27).",
+  "confidence": "high"
+ }
+}

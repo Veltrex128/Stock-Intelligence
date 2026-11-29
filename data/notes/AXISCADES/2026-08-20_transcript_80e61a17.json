@@ -1,0 +1,151 @@
+{
+ "v": 3,
+ "key": "seq:106751145",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-20",
+ "url": "https://nsearchives.nseindia.in/corporate/AXISCADES_20082026171131_TranscriptQ1FY27.pdf",
+ "note": {
+  "summary": "AXISCADES reported its Q1 FY27 results reflecting the divestment of its Engineering Services business to Akkodis as discontinued operations under Ind AS 105. Continuing operations grew revenues by 94% year-on-year to ₹183 Cr, while the company focuses on manufacturing, defense, and the XiDA business, alongside plans to exit the non-core European unit ADD Solutions.",
+  "business": "Technology solutions provider engaged in defense, aerospace manufacturing, product engineering, and electronics, pivoting towards a manufacturing-heavy model following the divestment of its core engineering services business.",
+  "plants": "Capacity built on the ground for the Power 930 ramp-up; property, plant and equipment rose by ₹40 Cr in the quarter.",
+  "numbers": [
+   {
+    "metric": "Continuing operations revenue",
+    "value": "₹183 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Discontinued operations revenue",
+    "value": "₹163 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA (combined)",
+    "value": "₹27.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported PAT loss",
+    "value": "₹14.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalized EBITDA",
+    "value": "₹41 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalized PBT",
+    "value": "₹23.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalized PAT",
+    "value": "₹20.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Manufacturing aerospace revenue",
+    "value": "₹6.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mistral revenue",
+    "value": "₹122 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ADD Solutions EBITDA loss",
+    "value": "₹4.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ADD Solutions PAT loss",
+    "value": "₹6.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash on balance sheet",
+    "value": "₹81 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Defense business revenue",
+    "value": "₹125 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Defense business EBITDA",
+    "value": "₹13 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "XiDA revenue",
+    "value": "₹49.5 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "Delivered record ₹125 crores in revenue, up 112%, with an underlying EBITDA of ₹13 crores."
+   },
+   {
+    "name": "XiDA (formerly ESAI)",
+    "comment": "Headquartered in the United States, recorded ₹49.5 crores in revenue up 63% year-on-year at a 33% EBITDA margin."
+   },
+   {
+    "name": "Mistral",
+    "comment": "Delivered ₹122 crores of revenue at about 14.5% EBITDA margin."
+   },
+   {
+    "name": "ADD Solutions",
+    "comment": "Non-core European unit recording losses, targeted for exit by Q4 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Revenue (Continuing operations on annualized pro forma basis)",
+    "target": "₹1,377 Cr"
+   },
+   {
+    "item": "Defense business growth rate",
+    "target": "Over 75% year-on-year over the next several years"
+   },
+   {
+    "item": "ESAI/XiDA business growth rate",
+    "target": "Over 100% this year"
+   },
+   {
+    "item": "FY30 PAT target (Power 930)",
+    "target": "₹960 Cr"
+   }
+  ],
+  "launches": [
+   "Manufacturing pivot and scaling up of aerospace manufacturing backbone"
+  ],
+  "exits": [
+   "ADD Solutions (European unit closure targeted by Q4 of FY27)",
+   "Divestment of Engineering Services business to Akkodis"
+  ],
+  "capex": "Broadly mentioned ₹1,600 crore for facilities and ₹600 crore for acquisition cost under Power 930",
+  "orderBook": "₹4,500 crores plus of assured defense forecast visibility",
+  "demand": "Strong demand in defense and aerospace manufacturing verticals",
+  "margins": "Normalized EBITDA margin at 11.8% for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Unwinding balance sheet positions as per Ind AS 105 resulting in costs and hedge provisions",
+   "Loss-making non-core European unit ADD Solutions"
+  ],
+  "themes": [
+   "Divestment",
+   "Manufacturing Pivot",
+   "Defense Growth",
+   "Power 930"
+  ]
+ }
+}

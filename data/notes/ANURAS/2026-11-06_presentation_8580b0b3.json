@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "seq:106850565",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ANURAS_06112026160341_ARILSLDSTX20261106078InvestorPresentation.pdf",
+ "note": {
+  "summary": "Anupam Rasayan is a specialty chemical manufacturer focused on custom synthesis, agrochemicals, pharmaceuticals, and performance materials. The company has recently expanded its platform through the acquisition of Bliss GVS Pharma and Jayhawk Fine Chemicals, aiming for vertical integration and entry into regulated markets.",
+  "business": "Specialty chemical manufacturer specializing in custom synthesis, advanced CDMO services, and pharmaceutical formulations.",
+  "plants": "14 manufacturing plants with a total capacity of 200,000+ MT for specialty chemicals and 4,800+ million units for pharmaceutical formulations.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹821 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax",
+    "value": "₹65 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "value": "₹328 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Anupam Rasayan India (Standalone)",
+    "comment": "Custom manufacturing platform"
+   },
+   {
+    "name": "Tanfac Industries",
+    "comment": "Fluorine chemistry and backward integration"
+   },
+   {
+    "name": "Jayhawk Fine Chemicals",
+    "comment": "Advanced CDMO platform"
+   },
+   {
+    "name": "Bliss GVS Pharma",
+    "comment": "Finished formulations platform"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "3 new products in Q2 FY27"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Increasing demand across key business segments",
+  "margins": "25% EBITDA margin for Q2 FY27",
+  "customers": [
+   "55+ MNCs",
+   "US-based speciality metal manufacturer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings",
+   "Competition",
+   "Economic growth",
+   "Government policies",
+   "Interest and fiscal costs"
+  ],
+  "themes": [
+   "Custom Synthesis",
+   "Vertical Integration",
+   "Regulated Markets",
+   "ESG",
+   "Inorganic Growth"
+  ]
+ }
+}

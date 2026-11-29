@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106850475",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ANURAS_06112026154649_ARILSLDSTX20261106077PressRelease.pdf",
+ "note": {
+  "summary": "Anupam Rasayan reported its highest-ever quarterly consolidated revenue of ₹821 Cr in Q2 FY27, representing an 11% YoY growth. The company achieved a 41% YoY increase in EBITDA to ₹202 Cr and successfully acquired a 50.07% stake in Bliss GVS Pharma to expand its pharmaceutical capabilities.",
+  "business": "Custom synthesis and manufacturing of specialty chemicals, operating in Life Science related Specialty Chemicals (Agrochemicals, Personal Care, Pharmaceuticals) and Performance Materials (Electronics, EV Chemicals, Polymers).",
+  "plants": "14 manufacturing facilities: 6 in Gujarat, 6 in Maharashtra, 1 in Tamil Nadu, and 1 in the U.S., with an aggregate installed capacity of ~2,00,000+ MT for specialty chemicals and 4,800+ Mn units for pharmaceutical formulations.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹821 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹65 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Revenue",
+    "value": "₹1,489 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹377 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹116 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Life Science related Specialty Chemicals",
+    "comment": "Includes Agrochemicals, Personal Care, and Pharmaceuticals."
+   },
+   {
+    "name": "Performance Materials",
+    "comment": "Includes Electronics, EV Chemicals, and Polymers."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "EBITDA margin was 25% for both Q2 FY27 and H1 FY27.",
+  "customers": [
+   "200+ domestic and international customers",
+   "US-based speciality metal manufacturer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Significant changes in the economic environment in India and overseas",
+   "Tax laws",
+   "Inflation",
+   "Litigation"
+  ],
+  "themes": [
+   "Custom synthesis",
+   "Pharmaceutical expansion",
+   "Geological resources sector entry",
+   "Acquisition of Bliss GVS Pharma"
+  ]
+ }
+}

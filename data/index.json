@@ -1849,6 +1849,43 @@
   "file": "ANTHEM"
  },
  {
+  "symbol": "ANURAS",
+  "industry": "Chemicals",
+  "name": "Anupam Rasayan India Limited",
+  "oneLiner": "Manufacturer of specialty chemicals and pharmaceutical formulations focused on custom synthesis and manufacturing for global life science and performance material companies.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Custom Synthesis CDMO",
+    "kind": "pos"
+   },
+   {
+    "t": "Inorganic Growth Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt-funded Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Revenue Cyclicality",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795989529500,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ANURAS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

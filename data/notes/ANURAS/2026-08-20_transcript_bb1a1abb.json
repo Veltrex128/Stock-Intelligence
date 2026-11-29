@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106751211",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ANURAS_20082026173857_ARILSLDSTX20260820046Transcriptofearningscall.pdf",
+ "note": {
+  "summary": "Anupam Rasayan reported a strong Q1 FY27 with 36% year-on-year revenue growth to ₹668 Cr and a 35% increase in EBITDA to ₹175 Cr. The company is strategically diversifying into pharma and performance materials while integrating the Jayhawk acquisition and maintaining a disciplined approach to capital expenditure.",
+  "business": "Chemical manufacturing company specializing in custom synthesis and manufacturing of specialty chemicals for agrochemicals, pharma, and performance materials.",
+  "plants": "Existing Anupam platform and Jayhawk facilities; specific capacity details not disclosed.",
+  "numbers": [
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹668 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹655 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹175 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹51 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Cash Profit",
+    "value": "₹64 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Agro business",
+    "comment": "Showing signs of recovery."
+   },
+   {
+    "name": "Pharma and Performance Materials",
+    "comment": "Increasing business diversification."
+   },
+   {
+    "name": "Jayhawk",
+    "comment": "Contributed 20-22% of revenue in Q1 FY27 with 19-20% EBITDA margins."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Standalone EBITDA Margin",
+    "target": "24% to 26%"
+   },
+   {
+    "item": "Consolidated EBITDA Margin",
+    "target": "22% to 24%"
+   }
+  ],
+  "launches": [
+   "New products scheduled for commercialization from FY27 onwards"
+  ],
+  "exits": [],
+  "capex": "₹70 Cr to ₹80 Cr for the near term, primarily for repair, maintenance, and repurposing.",
+  "orderBook": "Cumulative signed LOI and contracts represent approximately ₹18,000 Cr of potential business.",
+  "demand": "Strong demand in emerging high-growth applications; commercialization of new projects expected to begin in FY27.",
+  "margins": "Consolidated EBITDA margins maintained at 26%.",
+  "customers": [
+   "BASQUEVOLT"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Dependency on customer requirements for scaling new opportunities"
+  ],
+  "themes": [
+   "Strategic acquisition integration",
+   "Diversification into pharma and performance materials",
+   "Disciplined capital allocation"
+  ]
+ }
+}

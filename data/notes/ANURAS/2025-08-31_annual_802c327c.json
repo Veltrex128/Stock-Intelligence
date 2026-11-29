@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28360_ANURAS_2024_2025_A_8203534_03092025204139.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28360_ANURAS_2024_2025_A_8203534_03092025204139.pdf",
+ "note": {
+  "summary": "Anupam Rasayan India Limited is a chemical company that reported a consolidated revenue of ₹1,437 Cr for FY25, a slight decline from ₹1,475 Cr in FY24. The company experienced a recovery in Q4 FY25, driven by strong momentum in its Pharma and Polymer segments and contributions from its subsidiary, Tanfac.",
+  "business": "Anupam Rasayan India Limited is engaged in the manufacturing of specialty chemicals, including custom synthesis and manufacturing for global life sciences and specialty chemical companies.",
+  "plants": "The company operates facilities in the Sachin Industrial Area, GIDC, Surat, including a site at Plot No. 2425 (2,550 Sq. Meters).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,437 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,475 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹412 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹160 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹167 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharma",
+    "comment": "Reported strong momentum in FY25."
+   },
+   {
+    "name": "Polymer",
+    "comment": "Reported strong momentum in FY25."
+   },
+   {
+    "name": "Agrochemicals",
+    "comment": "Near doubling of revenues in Q4 FY25."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Growth",
+    "target": "Hopeful of sustainable growth in the coming years."
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Management witnessed recovery in Q4 FY25.",
+  "margins": "Annual consolidated EBITDA margin of 29%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Custom synthesis",
+   "Specialty chemicals",
+   "Geographical diversification"
+  ]
+ }
+}

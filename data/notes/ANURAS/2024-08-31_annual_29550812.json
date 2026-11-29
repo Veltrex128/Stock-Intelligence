@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26169_ANURAS_2023_2024_07092024183143.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26169_ANURAS_2023_2024_07092024183143.pdf",
+ "note": {
+  "summary": "Anupam Rasayan India Limited is a chemical company focused on custom synthesis and manufacturing of specialty chemicals. In FY24, the company faced revenue de-growth due to subdued demand in the agrochemical and pharmaceutical sectors but maintained a healthy EBITDA margin of 27%.",
+  "business": "The company is engaged in the custom synthesis and manufacturing of specialty chemicals, primarily serving the agrochemical and pharmaceutical industries, with an expanding presence in the polymer sector.",
+  "plants": "The company operates multiple manufacturing facilities; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,128.7 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,284.1 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹410.9 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹439.9 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹167.4 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹216.8 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Chemicals",
+    "comment": "The group operates in one revenue segment, though it is diversifying into pharmaceuticals and polymers."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Pharmaceutical segment growth",
+    "target": "Double-digit growth"
+   },
+   {
+    "item": "Polymer business growth",
+    "target": "Double-digit growth in FY25"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "R&D investment as a % of total capex was 1.76% in FY24.",
+  "orderBook": null,
+  "demand": "Subdued demand in the agrochemical and pharmaceutical sectors.",
+  "margins": "EBITDA margin of 27% maintained in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Sector-specific challenges in agrochemicals and pharmaceuticals",
+   "Global economic challenges",
+   "Foreign exchange fluctuations"
+  ],
+  "themes": [
+   "Diversification beyond agrochemicals",
+   "Export-oriented business",
+   "Sustainability and waste management"
+  ]
+ }
+}

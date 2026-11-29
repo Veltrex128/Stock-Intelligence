@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31949_ANURAS_2025_2026_A_9695688_08092026202238.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31949_ANURAS_2025_2026_A_9695688_08092026202238.pdf",
+ "note": {
+  "summary": "Anupam Rasayan India Limited is a chemical company that achieved its highest-ever annual sales and operating cash flow in FY26. Growth was driven by the commercialization of new products, the addition of new multinational customers, and improved asset utilization.",
+  "business": "The company is engaged in the manufacturing of specialty chemicals, focusing on custom synthesis and manufacturing (CSM) for multinational customers.",
+  "plants": "The company operates manufacturing facilities including a site at Sachin Industrial Area, GIDC, Surat (Plot No. 2425, 2550 sq. meters).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,365.5 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,437 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹543 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹412.3 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹222.2 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹160 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Geographical Segments",
+    "comment": "Revenue distribution includes India + SEZ (50%), North America (26%), Rest of world (11%), Japan (7%), Europe (4%), and Singapore (1%) for FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Net Zero",
+    "target": "Scope 2 Net Zero by 2027"
+   },
+   {
+    "item": "Freshwater consumption",
+    "target": "Reduce by 5% to 10% by 2030"
+   }
+  ],
+  "launches": [
+   "New products commercialized in FY26"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Healthy traction across key business verticals",
+  "margins": "EBITDA margin 23% in FY26 (vs 28% in FY25); PAT margin 9% in FY26 (vs 11% in FY25)",
+  "customers": [
+   "New multinational customers added in FY26"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Energy-intensive operations leading to high GHG emissions"
+  ],
+  "themes": [
+   "Sustainability",
+   "Net Zero",
+   "Custom Synthesis and Manufacturing"
+  ]
+ }
+}

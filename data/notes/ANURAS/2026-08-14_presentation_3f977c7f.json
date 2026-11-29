@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106743791",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/ANURAS_14082026122213_ARILSLDSTX20260814043InvestorPresentation.pdf",
+ "note": {
+  "summary": "Anupam Rasayan reported a strong Q1 FY27 with consolidated revenue of ₹667.5 Cr, marking a 36% year-on-year growth. The company continues to expand its global CDMO platform through strategic acquisitions like Jayhawk Fine Chemicals and the ongoing integration of Bliss GVS Pharma.",
+  "business": "Anupam Rasayan is a specialty chemical manufacturer focused on custom synthesis and manufacturing for agrochemicals, pharmaceuticals, personal care, and performance materials.",
+  "plants": "The company operates 8 state-of-the-art manufacturing plants with a total capacity exceeding 2,00,000 MT.",
+  "numbers": [
+   {
+    "metric": "Consolidated Total Revenue",
+    "value": "₹667.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹174.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax",
+    "value": "₹51.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Total Revenue",
+    "value": "₹334.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹115.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Profit After Tax",
+    "value": "₹32.0 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharma Segment",
+    "comment": "Added 1 new intermediate for a new drug."
+   },
+   {
+    "name": "Performance Material Segment",
+    "comment": "Added 2 new products used as monomers for reinforced polyester and high-performance engineering fluid."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "BASQUEVOLT, S.A. revenue opportunity",
+    "target": "Up to ₹2,850 Cr over 10 years"
+   }
+  ],
+  "launches": [
+   "ETFA (Ethyl Trifluoroacetate) using flow chemistry"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand across all segments",
+  "margins": "Consolidated EBITDA margin at 26%",
+  "customers": [
+   "BASQUEVOLT, S.A."
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth",
+   "Domestic and international competition",
+   "Economic growth",
+   "Retention of skilled professionals",
+   "Time and cost over-runs on contracts",
+   "Government policies and regulations"
+  ],
+  "themes": [
+   "Custom Synthesis",
+   "CDMO",
+   "Backward Integration",
+   "Flow Chemistry"
+  ]
+ }
+}

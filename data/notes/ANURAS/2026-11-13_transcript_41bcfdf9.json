@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106859612",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/ANURAS_13112026191211_ARILSLDSTX20261113083Transcriptofearningscall1.pdf",
+ "note": {
+  "summary": "Anupam Rasayan reported strong Q2 FY27 results with a 41% YoY increase in EBITDA, driven by the acquisition of Bliss GVS Pharma and a favorable product mix. The company is focusing on integrating its new business, improving capital efficiency, and expanding its value chain in the API and specialty chemicals space.",
+  "business": "Manufacturer of specialty chemicals, including life science-related chemicals, performance materials, and fluorinated products, now also involved in pharmaceutical formulations via the Bliss GVS acquisition.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Total Income Q2 FY27",
+    "value": "₹821 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Q2 FY27",
+    "value": "₹202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT Q2 FY27",
+    "value": "₹65 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Income H1 FY27",
+    "value": "₹1,489 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA H1 FY27",
+    "value": "₹377 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT H1 FY27",
+    "value": "₹116 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Operating Cash Flow H1 FY27",
+    "value": "₹328 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Life science-related specialty chemicals",
+    "comment": "Contributed 42% of Q2 FY27 revenue."
+   },
+   {
+    "name": "Performance Materials",
+    "comment": "Contributed 28% of Q2 FY27 revenue."
+   },
+   {
+    "name": "Other fluorinated products",
+    "comment": "Contributed 29% of Q2 FY27 revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated Revenue H2 FY27",
+    "target": "₹2,400 Cr - ₹2,500 Cr"
+   },
+   {
+    "item": "Annualized Revenue Run Rate",
+    "target": "₹4,800 Cr - ₹5,000 Cr"
+   },
+   {
+    "item": "Consolidated EBITDA Margin",
+    "target": "22% - 24%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "Not specified",
+  "demand": "Strong demand expected in the second half of the fiscal year.",
+  "margins": "Consolidated EBITDA margin improved to 25% in Q2 FY27 from 19% in Q2 FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bain Capital",
+   "Trust Group",
+   "Investec"
+  ],
+  "risks": [
+   "Revenue cyclicality",
+   "Raw material price volatility"
+  ],
+  "themes": [
+   "Acquisition of Bliss GVS Pharma",
+   "Value chain integration",
+   "Working capital optimization",
+   "Debt-funded expansion"
+  ]
+ }
+}

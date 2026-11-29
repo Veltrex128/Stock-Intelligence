@@ -1,0 +1,354 @@
+{
+ "symbol": "ANURAS",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795989529500,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/ANURAS_13112026191211_ARILSLDSTX20261113083Transcriptofearningscall1.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ANURAS_06112026160341_ARILSLDSTX20261106078InvestorPresentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ANURAS_06112026154649_ARILSLDSTX20261106077PressRelease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31949_ANURAS_2025_2026_A_9695688_08092026202238.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ANURAS_20082026173857_ARILSLDSTX20260820046Transcriptofearningscall.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.in/corporate/ANURAS_14082026122213_ARILSLDSTX20260814043InvestorPresentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28360_ANURAS_2024_2025_A_8203534_03092025204139.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26169_ANURAS_2023_2024_07092024183143.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ANURAS",
+  "name": "Anupam Rasayan India Limited",
+  "sector": "Chemicals · Specialty Chemicals",
+  "oneLiner": "Manufacturer of specialty chemicals and pharmaceutical formulations focused on custom synthesis and manufacturing for global life science and performance material companies.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Income",
+    "value": "₹821 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹202 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹65 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating Cash Flow",
+    "value": "₹328 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "25%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Anupam Rasayan operates as a global CDMO platform specializing in custom synthesis and manufacturing for agrochemicals, pharmaceuticals, and performance materials. The company has aggressively expanded its capabilities through strategic acquisitions like Bliss GVS Pharma and Jayhawk Fine Chemicals to achieve vertical integration. It serves a diverse base of over 200 multinational customers with a focus on high-growth, regulated markets.",
+   "howMoney": "Revenue is generated through custom synthesis and manufacturing contracts for life science chemicals, performance materials, and finished pharmaceutical formulations.",
+   "customers": "Over 200 domestic and international customers, including 55+ MNCs and specific partners like BASQUEVOLT.",
+   "moat": "Extensive manufacturing infrastructure (14 plants), deep expertise in complex chemistries like fluorination and flow chemistry, and long-term strategic relationships with global MNCs."
+  },
+  "segments": [
+   {
+    "name": "Life science-related specialty chemicals",
+    "offerings": "Agrochemicals, Personal Care, and Pharmaceuticals",
+    "sharePct": 42,
+    "trend": "up",
+    "note": "Core segment showing recovery and diversification."
+   },
+   {
+    "name": "Performance Materials",
+    "offerings": "Electronics, EV Chemicals, and Polymers",
+    "sharePct": 28,
+    "trend": "up",
+    "note": "Includes high-performance engineering fluids and monomers."
+   },
+   {
+    "name": "Other fluorinated products",
+    "offerings": "Fluorine-based specialty chemicals",
+    "sharePct": 29,
+    "trend": "up",
+    "note": "Supported by Tanfac Industries for backward integration."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Basic chemical inputs",
+    "role": "partner",
+    "players": "Global chemical suppliers"
+   },
+   {
+    "stage": "R&D and Process Development",
+    "what": "Custom synthesis design",
+    "role": "in-house",
+    "players": "Anupam R&D teams"
+   },
+   {
+    "stage": "Intermediate Manufacturing",
+    "what": "Specialty chemical production",
+    "role": "in-house",
+    "players": "14 manufacturing plants"
+   },
+   {
+    "stage": "Advanced CDMO Services",
+    "what": "Complex molecule synthesis",
+    "role": "in-house",
+    "players": "Jayhawk Fine Chemicals"
+   },
+   {
+    "stage": "Formulation",
+    "what": "Finished pharmaceutical products",
+    "role": "in-house",
+    "players": "Bliss GVS Pharma"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Global supply chain",
+    "role": "partner",
+    "players": "Logistics providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Agro, Pharma, EV, Electronics",
+    "role": "not present",
+    "players": "200+ MNCs"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global chemical commodity providers"
+   ],
+   "customers": [
+    "BASQUEVOLT, S.A.",
+    "US-based speciality metal manufacturer"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic specialty chemical manufacturers",
+     "note": "General industry competition"
+    }
+   ],
+   "partners": [
+    "Bain Capital",
+    "Trust Group",
+    "Investec"
+   ],
+   "regulators": [
+    "Government of India",
+    "Pollution Control Boards"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Custom Synthesis CDMO",
+    "kind": "pos"
+   },
+   {
+    "t": "Inorganic Growth Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt-funded Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Revenue Cyclicality",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1475.0,
+    "ebitda": 410.9,
+    "pat": 167.0,
+    "ebitdaMargin": 27.9,
+    "highlights": [
+     "Revenue de-growth due to subdued demand in agrochemical and pharmaceutical sectors",
+     "Maintained healthy EBITDA margins despite sector headwinds"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1437.0,
+    "ebitda": 412.3,
+    "pat": 160.0,
+    "ebitdaMargin": 28.7,
+    "highlights": [
+     "Recovery in Q4 FY25 driven by Pharma and Polymer segments",
+     "Strong momentum in agrochemicals in Q4"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2365.5,
+    "ebitda": 543.0,
+    "pat": 222.2,
+    "ebitdaMargin": 23.0,
+    "highlights": [
+     "Highest-ever annual sales and operating cash flow",
+     "Growth driven by new product commercialization and new MNC customers"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Agrochemical-heavy custom synthesis",
+    "to": "Diversified CDMO platform including Pharma formulations and Performance Materials",
+    "why": "Strategic acquisitions (Bliss GVS Pharma, Jayhawk Fine Chemicals) and vertical integration"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "ETFA (Ethyl Trifluoroacetate)",
+    "detail": "Produced using flow chemistry"
+   },
+   {
+    "fy": "FY27",
+    "item": "Pharma intermediate",
+    "detail": "New intermediate for a new drug"
+   },
+   {
+    "fy": "FY27",
+    "item": "Performance materials",
+    "detail": "2 new products as monomers for reinforced polyester and high-performance engineering fluid"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Performance Materials",
+    "why": "Strong demand in electronics, EV chemicals, and polymers"
+   },
+   {
+    "item": "Custom Synthesis",
+    "why": "Core competency driving 55+ MNC customer relationships"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Agrochemicals",
+    "why": "Historically prone to cyclical demand volatility"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Acquisition of Bliss GVS Pharma",
+    "said": "Integration is a key focus to expand into regulated pharmaceutical markets",
+    "status": "new"
+   },
+   {
+    "theme": "Custom Synthesis",
+    "said": "Core business model for long-term growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Sustainability",
+    "said": "Focus on Scope 2 Net Zero by 2027",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated Revenue H2 FY27",
+    "target": "₹2,400 Cr - ₹2,500 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Consolidated EBITDA Margin",
+    "target": "22% - 24%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "₹70 Cr to ₹80 Cr for near term (repair, maintenance, repurposing)",
+   "balanceSheet": "Debt-funded expansion via acquisitions",
+   "dividends": null,
+   "mna": "Acquisition of 50.07% stake in Bliss GVS Pharma and Jayhawk Fine Chemicals"
+  },
+  "watch": [
+   {
+    "metric": "Integration of Bliss GVS",
+    "why": "Critical for realizing synergies in the pharma segment"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "why": "Essential to manage debt-funded expansion"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Revenue cyclicality in agrochemicals",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful integration of Bliss GVS and Jayhawk creates a diversified global CDMO powerhouse with high-margin specialty chemical and pharma capabilities.",
+  "bear": "High debt levels from acquisitions combined with potential cyclical downturns in agrochemicals could pressure margins and cash flows.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

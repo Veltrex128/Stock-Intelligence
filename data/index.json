@@ -764,6 +764,47 @@
   "file": "ADANIPOWER"
  },
  {
+  "symbol": "ATGL",
+  "industry": "Oil Gas & Consumable Fuels",
+  "name": "Adani Total Gas Limited",
+  "oneLiner": "Adani Total Gas Limited supplies compressed natural gas (CNG), piped natural gas (PNG), and expands into EV charging and biomass energy.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "City Gas Distribution",
+    "kind": "pos"
+   },
+   {
+    "t": "Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "EV Infrastructure",
+    "kind": "pos"
+   },
+   {
+    "t": "Natural Gas Costs",
+    "kind": "neg"
+   },
+   {
+    "t": "APM Allocation Reduction",
+    "kind": "neg"
+   },
+   {
+    "t": "Currency Depreciation",
+    "kind": "neg"
+   },
+   {
+    "t": "Energy Transition",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795981654031,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ATGL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

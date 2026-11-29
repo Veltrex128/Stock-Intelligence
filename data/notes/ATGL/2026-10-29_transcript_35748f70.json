@@ -1,0 +1,134 @@
+{
+ "v": 3,
+ "key": "seq:106835517",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ATGL2024_29102026230558_ATGL_Investor_Call_Transcript_29102026.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited reported strong operational performance for Q2 FY27 with volumes growing 12% year-on-year to 315 MMSCM and EBITDA increasing 12% to ₹340 Cr, despite significant natural gas cost pressures driven by higher Brent and LNG prices and currency depreciation. For H1 FY27, revenues grew 31% to ₹3,999 Cr and EBITDA rose 3% to ₹621 Cr. The company continues to expand its CGD network, household PNG connections, and EV charging infrastructure while navigating global energy challenges through diversified sourcing and agile pricing.",
+  "business": "City Gas Distribution (CGD) and integrated energy platform providing CNG, PNG, and EV charging infrastructure.",
+  "plants": "One CBG plant producing around 5 to 6 tons, with expansion underway to double production in 5 to 6 months. EV charging installed capacity of 63 megawatts across 5,513 EV charging points.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 volumes",
+    "value": "315 MMSCM",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹340 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 volumes",
+    "value": "618 MMSCM",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹621 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 CNG volume",
+    "value": "223 MMSCM",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PNG volume",
+    "value": "92 MMSCM",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total CNG stations",
+    "value": "723",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PNG household connections",
+    "value": "11.81 lakhs",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Steel pipeline network",
+    "value": "16,305 inch-kilometers",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Industrial and commercial customers",
+    "value": "10,864",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 revenue",
+    "value": "₹2,102 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹167 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 revenue",
+    "value": "₹3,999 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EV charging points installed",
+    "value": "5,513",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EV charging installed capacity",
+    "value": "63 megawatts",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "NSE Sustainability and SES score",
+    "value": "75 out of 100",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CNG",
+    "comment": "Grew 17% year-on-year to 223 MMSCM in Q2 FY27."
+   },
+   {
+    "name": "PNG",
+    "comment": "Grew 3% year-on-year to 92 MMSCM in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Household connections target for the year",
+    "target": "More than 2 lakh connections"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong momentum in industrial and commercial connections and continued robust demand in CNG and PNG.",
+  "margins": "Q2 FY27 EBITDA margin approximately 16.2%; pressured by a 43% year-on-year surge in natural gas costs due to higher Brent and LNG prices, currency depreciation, and domestic gas availability shifts.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical disruption risk",
+   "Volatility in Brent and other markers",
+   "Natural gas cost pressures and domestic gas availability shifts",
+   "Withdrawal of pooled gas support",
+   "Currency depreciation"
+  ],
+  "themes": [
+   "Energy Transition",
+   "City Gas Distribution expansion",
+   "EV Charging infrastructure growth",
+   "Compressed Biogas (CBG) development"
+  ]
+ }
+}

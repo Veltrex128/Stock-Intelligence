@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24057_ATGL_2023_2024_30052024214810.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24057_ATGL_2023_2024_30052024214810.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited operates India's largest private city gas distribution business, supplying gas across multiple geographical areas and expanding into EV charging and biomass. The company reported consolidated revenue from operations of ₹4,860.10 Cr for FY24 with improved profitability margins compared to the previous fiscal year.",
+  "business": "City gas distribution, EV charging points, and biomass operations.",
+  "plants": "52 geographical areas of gas supplies (including 19 IOAGPL GAs); 606 EV charging points and 1,040 under various stages of construction.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,860.10 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,720.35 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA (Adjusted)",
+    "value": "₹1,166 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Adjusted)",
+    "value": "₹668 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹653.10 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹529.82 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "City Gas Distribution",
+    "comment": " India's largest private city gas distribution business covering 52 geographical areas."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "TotalEnergies",
+   "IndianOil"
+  ],
+  "risks": [],
+  "themes": []
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "v": 3,
+ "key": "seq:106714221",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ATGL2024_28072026193110_ATGL_SE_TranscriptEarningsCall__28072026.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited reported robust operational growth for Q1 FY27 with a 13% year-on-year increase in gas sales volume to 303 MMSCM, driven by CNG and PNG segments. However, operating margins remained compressed due to high spot gas purchases and declining APM allocation amid the Middle East crisis. The company plans to mitigate margin pressures through midterm procurement contracts and anticipates volume growth momentum to continue.",
+  "business": "City gas distribution company engaged in supplying compressed natural gas (CNG) and piped natural gas (PNG) to domestic, industrial, and commercial customers, as well as operating an e-mobility EV charging network.",
+  "plants": "53 geographical areas combined including IOAGPL JV; 707 CNG stations (ATGL standalone), 1,167 CNG stations combined; steel pipeline network of 15,987-inch kilometres (ATGL standalone), 28,600-inch kilometres combined; EV charging network of 5,306 charging points with 58 megawatts capacity.",
+  "numbers": [
+   {
+    "metric": "Gas sales volume",
+    "value": "303 MMSCM",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CNG volume growth",
+    "value": "18%",
+    "period": "Q1 FY27 YoY"
+   },
+   {
+    "metric": "PNG volume growth",
+    "value": "4%",
+    "period": "Q1 FY27 YoY"
+   },
+   {
+    "metric": "Steel pipeline length",
+    "value": "15,987-inch kilometres",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "New household connections added",
+    "value": "38,000",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total domestic household customer base",
+    "value": "11.41 lakh",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "New CNG stations added",
+    "value": "5",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total CNG stations",
+    "value": "707",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Commercial customers added",
+    "value": "392",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Industrial customers added",
+    "value": "56",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Industrial and commercial customer base",
+    "value": "10,422",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EV charging points",
+    "value": "5,306",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EV charging installation capacity",
+    "value": "58 megawatts",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Electrons sold",
+    "value": "3.3 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EV sales growth",
+    "value": "100%",
+    "period": "Q1 FY27 YoY"
+   },
+   {
+    "metric": "Combined customer base (ATGL and IOAGPL)",
+    "value": "13.74 lakh households",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Combined commercial and industrial customers",
+    "value": "12,326",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Combined CNG stations",
+    "value": "1,167",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Combined steel pipe network",
+    "value": "28,600-inch kilometres",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹1,908 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue growth",
+    "value": "27%",
+    "period": "Q1 FY27 YoY"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹281 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating margin",
+    "value": "15%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Spot volumes percentage of total consumption",
+    "value": "15%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic volumes percentage of portfolio",
+    "value": "62%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Imported RLNG percentage of portfolio",
+    "value": "38%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CNG",
+    "comment": "Registered 18% year-on-year growth in gas sales volume, driven by strong demand across passenger vehicles, light commercial vehicles, and taxi aggregators."
+   },
+   {
+    "name": "PNG",
+    "comment": "Registered 4% year-on-year growth in gas sales volume with 38,000 new household connections added."
+   },
+   {
+    "name": "E-Mobility",
+    "comment": "Expanded EV charging network to 5,306 charging points and sold 3.3 million electrons, achieving 100% year-on-year growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EV charging points",
+    "target": "10,000 EV charging points"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong double-digit growth in CNG demand supported by vehicle manufacturers like Maruti, Hyundai, Tata, Eicher, and Volvo.",
+  "margins": "Compressed from around 25% previously to 15% due to high market-driven gas sourcing costs, declining APM allocation, and reliance on spot purchases amid the Middle East crisis.",
+  "customers": [
+   "Domestic households",
+   "Commercial customers",
+   "Industrial customers",
+   "Taxi aggregators"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Qatar region suppliers",
+   "US suppliers"
+  ],
+  "partners": [
+   "IOAGPL (Indian Oil Adani Gas Pvt Ltd)"
+  ],
+  "risks": [
+   "Middle East crisis causing supply disruptions and elevated spot gas prices",
+   "Volatility in Brent crude oil prices impacting NWG prices"
+  ],
+  "themes": [
+   "Margin Compression",
+   "Volume Growth",
+   "Spot Gas Sourcing",
+   "EV Expansion"
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "v": 3,
+ "key": "seq:106824840",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-22",
+ "url": "https://nsearchives.nseindia.in/corporate/ATGL2024_22102026155310_ATGL_MediaRelease_Presentation_22102026.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited (ATGL) announced its operational and financial performance for Q2 and H1 FY27, reporting strong volume and revenue growth despite challenging operating environments including the West Asia crisis and reduced APM allocation. Total revenue for Q2 FY27 rose by 34% year-on-year to ₹2,102 Cr and EBITDA grew by 12% to ₹340 Cr, supported by sustained CNG demand and deeper PNG penetration.",
+  "business": "City Gas Distribution (CGD) business, supplying compressed natural gas (CNG) and piped natural gas (PNG) to domestic, commercial, and industrial consumers, alongside presence in e-mobility, bio-gas, and LNG for trucking and mining.",
+  "plants": "Barsana Plant (Phase-1 of BioGas project operating)",
+  "numbers": [
+   {
+    "metric": "Sales Volume",
+    "value": "315 MMSCM",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "CNG Sales Volume",
+    "value": "223 MMSCM",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "PNG Sales Volume",
+    "value": "92 MMSCM",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹2,102 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹340 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹235 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹167 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Cash Profit",
+    "value": "₹254 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹173 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹3,999 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹621 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹414 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹300 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Cash Profit",
+    "value": "₹458 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹315 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "CNG Stations",
+    "value": "723 Nos",
+    "period": "As on 30th September 2026"
+   },
+   {
+    "metric": "Steel Network",
+    "value": "16,305 Inch Km",
+    "period": "As on 30th September 2026"
+   },
+   {
+    "metric": "Domestic-PNG",
+    "value": "1,180,682 Nos",
+    "period": "As on 30th September 2026"
+   },
+   {
+    "metric": "Commercial-PNG",
+    "value": "7,669 Nos",
+    "period": "As on 30th September 2026"
+   },
+   {
+    "metric": "Industrial-PNG",
+    "value": "3,195 Nos",
+    "period": "As on 30th September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CNG",
+    "comment": "Volume grew by 17% YoY to 223 MMSCM in Q2FY27, supported by high throughput per station across multiple GAs."
+   },
+   {
+    "name": "PNG",
+    "comment": "Volume grew by 3% YoY to 92 MMSCM in Q2FY27, supported by domestic and commercial demand."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sustained CNG demand and deeper PNG penetration",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "EdgeConnex"
+  ],
+  "risks": [
+   "Continuation of West Asia crisis",
+   "Elevated Brent and spot gas prices",
+   "Currency depreciation",
+   "Reduction in APM allocation"
+  ],
+  "themes": [
+   "Volume Growth",
+   "Cost Pressures",
+   "Strategic Sourcing"
+  ]
+ }
+}

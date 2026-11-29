@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26469_ATGL_2024_2025_A_30052025232305.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26469_ATGL_2024_2025_A_30052025232305.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited reported revenue from operations of ₹5,397.90 Cr for FY25, alongside an EBITDA of ₹1,166.80 Cr and a Profit After Tax (PAT) of ₹648.02 Cr. The company operates in the City Gas Distribution sector, supplying natural gas to various consumer segments.",
+  "business": "City Gas Distribution (CGD) business, supplying natural gas (CNG and PNG) to domestic, commercial, industrial, and vehicle users.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,397.90 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,813.48 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,166.80 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,150.36 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹648.02 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹653.10 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "City Gas Distribution",
+    "comment": "Supplies CNG and PNG to domestic, commercial, industrial, and vehicle users."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "domestic users",
+   "commercial users",
+   "industrial users",
+   "vehicle users"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IndianOil-Adani Gas Private Limited",
+   "Smartmeters Technologies Private Limited",
+   "Adani TotalEnergies E-Mobility Limited",
+   "Adani TotalEnergies Biomass Limited",
+   "TotalEnergies Holdings SAS"
+  ],
+  "risks": [
+   "Revenue recognition accuracy and measurement due to varied pricing structures, frequency of price changes, and voluminous number of customers and transactions"
+  ],
+  "themes": []
+ }
+}

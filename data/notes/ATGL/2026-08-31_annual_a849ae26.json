@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29304_ATGL_2025_2026_A_15608337_29052026234410.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29304_ATGL_2025_2026_A_15608337_29052026234410.pdf",
+ "note": {
+  "summary": "Adani Total Gas Limited (ATGL) is engaged in the City Gas Distribution (CGD) business, supplying natural gas (CNG and PNG) to domestic, commercial, industrial, and vehicle users. For FY26, the company reported consolidated profit after tax of ₹655.72 Cr. Subsidiaries and joint ventures like IndianOil-Adani Gas Private Limited contribute to its expanding energy infrastructure.",
+  "business": "City Gas Distribution (CGD) business, supplies natural gas (CNG and PNG) to domestic, commercial, industrial, and vehicle users, along with e-mobility and biomass operations.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹636.88 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹648.02 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated Profit after tax",
+    "value": "₹655.72 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Profit after tax",
+    "value": "₹654.41 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Adani Total Gas Limited (Parent)",
+    "comment": "CGD business and natural gas supply"
+   },
+   {
+    "name": "Adani TotalEnergies E-Mobility Limited",
+    "comment": "Subsidiary focused on e-mobility infrastructure"
+   },
+   {
+    "name": "Adani TotalEnergies Biomass Limited",
+    "comment": "Subsidiary focused on biomass"
+   },
+   {
+    "name": "IndianOil-Adani Gas Private Limited",
+    "comment": "Joint venture operating CGD business"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "domestic users",
+   "commercial users",
+   "industrial users",
+   "vehicle users"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "TotalEnergies Holdings SAS",
+   "Indian Oil Corporation"
+  ],
+  "risks": [
+   "revenue recognition accuracy and measurement due to varied pricing structures, frequency of price changes, voluminous transactions, and SAP consumption data processes"
+  ],
+  "themes": [
+   "City Gas Distribution",
+   "Energy Transition",
+   "Green Energy"
+  ]
+ }
+}

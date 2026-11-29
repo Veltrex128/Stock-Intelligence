@@ -1,0 +1,147 @@
+{
+ "v": 2,
+ "key": "seq:106703191",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-20",
+ "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_20072026120857_Intimation_of_Earnings_Call_Transcript.pdf",
+ "note": {
+  "summary": "Polycab India Limited reported robust operating performance for Q1 FY27, driven by strong growth in Wires & Cables and FMEG segments. EBITDA increased 32% year-on-year with margins at 13.8%, and Profit After Tax reached a record high of ₹796.7 Cr. Management highlighted healthy demand supported by government capex, real estate, and export contributions, particularly from North America and the Middle East.",
+  "business": "Manufactures and sells wires, cables, fast-moving electrical goods (FMEG) including solar products, lighting, and luminaries, and undertakes EPC projects.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Government capex (Apr-May FY27)",
+    "value": "₹2,51,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Government capex (Apr-May previous year)",
+    "value": "₹2,21,000 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "13.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹796.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capital expenditure",
+    "value": "₹320 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wires & Cables segment YoY growth",
+    "value": "39%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic Wires & Cables YoY growth",
+    "value": "43%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wires & Cables EBIT margin",
+    "value": "13.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FMEG segment YoY growth",
+    "value": "71%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FMEG EBIT margin",
+    "value": "8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EPC profitability",
+    "value": "₹33.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EPC margin",
+    "value": "11%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bharat Net potential revenue contribution",
+    "value": "₹800 Cr to ₹1,000 Cr",
+    "period": ""
+   },
+   {
+    "metric": "RDSS initial order book execution value",
+    "value": "₹3,250 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Data centre demand per megawatt",
+    "value": "₹3.5 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wires & Cables",
+    "comment": "Registered 39% YoY growth, with domestic business growing 43%. Wires outpaced cables. EBIT margin stood at 13.3%."
+   },
+   {
+    "name": "FMEG",
+    "comment": "Delivered 71% YoY growth, marking the tenth consecutive quarter of outperforming industry growth rates. Solar was the primary growth engine. EBIT margins were 8%."
+   },
+   {
+    "name": "EPC",
+    "comment": "Profitability stood at ₹33.8 Cr with an 11% margin."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Wires & Cables medium- to long-term EBIT margin (Project Spring)",
+    "target": "11% to 13%"
+   },
+   {
+    "item": "FMEG EBITDA margin by FY 2030 (Project Spring)",
+    "target": "8% to 10%"
+   },
+   {
+    "item": "FMEG growth target",
+    "target": "1.5x to 2x of industry growth"
+   },
+   {
+    "item": "Overall top-line export share by 2030",
+    "target": "North of 10%"
+   },
+   {
+    "item": "General volume/value growth strategy",
+    "target": "1.5x of market growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Capital expenditure during the quarter amounted to ₹320 Cr.",
+  "orderBook": "",
+  "demand": "Robust market demand supported by government capex, real estate sector, formalization trends, and emerging areas like data centres, defence, and EV charging infrastructure.",
+  "margins": "EBITDA margins stood at 13.8% (up 70 bps sequentially). Wires & Cables EBIT margin at 13.3%, FMEG EBIT margin at 8%, and EPC margin at 11%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical tensions and global risk aversion impacting foreign portfolio flows",
+   "Potential trade barriers",
+   "Potential delays in T&D capex impacting volume growth"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Export growth",
+   "Project Spring execution",
+   "FMEG outperformance"
+  ]
+ }
+}

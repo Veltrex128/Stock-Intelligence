@@ -1,0 +1,83 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
+ "note": {
+  "summary": "Polycab India Limited is a leading manufacturer in the capital goods sector, specializing in wires and cables as well as fast-moving electrical goods (FMEG). For the fiscal year ended March 31, 2024, the company reported strong financial performance with total revenue of ₹18,039 Cr and a PAT of ₹1,803 Cr, driven by robust volume growth and strategic pricing revisions.",
+  "business": "Manufacture and sale of Wires and Cables (C&W), Fast Moving Electrical Goods (FMEG), execution of EPC contracts, and related electrical products.",
+  "plants": "28 Manufacturing units, 70-80% capacity utilisation of installed capacity, 29 warehouses and depots.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹18,039 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,492 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,803 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Wires & Cables Revenue",
+    "value": "₹15,726 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "FMEG Revenue",
+    "value": "₹1,275 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹858 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wires & Cables",
+    "comment": "Grew by 27% YoY to reach ₹15,726 Cr, representing 88% of total sales, driven by strong domestic volume growth of 30%-40%."
+   },
+   {
+    "name": "Fast Moving Electrical Goods (FMEG)",
+    "comment": "Generated ₹1,275 Cr in revenue; profitability expected to gradually improve with a target 10% EBITDA margin range reinstated over time."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FMEG EBITDA margin",
+    "target": "10% EBITDA margin range over time"
+   },
+   {
+    "item": "Cables and Wires EBITDA margin",
+    "target": "11%-13%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹858 Cr",
+  "orderBook": "",
+  "demand": "Demand growth is anticipated to outpace supply, mitigating material pressure on margins despite peer capacity additions.",
+  "margins": "Operating margin (EBITDA/Net sales) improved to 13.81% and Net profit margin improved to 9.99%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Capacity additions by peers in FY 2024-25"
+  ],
+  "themes": [
+   "Project LEAP",
+   "Backward integration",
+   "Sustainability"
+  ]
+ }
+}

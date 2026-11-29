@@ -1,0 +1,115 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26534_POLYCAB_2024_2025_A_09062025231342.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26534_POLYCAB_2024_2025_A_09062025231342.pdf",
+ "note": {
+  "summary": "Polycab is the largest and most profitable company by revenue in the Indian electrical industry, holding a leading position in Wires & Cables and expanding its presence in FMEG and EPC segments. During FY25, the company reported strong revenue growth driven by robust domestic demand, real estate offtake, and government capital expenditure.",
+  "business": "Manufacture and sale of Wires & Cables, Fast Moving Electrical Goods (FMEG), and execution of Engineering, Procurement and Construction (EPC) projects including underground cabling and power infrastructure.",
+  "plants": "Expanded optical fibre cable capacity",
+  "numbers": [
+   {
+    "metric": "Total Revenue from Operations",
+    "value": "₹22,408.31 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Total Revenue from Operations",
+    "value": "₹18,039.44 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Wires and Cables Revenue",
+    "value": "₹18,757.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Wires and Cables Revenue",
+    "value": "₹15,898.41 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "FMEG Revenue",
+    "value": "₹1,653.29 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FMEG Revenue",
+    "value": "₹1,274.85 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Construction Contracts (EPC)",
+    "value": "₹1,905.25 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Construction Contracts (EPC)",
+    "value": "₹781.09 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Other Income",
+    "value": "₹207.6 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wires and Cables",
+    "comment": "Core segment, representing 84% of total sales, registering 18% YoY growth with stable margins of 13.62%."
+   },
+   {
+    "name": "Fast Moving Electrical Goods (FMEG)",
+    "comment": "Major growth engine with a 30% YoY revenue growth, targeting EBITDA margins of 8-10%."
+   },
+   {
+    "name": "Engineering, Procurement and Construction (EPC)",
+    "comment": "Turnkey solutions division growing at 144% YoY, driven by RDSS orders."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FMEG revenue growth",
+    "target": "1.5x to 2x of industry growth"
+   },
+   {
+    "item": "FMEG EBITDA margin",
+    "target": "8–10%"
+   },
+   {
+    "item": "Export revenue share",
+    "target": "Over 10% of total revenue by FY29-30"
+   }
+  ],
+  "launches": [
+   "Transitioning to a vertical-focused structure",
+   "Omnichannel strategy including e-commerce, modern trade stores and mobile app"
+  ],
+  "exits": [],
+  "capex": "₹6,000 Cr - ₹8,000 Cr committed over the next five years for W&C international expansion",
+  "orderBook": "₹7,000 Cr",
+  "demand": "Robust demand momentum across wires and cables driven by renewable energy projects, mobility sector capex, and residential real estate",
+  "margins": "W&C margins maintained at 13.62%; EPC EBIT margins at 9.41%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuating foreign exchange rates",
+   "Volatility in pricing of input commodities including metals such as copper and aluminium",
+   "Non-compliance with statutory guidelines",
+   "Geopolitical and social instability",
+   "Succession planning",
+   "Threat from competition"
+  ],
+  "themes": [
+   "Electricals",
+   "Infrastructure",
+   "Government Schemes (RDSS, BharatNet)",
+   "PLI Scheme"
+  ]
+ }
+}

@@ -1,12 +1,12 @@
 {
- "lastRun": "2026-11-29T18:46:37+00:00",
- "analysed": 4,
+ "lastRun": "2026-11-29T18:50:08+00:00",
+ "analysed": 5,
  "universe": 751,
- "neverChecked": 748,
+ "neverChecked": 747,
  "stopReason": "running",
  "model": "gemini-3.5-flash-lite",
- "checkedThisRun": 3,
- "aiCalls": 7,
- "aiTokens": 46717,
+ "checkedThisRun": 4,
+ "aiCalls": 18,
+ "aiTokens": 105467,
  "recentErrors": []
 }

@@ -36,5 +36,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T18:46:28+00:00"
+ },
+ "POLYCAB": {
+  "seen": {
+   "seq:106822047": "2026-10-19_transcript_286342d9.json",
+   "seq:106818494": "2026-10-15_presentation_efe7a834.json",
+   "seq:106818462": "2026-10-15_press_6657ef93.json",
+   "seq:106703191": "2026-07-20_transcript_73bd114d.json",
+   "seq:106700036": "2026-07-16_presentation_72e83e90.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf": "2026-08-31_annual_9f4832ce.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26534_POLYCAB_2024_2025_A_09062025231342.pdf": "2025-08-31_annual_6a7962c9.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf": "2024-08-31_annual_03044921.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T18:48:29+00:00"
  }
 }

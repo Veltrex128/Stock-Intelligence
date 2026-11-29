@@ -1,0 +1,105 @@
+{
+ "v": 2,
+ "key": "seq:106818494",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-15",
+ "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15102026135028_EarningsPresentation15102026.pdf",
+ "note": {
+  "summary": "Polycab India Limited reported strong consolidated revenue growth of 53% YoY to ₹9,899 Cr in Q2 FY27, driven by robust performance across all segments. EBITDA grew by 39% YoY to ₹1,423 Cr, while PAT increased by 43% YoY to ₹990 Cr with a PAT margin of 10.0%.",
+  "business": "Manufactures and sells wires, cables, fast moving electrical goods (FMEG), solar products, and undertakes EPC projects.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹9,899 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹18,109 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹1,423 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹2,559 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹990 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹1,787 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 FMEG Revenue",
+    "value": "₹993 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Capex Spends",
+    "value": "₹292 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Exports Revenue",
+    "value": "₹493 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "FMEG",
+    "comment": "Revenue more than doubled YoY to attain an all-time high quarterly revenue of ₹993 Cr, with record EBIT margins reaching 10.1%."
+   },
+   {
+    "name": "EPC",
+    "comment": "Revenue increased by 53% YoY for the quarter and 23% YoY for H1 FY27; EBITDA declined 39% YoY due to a one-off gain in Q2 FY26."
+   },
+   {
+    "name": "W&C",
+    "comment": "Delivered healthy margins supporting strong performance."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EPC Annual sustainable operating margin",
+    "target": "high single digit over mid-to-long term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹292 Cr in Q2 FY27",
+  "orderBook": "Maintains a healthy order book supporting upcoming execution in EPC",
+  "demand": "Solar products continued to outperform, registering multifold growth and retaining their position as the largest growth driver within the FMEG portfolio",
+  "margins": "Consolidated EBITDA margin stood at 14.4% in Q2 FY27, with PAT margin at 10.0%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "fluctuations in earnings",
+   "market growth",
+   "intense competition and pricing environment",
+   "consumption level",
+   "ability to maintain and manage key customer relationship and supply chain sources",
+   "changes in regulatory environments",
+   "political instability",
+   "change in international copper, aluminum, oil prices and input costs"
+  ],
+  "themes": [
+   "Broad-Based Revenue Growth",
+   "Strong Earnings Delivery",
+   "Record FMEG Profitability"
+  ]
+ }
+}

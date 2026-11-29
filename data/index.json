@@ -127,6 +127,43 @@
   "file": "KAYNES"
  },
  {
+  "symbol": "POLYCAB",
+  "industry": "Capital Goods",
+  "name": "Polycab India Limited",
+  "oneLiner": "India's largest manufacturer of wires and cables, expanding rapidly in fast-moving electrical goods (FMEG) and solar products.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Project Spring",
+    "kind": "pos"
+   },
+   {
+    "t": "Record FMEG Profitability",
+    "kind": "pos"
+   },
+   {
+    "t": "Robust Net Cash",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Export Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Peer Capacity Additions",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795978208558,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "POLYCAB"
+ },
+ {
   "symbol": "TRENT",
   "industry": "Consumer Services",
   "name": "Trent Limited",

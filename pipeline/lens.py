@@ -29,7 +29,7 @@ from collections import deque
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 RECIPE = "lean-v2"
-NOTE_VERSION = 2
+NOTE_VERSION = 3
 CAPS = {"annual": 3, "presentation": 2, "transcript": 2, "press": 1}
 
 def now_iso():
@@ -229,7 +229,7 @@ KEY = re.compile(r"guidance|outlook|expect|target|capex|capital expenditure|capa
                  r"joint venture|partnership|profit|crore|cr\b|%", re.I)
 AR_KEEP = re.compile(r"management(?:'|’)?s? discussion|md\s*&\s*a\b|chairman|managing director(?:'|’)?s|\bceo(?:'|’)?s? message|message from|letter to (?:the )?shareholders|"
                      r"business overview|company overview|corporate overview|about (?:us|the company)|who we are|our (?:business|products|presence|journey|portfolio|strategy)|"
-                     r"key highlights|performance highlights|financial highlights|year at a glance|operational highlights|industry (?:overview|structure)|"
+                     r"key highlights|performance highlights|financial highlights|financial performance|key financial|year at a glance|operational highlights|industry (?:overview|structure)|"
                      r"opportunities and threats|risks and concerns|outlook", re.I)
 AR_STOP = re.compile(r"corporate governance|independent auditor|auditor(?:'|’)?s report|business responsibility|sustainability report|brsr|notice of (?:the )?annual|"
                      r"annexure|secretarial audit|form aoc|nomination and remuneration|dividend distribution policy|statement of profit|balance sheet as at|"
@@ -246,10 +246,16 @@ def pdf_pages(data):
             pages.append("")
     return pages
 
+PL = re.compile(r"statement of profit and loss", re.I)
+
 def annual_sections(pages):
-    keep, on = [], False
+    """(narrative text, profit-and-loss text). The P&L pages (standalone and consolidated,
+    current and previous year) give the exact yearly numbers; the narrative gives the story."""
+    keep, pl, on = [], [], False
     for i, p in enumerate(pages):
         head = p[:400]
+        if PL.search(head) and len(pl) < 2 and re.search(r"revenue from operations", p, re.I):
+            pl.append(f"[p{i + 1}] {p}")
         if AR_STOP.search(head):
             on = False
         if AR_KEEP.search(head):
@@ -257,7 +263,7 @@ def annual_sections(pages):
         if on or AR_SEG.search(p):
             keep.append(f"[p{i + 1}] {p}")
     text = " ".join(keep)
-    return text if len(text) > 3000 else " ".join(pages)
+    return (text if len(text) > 3000 else " ".join(pages)), " ".join(pl)
 
 def condense(text, budget):
     text = re.sub(r"\s+", " ", text).strip()
@@ -404,8 +410,10 @@ class DailyLimit(Exception):
 NOTE_SHAPE = ('{"summary":"2-3 sentences","business":"what the company does","plants":"plants, capacity","numbers":[{"metric":"","value":"","period":""}],'
               '"segments":[{"name":"","comment":""}],"guidance":[{"item":"","target":""}],"launches":[""],"exits":[""],"capex":"","orderBook":"",'
               '"demand":"","margins":"","customers":[""],"competitors":[""],"suppliers":[""],"partners":[""],"risks":[""],"themes":[""]}')
-FOCUS = {"annual": "This is the narrative part of an ANNUAL REPORT: capture what the business does, its segments and products, plants and capacity, "
-                   "customers, suppliers, the industry, the year's revenue/EBITDA/PAT (numbers, with the fiscal year as period), launches, exits, capex and risks.",
+FOCUS = {"annual": "This is an ANNUAL REPORT (profit and loss statement plus narrative). In numbers, give Revenue from operations, EBITDA (or operating profit) "
+                   "and Profit after tax for BOTH the current and the previous fiscal year shown, each converted to ₹ crore, with period like FY26 and say "
+                   "standalone or consolidated (prefer consolidated). Then capture what the business does, segments and products, plants and capacity, customers, "
+                   "suppliers, the industry, launches, exits, capex and risks.",
          "presentation": "This is an INVESTOR PRESENTATION: capture segment revenue split, KPIs, order book, capacity, strategy and numbers.",
          "transcript": "This is an EARNINGS-CALL TRANSCRIPT: capture what management said about demand, guidance, margins, capex, launches, "
                        "customers and risks, including answers to analysts' questions.",
@@ -447,7 +455,8 @@ def compact(notes, budget):
     for drop in ([], ["suppliers", "partners"], ["themes", "customers", "competitors"], ["numbers"]):
         for r in rows[4:]:
             for k in drop:
-                r.pop(k, None)
+                if not (k == "numbers" and r.get("doc", "").startswith("annual")):
+                    r.pop(k, None)
         s = json.dumps(rows, ensure_ascii=False)
         if len(s) <= budget:
             return s
@@ -473,14 +482,21 @@ def process(sym, ind, nse, ai, state, today, force=False):
     st = state.setdefault(sym, {"seen": {}, "fails": {}})
     ndir = os.path.join(DATA, "notes", sym_dir(sym))
     items = discover(nse, sym, today)
+    for k, f in list(st["seen"].items()):  # notes written by an older version are re-read
+        n = load(os.path.join(ndir, f), None) if f else None
+        if not n or n.get("v") != NOTE_VERSION:
+            st["seen"].pop(k, None)
     new = 0
     for d in items:
         if d["key"] in st["seen"] or st["fails"].get(d["key"], 0) >= 3:
             continue
         try:
             pages = pdf_pages(nse.pdf(d["url"], d["ref"]))
-            raw = annual_sections(pages) if d["kind"] == "annual" else " ".join(pages)
-            text = condense(raw, 15000 if d["kind"] == "annual" else 10000)
+            if d["kind"] == "annual":
+                story, pl = annual_sections(pages)
+                text = (("PROFIT AND LOSS STATEMENT (amounts as printed; note the unit, e.g. ₹ lakh / million / crore): " + pl[:5000] + "\n\nNARRATIVE: ") if pl else "") + condense(story, 12000)
+            else:
+                text = condense(" ".join(pages), 10000)
             note = {"summary": "No readable text (scanned PDF)."} if len(text) < 300 else ai.json(note_prompt(sym, ind, d, text), 2048)
             fname = f'{d["filed"]}_{d["kind"]}_{hashlib.md5(d["key"].encode()).hexdigest()[:8]}.json'
             dump(os.path.join(ndir, fname), {"v": NOTE_VERSION, "key": d["key"], "kind": d["kind"], "q": d.get("q", ""),

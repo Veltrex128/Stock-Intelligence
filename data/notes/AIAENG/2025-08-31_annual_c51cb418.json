@@ -1,0 +1,59 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27544_AIAENG_2024_2025_A_21082025151554.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27544_AIAENG_2024_2025_A_21082025151554.pdf",
+ "note": {
+  "summary": "AIA Engineering Limited is an Indian capital goods company that manufactures high-chrome grinding media, liners, and diaphragms. For FY25, the standalone revenue from operations was ₹3,486.45 Cr with a profit after tax of ₹1,020.94 Cr. The company operates through several global subsidiaries and joint ventures supporting its international clientele.",
+  "business": "Design, development, production, installation, and servicing of high-chrome wear, corrosion and abrasion resistant castings used in the cement, mining, and thermal power generation industries.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹3,486.45 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹4,143.95 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,442.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,591.08 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,020.94 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,133.74 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

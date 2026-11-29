@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106743773",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AIAENG_14082026121237_SubmissionofTranscript.pdf",
+ "note": {
+  "summary": "AIA Engineering reported Q1 FY27 volume of 64,644 tons with sales of ₹1,153 crore, EBITDA of ₹44 crore (noted as part of reporting/other items or context), and a PAT of ₹301 crore. Management discussed ongoing South American mining trials, supply chain and shipping uncertainties (such as the Red Sea), gross margins remaining around 60% to 61%, and an increased capex guidance for FY27 to ₹350 crore to ₹400 crore.",
+  "business": "Manufactures high-chrome grinding media, liners, and castings for cement, mining, and utility industries.",
+  "plants": "Capacity utilization is around 65% to 70%, with technical capability to go up to 70% to 75%.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Volume",
+    "value": "64,644 tons",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Sales",
+    "value": "₹1,153 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 PAT",
+    "value": "₹301 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating income",
+    "value": "₹14.78 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Treasury income",
+    "value": "₹85.35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Foreign exchange currency gain",
+    "value": "₹25 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total other income",
+    "value": "₹124 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Capex Guidance",
+    "value": "₹350 Cr to ₹400 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Operating margin",
+    "target": "20% to 22%"
+   },
+   {
+    "item": "FY27 Capex",
+    "target": "₹350 Cr to ₹400 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹350 Cr to ₹400 Cr for FY27 (including ₹170 Cr to ₹200 Cr for a new corporate house and ₹50 Cr to ₹100 Cr for extra land for expansion)",
+  "orderBook": "",
+  "demand": "Demand remains stable with ongoing focus on mining site solutions and mill conversions.",
+  "margins": "Gross margins consistent around 60% to 61%; reported operating margins around 20% to 22%; Q1 EBITDA margin impacted by lower foreign exchange gains (₹25 Cr vs ₹65 Cr in Q4) and elevated shipping/raw material costs.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supply chain friction and shipping uncertainty (Red Sea)",
+   "Customer risk appetite for trial phases and new grinding solutions"
+  ],
+  "themes": [
+   "Mining conversion trials",
+   "Capex increase for corporate house and land acquisition",
+   "Foreign exchange volatility"
+  ]
+ }
+}

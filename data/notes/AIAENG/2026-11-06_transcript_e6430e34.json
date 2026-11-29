@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "seq:106849328",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/AIAENG_06112026095123_SubmissionofTranscript.pdf",
+ "note": {
+  "summary": "AIA Engineering reported flat top-line results for Q2 FY27 with revenue of ₹1,093 crore and operating EBITDA impacted by a steep increase in export freight costs. Management noted internal planning for FY28 and FY29 targeting volume growth of 25,000 to 30,000 tons annually, supported by NGDS plus liner-based success. The company also addressed volume impacts from a 50% tariff in Mexico.",
+  "business": "Manufacture and supply of high chrome grinding media, liners, and heavy industrial castings (mining and non-mining sectors including cement and thermal power).",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Q2 Top line (revenue)",
+    "value": "₹1,093 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 Other operating income",
+    "value": "₹19.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Top line (revenue)",
+    "value": "₹2,246 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 Other operating income",
+    "value": "₹34 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 Non-operating other income",
+    "value": "₹71.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Non-operating other income",
+    "value": "₹182 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 EBITDA",
+    "value": "₹361 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 EBITDA",
+    "value": "₹786 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 PAT",
+    "value": "₹249 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹550 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Mining sales volume",
+    "value": "39,700 tons",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Mining sales volume",
+    "value": "79,000 tons",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 Capex incurred",
+    "value": "₹86 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Order backlog",
+    "value": "₹1,070 Cr",
+    "period": "current"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mining",
+    "comment": "Sales stood at 39,700 tons in Q2 and 79,000 tons in H1, showing slight Y-o-Y increase."
+   },
+   {
+    "name": "Non-mining",
+    "comment": "Volumes fell 12% year-on-year and 14% quarter-on-quarter."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Internal volume growth target for FY28 and FY29",
+    "target": "25,000 to 30,000 tons each year"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹86 crore incurred in H1; additional ₹250 crore expected in H2 (largely for corporate house land completion and normal maintenance/incremental capex of ₹50 crore to ₹75 crore).",
+  "orderBook": "₹1,070 Cr (INR10.7 billion)",
+  "demand": "Bottomed out on tariff-related reductions (such as in Mexico); expecting to return to a growth phase from next year onwards.",
+  "margins": "Declined slightly in Q2 (about 5% decline on total reported EBITDA; 2.5% to 3% decline on operating EBITDA) primarily due to a steep increase in export freight costs (up over 3.5% Y-o-Y and hovering around 10% of sales).",
+  "customers": [
+   "Chilean copper customer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Steep increase in export freight costs",
+   "Tariff actions and import duties (e.g., 50% duty on imports in Mexico)"
+  ],
+  "themes": [
+   "Export freight volatility",
+   "Volume recovery planning",
+   "NGDS and liner success"
+  ]
+ }
+}

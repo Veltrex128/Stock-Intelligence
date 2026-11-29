@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106841675",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/AIAENG_03112026143445_SubmissionofInvestorPresentation03112026.pdf",
+ "note": {
+  "summary": "AIA Engineering reported its Q2 FY27 investor presentation detailing financial results, including consolidated total income from operations of ₹1,112.77 Cr and PAT of ₹249.73 Cr for the quarter. Total installed capacity stands at 4,36,000 TPA, and the order book as of October 1, 2026, is ₹1,071 Cr.",
+  "business": "Manufacturing and supplying high chrome mill internals (grinding media, liners, and diaphragms) used in cement, mining, and thermal power generation industries.",
+  "plants": "Present installed capacity is 4,36,000 TPA.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Sales (MT)",
+    "value": "61,508 MT",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Production (MT)",
+    "value": "63,614 MT",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Total Income from Operations",
+    "value": "₹1,112.77 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBIDTA",
+    "value": "₹361.65 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT (after Minority Interest)",
+    "value": "₹249.73 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "HALF FY-2027 Capex incurred",
+    "value": "₹86 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mining",
+    "comment": "Sales volume of 39,728 MT in Q2 FY27 (78,956 MT for H1 FY27)"
+   },
+   {
+    "name": "Others",
+    "comment": "Sales volume of 21,780 MT in Q2 FY27 (47,196 MT for H1 FY27)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹86 Cr",
+  "orderBook": "₹1,071 Cr",
+  "demand": "",
+  "margins": "32.50%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "competitive pressures",
+   "legislative and regulatory developments",
+   "global, macroeconomic and political trends",
+   "fluctuations in currency exchange rates and general financial market conditions",
+   "delay or inability in obtaining approvals from authorities",
+   "technical developments",
+   "litigation",
+   "adverse publicity and news coverage"
+  ],
+  "themes": []
+ }
+}

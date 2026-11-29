@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "seq:106738892",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/AIAENG_12082026145559_SubmissionofInvestorPresentation12082026.pdf",
+ "note": {
+  "summary": "AIA Engineering Limited released its Q1 FY27 investor presentation, reporting consolidated total income from operations of ₹1,168.02 Cr and a PAT (after Minority Interest) of ₹301.11 Cr. The present installed capacity stands at 4,36,000 TPA with a Q1 FY27 capex of ₹50 Cr and an order book of ₹977 Cr as of July 1, 2026.",
+  "business": "Manufacture and supply of high chrome grinding media, liners, and other wear parts primarily for mining and other industrial applications.",
+  "plants": "Present Installed Capacity: 4,36,000 TPA.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Production",
+    "value": "61,338 MT",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Sales Volume",
+    "value": "64,644 MT",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Total Income from Operations",
+    "value": "₹1,168.02 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 EBIDTA",
+    "value": "₹424.56 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 PAT (after Minority Interest)",
+    "value": "₹301.11 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Mining Segment Sales",
+    "value": "39,228 MT",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Others Segment Sales",
+    "value": "25,416 MT",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mining",
+    "comment": "Q1 FY27 sales volume of 39,228 MT"
+   },
+   {
+    "name": "Others",
+    "comment": "Q1 FY27 sales volume of 25,416 MT"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹50 Cr incurred during Q1 FY27",
+  "orderBook": "₹977 Cr as at 1st July 2026",
+  "demand": "",
+  "margins": "36.35% EBIDTA percentage on income from operation for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Competitive pressures",
+   "Legislative and regulatory developments",
+   "Global, macroeconomic and political trends",
+   "Fluctuations in currency exchange rates and general financial market conditions",
+   "Delay or inability in obtaining approvals from authorities",
+   "Technical developments",
+   "Litigation",
+   "Adverse publicity and news coverage"
+  ],
+  "themes": []
+ }
+}

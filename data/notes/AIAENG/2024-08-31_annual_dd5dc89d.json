@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24954_AIAENG_2023_2024_14082024192723.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24954_AIAENG_2023_2024_14082024192723.pdf",
+ "note": {
+  "summary": "AIA Engineering Limited is an Indian capital goods company specializing in design, development, manufacture, installation, and servicing of high chrome grinding media, liners, and diaphragms. The company reported standalone revenue from operations of ₹4,143.95 Cr for FY24 and ₹4,044.76 Cr for FY23.",
+  "business": "Design, development, manufacture, installation and servicing of high chrome grinding media, liners and diaphragms",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹4,143.95 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹4,044.76 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBIDTA (Standalone)",
+    "value": "₹1,591.08 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBIDTA (Standalone)",
+    "value": "₹1,376.69 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹1,133.74 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹963.01 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sales in India",
+    "comment": "Standalone sales inside India"
+   },
+   {
+    "name": "Sales Outside India",
+    "comment": "Standalone sales outside India"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

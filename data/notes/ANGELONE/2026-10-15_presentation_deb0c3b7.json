@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106818939",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-15",
+ "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_15102026174556_CoveringInvestorsPresentation.pdf",
+ "note": {
+  "summary": "Angel One reported a strong Q2 FY27 performance with a consolidated PAT of ₹335 Cr, reflecting a 58.2% YoY growth. The company continues to diversify its revenue streams across broking, distribution, credit, and wealth management, maintaining a 19.7% market share in overall retail equity turnover.",
+  "business": "Angel One is a diversified financial services company providing broking, distribution of financial products, credit (margin trading facility), wealth management, and asset management services.",
+  "plants": "Not applicable; the company operates as a digital financial services platform.",
+  "numbers": [
+   {
+    "metric": "Consolidated Gross Revenue",
+    "value": "₹1,432 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹335 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBDAT",
+    "value": "₹493 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Client Funding Book",
+    "value": "₹8,212 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Wealth Tech AUM",
+    "value": "₹3,990 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Number of Orders",
+    "value": "366 million",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Broking",
+    "comment": "Includes Cash, F&O, and Commodity segments; contributes ~54.5% to total gross revenue."
+   },
+   {
+    "name": "Interest Income",
+    "comment": "Includes margin trading fund, lending activities, and interest on FD under lien."
+   },
+   {
+    "name": "Distribution",
+    "comment": "Includes mutual funds, credit distribution, and other financial products."
+   },
+   {
+    "name": "Wealth Management",
+    "comment": "Focuses on wealth tech and asset management services."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBDAT Margin",
+    "target": "40-45%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "User activity moderated during the quarter due to subdued market conditions.",
+  "margins": "Reported EBDAT margin at 43.0% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Subdued market activity",
+   "Headwinds impacting user engagement"
+  ],
+  "themes": [
+   "Digital Transformation",
+   "Revenue Diversification",
+   "Financial Inclusion"
+  ]
+ }
+}

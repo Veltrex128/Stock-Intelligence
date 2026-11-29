@@ -681,5 +681,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T21:28:43+00:00"
+ },
+ "ANGELONE": {
+  "seen": {
+   "seq:106823195": "2026-10-21_transcript_69770cae.json",
+   "seq:106818939": "2026-10-15_presentation_deb0c3b7.json",
+   "seq:106705154": "2026-07-21_transcript_fbdd7d09.json",
+   "seq:106699118": "2026-07-15_presentation_79741b85.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29268_ANGELONE_2025_2026_A_9386010_20052026224229.pdf": "2026-08-31_annual_5f346e78.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26437_ANGELONE_2024_2025_A_16052025212345.pdf": "2025-08-31_annual_228436e0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24580_ANGELONE_2023_2024_18072024193956.pdf": "2024-08-31_annual_8dc11383.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T21:47:34+00:00"
  }
 }

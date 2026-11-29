@@ -1,0 +1,66 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24580_ANGELONE_2023_2024_18072024193956.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24580_ANGELONE_2023_2024_18072024193956.pdf",
+ "note": {
+  "summary": "Angel One is a leading financial services company in India, primarily engaged in stock broking and related financial products. The company experienced significant growth in FY24, driven by a 40.2% increase in gross broking income and the introduction of new derivative products.",
+  "business": "Angel One provides financial services including stock broking, depository services, and distribution of financial products. It operates through a digital-first model with both direct and assisted business channels.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,271.68 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,001.59 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": ""
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,125.53 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹889.95 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Broking",
+    "comment": "Includes interest income, fees, and commission income from stock broking activities."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Weekly expiry derivative products",
+   "BSE derivative products"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "High client activity and robust client base growth.",
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital transformation",
+   "Derivative trading growth",
+   "Employee stock ownership plans"
+  ]
+ }
+}

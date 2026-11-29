@@ -1,0 +1,53 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26437_ANGELONE_2024_2025_A_16052025212345.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26437_ANGELONE_2024_2025_A_16052025212345.pdf",
+ "note": {
+  "summary": "Angel One is a financial services company providing broking, depository, and related services in India. In FY25, the company received SEBI approval to launch its mutual fund business, marking a strategic expansion into asset management.",
+  "business": "The company provides financial services including equity and derivatives broking, depository operations, margin trading funding, distribution of third-party financial products, and asset management.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,172.08 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,125.53 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Broking and related services",
+    "comment": "The Group operates primarily as a single reportable segment covering broking and related financial services."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Angel One Mutual Fund"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk associated with margin trading facilities",
+   "Market risks inherent in financial services"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Passive investing",
+   "Asset management expansion"
+  ]
+ }
+}

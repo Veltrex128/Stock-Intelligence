@@ -1775,6 +1775,43 @@
   "file": "ANANTRAJ"
  },
  {
+  "symbol": "ANGELONE",
+  "industry": "Financial Services",
+  "name": "Angel One Limited",
+  "oneLiner": "A digital-first financial services platform providing stock broking, margin trading, wealth management, and asset management services to retail investors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Revenue Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Environment",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Activity Fluctuations",
+    "kind": "neu"
+   },
+   {
+    "t": "Operating Leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Competitive Intensity",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795988892917,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ANGELONE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

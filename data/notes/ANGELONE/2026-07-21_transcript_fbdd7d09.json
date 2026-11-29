@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106705154",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_21072026170255_21072026Intimationforearningscalltranscript.pdf",
+ "note": {
+  "summary": "Angel One reported a 25.4% year-on-year revenue growth to ₹1,430 Cr for Q1 FY27, driven by a diversified business model despite a sequential moderation in market activity. The company maintained its profitability margins within the guided range while continuing to invest in long-term growth across broking, wealth management, and lending segments.",
+  "business": "Financial services company providing broking, client funding, distribution, depository, wealth, and asset management services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Revenue",
+    "value": "₹1,430 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax",
+    "value": "₹230 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average Client Funding Book",
+    "value": "₹6,140 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Period-end Client Funding Book",
+    "value": "₹7,150 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBDAT",
+    "value": "₹360 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalized EBDAT Margin",
+    "value": "43.6%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Broking",
+    "comment": "Core acquisition engine contributing 60% of gross revenues."
+   },
+   {
+    "name": "Complementary Businesses",
+    "comment": "Includes client funding, distribution, depository, wealth, and asset management, contributing 40% of gross revenues."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBDAT Margin",
+    "target": "45% to 50%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Market activity moderated sequentially across the industry, leading to softer trading volumes in capital markets.",
+  "margins": "Reported EBDAT margin of 32.7%; normalized EBDAT margin of 43.6%.",
+  "customers": [
+   "38 million registered users"
+  ],
+  "competitors": [
+   "Incumbent wealth companies"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Moderation in market activity",
+   "Seasonally softer insurance sales",
+   "Muted credit disbursement"
+  ],
+  "themes": [
+   "Diversification of revenue streams",
+   "Digital platform scalability",
+   "Disciplined cost management",
+   "Growth in client funding book"
+  ]
+ }
+}

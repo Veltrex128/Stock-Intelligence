@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "seq:106823195",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_21102026122919_21102026Intimationforearningscalltranscript.pdf",
+ "note": {
+  "summary": "Angel One reported strong Q2 FY27 results with consolidated revenue and PAT growing 18.9% and 58.2% YoY, respectively. The company achieved a record average client funding book of ₹7,450 Cr and maintained a stand-alone operating margin of 48.9%, exceeding its guidance range.",
+  "business": "Financial services company providing stock broking, distribution of financial products, and margin trade funding services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue Growth",
+    "value": "18.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT Growth",
+    "value": "58.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Operating Profit",
+    "value": "₹490 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax",
+    "value": "₹335 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Average Client Funding Book",
+    "value": "₹7,450 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Closing Client Funding Book",
+    "value": "₹8,210 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Interest Income",
+    "value": "₹510 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Stand-alone Operating Margin",
+    "value": "48.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Borrowings",
+    "value": "₹7,550 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Broking",
+    "comment": "Gross broking income accounts for approximately 55% of total revenues."
+   },
+   {
+    "name": "Interest Income",
+    "comment": "Grew 34% YoY driven by expansion of client funding book."
+   },
+   {
+    "name": "Distribution",
+    "comment": "Supported by strong credit distribution and IPO activity."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Stand-alone Operating Margin",
+    "target": "45% annually"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Average daily orders rebounded to 5.8 million in September, up 12% from August.",
+  "margins": "Consolidated operating margins were 45.1%; normalized margins were 43.8%.",
+  "customers": [
+   "40 million total clients",
+   "437,000 funded clients"
+  ],
+  "competitors": [
+   "Jio"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory environment",
+   "Market activity fluctuations",
+   "Competitive intensity from large corporate houses"
+  ],
+  "themes": [
+   "Operating leverage",
+   "Revenue diversification",
+   "Client funding book growth"
+  ]
+ }
+}

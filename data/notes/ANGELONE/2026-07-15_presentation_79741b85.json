@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106699118",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-15",
+ "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_15072026184909_15072026InvestorPresentationAOLupdate.pdf",
+ "note": {
+  "summary": "Angel One reported a strong Q1 FY27 performance with a 102.1% YoY increase in PAT to ₹231 Cr. The company maintains a 20.2% market share in overall retail equity turnover and continues to diversify its revenue through broking, distribution, and credit services.",
+  "business": "Financial services company providing stock broking, wealth management, asset management, and credit distribution services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Gross Income",
+    "value": "₹1,434 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹231 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBDAT",
+    "value": "₹360 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Client Funding Book",
+    "value": "₹7,153 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Equity AUC",
+    "value": "₹150,000 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Brokerage",
+    "comment": "Includes Cash, F&O, and Commodity segments contributing 60% to total gross revenues."
+   },
+   {
+    "name": "Interest Income",
+    "comment": "Contributes 32.6% to total gross revenues."
+   },
+   {
+    "name": "Distribution",
+    "comment": "Includes MF and credit distribution services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "406 million orders in Q1 FY27",
+  "demand": "",
+  "margins": "Reported EBDAT margin of 44.4% for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian economy",
+   "Broking industry performance",
+   "Competition",
+   "Market risks"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Revenue diversification",
+   "Market share expansion"
+  ]
+ }
+}

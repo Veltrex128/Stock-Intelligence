@@ -1,0 +1,66 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29268_ANGELONE_2025_2026_A_9386010_20052026224229.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29268_ANGELONE_2025_2026_A_9386010_20052026224229.pdf",
+ "note": {
+  "summary": "Angel One is a financial services company providing stockbroking, wealth management, and asset management services. The company is expanding its operations through subsidiaries and associates, including a new venture into life insurance.",
+  "business": "Angel One provides financial services including stockbroking, margin trading facility (MTF), wealth management, asset management, and investment advisory services.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹915.1 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,172.1 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Stockbroking and Financial Services",
+    "comment": "Core business involving client funding and trading services."
+   },
+   {
+    "name": "Wealth Management",
+    "comment": "Provided through Angel One Wealth Limited."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Provided through Angel One Asset Management Company Limited."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "MTF book growth",
+    "target": "Expected to grow"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Volumes improving with business gaining traction.",
+  "margins": "Healthy net interest margin (NIM) contribution from client funding.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Derivative regulations",
+   "Geopolitical conflicts (US-Israel-Iran)",
+   "Global tariffs",
+   "Need for higher borrowings to support growth"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Diversification into life insurance"
+  ]
+ }
+}

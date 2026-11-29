@@ -1,0 +1,365 @@
+{
+ "symbol": "ANGELONE",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795988892917,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_21102026122919_21102026Intimationforearningscalltranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-15",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_15102026174556_CoveringInvestorsPresentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29268_ANGELONE_2025_2026_A_9386010_20052026224229.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_21072026170255_21072026Intimationforearningscalltranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-15",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_15072026184909_15072026InvestorPresentationAOLupdate.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26437_ANGELONE_2024_2025_A_16052025212345.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24580_ANGELONE_2023_2024_18072024193956.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ANGELONE",
+  "name": "Angel One Limited",
+  "sector": "Financial Services · Capital Markets",
+  "oneLiner": "A digital-first financial services platform providing stock broking, margin trading, wealth management, and asset management services to retail investors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated PAT",
+    "value": "₹335 Cr",
+    "sub": "58.2% YoY growth"
+   },
+   {
+    "label": "Average Client Funding Book",
+    "value": "₹7,450 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹1,432 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Stand-alone Operating Margin",
+    "value": "48.9%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total Registered Clients",
+    "value": "40 million",
+    "sub": "Cumulative"
+   }
+  ],
+  "model": {
+   "summary": "Angel One operates as a digital-first financial services provider, leveraging technology to capture retail participation in Indian capital markets. The company generates revenue primarily through brokerage fees, interest income from margin trading facilities, and distribution commissions. It is currently diversifying its business model by expanding into wealth management, asset management, and life insurance.",
+   "howMoney": "Revenue is derived from brokerage commissions on equity/derivative trades, interest income from client margin funding, distribution fees for third-party financial products, and management fees from its asset management arm.",
+   "customers": "Retail investors across India, ranging from active traders to long-term wealth seekers.",
+   "moat": "A strong digital-first platform with a large user base of 40 million clients, high operating leverage, and a diversified revenue stream that mitigates reliance on pure brokerage income."
+  },
+  "segments": [
+   {
+    "name": "Broking",
+    "offerings": "Cash, F&O, and Commodity trading services",
+    "sharePct": 55,
+    "trend": "flat",
+    "note": "Core acquisition engine for the company."
+   },
+   {
+    "name": "Interest Income",
+    "offerings": "Margin Trading Facility (MTF) and lending activities",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Driven by the expansion of the client funding book."
+   },
+   {
+    "name": "Distribution",
+    "offerings": "Mutual funds, credit distribution, and IPO services",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Supported by strong credit distribution and IPO activity."
+   },
+   {
+    "name": "Wealth & Asset Management",
+    "offerings": "Wealth tech, asset management, and investment advisory",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Strategic expansion area via Angel One Wealth and AMC subsidiaries."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Client Acquisition",
+    "what": "Digital onboarding and marketing",
+    "role": "in-house",
+    "players": "Angel One digital platform"
+   },
+   {
+    "stage": "Trading Infrastructure",
+    "what": "Execution of equity and derivative orders",
+    "role": "in-house",
+    "players": "Angel One trading app"
+   },
+   {
+    "stage": "Clearing & Settlement",
+    "what": "Processing trades via exchanges",
+    "role": "partner",
+    "players": "NSE, BSE, MCX, Clearing Corporations"
+   },
+   {
+    "stage": "Margin Funding",
+    "what": "Providing credit for trading",
+    "role": "in-house",
+    "players": "Angel One balance sheet"
+   },
+   {
+    "stage": "Product Distribution",
+    "what": "Selling third-party financial products",
+    "role": "partner",
+    "players": "Mutual Fund houses, Insurance providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Retail investor portfolio management",
+    "role": "in-house",
+    "players": "40 million registered users"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology infrastructure providers",
+    "Data vendors",
+    "Banking partners for payment gateways"
+   ],
+   "customers": [
+    "Retail investors",
+    "Traders"
+   ],
+   "competitors": [
+    {
+     "name": "Jio",
+     "note": "Competitive intensity from large corporate houses"
+    },
+    {
+     "name": "Incumbent wealth companies",
+     "note": "General industry competition"
+    }
+   ],
+   "partners": [
+    "NSE",
+    "BSE",
+    "MCX",
+    "Mutual Fund AMCs"
+   ],
+   "regulators": [
+    "SEBI",
+    "RBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Revenue Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Environment",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Activity Fluctuations",
+    "kind": "neu"
+   },
+   {
+    "t": "Operating Leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Competitive Intensity",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4271.7,
+    "ebitda": null,
+    "pat": 1125.5,
+    "ebitdaMargin": null,
+    "highlights": [
+     "40.2% increase in gross broking income",
+     "Introduction of weekly expiry and BSE derivative products"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": null,
+    "ebitda": null,
+    "pat": 1172.1,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Received SEBI approval for mutual fund business",
+     "Strategic expansion into asset management"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": null,
+    "ebitda": null,
+    "pat": 915.1,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Expansion into life insurance",
+     "Growth in MTF book"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play stock broking",
+    "to": "Diversified financial services platform",
+    "why": "Strategic diversification into wealth management, asset management, and life insurance to reduce reliance on broking cycles."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Weekly expiry derivative products",
+    "detail": "Expanded derivative product suite"
+   },
+   {
+    "fy": "FY24",
+    "item": "BSE derivative products",
+    "detail": "Increased product offerings on exchange"
+   },
+   {
+    "fy": "FY25",
+    "item": "Angel One Mutual Fund",
+    "detail": "Entry into asset management business"
+   },
+   {
+    "fy": "FY26",
+    "item": "Life Insurance",
+    "detail": "New venture into insurance sector"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Client Funding Book (MTF)",
+    "why": "Significant growth in interest income and high utilization by clients."
+   },
+   {
+    "item": "Digital Platform",
+    "why": "Scalability and ability to handle millions of orders daily."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Insurance sales",
+    "why": "Seasonally softer performance noted in Q1 FY27."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Revenue Diversification",
+    "said": "Focus on reducing dependence on broking income through wealth, credit, and asset management.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Operating Leverage",
+    "said": "Maintaining margins through disciplined cost management and digital scale.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Regulatory Environment",
+    "said": "Monitoring impact of derivative regulations on trading volumes.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Stand-alone Operating Margin",
+    "target": "45%",
+    "delivery": "met"
+   },
+   {
+    "item": "EBDAT Margin",
+    "target": "40-45%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "Not explicitly stated",
+   "balanceSheet": "Total borrowings of ₹7,550 Cr as of Q2 FY27 to support client funding book",
+   "dividends": "Not stated",
+   "mna": "Not stated"
+  },
+  "watch": [
+   {
+    "metric": "Client Funding Book",
+    "why": "Key driver of interest income and margin growth."
+   },
+   {
+    "metric": "Retail Equity Turnover Market Share",
+    "why": "Indicator of competitive position against Jio and incumbents."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Regulatory changes in derivative trading",
+    "sev": "high"
+   },
+   {
+    "risk": "Competitive intensity from large corporate houses",
+    "sev": "high"
+   },
+   {
+    "risk": "Market activity fluctuations",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong market share in retail equity, successful diversification into high-margin credit and asset management, and robust digital platform scalability.",
+  "bear": "High sensitivity to regulatory crackdowns on F&O trading, increased competition from well-capitalized corporate entrants, and potential credit risks in the MTF book.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

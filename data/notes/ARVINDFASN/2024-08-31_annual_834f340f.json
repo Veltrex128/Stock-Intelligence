@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24649_ARVINDFASN_2023_2024_24072024205755.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24649_ARVINDFASN_2023_2024_24072024205755.pdf",
+ "note": {
+  "summary": "Arvind Fashions Limited is a leading player in the Indian branded apparel and accessories market, operating through retail and departmental store facilities. The company reported a strong consolidated financial performance in FY24, with a 57.67% increase in profit after tax and a reduction in total debt.",
+  "business": "The company operates in the branded apparel and accessories segment, managing a portfolio of brands sold through retail and departmental store channels.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹4,259.12 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹4,069.49 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹544.32 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹473.28 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹137.11 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹86.96 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Branded Apparels and Accessories",
+    "comment": "The company's business activity falls within a single operating business segment."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Driven by higher brand consciousness, increasing digitisation, greater purchasing power, and increasing urbanisation.",
+  "margins": "EBITDA margin for FY24 was 12.78% compared to 11.63% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "PVH Arvind Fashions Private Limited",
+   "Arvind Youth Brands Private Limited"
+  ],
+  "risks": [
+   "Market competition",
+   "Economic fluctuations",
+   "Changes in consumer spending patterns"
+  ],
+  "themes": [
+   "Retail expansion",
+   "Digital transformation",
+   "Debt reduction"
+  ]
+ }
+}

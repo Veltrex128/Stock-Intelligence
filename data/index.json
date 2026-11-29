@@ -2108,6 +2108,43 @@
   "file": "ACI"
  },
  {
+  "symbol": "ARVINDFASN",
+  "industry": "Consumer Services",
+  "name": "Arvind Fashions Limited",
+  "oneLiner": "A leading Indian fashion retailer managing a portfolio of marquee apparel and accessory brands through retail, online, and wholesale channels.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "D2C expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset-light model",
+    "kind": "pos"
+   },
+   {
+    "t": "Inflationary pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Inventory risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical headwinds",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795990984741,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ARVINDFASN"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

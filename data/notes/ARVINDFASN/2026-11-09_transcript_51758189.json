@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106853539",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-09",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_09112026172757_TranscriptIntimation.pdf",
+ "note": {
+  "summary": "Arvind Fashions reported a 10% revenue growth in Q2 FY27, reaching ₹1,559 Cr, with a 67 bps EBITDA margin expansion. The company is focusing on premiumization, direct-to-consumer channel growth, and supply chain efficiency through a new manufacturing facility in Madhya Pradesh.",
+  "business": "Arvind Fashions is a consumer services company focused on lifestyle brands, retail operations, and online direct-to-consumer sales.",
+  "plants": "A new shirt manufacturing factory is being set up in Madhya Pradesh to strengthen India-based sourcing and improve supply chain agility.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,559 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA (excluding other income)",
+    "value": "₹216 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹48 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Inventory",
+    "value": "₹1,828 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Capex",
+    "value": "₹100 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Grew 15.4% with a 7.3% like-for-like growth; 24 EBOs added in the quarter."
+   },
+   {
+    "name": "Online B2C",
+    "comment": "Grew 28% in Q2, increasing its sales share to 13%."
+   },
+   {
+    "name": "Wholesale",
+    "comment": "Primary sales grew at a high double-digit rate."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "12% to 15%"
+   },
+   {
+    "item": "Square footage addition",
+    "target": "12% to 15%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹100 Cr spent in H1 FY27 on a new shirt manufacturing factory in MP, a new corporate office, and store expansion.",
+  "orderBook": "",
+  "demand": "Stable and positive demand environment; adjusted for festive and online event shifts, the company grew by nearly 15%.",
+  "margins": "Gross margin increased by 136 bps Y-o-Y; EBITDA margin expanded by 67 bps.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "External headwinds",
+   "Inflationary impact on costs",
+   "Inventory risk"
+  ],
+  "themes": [
+   "Premiumization",
+   "Direct-to-consumer expansion",
+   "Retail execution",
+   "Profitable growth",
+   "Debt reduction"
+  ]
+ }
+}

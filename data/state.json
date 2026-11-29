@@ -801,5 +801,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:21:45+00:00"
+ },
+ "ARVINDFASN": {
+  "seen": {
+   "seq:106853539": "2026-11-09_transcript_51758189.json",
+   "seq:106840278": "2026-11-02_presentation_c87d70b3.json",
+   "seq:106715593": "2026-07-29_transcript_3ee2eb50.json",
+   "seq:106704732": "2026-07-21_presentation_3f6c981e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29993_ARVINDFASN_2025_2026_A_12907623_24072026214549.pdf": "2026-08-31_annual_9a75a791.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27240_ARVINDFASN_2024_2025_A_01082025195626.pdf": "2025-08-31_annual_15d9d539.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24649_ARVINDFASN_2023_2024_24072024205755.pdf": "2024-08-31_annual_834f340f.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:22:57+00:00"
  }
 }

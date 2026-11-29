@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29993_ARVINDFASN_2025_2026_A_12907623_24072026214549.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29993_ARVINDFASN_2025_2026_A_12907623_24072026214549.pdf",
+ "note": {
+  "summary": "Arvind Fashions Limited is a leading fashion retailer in India, managing a portfolio of five marquee brands across casualwear, formalwear, and youth fashion. The company achieved strong growth in FY26, driven by a 14% increase in revenue and a significant improvement in ROCE to over 23%.",
+  "business": "The company operates in the branded apparel segment, focusing on garments and accessories through a mix of retail stores, online channels, and multi-brand outlets.",
+  "plants": "The company operates 10+ warehouses and 1,025 EBOs (Exclusive Brand Outlets) covering 13.37 lakh sq. ft. of retail space.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,266 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,620 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA (Excl. Other Income)",
+    "value": "₹705 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA (Excl. Other Income)",
+    "value": "₹602 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹139 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹85 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Branded Apparels",
+    "comment": "Includes garments and accessories across casualwear, premium fashion, formalwear, denim, and youth fashion."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company is investing in inventory to support growth, direct-channel expansion, and improved customer experience.",
+  "orderBook": "",
+  "demand": "Strong demand observed in online B2C (45% growth) and adjacent categories (18%+ growth).",
+  "margins": "EBITDA margin (excl. other income) improved to 13.4% in FY26 from 13.0% in FY25; gross margins up by 91 bps.",
+  "customers": [
+   "Retail consumers",
+   "Multi-brand outlets (MBOs)",
+   "Shop-in-shops"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Uneven consumer demand",
+   "Raw material and forex volatility",
+   "Inventory obsolescence",
+   "Channel discounting",
+   "Competitive intensity",
+   "Supply chain disruption",
+   "Technology and cybersecurity risk",
+   "Regulatory changes",
+   "Talent capability risk",
+   "Water and wastewater management"
+  ],
+  "themes": [
+   "Direct-to-consumer (D2C) expansion",
+   "Digital transformation",
+   "Capital productivity",
+   "Premiumisation"
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106715593",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_29072026172205_ETIntimation.pdf",
+ "note": {
+  "summary": "Arvind Fashions reported a strong start to FY27 with 15.5% revenue growth and 19.6% EBITDA growth, driven by a strategic shift toward direct-to-consumer channels. The company maintains a positive outlook, targeting mid-double-digit revenue growth and further margin expansion despite geopolitical and inflationary risks.",
+  "business": "Consumer services company focused on fashion brands, retail execution, and direct-to-consumer (D2C) sales.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,279 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹160 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹10 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "56.7%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Direct-to-Consumer (D2C)",
+    "comment": "Accounts for 62% of sales; includes retail and online B2C."
+   },
+   {
+    "name": "Wholesale and Department Stores",
+    "comment": "Delivered strong double-digit secondary sales growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Mid-double-digit"
+   },
+   {
+    "item": "EBITDA Margin Expansion",
+    "target": "30 to 40 basis points"
+   }
+  ],
+  "launches": [
+   "New dotcom platform"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Stable consumer demand across the portfolio, with brands performing well in multi-brand environments.",
+  "margins": "Gross margin improved by 90 bps to 56.7%; EBITDA margin expanded by 44 bps.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "PVH (Tommy Hilfiger and Calvin Klein)"
+  ],
+  "risks": [
+   "Geopolitical developments",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "D2C pivot",
+   "Operating leverage",
+   "Cost discipline",
+   "Brand investment"
+  ]
+ }
+}

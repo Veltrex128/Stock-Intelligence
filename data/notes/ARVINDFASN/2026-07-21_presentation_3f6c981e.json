@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106704732",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_21072026123726_IPIntimation.pdf",
+ "note": {
+  "summary": "Arvind Fashions reported a strong 15.5% year-on-year revenue growth in Q1 FY27, driven by robust performance in direct-to-consumer retail and online channels. Despite inflationary pressures and geopolitical challenges, the company improved EBITDA margins by 44 bps and continues to focus on store expansion and brand salience.",
+  "business": "Arvind Fashions is a consumer services company focused on apparel brands, operating through retail, online B2C, and wholesale channels.",
+  "plants": "The company operates an asset-light model with 1,030 EBOs as of June 2026, adding approximately 20,000 net sq. ft. in Q1 FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,279 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹160 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹10 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Retail LTL Growth",
+    "value": "11.6%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wholesale (MBO + Dept. Stores)",
+    "comment": "45% of revenue mix"
+   },
+   {
+    "name": "Retail",
+    "comment": "23% of revenue mix"
+   },
+   {
+    "name": "Online B2C",
+    "comment": "18% of revenue mix"
+   },
+   {
+    "name": "Online B2B and others",
+    "comment": "14% of revenue mix"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "12-15%"
+   },
+   {
+    "item": "Store Expansion",
+    "target": "~150 EBOs gross opening"
+   }
+  ],
+  "launches": [
+   "Summer linen collection (100% Linen)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Stable demand environment",
+  "margins": "Gross margins higher by 90 bps; EBITDA margin 44 bps higher Y-o-Y",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia conflict",
+   "El Nino impact on Monsoon",
+   "Inflationary pressure",
+   "Rising fuel and raw material costs",
+   "Currency volatility (Rupee depreciation)"
+  ],
+  "themes": [
+   "Direct-to-consumer focus",
+   "Digital transformation (AI/Analytics)",
+   "Premiumization",
+   "Asset-light expansion"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27240_ARVINDFASN_2024_2025_A_01082025195626.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27240_ARVINDFASN_2024_2025_A_01082025195626.pdf",
+ "note": {
+  "summary": "Arvind Fashions Limited is a leading Indian fashion retailer focusing on premiumisation and margin-accretive growth. In FY25, the company achieved a consolidated revenue of ₹4,620 Cr and reached a significant milestone with its USPA brand crossing ₹2,000 Cr in net sales value.",
+  "business": "The company is engaged in the business of fashion retail, managing a portfolio of core brands through licensed and in-house arrangements.",
+  "plants": "The company operates 7 warehouses and sources over 60 million products annually.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,620 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,259 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹637 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹544 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹33 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹137 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Achieved double-digit growth driven by 5.5% like-for-like growth."
+   },
+   {
+    "name": "Online",
+    "comment": "Recorded 15%+ growth."
+   },
+   {
+    "name": "Wholesale",
+    "comment": "Witnessed slower growth during the year."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Driven by premiumisation strategy and healthy retail like-for-like growth.",
+  "margins": "Gross margins at 53.5%; EBITDA margins improved by 100 bps to 13.78%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "100+ suppliers"
+  ],
+  "partners": [],
+  "risks": [
+   "Challenging market environment",
+   "Regulatory changes regarding social security codes"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Debt reduction",
+   "Margin-accretive growth",
+   "Digital transformation"
+  ]
+ }
+}

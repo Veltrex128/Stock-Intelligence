@@ -1,0 +1,363 @@
+{
+ "symbol": "ARVINDFASN",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990984741,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-09",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_09112026172757_TranscriptIntimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_02112026182118_IPIntimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29993_ARVINDFASN_2025_2026_A_12907623_24072026214549.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_29072026172205_ETIntimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_21072026123726_IPIntimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27240_ARVINDFASN_2024_2025_A_01082025195626.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24649_ARVINDFASN_2023_2024_24072024205755.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ARVINDFASN",
+  "name": "Arvind Fashions Limited",
+  "sector": "Consumer Services · Apparel & Fashion Retail",
+  "oneLiner": "A leading Indian fashion retailer managing a portfolio of marquee apparel and accessory brands through retail, online, and wholesale channels.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹1,559 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹216 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹48 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Retail LTL Growth",
+    "value": "7.3%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "13.9%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Arvind Fashions operates a portfolio of premium lifestyle brands, focusing on casualwear, formalwear, and youth fashion. The company leverages an asset-light model, scaling through a mix of 1,044 Exclusive Brand Outlets (EBOs) and robust online D2C channels. Growth is driven by premiumization, digital transformation, and supply chain efficiencies, including new manufacturing capabilities in Madhya Pradesh.",
+   "howMoney": "Revenue is generated through the sale of branded apparel and accessories across four primary channels: Retail (EBOs), Online B2C, Wholesale (MBOs/Department Stores), and Online B2B.",
+   "customers": "Retail consumers, Multi-brand outlets (MBOs), and department stores.",
+   "moat": "Strong brand portfolio, extensive retail footprint of over 1,000 stores, and a strategic shift toward high-margin direct-to-consumer channels."
+  },
+  "segments": [
+   {
+    "name": "Retail",
+    "offerings": "Exclusive Brand Outlets (EBOs) selling branded apparel and accessories",
+    "sharePct": 33,
+    "trend": "up",
+    "note": "Grew 15.4% in Q2 FY27 with 24 new EBOs added."
+   },
+   {
+    "name": "Online B2C",
+    "offerings": "Direct-to-consumer digital sales platforms",
+    "sharePct": 14,
+    "trend": "up",
+    "note": "Strong growth of 28% in Q2 FY27."
+   },
+   {
+    "name": "Wholesale",
+    "offerings": "Sales to Multi-brand outlets (MBOs) and department stores",
+    "sharePct": 40,
+    "trend": "up",
+    "note": "Primary sales grew at a high double-digit rate."
+   },
+   {
+    "name": "Online B2B and others",
+    "offerings": "B2B digital distribution and other ancillary services",
+    "sharePct": 13,
+    "trend": "flat",
+    "note": "Supports broader distribution network."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Sourcing",
+    "what": "Raw materials and finished goods",
+    "role": "partner",
+    "players": "100+ suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Shirt manufacturing and garment production",
+    "role": "in-house",
+    "players": "New facility in Madhya Pradesh"
+   },
+   {
+    "stage": "Warehousing",
+    "what": "Inventory management and logistics",
+    "role": "in-house",
+    "players": "10+ warehouses"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Wholesale and MBO supply",
+    "role": "partner",
+    "players": "Multi-brand outlets, Department stores"
+   },
+   {
+    "stage": "Retail",
+    "what": "Exclusive Brand Outlets (EBOs)",
+    "role": "in-house",
+    "players": "1,044 EBOs"
+   },
+   {
+    "stage": "Online Sales",
+    "what": "Direct-to-consumer digital platforms",
+    "role": "in-house",
+    "players": "Company-owned dotcom platform"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Final purchase",
+    "role": "not present",
+    "players": "Retail consumers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "100+ external suppliers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "Multi-brand outlets",
+    "Department stores"
+   ],
+   "competitors": [
+    {
+     "name": "General Apparel Retailers",
+     "note": "High competitive intensity in the branded apparel space"
+    }
+   ],
+   "partners": [
+    "PVH (Tommy Hilfiger and Calvin Klein)",
+    "PVH Arvind Fashions Private Limited",
+    "Arvind Youth Brands Private Limited"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "D2C expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset-light model",
+    "kind": "pos"
+   },
+   {
+    "t": "Inflationary pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Inventory risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical headwinds",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4259.1,
+    "ebitda": 544.3,
+    "pat": 137.1,
+    "ebitdaMargin": 12.8,
+    "highlights": [
+     "Strong 57.67% increase in PAT",
+     "Reduction in total debt",
+     "Focus on retail expansion and digital transformation"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4620.0,
+    "ebitda": 602.0,
+    "pat": 85.0,
+    "ebitdaMargin": 13.0,
+    "highlights": [
+     "USPA brand crossed ₹2,000 Cr in net sales",
+     "Premiumisation strategy",
+     "Margin-accretive growth"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 5266.0,
+    "ebitda": 705.0,
+    "pat": 139.0,
+    "ebitdaMargin": 13.4,
+    "highlights": [
+     "ROCE improved to over 23%",
+     "45% growth in online B2C",
+     "Asset-light expansion"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Wholesale-heavy distribution",
+    "to": "Direct-to-Consumer (D2C) focus",
+    "why": "To capture higher margins and improve customer engagement through EBOs and online platforms."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Super white range of shirts",
+    "detail": "Premium product line launched in Q2 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Summer linen collection",
+    "detail": "100% linen collection launched in Q1 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "New dotcom platform",
+    "detail": "Enhanced digital infrastructure for B2C sales."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Online B2C channel",
+    "why": "Consistently delivering high double-digit growth (28% in Q2 FY27)."
+   },
+   {
+    "item": "USPA Brand",
+    "why": "Strong brand salience, crossed ₹2,000 Cr milestone."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Wholesale segment",
+    "why": "Slower growth compared to D2C channels."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Premiumization",
+    "said": "Focus on high-value products to drive margin expansion.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Direct-to-consumer expansion",
+    "said": "Aggressive EBO and online channel growth.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt reduction",
+    "said": "Continuous focus on balance sheet deleveraging.",
+    "status": "faded"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "12% to 15%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Store expansion",
+    "target": "~150 gross openings",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹100 Cr in H1 FY27 for new shirt factory in MP and store expansion.",
+   "balanceSheet": "Focus on debt reduction and inventory management.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Retail LTL growth",
+    "why": "Indicator of store-level productivity."
+   },
+   {
+    "metric": "Inventory levels",
+    "why": "High inventory (₹1,828 Cr in Q2 FY27) poses obsolescence risk."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Inflationary impact on costs",
+    "sev": "high"
+   },
+   {
+    "risk": "Inventory obsolescence",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitical headwinds (West Asia)",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong brand portfolio (USPA, Tommy Hilfiger, Calvin Klein) combined with a successful pivot to D2C channels and improving ROCE.",
+  "bear": "High inventory levels and sensitivity to discretionary consumer spending amidst inflationary pressures and potential economic slowdown.",
+  "basis": "Built by an AI model from 7 filings including annual reports and quarterly transcripts.",
+  "confidence": "high"
+ }
+}

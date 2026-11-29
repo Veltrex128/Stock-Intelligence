@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106840278",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVINDFASN_02112026182118_IPIntimation.pdf",
+ "note": {
+  "summary": "Arvind Fashions reported a 10% year-on-year revenue growth in Q2 FY27, reaching ₹1,559 Cr, driven by strong performance in direct-to-consumer retail and online channels. The company improved its EBITDA margins by 67 bps to 13.9% and achieved a 29.6% growth in PAT from continuing operations.",
+  "business": "Arvind Fashions is a consumer services company focused on building and scaling fashion brands, with a strong emphasis on direct-to-consumer channels including retail stores and online B2C platforms.",
+  "plants": "The company operates through a network of 1,044 Exclusive Brand Outlets (EBOs) as of September 2026, with a net square footage addition of approximately 26,000 sq. ft. in Q2 FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,559 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹216 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT from continuing operations",
+    "value": "₹49 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Retail LTL growth",
+    "value": "7.3%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Contributes 33% of channel mix; grew 15.4%."
+   },
+   {
+    "name": "Online B2C",
+    "comment": "Contributes 14% of channel mix; grew 28%."
+   },
+   {
+    "name": "Wholesale (MBO + Dept. Stores)",
+    "comment": "Contributes 40% of channel mix."
+   },
+   {
+    "name": "Online B2B and others",
+    "comment": "Contributes 13% of channel mix."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "12-15%"
+   },
+   {
+    "item": "Store expansion",
+    "target": "~150 gross openings"
+   }
+  ],
+  "launches": [
+   "Super white range of shirts"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Steady demand despite shifting festival and online tower events.",
+  "margins": "EBITDA margin of 13.9% (up 67 bps Y-o-Y); Gross margin up 136 bps.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia conflict",
+   "El Nino impact",
+   "Repo rate changes",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Direct-to-consumer focus",
+   "Digital transformation with AI and analytics",
+   "Premiumization",
+   "Asset-light expansion"
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106716033",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_29072026192246_BKT_Investor_Presentation_July_2026_FINAL.pdf",
+ "note": {
+  "summary": "Balkrishna Industries (BKT) reported a strong Q1 FY27 with record sales volumes of 93,770 MT and revenue of ₹3,409 Cr. The company is executing a strategic growth plan to achieve 2.2x revenue growth by FY30, supported by capacity expansions in OHT and Carbon Black segments.",
+  "business": "Balkrishna Industries is a global manufacturer of Off-Highway Tires (OHT) for agriculture, mining, construction, and industrial applications, with recent diversification into On-Highway commercial and passenger vehicle tires and Carbon Black production.",
+  "plants": "The company operates 4 tire manufacturing plants, 1 Carbon Black plant, 1 mould manufacturing plant, 1 drum manufacturing plant, and 1 wind farm. Total OHT tire capacity is 360,000 MTPA (with plans to reach 425,000 MTPA) and Carbon Black capacity is 360,000 MTPA.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹3,409 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹703 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹432 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "OHT Sales Volume",
+    "value": "93,770 MT",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "OHT Business",
+    "comment": "Contributed ~90% to overall revenue; includes agricultural, mining, and industrial tires."
+   },
+   {
+    "name": "Carbon Black",
+    "comment": "Contributed ~10% to overall revenue; capacity expanded to 360,000 MTPA."
+   },
+   {
+    "name": "On-Highway Business",
+    "comment": "New segment targeting Indian replacement market for CV and PCR tires."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "2.2x by FY30"
+   },
+   {
+    "item": "OHT Global Market Share",
+    "target": "8% by FY30"
+   },
+   {
+    "item": "Blended EBITDA Margin",
+    "target": "23-25% post full commercialization"
+   }
+  ],
+  "launches": [
+   "Commercial Vehicles Truck Bus Radial Tires",
+   "2-wheeler tires",
+   "YOU FORWARD 24x7 journey assistance program"
+  ],
+  "exits": [],
+  "capex": "₹6,800 Cr total capex planned until FY29",
+  "orderBook": null,
+  "demand": "Stable environment in Europe and exceptional performance in the India market.",
+  "margins": "20.61% EBITDA margin for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Performance of the global tire industry",
+   "Market competition",
+   "Ability to implement strategy",
+   "Technological changes"
+  ],
+  "themes": [
+   "Sustainability",
+   "Energy circularity",
+   "Capacity expansion",
+   "Vertical integration"
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26728_BALKRISIND_2024_2025_A_04072025172241.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26728_BALKRISIND_2024_2025_A_04072025172241.pdf",
+ "note": {
+  "summary": "Balkrishna Industries Limited (BKT) is a leading manufacturer of Off-Highway tires, with a strong global presence and a focus on expanding into premium Passenger Car Radial (PCR) and Commercial Vehicle Radial (CVR) segments. The company demonstrated resilient financial growth in FY25, driven by its core Off-Highway business and strategic capacity planning.",
+  "business": "Balkrishna Industries Limited manufactures and sells Off-Highway tires (Agriculture, OTR, and others) and is expanding into Passenger Car Radials (PCR) and Commercial Vehicle Radials (CVR). The company also operates in the Carbon Black business.",
+  "plants": "Not explicitly stated by capacity or location in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,447 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,369 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,996 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,705 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,655 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,471 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Agriculture",
+    "comment": "59.9% of segmental sales"
+   },
+   {
+    "name": "OTR (Off-The-Road)",
+    "comment": "36.6% of segmental sales"
+   },
+   {
+    "name": "Others",
+    "comment": "3.5% of segmental sales"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PCR/CVR revenue contribution",
+    "target": "~20% by FY 2029-30"
+   }
+  ],
+  "launches": [
+   "Premium Passenger Car Radial (PCR)",
+   "Commercial Vehicle Radials (CVR)"
+  ],
+  "exits": [],
+  "capex": "Not explicitly stated",
+  "orderBook": "",
+  "demand": "Continued recovery in Off-Highway demand",
+  "margins": "",
+  "customers": [
+   "OEM",
+   "Replacement market"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Changing regulations",
+   "Competition",
+   "Business risk",
+   "Technology obsolescence",
+   "Financial risk",
+   "Social risk",
+   "Political risk",
+   "Environmental risk",
+   "Legal risk"
+  ],
+  "themes": [
+   "Off-Highway tire leadership",
+   "Carbon Black operations",
+   "Global export focus (71% of revenue)"
+  ]
+ }
+}

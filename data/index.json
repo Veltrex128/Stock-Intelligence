@@ -3259,6 +3259,43 @@
   "file": "BALAMINES"
  },
  {
+  "symbol": "BALKRISIND",
+  "industry": "Automobile and Auto Components",
+  "name": "Balkrishna Industries Limited",
+  "oneLiner": "Global leader in Off-Highway Tires (OHT) and Carbon Black, currently expanding into premium passenger and commercial vehicle radial tire markets.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Vision 2030",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic Pirelli Tie-up",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Freight Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Supply Risks",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795994680813,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BALKRISIND"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

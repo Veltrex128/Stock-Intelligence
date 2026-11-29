@@ -1188,5 +1188,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:23:13+00:00"
+ },
+ "BALKRISIND": {
+  "seen": {
+   "seq:106855051": "2026-11-11_transcript_8f1db751.json",
+   "seq:106845799": "2026-11-04_presentation_f2af22f0.json",
+   "seq:106726429": "2026-08-05_transcript_2f244a58.json",
+   "seq:106716033": "2026-07-29_presentation_1aa5f7cc.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29589_BALKRISIND_2025_2026_A_14526341_06072026184853.pdf": "2026-08-31_annual_d3394400.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26728_BALKRISIND_2024_2025_A_04072025172241.pdf": "2025-08-31_annual_51b88e3f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26255_BALKRISIND_2023_2024_26092024152034.pdf": "2024-08-31_annual_5c9abca0.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:24:33+00:00"
  }
 }

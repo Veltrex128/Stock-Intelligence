@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "seq:106855051",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-11",
+ "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_11112026141548_Transcriptletter_signed.pdf",
+ "note": {
+  "summary": "Balkrishna Industries reported a 49% YoY revenue growth in Q2 FY27, though profitability was pressured by raw material inflation and rising freight costs. The company is strategically expanding into the premium passenger car tire (PCR) market through a partnership with Pirelli and continues to scale its Carbon Black and OHT businesses.",
+  "business": "Manufacturer of Off-Highway Tires (OHT) and Carbon Black, with an emerging presence in the premium passenger car tire (PCR) market.",
+  "plants": "New Carbon Black capacity recently came online; Phase 1 of the PCR tire project is expected to start production in the next calendar year with a target of 8 lakh tires by 2030.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Standalone Revenue",
+    "value": "₹3,450 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Standalone Revenue",
+    "value": "₹6,859 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹629 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹1,332 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹291 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹723 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Capex",
+    "value": "₹1,850 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹2,887 Cr",
+    "period": "As of Sep 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "OHT Business",
+    "comment": "Delivered good sales volume growth led by uptick in end markets."
+   },
+   {
+    "name": "Carbon Black",
+    "comment": "Recorded decent YoY revenue growth; third-party sales account for 10% of the business."
+   },
+   {
+    "name": "On-road Portfolio",
+    "comment": "Contributed early single-digit percentage to Q2 sales volume."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "Annual Capex",
+    "target": "₹3,000 Cr"
+   }
+  ],
+  "launches": [
+   "PCR tires (upcoming)",
+   "TBR tires (upcoming)",
+   "2-wheeler tires (upcoming)"
+  ],
+  "exits": [],
+  "capex": "₹1,850 Cr spent in H1 FY27; annual target remains ₹3,000 Cr.",
+  "orderBook": "",
+  "demand": "Robust demand for Carbon Black; OHT business seeing sales momentum from end markets.",
+  "margins": "18.24% in Q2 FY27; impacted by raw material inflation, freight costs (6.5% of sales), and increased India volume contribution.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Pirelli"
+  ],
+  "risks": [
+   "Raw material inflation",
+   "Freight cost inflation",
+   "Geopolitical situation impacting supply chain"
+  ],
+  "themes": [
+   "Vision 2030",
+   "Strategic tie-up with Pirelli",
+   "Shift in revenue mix towards on-road tires"
+  ]
+ }
+}

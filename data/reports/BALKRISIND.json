@@ -1,0 +1,343 @@
+{
+ "symbol": "BALKRISIND",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994680813,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_11112026141548_Transcriptletter_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_04112026210438_BKT_Investor_Presentation_November_2026_V1.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29589_BALKRISIND_2025_2026_A_14526341_06072026184853.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_05082026160153_Coveringletterwithtranscriptsigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-29",
+   "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_29072026192246_BKT_Investor_Presentation_July_2026_FINAL.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26728_BALKRISIND_2024_2025_A_04072025172241.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26255_BALKRISIND_2023_2024_26092024152034.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BALKRISIND",
+  "name": "Balkrishna Industries Limited",
+  "sector": "Automobile and Auto Components · Tires",
+  "oneLiner": "Global leader in Off-Highway Tires (OHT) and Carbon Black, currently expanding into premium passenger and commercial vehicle radial tire markets.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹3,450 Cr",
+    "sub": "49% YoY growth"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹629 Cr",
+    "sub": "18.24% margin"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹291 Cr",
+    "sub": "Standalone"
+   },
+   {
+    "label": "H1 FY27 Capex",
+    "value": "₹1,850 Cr",
+    "sub": "Annual target ₹3,000 Cr"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹2,887 Cr",
+    "sub": "As of Sep 30, 2026"
+   }
+  ],
+  "model": {
+   "summary": "Balkrishna Industries is a dominant player in the niche Off-Highway Tire (OHT) segment, serving agricultural, mining, and industrial sectors globally. The company is currently executing a major diversification strategy to enter the premium passenger car and commercial vehicle radial tire markets. It maintains vertical integration through its significant Carbon Black production capacity, which supports both internal tire manufacturing and external sales.",
+   "howMoney": "Revenue is generated primarily through the sale of OHT products across global markets (71% export focus) and domestic sales, supplemented by Carbon Black sales and emerging on-road tire segments.",
+   "customers": "Global OEMs, replacement market distributors, and strategic partners like Pirelli.",
+   "moat": "Global leadership in specialized OHT segments, extensive vertical integration (Carbon Black, Moulds, Drums), and a robust export-oriented distribution network."
+  },
+  "segments": [
+   {
+    "name": "OHT Business",
+    "offerings": "Agricultural, OTR, industrial, construction, mining, ATV, and turf care tires",
+    "sharePct": 90,
+    "trend": "up",
+    "note": "Core segment; includes cross-ply and radial construction."
+   },
+   {
+    "name": "Carbon Black",
+    "offerings": "Carbon black for internal tire use and third-party sales",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Capacity expanded to 360,000 MTPA."
+   },
+   {
+    "name": "On-Road Portfolio",
+    "offerings": "Passenger Car Radials (PCR), Truck Bus Radials (TBR), and 2-wheeler tires",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Early stage; pilot launches ongoing; strategic partnership with Pirelli."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material",
+    "what": "Carbon Black, rubber, chemicals",
+    "role": "in-house",
+    "players": "BKT Carbon Black plant"
+   },
+   {
+    "stage": "Mould/Tooling",
+    "what": "Tire moulds and drums",
+    "role": "in-house",
+    "players": "BKT Mould/Drum plants"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Tire production",
+    "role": "in-house",
+    "players": "Aurangabad, Bhiwadi, Chopanki, Bhuj plants"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Global logistics and sales",
+    "role": "in-house",
+    "players": "Global export network"
+   },
+   {
+    "stage": "End Customer",
+    "what": "OEMs and Replacement Market",
+    "role": "not present",
+    "players": "Agricultural, Mining, and Passenger vehicle users"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Raw material providers"
+   ],
+   "customers": [
+    "OEMs",
+    "Replacement market dealers"
+   ],
+   "competitors": [
+    {
+     "name": "Global Tire Manufacturers",
+     "note": "Competitors in OHT and On-road segments"
+    }
+   ],
+   "partners": [
+    "Pirelli"
+   ],
+   "regulators": [
+    "SEBI",
+    "NSE",
+    "Ministry of Corporate Affairs"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Vision 2030",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic Pirelli Tie-up",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Freight Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Supply Risks",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 9369.0,
+    "ebitda": 2705.0,
+    "pat": 1471.0,
+    "ebitdaMargin": 28.9,
+    "highlights": [
+     "Strong export focus",
+     "Off-Highway Tire (OHT) leadership",
+     "Carbon black project expansion at Bhuj"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 10447.0,
+    "ebitda": 2996.4,
+    "pat": 1655.0,
+    "ebitdaMargin": 28.7,
+    "highlights": [
+     "Resilient financial growth",
+     "Strategic capacity planning",
+     "Expansion into PCR and CVR segments"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 10823.1,
+    "ebitda": 2552.3,
+    "pat": 1243.1,
+    "ebitdaMargin": 23.6,
+    "highlights": [
+     "Margin pressure from raw material inflation",
+     "Focus on Carbon Black business growth",
+     "On-Highway tire segment expansion"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play OHT manufacturer",
+    "to": "Diversified tire player including On-Highway (PCR/CVR) and Carbon Black",
+    "why": "Strategic diversification to reduce reliance on OHT and capture premium car tire market growth"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Premium Passenger Car Radial (PCR)",
+    "detail": "Strategic entry into premium car tire market"
+   },
+   {
+    "fy": "FY25",
+    "item": "Commercial Vehicle Radials (CVR)",
+    "detail": "Expansion into commercial radial segment"
+   },
+   {
+    "fy": "FY26",
+    "item": "Commercial Vehicle Truck Bus Radial tires",
+    "detail": "Pilot launch"
+   },
+   {
+    "fy": "FY27",
+    "item": "2-wheeler tires",
+    "detail": "New product category"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "OHT Business",
+    "why": "Core segment maintaining global leadership and strong volume growth"
+   },
+   {
+    "item": "Carbon Black",
+    "why": "Vertical integration providing cost support and external revenue stream"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "On-Road Portfolio",
+    "why": "Currently contributes only early single-digit percentage to sales volume"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Vision 2030",
+    "said": "Targeting ₹23,000 Cr revenue and 8% global OHT market share",
+    "status": "new"
+   },
+   {
+    "theme": "Strategic tie-up with Pirelli",
+    "said": "Partnership for premium PCR manufacturing",
+    "status": "new"
+   },
+   {
+    "theme": "Raw material inflation",
+    "said": "Persistent pressure impacting EBITDA margins",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Target",
+    "target": "₹23,000 Cr by FY30",
+    "delivery": "pending"
+   },
+   {
+    "item": "Annual Capex",
+    "target": "₹3,000 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹6,800 Cr planned until FY29; ₹1,850 Cr spent in H1 FY27",
+   "balanceSheet": "Net Debt of ₹2,887 Cr as of Sep 30, 2026",
+   "dividends": "",
+   "mna": "Strategic partnership with Pirelli"
+  },
+  "watch": [
+   {
+    "metric": "EBITDA Margin",
+    "why": "Currently pressured by freight and raw material costs; target is 23-25%"
+   },
+   {
+    "metric": "PCR Project Progress",
+    "why": "Critical for long-term revenue diversification"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material and freight cost inflation",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical supply chain disruption",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful execution of the Pirelli partnership and rapid scaling of the PCR/CVR segment could lead to a re-rating of the stock as a diversified tire manufacturer.",
+  "bear": "Continued margin compression due to raw material inflation and failure to gain significant market share in the highly competitive On-Highway tire segment.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

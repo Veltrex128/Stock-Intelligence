@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106845799",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_04112026210438_BKT_Investor_Presentation_November_2026_V1.pdf",
+ "note": {
+  "summary": "Balkrishna Industries (BKT) is a global leader in the Off-Highway Tire (OHT) segment, currently expanding into the passenger car and commercial vehicle radial tire markets. The company reported a 49% YoY revenue increase in Q2 FY27 to ₹3,450 Cr, driven by strong volume growth, while pursuing a strategic partnership with Pirelli for passenger car tire manufacturing.",
+  "business": "Manufacturer of Off-Highway Tires (Agricultural, OTR, Industrial, Construction, Mining) and Carbon Black, with a growing presence in the On-Road tire segment (Passenger Car and Commercial Vehicle Radials).",
+  "plants": "4 tire manufacturing plants (Aurangabad, Bhiwadi, Chopanki, Bhuj), 1 Carbon Black plant, 1 Mould plant, 1 Drum plant, and 1 Wind Farm. Current tire capacity is 360,000 MTPA, with ongoing expansion to 425,000 MTPA. Carbon Black capacity is 360,000 MTPA.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹3,450 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹629 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Net Profit",
+    "value": "₹291 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹6,859 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Agricultural",
+    "comment": "Core segment, focus on sustaining global leadership."
+   },
+   {
+    "name": "OTR (Off-The-Road)",
+    "comment": "Includes mining, industrial, and construction tires."
+   },
+   {
+    "name": "On-Road",
+    "comment": "New segment targeting passenger car and commercial vehicle radial tires."
+   },
+   {
+    "name": "Carbon Black",
+    "comment": "Vertical integration supporting tire operations and external sales."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Target",
+    "target": "₹23,000 Cr by FY30"
+   },
+   {
+    "item": "OHT Global Market Share",
+    "target": "8% by FY30"
+   },
+   {
+    "item": "Blended EBITDA Margin",
+    "target": "23-25% post full commercialization"
+   }
+  ],
+  "launches": [
+   "Commercial Vehicle Radial tires (pilot launched Q4 FY26)",
+   "Passenger Car Radial (PCR) tires (pilot scheduled January 2027)"
+  ],
+  "exits": [],
+  "capex": "₹6,800 Cr total planned until FY29",
+  "orderBook": null,
+  "demand": "India car registrations estimated to grow 5–7% annually (2025–30); premium car tire market projected to grow fivefold.",
+  "margins": "18.2% EBITDA margin in Q2 FY27",
+  "customers": [
+   "Pirelli (Strategic partner/offtake agreement)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Pirelli"
+  ],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Tire industry competition",
+   "Market preferences",
+   "Technological changes"
+  ],
+  "themes": [
+   "Vertical integration",
+   "Global expansion",
+   "Sustainability",
+   "Strategic partnership"
+  ]
+ }
+}

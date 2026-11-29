@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29589_BALKRISIND_2025_2026_A_14526341_06072026184853.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29589_BALKRISIND_2025_2026_A_14526341_06072026184853.pdf",
+ "note": {
+  "summary": "Balkrishna Industries Limited is a global leader in the Off-Highway Tyre (OHT) segment, focusing on agriculture, OTR, and industrial applications. The company is currently executing a strategy to strengthen its OHT leadership, expand its carbon black business, and increase its presence in the on-highway tyre segment.",
+  "business": "The company manufactures and sells off-highway tyres (OHT) for agriculture, industrial, and earthmoving equipment, alongside a carbon black business.",
+  "plants": "The report does not specify individual plant locations or production capacities.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,823.08 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,446.95 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,552.26 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,996.39 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,243.10 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,654.96 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Agriculture",
+    "comment": "58.8% of segmental sales"
+   },
+   {
+    "name": "OTR",
+    "comment": "37.5% of segmental sales"
+   },
+   {
+    "name": "Others",
+    "comment": "3.7% of segmental sales"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "OHT segment revenue contribution",
+    "target": "70% by FY 2029-30"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Operating margin 13.98% for FY26",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk"
+  ],
+  "themes": [
+   "Global leadership in Off-Highway Tyres",
+   "Carbon Black business growth",
+   "On-Highway Tyre segment expansion"
+  ]
+ }
+}

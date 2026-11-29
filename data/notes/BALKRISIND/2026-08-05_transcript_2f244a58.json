@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106726429",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/BALKRISIND_05082026160153_Coveringletterwithtranscriptsigned.pdf",
+ "note": {
+  "summary": "Balkrishna Industries reported record sales volume in Q1 FY27 with 16% year-on-year growth, driven by strong performance in the Americas and India. The company commissioned a new Carbon Black facility and is scaling its new On-Highway tire business while managing raw material inflation and geopolitical supply chain challenges.",
+  "business": "Manufacturer of Off-Highway Tires (OHT) for agricultural, industrial, and construction sectors, and producer of Carbon Black.",
+  "plants": "Bhuj facility (Carbon Black capacity 360,000 MTPA; Captive power plant 64 MW).",
+  "numbers": [
+   {
+    "metric": "OHT segment volume",
+    "value": "93,770 metric tons",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone revenue",
+    "value": "₹3,409 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹703 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹432 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross debt",
+    "value": "₹4,690 Cr",
+    "period": "As of June 30, 2026"
+   },
+   {
+    "metric": "Cash and cash equivalents",
+    "value": "₹2,965 Cr",
+    "period": "As of June 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "OHT (Off-Highway Tires)",
+    "comment": "Core business, 16% volume growth YoY."
+   },
+   {
+    "name": "Carbon Black",
+    "comment": "Third-party sales at 10% of overall business; capacity expanded to 360,000 MTPA."
+   },
+   {
+    "name": "On-Highway",
+    "comment": "New segment including Truck Bus Radial and 2-wheeler tires; currently small scale."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total FY27 Capex",
+    "target": "₹2,500 Cr to ₹3,000 Cr"
+   },
+   {
+    "item": "U.S. Market Revenue Share",
+    "target": "15% to 16%"
+   }
+  ],
+  "launches": [
+   "Truck Bus Radial tires",
+   "2-wheeler tires"
+  ],
+  "exits": [],
+  "capex": "₹6,800 Cr total plan until 2030, with ₹3,800 Cr spent to date and ₹3,000 Cr balance remaining.",
+  "orderBook": "",
+  "demand": "Robust demand in Carbon Black; positive response in On-Highway segment; Americas market showing recovery.",
+  "margins": "20.61% EBITDA margin in Q1 FY27, impacted by raw material inflation and higher India revenue contribution.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical challenges affecting pricing and supply of Carbon Black",
+   "Raw material inflation",
+   "Macroeconomic uncertainties",
+   "Currency volatility"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Product diversification",
+   "Energy circularity",
+   "Go-to-market strategy"
+  ]
+ }
+}

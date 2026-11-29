@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26255_BALKRISIND_2023_2024_26092024152034.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26255_BALKRISIND_2023_2024_26092024152034.pdf",
+ "note": {
+  "summary": "Balkrishna Industries Limited is a leading global manufacturer of Off-Highway Tires, offering a wide range of products for agricultural, mining, construction, industrial, and port applications. The company operates with a strong export focus, serving international markets across Europe and North America.",
+  "business": "Manufacture and sale of Off-Highway Tires, including agricultural, mining, construction, industrial, earthmover, port, ATV, and turf care applications in both cross ply and radial construction.",
+  "plants": "Bhuj plant (includes carbon black project of 30,000 MTP and mould manufacturing facility).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,369 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,760 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,705 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,054 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,471 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,057 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Tyres",
+    "comment": "The company operates in a single reportable segment: Manufacture and sale of tyres."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Demand",
+    "target": "Expect demand to increase in the coming quarters."
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Advanced carbon black project of 30,000 MTP and mould manufacturing facility at Bhuj.",
+  "orderBook": "",
+  "demand": "Expectations of demand increase in coming quarters coupled with reduced inflation.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "The Akshaya Patra Foundation"
+  ],
+  "risks": [
+   "Global economic slowdown",
+   "Ongoing geopolitical conflict",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Export-oriented business",
+   "Off-Highway Tires",
+   "CSR initiatives"
+  ]
+ }
+}

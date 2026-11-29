@@ -1,0 +1,47 @@
+[
+ {
+  "symbol": "AZAD",
+  "industry": "Capital Goods",
+  "name": "Azad Engineering Ltd",
+  "oneLiner": "Hyderabad maker of precision turbine airfoils and aero-engine parts, sold mainly to global OEMs like GE Vernova, Siemens Energy, MHI and Baker Hughes.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Gas turbine super-cycle",
+    "kind": "pos"
+   },
+   {
+    "t": "Single-source OEM contracts",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity ramp in H2 FY27",
+    "kind": "pos"
+   },
+   {
+    "t": "Aero-engine qualifications",
+    "kind": "neu"
+   },
+   {
+    "t": "Defence turbojet engines",
+    "kind": "pos"
+   },
+   {
+    "t": "Negative free cash flow",
+    "kind": "neg"
+   },
+   {
+    "t": "Rising debt and depreciation",
+    "kind": "neg"
+   },
+   {
+    "t": "Working capital heavy",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795969887379,
+  "engine": "claude",
+  "file": "AZAD"
+ }
+]

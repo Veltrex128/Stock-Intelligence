@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company Lens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a broker's research terminal, calm and exact
+   IDEA: a coverage desk: the whole Nifty Total Market on one board, any name opened as an initiating-coverage note
+   PICTURE: home = sector board + movers + coverage meter + the 751-row tape; deep dive = segments, 3-year bars, value-chain strip
+   COLOUR and TYPE: graphite ground, brass labels (from the user's card), green/red only for direction; Plex Sans, Plex Mono figures
+   LAYOUT: top bar with two tabs; ruled bands; tables stack on phones */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f5f1,#11141a);--panel:light-dark(#fff,#181c24);--line:light-dark(#dedad0,#272d38);
+--ink:light-dark(#15181e,#e9e7e1);--mute:light-dark(#5d6470,#9198a5);--brass:light-dark(#8a6a1c,#d8b35b);
+--up:light-dark(#137a43,#5ed28f);--dn:light-dark(#b3261e,#ff7a70);--blue:light-dark(#1f5fbf,#7fb0ff);--chip:light-dark(#f0ede4,#1f242e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,2.6vw,34px) max(4vw,16px);max-width:1240px;margin:0 auto}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+.mono,.num{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+h1{font-size:clamp(30px,4.5vw,46px);line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:20px;margin:0 0 12px;color:var(--brass);font-weight:600}
+h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 10px}.mute{color:var(--mute)}.sm{font-size:14px}.xs{font-size:13px}
+.up{color:var(--up)}.dn{color:var(--dn)}
+a{color:var(--blue)}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{max-width:1240px;margin:0 auto;padding:10px max(4vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px;margin-right:auto}.brand b{color:var(--brass)}
+.tabs{display:flex;gap:4px;background:var(--chip);padding:4px;border-radius:12px}
+.tabs a{padding:8px 16px;border-radius:9px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}
+.tabs a.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.fresh{font-size:13px;color:var(--mute)}
+input[type=text],input[type=search],select{font:16px "IBM Plex Sans",system-ui,sans-serif;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+button{font:600 15px "IBM Plex Sans",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.go{background:var(--brass);color:light-dark(#fff,#16130a);border-color:transparent}
+button.sm{min-height:34px;font-size:13px;padding:0 10px}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.sec{border-top:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+/* home */
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.ix{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ix .v{font:600 20px "IBM Plex Mono",ui-monospace,Menlo,monospace;white-space:nowrap}.ix .l{font-size:13px;color:var(--mute)}
+.lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media(max-width:860px){.lead{grid-template-columns:1fr}}
+.secb{display:grid;gap:4px}
+.secb button{all:unset;display:grid;grid-template-columns:minmax(0,190px) 46px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:14px;padding:5px 6px;border-radius:7px;cursor:pointer}
+.secb button:hover,.secb button.on{background:var(--chip)}
+.secb .t{position:relative;height:12px}.secb .t::before{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px solid var(--line)}
+.secb .t i{position:absolute;top:0;height:100%;border-radius:2px}
+.breadth{display:flex;height:14px;border-radius:4px;overflow:hidden;margin:8px 0}
+.breadth i{display:block}
+.meter{display:flex;height:18px;border-radius:5px;overflow:hidden;background:var(--chip);margin:8px 0}
+.meter i{display:block}
+.legend{display:grid;gap:4px;font-size:14px}.legend span{display:flex;gap:8px;align-items:center}.legend b{width:10px;height:10px;border-radius:3px;display:inline-block}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mv div{display:grid;gap:2px}
+.mv button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:8px;font:500 14px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:3px 4px;border-radius:6px}.mv button:hover{background:var(--chip)}
+.drop{border:1.5px dashed var(--line);border-radius:12px;padding:12px 14px;background:var(--panel)}
+.drop.on{border-color:var(--brass)}
+.q{display:grid;gap:4px;max-height:260px;overflow:auto;margin-top:10px}
+.q div{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:4px 6px;border-radius:6px;background:var(--chip)}
+.bar{height:6px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--brass);transition:width .3s}
+.ld{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:8px}.ld i{display:block;height:100%;width:30%;background:var(--brass);animation:sl 1.4s ease-in-out infinite}
+@keyframes sl{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
+@media(prefers-reduced-motion:reduce){.ld i{animation:none;width:100%}}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font:500 13px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:5px 10px;border-radius:7px;border:1px solid}
+.tag.pos{color:var(--up);border-color:color-mix(in srgb,var(--up) 45%,transparent)}
+.tag.neu{color:var(--blue);border-color:color-mix(in srgb,var(--blue) 45%,transparent)}
+.tag.neg{color:var(--brass);border-color:color-mix(in srgb,var(--brass) 45%,transparent)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;border-bottom:1px solid var(--line);padding:8px 10px;white-space:nowrap}
+th[data-k]{cursor:pointer}th[data-k]:hover{color:var(--ink)}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td.n,th.n{text-align:right;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;white-space:nowrap}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--chip)}
+.sym{font:600 15px "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--brass)}
+.st{font:500 12px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:2px 7px;border-radius:6px;white-space:nowrap;display:inline-block}
+.st.ok,.st.new,.st.met{color:var(--up);background:color-mix(in srgb,var(--up) 14%,transparent)}
+.st.ready,.st.recurring,.st.pending{color:var(--blue);background:color-mix(in srgb,var(--blue) 14%,transparent)}
+.st.due,.st.med{color:var(--brass);background:color-mix(in srgb,var(--brass) 16%,transparent)}
+.st.faded,.st.missed,.st.high,.st.fail{color:var(--dn);background:color-mix(in srgb,var(--dn) 14%,transparent)}
+.st.none,.st.low,.st.na,.st.skip,.st.wait{color:var(--mute);background:var(--chip)}
+.st.run{color:var(--ink);background:color-mix(in srgb,var(--brass) 30%,transparent)}
+.pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px}
+.hide{display:none!important}.err{color:var(--dn)}
+/* deep dive */
+nav.secs{display:flex;gap:4px;padding:6px max(4vw,16px);border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+nav.secs a{color:var(--mute);text-decoration:none;padding:7px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
+nav.secs a:hover{color:var(--ink);background:var(--chip)}
+.head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:start}
+.basis{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--mute);max-width:440px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi .v{font:600 clamp(20px,2.4vw,26px) "IBM Plex Mono",ui-monospace,Menlo,monospace;white-space:nowrap}.kpi .l{font-size:13px;color:var(--mute)}
+.perf{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.perf span{font:500 13px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:4px 9px;border-radius:7px;background:var(--chip)}
+ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
+.mix{display:grid;gap:8px}.mix .r{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px}
+.mix .t{height:14px;background:var(--chip);border-radius:4px;overflow:hidden}.mix .t i{display:block;height:100%;background:var(--brass)}
+.trend{font:600 13px "IBM Plex Mono",ui-monospace,Menlo,monospace}.trend.up{color:var(--up)}.trend.down{color:var(--dn)}.trend.flat{color:var(--mute)}
+.yrs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.yr .bars{display:grid;gap:6px;margin:10px 0}
+.yr .bars div{display:grid;grid-template-columns:62px minmax(0,1fr) 96px;gap:8px;align-items:center;font-size:13px}
+.yr .bars span.t{height:10px;background:var(--chip);border-radius:3px;overflow:hidden}.yr .bars span.t i{display:block;height:100%}
+.chain{display:flex;overflow-x:auto;padding-bottom:6px}
+.stage{flex:0 0 220px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative;margin-right:26px}
+.stage:not(:last-child)::after{content:"→";position:absolute;right:-21px;top:40%;color:var(--brass);font-size:18px}
+.stage .role{font:500 12px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:2px 8px;border-radius:6px;background:var(--chip);display:inline-block;margin:6px 0}
+.stage .role.in-house{color:var(--up)}.stage .role.partner,.stage .role.outsourced{color:var(--blue)}
+.eco{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.tl{border-left:2px solid var(--line);padding-left:16px;display:grid;gap:12px}
+.tl .i{position:relative}.tl .i::before{content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--c,var(--brass))}
+.dwrap{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1500px;margin:0 auto}
+.picker{position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--line);padding:14px 12px 24px}
+.picker input{width:100%;min-height:40px;font-size:15px}
+.picker h3{font-size:13px;color:var(--mute);font-weight:600;margin:14px 4px 6px}
+.pi{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;width:100%;padding:7px 8px;border-radius:8px;cursor:pointer}
+.pi:hover{background:var(--chip)}.pi.on{background:color-mix(in srgb,var(--brass) 18%,var(--panel))}.pi:focus-visible{outline:2px solid var(--blue)}
+.pi b{font:600 14px "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--brass)}.pi small{grid-column:1/-1;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){.dwrap{grid-template-columns:1fr}.picker{position:static;height:auto;max-height:42vh;border-right:0;border-bottom:1px solid var(--line)}}
+.stools{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px;margin-top:18px}
+.stile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:6px}
+.stile:hover{border-color:var(--brass)}.stile:focus-visible{outline:2px solid var(--blue)}
+.stile.on{border-color:var(--brass);background:color-mix(in srgb,var(--brass) 12%,var(--panel));box-shadow:inset 0 0 0 1px var(--brass)}
+.stile b{font-size:15px;line-height:1.25}.stile .m{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.stile .cv{height:5px;border-radius:3px;background:var(--chip);overflow:hidden}.stile .cv i{display:block;height:100%;background:var(--up)}
+.shead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:end;margin-bottom:16px}
+.shead h2{font-size:clamp(26px,3.4vw,36px);color:var(--ink);margin:0;line-height:1.1}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.bcard{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.bcard:hover{border-color:var(--brass)}.bcard:focus-visible{outline:2px solid var(--blue)}
+.bcard .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.bcard h3{font-size:18px;margin:0;line-height:1.2}.bcard p{margin:0;font-size:15px}
+.bcard .segs{display:grid;gap:5px}.bcard .segs div{display:grid;grid-template-columns:minmax(0,1fr) 70px 40px;gap:8px;align-items:center;font-size:13px}
+.bcard .segs span.t{height:8px;background:var(--chip);border-radius:3px;overflow:hidden}.bcard .segs span.t i{display:block;height:100%;background:var(--brass)}
+.bcard .fig{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+.bcard .fig b{font:600 14px "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--ink)}
+.pend{display:flex;gap:8px;flex-wrap:wrap}
+.pend button{min-height:34px;font:500 13px "IBM Plex Mono",ui-monospace,Menlo,monospace;padding:0 10px}
+.notice{border:1px solid var(--brass);border-radius:12px;padding:12px 14px;margin-top:12px;background:color-mix(in srgb,var(--brass) 8%,var(--panel))}
+.ans{white-space:pre-wrap;margin-top:12px}
+.chip{display:inline-flex;gap:6px;align-items:center;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.chip button{min-height:22px;padding:0 4px;border:0;background:none;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}
+.secb button{grid-template-columns:minmax(0,1fr) 40px 54px}.secb .t{display:none}.mix .r{grid-template-columns:minmax(0,1fr) 54px}.mix .r .t{grid-column:1/-1;order:3}.mv{grid-template-columns:1fr}}
+
+.covline{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}.covline .meter{flex:1 1 200px;max-width:420px;margin:0}
+.srcs{display:grid;gap:6px}.srcs a{font-size:14px}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div class="brand">Company <b>Lens</b></div>
+  <span class="fresh" id="fresh">Loading…</span>
+  <nav class="tabs"><a href="#home" id="t-home">Sectors</a><a href="#deep-dive" id="t-dive">Deep dive</a></nav>
+</div></header>
+
+<main id="home">
+<section class="band">
+  <div class="stools"><div><h1 style="font-size:clamp(28px,4vw,42px)">Sectors</h1><p class="mute" style="margin:6px 0 0">Pick a sector to see what every analysed company in it does, side by side.</p></div>
+    <input type="search" id="sq" placeholder="Find a sector" aria-label="Find a sector"></div>
+  <div class="covline"><div class="meter"><i id="covbar" style="width:0;background:var(--up)"></i></div><span class="sm mute" id="covtxt"></span></div>
+  <div class="sgrid" id="sgrid"></div>
+</section>
+<section class="band sec" id="sector"></section>
+<section class="band sec"><p class="xs mute" style="margin:0">Built automatically from NSE filings (annual reports, investor presentations, con-call transcripts) by a free AI model. Not investment advice; check figures against the filings, linked in each company's report. NSE access recipe from <a href="https://github.com/pritam-patil/concall-intelligence/blob/main/SOURCES.md">concall-intelligence</a>.</p></section>
+</main>
+
+<main id="dive" class="hide"><div class="dwrap">
+<aside class="picker" aria-label="Stocks"><input type="search" id="pq" placeholder="Find a stock" aria-label="Find a stock"><div id="plist"></div></aside>
+<div class="dmain">
+<input type="hidden" id="q">
+<nav class="secs scroll hide" id="nav"><a href="#d-overview">Overview</a><a href="#d-segments">Segments</a><a href="#d-evolution">3-year evolution</a><a href="#d-products">Products</a><a href="#d-chain">Value chain</a><a href="#d-eco">Ecosystem</a><a href="#d-concall">Con calls</a><a href="#d-risks">Risks</a><a href="#d-src">Filings</a></nav>
+<div id="rep"><section class="band"><p class="mute">Pick a stock from the list. Analysed companies are at the top.</p></section></div>
+</div></div>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr=v=>Array.isArray(v)?v:[];
+const num=v=>typeof v==='number'&&isFinite(v)?v:null;
+const cr=v=>num(v)==null?'–':'₹'+Math.round(v).toLocaleString('en-IN')+' Cr';
+const pct=v=>num(v)==null?'–':v.toFixed(1)+'%';
+const sg=v=>num(v)==null?'–':(v>0?'+':'')+v.toFixed(2)+'%';
+const cls=v=>String(v||'').toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'');
+const did=s=>String(s).toUpperCase().replace(/&/g,'_and_').replace(/[^A-Z0-9_.\-]+/g,'-').slice(0,80)||'X';
+const U=[["360ONE","Financial Services"],["ABB","Capital Goods"],["ACC","Construction Materials"],["ACMESOLAR","Power"],["AIAENG","Capital Goods"],["APLAPOLLO","Capital Goods"],["AUBANK","Financial Services"],["AWL","Fast Moving Consumer Goods"],["AXISCADES","Capital Goods"],["AADHARHFC","Financial Services"],["AARTIIND","Chemicals"],["AARTIPHARM","Healthcare"],["AAVAS","Financial Services"],["ABBOTINDIA","Healthcare"],["ACE","Capital Goods"],["ACUTAAS","Healthcare"],["ADANIENSOL","Power"],["ADANIENT","Metals & Mining"],["ADANIGREEN","Power"],["ADANIPORTS","Services"],["ADANIPOWER","Power"],["ATGL","Oil Gas & Consumable Fuels"],["ABCAPITAL","Financial Services"],["ABFRL","Consumer Services"],["ABLBL","Consumer Services"],["ABREL","Realty"],["ABSLAMC","Financial Services"],["CPPLUS","Capital Goods"],["AVL","Consumer Services"],["ADVENZYMES","Healthcare"],["AEGISLOG","Oil Gas & Consumable Fuels"],["AEGISVOPAK","Oil Gas & Consumable Fuels"],["AEQUS","Capital Goods"],["AEROFLEX","Capital Goods"],["AETHER","Chemicals"],["AFCONS","Construction"],["AFFLE","Information Technology"],["AJANTPHARM","Healthcare"],["AKUMS","Healthcare"],["ALKEM","Healthcare"],["ALKYLAMINE","Chemicals"],["ABDL","Fast Moving Consumer Goods"],["AMAGI","Information Technology"],["ARE&M","Automobile and Auto Components"],["AMBER","Consumer Durables"],["AMBUJACEM","Construction Materials"],["ANANDRATHI","Financial Services"],["ANANTRAJ","Realty"],["ANGELONE","Financial Services"],["ANTHEM","Healthcare"],["ANURAS","Chemicals"],["APARINDS","Capital Goods"],["APOLLOHOSP","Healthcare"],["APOLLO","Capital Goods"],["APOLLOTYRE","Automobile and Auto Components"],["APTUS","Financial Services"],["ACI","Chemicals"],["ARVINDFASN","Consumer Services"],["ARVIND","Textiles"],["ASAHIINDIA","Automobile and Auto Components"],["ASHAPURMIN","Metals & Mining"],["ASHOKLEY","Capital Goods"],["ASHOKA","Construction"],["ASIANPAINT","Consumer Durables"],["ASTERDM","Healthcare"],["ASTRAMICRO","Capital Goods"],["ASTRAL","Capital Goods"],["ATHERENERG","Automobile and Auto Components"],["ATLANTAELE","Capital Goods"],["ATUL","Chemicals"],["AURIONPRO","Information Technology"],["AUROPHARMA","Healthcare"],["AIIL","Financial Services"],["AVALON","Capital Goods"],["AVANTIFEED","Fast Moving Consumer Goods"],["DMART","Consumer Services"],["AXISBANK","Financial Services"],["AZAD","Capital Goods"],["BEML","Capital Goods"],["BLS","Consumer Services"],["BSE","Financial Services"],["BAGMANE","Realty"],["BAJAJ-AUTO","Automobile and Auto Components"],["BAJAJCON","Fast Moving Consumer Goods"],["BAJFINANCE","Financial Services"],["BAJAJFINSV","Financial Services"],["BAJAJHLDNG","Financial Services"],["BAJAJHFL","Financial Services"],["BALAMINES","Chemicals"],["BALKRISIND","Automobile and Auto Components"],["BALRAMCHIN","Fast Moving Consumer Goods"],["BALUFORGE","Capital Goods"],["BANCOINDIA","Automobile and Auto Components"],["BANDHANBNK","Financial Services"],["BANKBARODA","Financial Services"],["BANKINDIA","Financial Services"],["MAHABANK","Financial Services"],["BATAINDIA","Consumer Durables"],["BELRISE","Automobile and Auto Components"],["BERGEPAINT","Consumer Durables"],["BHARATCOAL","Oil Gas & Consumable Fuels"],["BDL","Capital Goods"],["BEL","Capital Goods"],["BHARATFORG","Automobile and Auto Components"],["BHEL","Capital Goods"],["BPCL","Oil Gas & Consumable Fuels"],["BHARTIARTL","Telecommunication"],["BHARTIHEXA","Telecommunication"],["GROWW","Financial Services"],["BIOCON","Healthcare"],["BIRLACORPN","Construction Materials"],["BSOFT","Information Technology"],["BBOX","Information Technology"],["BLACKBUCK","Services"],["BLUEJET","Healthcare"],["BLUESTARCO","Consumer Durables"],["BLUESTONE","Consumer Durables"],["BORORENEW","Capital Goods"],["BOSCHLTD","Automobile and Auto Components"],["FIRSTCRY","Consumer Services"],["BRIGADE","Realty"],["BRITANNIA","Fast Moving Consumer Goods"],["BIRET","Realty"],["MAPMYINDIA","Information Technology"],["CCL","Fast Moving Consumer Goods"],["CESC","Power"],["CGPOWER","Capital Goods"],["CIEINDIA","Automobile and Auto Components"],["CMRGREEN","Capital Goods"],["CMSINFO","Services"],["CRISIL","Financial Services"],["CSBBANK","Financial Services"],["CAMPUS","Consumer Durables"],["CANFINHOME","Financial Services"],["CANBK","Financial Services"],["CANHLIFE","Financial Services"],["CRAMC","Financial Services"],["CAPILLARY","Information Technology"],["CAPLIPOINT","Healthcare"],["CGCL","Financial Services"],["CARBORUNIV","Capital Goods"],["CARTRADE","Consumer Services"],["CASTROLIND","Oil Gas & Consumable Fuels"],["CEATLTD","Automobile and Auto Components"],["CEIGALL","Construction"],["CELLO","Consumer Durables"],["CEMPRO","Construction"],["CENTRALBK","Financial Services"],["CDSL","Financial Services"],["CMPDI","Services"],["CENTUM","Capital Goods"],["CERA","Consumer Durables"],["CHALET","Consumer Services"],["CHAMBLFERT","Chemicals"],["CHENNPETRO","Oil Gas & Consumable Fuels"],["CHOICEIN","Financial Services"],["CHOLAHLDNG","Financial Services"],["CHOLAFIN","Financial Services"],["CIPLA","Healthcare"],["CUB","Financial Services"],["CLEANMAX","Power"],["CLEAN","Chemicals"],["COALINDIA","Oil Gas & Consumable Fuels"],["COCHINSHIP","Capital Goods"],["COFORGE","Information Technology"],["COHANCE","Healthcare"],["COLPAL","Fast Moving Consumer Goods"],["CAMS","Financial Services"],["CONCORDBIO","Healthcare"],["CONCOR","Services"],["COROMANDEL","Chemicals"],["CRAFTSMAN","Automobile and Auto Components"],["CREDITACC","Financial Services"],["CROMPTON","Consumer Durables"],["CUMMINSIND","Capital Goods"],["CUPID","Fast Moving Consumer Goods"],["CYIENT","Information Technology"],["DCBBANK","Financial Services"],["DLF","Realty"],["DOMS","Fast Moving Consumer Goods"],["DABUR","Fast Moving Consumer Goods"],["DALBHARAT","Construction Materials"],["DATAPATTNS","Capital Goods"],["DATAMATICS","Information Technology"],["DEEPAKFERT","Chemicals"],["DEEPAKNTR","Chemicals"],["DELHIVERY","Services"],["DEVYANI","Consumer Services"],["DIACABS","Capital Goods"],["DBL","Construction"],["DIVISLAB","Healthcare"],["DIXON","Consumer Durables"],["LALPATHLAB","Healthcare"],["DRREDDY","Healthcare"],["DYNAMATECH","Capital Goods"],["EIDPARRY","Fast Moving Consumer Goods"],["E2E","Information Technology"],["EIHOTEL","Consumer Services"],["EMBASSY","Realty"],["EPL","Capital Goods"],["EDELWEISS","Financial Services"],["EICHERMOT","Automobile and Auto Components"],["ELECON","Capital Goods"],["EMIL","Consumer Services"],["ELECTCAST","Capital Goods"],["ELGIEQUIP","Capital Goods"],["ELLEN","Chemicals"],["EMAMILTD","Fast Moving Consumer Goods"],["EMBDL","Realty"],["EMCURE","Healthcare"],["EMMVEE","Capital Goods"],["ENDURANCE","Automobile and Auto Components"],["ENGINERSIN","Construction"],["ENTERO","Consumer Services"],["EIEL","Utilities"],["EQUITASBNK","Financial Services"],["ERIS","Healthcare"],["ESCORTS","Capital Goods"],["ETERNAL","Consumer Services"],["EXIDEIND","Automobile and Auto Components"],["NYKAA","Consumer Services"],["FEDFINA","Financial Services"],["FEDERALBNK","Financial Services"],["FACT","Chemicals"],["FIEMIND","Automobile and Auto Components"],["FINCABLES","Capital Goods"],["FINPIPE","Capital Goods"],["FSL","Services"],["FIVESTAR","Financial Services"],["FORCEMOT","Automobile and Auto Components"],["FORTIS","Healthcare"],["FRACTAL","Information Technology"],["UTLSOLAR","Capital Goods"],["GAIL","Oil Gas & Consumable Fuels"],["GVT&D","Capital Goods"],["GMRAIRPORT","Services"],["GMRP&UI","Power"],["EBGNG","Information Technology"],["GABRIEL","Automobile and Auto Components"],["GALLANTT","Capital Goods"],["GRSE","Capital Goods"],["GRWRHITECH","Capital Goods"],["GICRE","Financial Services"],["GENUSPOWER","Capital Goods"],["GILLETTE","Fast Moving Consumer Goods"],["GLAND","Healthcare"],["GLAXO","Healthcare"],["GLENMARK","Healthcare"],["MEDANTA","Healthcare"],["GPIL","Capital Goods"],["GODFRYPHLP","Fast Moving Consumer Goods"],["GODREJAGRO","Fast Moving Consumer Goods"],["GODREJCP","Fast Moving Consumer Goods"],["GODREJIND","Diversified"],["GODREJPROP","Realty"],["GOKEX","Textiles"],["GOKULAGRO","Fast Moving Consumer Goods"],["GOLDIAM","Consumer Durables"],["GRANULES","Healthcare"],["GRAPHITE","Capital Goods"],["GRASIM","Construction Materials"],["GRAVITA","Metals & Mining"],["GESHIP","Services"],["GREAVESCOT","Capital Goods"],["GRINDWELL","Capital Goods"],["GUJALKALI","Chemicals"],["GAEL","Fast Moving Consumer Goods"],["FLUOROCHEM","Chemicals"],["GMDCLTD","Metals & Mining"],["GNFC","Chemicals"],["GPPL","Services"],["GSFC","Chemicals"],["HGINFRA","Construction"],["HBLENGINE","Capital Goods"],["HCLTECH","Information Technology"],["HDBFS","Financial Services"],["HDFCAMC","Financial Services"],["HDFCBANK","Financial Services"],["HDFCLIFE","Financial Services"],["HEGAM","Capital Goods"],["HEGRAPHITE","Capital Goods"],["HFCL","Telecommunication"],["HAPPSTMNDS","Information Technology"],["HAPPYFORGE","Capital Goods"],["HAVELLS","Consumer Durables"],["HCG","Healthcare"],["HERITGFOOD","Fast Moving Consumer Goods"],["HEROMOTOCO","Automobile and Auto Components"],["HEXT","Information Technology"],["HSCL","Chemicals"],["HINDALCO","Metals & Mining"],["HAL","Capital Goods"],["HCC","Construction"],["HINDCOPPER","Metals & Mining"],["HINDPETRO","Oil Gas & Consumable Fuels"],["HINDUNILVR","Fast Moving Consumer Goods"],["HINDZINC","Metals & Mining"],["POWERINDIA","Capital Goods"],["HOMEFIRST","Financial Services"],["HONASA","Fast Moving Consumer Goods"],["HONAUT","Capital Goods"],["HUDCO","Financial Services"],["HYUNDAI","Automobile and Auto Components"],["ICICIBANK","Financial Services"],["ICICILIFE","Financial Services"],["ICICIGI","Financial Services"],["ICICIAMC","Financial Services"],["IDBI","Financial Services"],["IDFCFIRSTB","Financial Services"],["IFBIND","Consumer Durables"],["IFCI","Financial Services"],["IIFLCAPS","Financial Services"],["IIFL","Financial Services"],["INOXINDIA","Capital Goods"],["IRB","Construction"],["IRCON","Construction"],["ITCHOTELS","Consumer Services"],["ITC","Fast Moving Consumer Goods"],["ITI","Telecommunication"],["INDGN","Healthcare"],["INDIACEM","Construction Materials"],["INDIAGLYCO","Fast Moving Consumer Goods"],["INDIAMART","Consumer Services"],["INDIANB","Financial Services"],["IEX","Financial Services"],["INDHOTEL","Consumer Services"],["IMFA","Metals & Mining"],["IOC","Oil Gas & Consumable Fuels"],["IOB","Financial Services"],["IRCTC","Consumer Services"],["IRFC","Financial Services"],["IREDA","Financial Services"],["INDIGOPNTS","Consumer Durables"],["ICIL","Textiles"],["IGL","Oil Gas & Consumable Fuels"],["INDUSTOWER","Telecommunication"],["INDUSINDBK","Financial Services"],["NAUKRI","Consumer Services"],["INFY","Information Technology"],["INOXWIND","Capital Goods"],["INTELLECT","Information Technology"],["INDIGO","Services"],["IGIL","Services"],["IKS","Information Technology"],["IONEXCHANG","Utilities"],["IPCALAB","Healthcare"],["JKCEMENT","Construction Materials"],["JAIBALAJI","Metals & Mining"],["JBMA","Automobile and Auto Components"],["JKPAPER","Forest Materials"],["JKTYRE","Automobile and Auto Components"],["JMFINANCIL","Financial Services"],["JSWCEMENT","Construction Materials"],["JSWENERGY","Power"],["JSWINFRA","Services"],["JSWSTEEL","Metals & Mining"],["JAINREC","Metals & Mining"],["JPPOWER","Power"],["J&KBANK","Financial Services"],["JAMNAAUTO","Automobile and Auto Components"],["JSFB","Financial Services"],["JAYNECOIND","Capital Goods"],["JSLL","Consumer Services"],["JINDALSAW","Capital Goods"],["JSL","Metals & Mining"],["JINDALSTEL","Metals & Mining"],["JIOFIN","Financial Services"],["JUBLFOOD","Consumer Services"],["JUBLINGREA","Chemicals"],["JUBLPHARMA","Healthcare"],["JWL","Capital Goods"],["JUSTDIAL","Consumer Services"],["JYOTHYLAB","Fast Moving Consumer Goods"],["JYOTICNC","Capital Goods"],["KPRMILL","Textiles"],["KEI","Capital Goods"],["KNRCON","Construction"],["KPIGREEN","Power"],["KPITTECH","Information Technology"],["KRBL","Fast Moving Consumer Goods"],["KRN","Capital Goods"],["KSB","Capital Goods"],["KAJARIACER","Consumer Durables"],["KPIL","Construction"],["KALYANKJIL","Consumer Durables"],["KANSAINER","Consumer Durables"],["KTKBANK","Financial Services"],["KARURVYSYA","Financial Services"],["KSCL","Fast Moving Consumer Goods"],["KAYNES","Capital Goods"],["KEC","Construction"],["KFINTECH","Financial Services"],["KIRLOSBROS","Capital Goods"],["KIRLOSENG","Capital Goods"],["KIRLPNU","Capital Goods"],["KITEX","Textiles"],["KMEW","Services"],["KOTAKBANK","Financial Services"],["KIMS","Healthcare"],["KWIL","Fast Moving Consumer Goods"],["LTF","Financial Services"],["LTTS","Information Technology"],["LGEINDIA","Consumer Durables"],["LICHSGFIN","Financial Services"],["LTFOODS","Fast Moving Consumer Goods"],["LTM","Information Technology"],["LT","Construction"],["LATENTVIEW","Information Technology"],["LAURUSLABS","Healthcare"],["LXCHEM","Chemicals"],["IXIGO","Consumer Services"],["THELEELA","Consumer Services"],["LEMONTREE","Consumer Services"],["LENSKART","Consumer Services"],["LICI","Financial Services"],["LINDEINDIA","Chemicals"],["LLOYDSENGG","Capital Goods"],["LLOYDSENT","Metals & Mining"],["LLOYDSME","Metals & Mining"],["LODHA","Realty"],["LUMAXTECH","Automobile and Auto Components"],["LUMAXIND","Automobile and Auto Components"],["LUPIN","Healthcare"],["MMTC","Services"],["MOIL","Metals & Mining"],["MRF","Automobile and Auto Components"],["MSTCLTD","Services"],["MTARTECH","Capital Goods"],["MBAPL","Chemicals"],["MGL","Oil Gas & Consumable Fuels"],["M&MFIN","Financial Services"],["M&M","Automobile and Auto Components"],["MANAPPURAM","Financial Services"],["MRPL","Oil Gas & Consumable Fuels"],["MANKIND","Healthcare"],["MANORAMA","Fast Moving Consumer Goods"],["MARICO","Fast Moving Consumer Goods"],["MARKSANS","Healthcare"],["MARUTI","Automobile and Auto Components"],["MASTEK","Information Technology"],["MFSL","Financial Services"],["MAXHEALTH","Healthcare"],["MAZDOCK","Capital Goods"],["MEDPLUS","Consumer Services"],["MEESHO","Consumer Services"],["METROPOLIS","Healthcare"],["MINDACORP","Automobile and Auto Components"],["MIDHANI","Capital Goods"],["MSUMI","Automobile and Auto Components"],["MOTILALOFS","Financial Services"],["MPHASIS","Information Technology"],["BECTORFOOD","Fast Moving Consumer Goods"],["MCX","Financial Services"],["MUTHOOTFIN","Financial Services"],["NATCOPHARM","Healthcare"],["NBCC","Construction"],["NCC","Construction"],["NEOGEN","Chemicals"],["NHPC","Power"],["NLCINDIA","Power"],["NMDC","Metals & Mining"],["NSLNISP","Metals & Mining"],["NTPCGREEN","Power"],["NTPC","Power"],["NH","Healthcare"],["NATIONALUM","Metals & Mining"],["NFL","Chemicals"],["NAVA","Power"],["NAVINFLUOR","Chemicals"],["NAZARA","Media Entertainment & Publication"],["NEPHROPLUS","Healthcare"],["NESTLEIND","Fast Moving Consumer Goods"],["NETWEB","Information Technology"],["NETWORK18","Media Entertainment & Publication"],["NEULANDLAB","Healthcare"],["NEWGEN","Information Technology"],["NAM-INDIA","Financial Services"],["NIVABUPA","Financial Services"],["NORTHARC","Financial Services"],["NUVAMA","Financial Services"],["NUVOCO","Construction Materials"],["OBEROIRLTY","Realty"],["ONGC","Oil Gas & Consumable Fuels"],["OIL","Oil Gas & Consumable Fuels"],["OLAELEC","Automobile and Auto Components"],["OLECTRA","Automobile and Auto Components"],["OMNI","Capital Goods"],["KISSHT","Financial Services"],["PAYTM","Financial Services"],["ONESOURCE","Healthcare"],["OFSS","Information Technology"],["OSWALPUMPS","Capital Goods"],["PNGJL","Consumer Durables"],["POLICYBZR","Financial Services"],["PCJEWELLER","Consumer Durables"],["PCBL","Chemicals"],["PDSL","Textiles"],["PGEL","Consumer Durables"],["PIIND","Chemicals"],["PNBHOUSING","Financial Services"],["PNCINFRA","Construction"],["PTC","Power"],["PTCIL","Capital Goods"],["PVRINOX","Media Entertainment & Publication"],["PAGEIND","Textiles"],["PAISALO","Financial Services"],["PARADEEP","Chemicals"],["PARAS","Capital Goods"],["PARKHOSPS","Healthcare"],["PATANJALI","Fast Moving Consumer Goods"],["PGIL","Textiles"],["PERSISTENT","Information Technology"],["PETRONET","Oil Gas & Consumable Fuels"],["PFIZER","Healthcare"],["PHOENIXLTD","Realty"],["PWL","Consumer Services"],["PICCADIL","Fast Moving Consumer Goods"],["PIDILITIND","Chemicals"],["PINELABS","Financial Services"],["PIRAMALFIN","Financial Services"],["PPLPHARMA","Healthcare"],["POLYMED","Healthcare"],["POLYCAB","Capital Goods"],["POONAWALLA","Financial Services"],["PFC","Financial Services"],["POWERGRID","Power"],["POWERMECH","Construction"],["POWERICA","Capital Goods"],["PRAJIND","Capital Goods"],["PRECWIRE","Capital Goods"],["PREMIERENE","Capital Goods"],["PRESTIGE","Realty"],["PRICOLLTD","Automobile and Auto Components"],["PFOCUS","Media Entertainment & Publication"],["PRIVISCL","Chemicals"],["PGHL","Healthcare"],["PNB","Financial Services"],["PURVA","Realty"],["QPOWER","Capital Goods"],["QUESS","Services"],["RRKABEL","Capital Goods"],["RBLBANK","Financial Services"],["RECLTD","Financial Services"],["RHIM","Capital Goods"],["RITES","Construction"],["RADICO","Fast Moving Consumer Goods"],["RVNL","Construction"],["RAILTEL","Telecommunication"],["RAIN","Chemicals"],["RAINBOW","Healthcare"],["RALLIS","Chemicals"],["RKFORGE","Automobile and Auto Components"],["RCF","Chemicals"],["RATEGAIN","Information Technology"],["RATNAMANI","Capital Goods"],["RTNPOWER","Power"],["RAYMONDLSL","Textiles"],["REDINGTON","Services"],["REFEX","Utilities"],["RELAXO","Consumer Durables"],["RELIANCE","Oil Gas & Consumable Fuels"],["RPOWER","Power"],["RELIGARE","Financial Services"],["RESPONIND","Consumer Durables"],["RBA","Consumer Services"],["ROUTE","Telecommunication"],["RUBICON","Healthcare"],["SJS","Automobile and Auto Components"],["SBFC","Financial Services"],["SBICARD","Financial Services"],["SBILIFE","Financial Services"],["SEDEMAC","Automobile and Auto Components"],["SGMART","Metals & Mining"],["SIGMAADV","Capital Goods"],["SJVN","Power"],["SKYGOLD","Consumer Durables"],["SMLMAH","Capital Goods"],["SHRIPISTON","Automobile and Auto Components"],["SRF","Chemicals"],["LOTUSDEV","Realty"],["SAFARI","Consumer Durables"],["SAGILITY","Information Technology"],["SAILIFE","Healthcare"],["SAMHI","Consumer Services"],["SAMMAANCAP","Financial Services"],["MOTHERSON","Automobile and Auto Components"],["SANDUMA","Metals & Mining"],["SANSERA","Automobile and Auto Components"],["SAPPHIRE","Consumer Services"],["SARDAEN","Metals & Mining"],["SAREGAMA","Media Entertainment & Publication"],["SCHAEFFLER","Automobile and Auto Components"],["SCHNEIDER","Capital Goods"],["SENCO","Consumer Durables"],["SENORES","Healthcare"],["SHADOWFAX","Services"],["SHAILY","Consumer Durables"],["SHAKTIPUMP","Capital Goods"],["SHARDACROP","Chemicals"],["SHAREINDIA","Financial Services"],["SFL","Consumer Durables"],["SHILCTECH","Capital Goods"],["SHILPAMED","Healthcare"],["SCI","Services"],["SHREECEM","Construction Materials"],["RENUKA","Fast Moving Consumer Goods"],["SHREEJISPG","Services"],["SHRIRAMFIN","Financial Services"],["SHYAMMETL","Capital Goods"],["ENRIN","Capital Goods"],["SIEMENS","Capital Goods"],["SIGNATURE","Realty"],["SKIPPER","Capital Goods"],["SOBHA","Realty"],["SOLARINDS","Chemicals"],["SONACOMS","Automobile and Auto Components"],["SONATSOFTW","Information Technology"],["SOUTHBANK","Financial Services"],["STARHEALTH","Financial Services"],["SBIN","Financial Services"],["SAIL","Metals & Mining"],["SWSOLAR","Construction"],["STLTECH","Telecommunication"],["STAR","Healthcare"],["STYLAMIND","Consumer Durables"],["SUBROS","Capital Goods"],["SUDARSCHEM","Chemicals"],["SUDEEPPHRM","Chemicals"],["SUMICHEM","Chemicals"],["SPARC","Healthcare"],["SUNPHARMA","Healthcare"],["SUNTV","Media Entertainment & Publication"],["SUNDARMFIN","Financial Services"],["SUNDRMFAST","Automobile and Auto Components"],["SUNFLAG","Capital Goods"],["SUNTECK","Realty"],["SUPREMEIND","Capital Goods"],["SPLPETRO","Chemicals"],["SUPRIYA","Healthcare"],["SURYAROSNI","Capital Goods"],["SUVEN","Healthcare"],["SUZLON","Capital Goods"],["SWANCORP","Chemicals"],["SWIGGY","Consumer Services"],["SYNGENE","Healthcare"],["SYRMA","Capital Goods"],["TARC","Realty"],["TBOTEK","Consumer Services"],["TDPOWERSYS","Capital Goods"],["TTKPRESTIG","Consumer Durables"],["TVSMOTOR","Automobile and Auto Components"],["TVSSCS","Services"],["TMB","Financial Services"],["TANLA","Information Technology"],["TATACAP","Financial Services"],["TATACHEM","Chemicals"],["TATACOMM","Telecommunication"],["TCS","Information Technology"],["TATACONSUM","Fast Moving Consumer Goods"],["TATAELXSI","Information Technology"],["TATAINVEST","Financial Services"],["TMCV","Capital Goods"],["TMPV","Automobile and Auto Components"],["TATAPOWER","Power"],["TATASTEEL","Metals & Mining"],["TATATECH","Information Technology"],["TTML","Telecommunication"],["TECHM","Information Technology"],["TECHNOE","Construction"],["TEGA","Capital Goods"],["TEJASNET","Telecommunication"],["TENNIND","Automobile and Auto Components"],["TEXRAIL","Capital Goods"],["THANGAMAYL","Consumer Durables"],["NIACL","Financial Services"],["RAMCOCEM","Construction Materials"],["THERMAX","Capital Goods"],["THOMASCOOK","Consumer Services"],["THYROCARE","Healthcare"],["TI","Fast Moving Consumer Goods"],["TIMETECHNO","Capital Goods"],["TIMEX","Consumer Durables"],["TIMKEN","Capital Goods"],["TIPSMUSIC","Media Entertainment & Publication"],["TITAGARH","Capital Goods"],["TITAN","Consumer Durables"],["TORNTPHARM","Healthcare"],["TORNTPOWER","Power"],["TARIL","Capital Goods"],["TRANSRAILL","Capital Goods"],["TRENT","Consumer Services"],["TRIDENT","Textiles"],["TRITURBINE","Capital Goods"],["TIINDIA","Automobile and Auto Components"],["UCOBANK","Financial Services"],["UNOMINDA","Automobile and Auto Components"],["UPL","Chemicals"],["UTIAMC","Financial Services"],["UJJIVANSFB","Financial Services"],["ULTRACEMCO","Construction Materials"],["UNIMECH","Capital Goods"],["UNIONBANK","Financial Services"],["UBL","Fast Moving Consumer Goods"],["UNITDSPR","Fast Moving Consumer Goods"],["URBANCO","Consumer Services"],["USHAMART","Capital Goods"],["VGUARD","Consumer Durables"],["VMART","Consumer Services"],["VIPIND","Consumer Durables"],["V2RETAIL","Consumer Services"],["DBREALTY","Realty"],["WABAG","Utilities"],["VAIBHAVGBL","Consumer Durables"],["VTL","Textiles"],["VBL","Fast Moving Consumer Goods"],["MANYAVAR","Consumer Services"],["VAML","Metals & Mining"],["VISL","Metals & Mining"],["VEDL","Metals & Mining"],["VOGL","Oil Gas & Consumable Fuels"],["VEDPOWER","Power"],["VESUVIUS","Capital Goods"],["VIJAYA","Healthcare"],["VIKRAMSOLR","Capital Goods"],["VMM","Consumer Services"],["VIYASH","Healthcare"],["IDEA","Telecommunication"],["VOLTAMP","Capital Goods"],["VOLTAS","Consumer Durables"],["WAAREEENER","Capital Goods"],["WAAREERTL","Capital Goods"],["WAKEFIT","Consumer Durables"],["WEWORK","Services"],["WEBELSOLAR","Capital Goods"],["WELCORP","Capital Goods"],["WELENT","Construction"],["WELSPUNLIV","Textiles"],["WESTLIFE","Consumer Services"],["WHIRLPOOL","Consumer Durables"],["WIPRO","Information Technology"],["WOCKPHARMA","Healthcare"],["YATHARTH","Healthcare"],["YESBANK","Financial Services"],["ZFCVINDIA","Automobile and Auto Components"],["ZAGGLE","Information Technology"],["ZEEL","Media Entertainment & Publication"],["ZENTEC","Capital Goods"],["ZENSARTECH","Information Technology"],["ZYDUSLIFE","Healthcare"],["ZYDUSWELL","Fast Moving Consumer Goods"],["ECLERX","Services"]]; // [[sym,industry]]
+const USET=new Map(U.map(([s,i])=>[s,i]));
+const INDS=[...new Set(U.map(x=>x[1]))].sort();
+
+
+/* ---------- quarters: Indian FY, results due 45 days after quarter end (Q4: 60) ---------- */
+const qLabel=n=>{const fy=Math.floor((n-1)/4),q=n-fy*4;return `Q${q} FY${String(fy).slice(2)}`};
+const qParse=s=>{const m=String(s||'').match(/Q\s*([1-4]).{0,3}FY\s*'?(\d{2,4})/i);if(!m)return 0;let y=+m[2];if(y<100)y+=2000;return y*4+ +m[1]};
+function expectedQ(d=new Date()){
+  for(let fy=d.getFullYear()+1;fy>2015;fy--)for(let q=4;q>=1;q--){
+    const end=q===4?new Date(fy,2,31):new Date(fy-1,[5,8,11][q-1],[30,30,31][q-1]);
+    const due=new Date(end.getTime()+(q===4?60:45)*864e5);if(due<=d)return fy*4+q}
+  return 0}
+const EXPQ=expectedQ();
+
+
+/* ---------- status ---------- */
+const ST={ok:'Up to date',due:'New quarter due',none:'Not analysed'};
+let IDX={},STATUS=null,cur=null;
+function status(s){const r=IDX[s];if(!r)return 'none';return (r.qn||0)<EXPQ?'due':'ok'}
+const resolve=q=>{const u=String(q||'').trim().toUpperCase();return USET.has(u)?u:String(q||'').trim()};
+const fileOf=s=>IDX[s]?.file||did(s).replace(/[^A-Za-z0-9._-]+/g,'_');
+const REPCACHE={};
+async function loadReport(s){
+  if(!IDX[s])return null;const k=s+'@'+IDX[s].savedAt;if(REPCACHE[k])return REPCACHE[k];
+  try{const r=await (await fetch('data/reports/'+encodeURIComponent(fileOf(s))+'.json?v='+IDX[s].savedAt)).json();
+    const out={a:r.a||{},b:r.b||{},savedAt:r.savedAt,engine:r.engine,links:arr(r.docsUsed),docsUsed:arr(r.docsUsed).map(d=>`${d.kind} ${d.q||''}`.trim())};REPCACHE[k]=out;return out}catch(_){return null}}
+/* ---------- home: sectors ---------- */
+let SEC=null;try{SEC=localStorage.getItem('cl-sector')}catch(_){}
+const RPT={};let rptBusy=false;
+const symsIn=ind=>U.filter(x=>x[1]===ind).map(x=>x[0]);
+const engName=r=>{const e=String(r?.engine||'');return e.startsWith('google:')?'Gemma':e.startsWith('ollama')?'local AI':'Claude'};
+function pickDefault(){if(SEC&&INDS.includes(SEC))return SEC;
+  return INDS.slice().sort((a,b)=>symsIn(b).filter(s=>IDX[s]).length-symsIn(a).filter(s=>IDX[s]).length||symsIn(b).length-symsIn(a).length)[0]}
+function drawCoverage(){
+  const n=U.filter(([s])=>IDX[s]).length,up=U.filter(([s])=>status(s)==='ok').length;
+  $('#fresh').textContent=`${n} of ${U.length} analysed`+(STATUS?.lastRun?` · updated ${new Date(STATUS.lastRun).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}`:'');
+  $('#covtxt').innerHTML=`<b>${n}</b> of ${U.length} companies analysed · <b class="up">${up}</b> cover ${qLabel(EXPQ)} (latest results season)`+(STATUS?` · the next automatic update checks NSE for new filings.${STATUS.neverChecked?` ${STATUS.neverChecked} companies still waiting for their first pass.`:''}`:'');
+  $('#covbar').style.width=(n/U.length*100)+'%';
+}
+function drawSectors(){
+  SEC=pickDefault();const t=$('#sq').value.trim().toLowerCase();
+  $('#sgrid').innerHTML=INDS.filter(i=>!t||i.toLowerCase().includes(t)).map(i=>{const L=symsIn(i),k=L.filter(s=>IDX[s]).length;
+    return `<button type="button" class="stile${i===SEC?' on':''}" data-ind="${esc(i)}"><b>${esc(i)}</b><span class="cv"><i style="width:${k/L.length*100}%"></i></span><span class="m"><span>${L.length} compan${L.length===1?'y':'ies'}</span><span>${k?`<b class="up" style="font-size:12px">${k} analysed</b>`:'none analysed'}</span></span></button>`}).join('')||'<p class="mute">No sector matches.</p>';
+}
+function latestFin(b){
+  const Y=arr(b?.years).filter(y=>num(y.revenue)!=null),F=Y.filter(y=>/^FY\s*\d+$/i.test(String(y.fy).trim()));
+  const last=F[F.length-1]||Y[Y.length-1],prev=F[F.length-2],g=last&&prev&&F.includes(last)?(last.revenue/prev.revenue-1)*100:null;
+  const m=[...arr(b?.years)].reverse().find(y=>num(y.ebitdaMargin)!=null);
+  return {fy:last?.fy,rev:last?.revenue,g,m:m?.ebitdaMargin}}
+async function loadSectorReports(L){
+  if(rptBusy)return;const need=L.filter(s=>IDX[s]&&RPT[s]?.savedAt!==IDX[s].savedAt);if(!need.length)return;
+  rptBusy=true;try{for(let i=0;i<need.length;i+=6){await Promise.all(need.slice(i,i+6).map(async s=>{const r=await loadReport(s);RPT[s]={savedAt:IDX[s]?.savedAt,r}}))}}finally{rptBusy=false}
+  renderSector()}
+function renderSector(){
+  const ind=SEC;if(!ind)return;const L=symsIn(ind),A=L.filter(s=>IDX[s]).sort((x,y)=>(IDX[y].savedAt||0)-(IDX[x].savedAt||0)),P=L.filter(s=>!IDX[s]);
+  const T={};A.forEach(s=>arr(IDX[s].tags).forEach(t=>{const k=String(t.t||'').trim();if(k){(T[k]=T[k]||{n:0,kind:t.kind}).n++}}));
+  const themes=Object.entries(T).sort((a,b)=>b[1].n-a[1].n).slice(0,16);
+  const card=s=>{const x=IDX[s],R=RPT[s]?.r,a=R?.a||{},f=latestFin(R?.b),segs=arr(a.segments).slice(0,4),mx=Math.max(1,...segs.map(g=>num(g.sharePct)||0));
+    return `<button type="button" class="bcard" data-s="${esc(s)}"><div class="top"><span class="sym">${esc(s)}</span><span class="st ${status(s)}">${esc(x.quarter||'?')} · ${engName(x)}</span></div>
+      <h3>${esc(x.name||s)}</h3><p>${esc(x.oneLiner||'')}</p>
+      ${R?(segs.length?`<div class="segs">${segs.map(g=>`<div><span title="${esc(g.offerings||'')}">${esc(g.name)}</span><span class="t"><i style="width:${num(g.sharePct)!=null?g.sharePct/mx*100:0}%"></i></span><span class="num xs" style="text-align:right">${num(g.sharePct)!=null?Math.round(g.sharePct)+'%':''}</span></div>`).join('')}</div>`:''):'<p class="xs mute">Loading business detail…</p>'}
+      <div class="tags">${arr(x.tags).slice(0,3).map(t=>`<span class="tag ${cls(t.kind)}">${esc(t.t)}</span>`).join('')}</div>
+      <div class="fig">${f.rev!=null?`<span>${esc(f.fy)} revenue <b>${cr(f.rev)}</b></span>`:''}${f.g!=null?`<span>growth <b class="${f.g>=0?'up':'dn'}">${(f.g>=0?'+':'')+f.g.toFixed(0)}%</b></span>`:''}${f.m!=null?`<span>EBITDA <b>${pct(f.m)}</b></span>`:''}</div></button>`};
+  const row=s=>{const x=IDX[s],R=RPT[s]?.r,f=latestFin(R?.b);return `<tr class="click" data-s="${esc(s)}"><td class="sym">${esc(s)}</td><td class="sm">${esc(x.oneLiner||'')}</td><td class="sm">${esc(arr(R?.a?.segments).map(g=>g.name).slice(0,4).join(', '))}</td><td class="n">${cr(f.rev)}</td><td class="n ${f.g>=0?'up':'dn'}">${f.g==null?'–':(f.g>=0?'+':'')+f.g.toFixed(0)+'%'}</td><td class="n">${pct(f.m)}</td><td><span class="st ${status(s)}">${esc(x.quarter||'?')}</span></td></tr>`};
+  $('#sector').innerHTML=`<div class="shead"><div><h2>${esc(ind)}</h2><p class="mute" style="margin:6px 0 0">${L.length} companies in the Nifty Total Market · <b class="up">${A.length} analysed</b> · ${P.length} not yet</p></div>
+    <div class="row">${A.length?'<button type="button" class="sm" id="secCsv">Export sector CSV</button>':''}</div></div>
+  ${themes.length?`<h3>What runs through this sector</h3><div class="tags" style="margin-bottom:20px">${themes.map(([k,v])=>`<span class="tag ${cls(v.kind)}">${esc(k)}${v.n>1?' · '+v.n:''}</span>`).join('')}</div>`:''}
+  ${A.length?`<h3>Who does what</h3><div class="bgrid">${A.map(card).join('')}</div>
+  <h3 style="margin-top:24px">Side by side</h3><div class="card scroll" style="padding:0"><table class="stack"><thead><tr><th>Symbol</th><th>What it does</th><th>Main segments</th><th class="n">Latest FY revenue</th><th class="n">Growth</th><th class="n">EBITDA %</th><th>Covers</th></tr></thead><tbody>${A.map(row).join('')}</tbody></table></div>`
+  :`<div class="card"><p style="margin:0">No company in ${esc(ind)} has been analysed yet. The automatic update works through all 751 companies; these will appear here once processed.</p></div>`}
+  ${P.length?`<h3 style="margin-top:24px">Not analysed yet · ${P.length}</h3><div class="pend">${P.map(s=>`<span class="chip mono">${esc(s)}</span>`).join('')}</div>`:''}`;
+  loadSectorReports(A);
+}
+function drawPicker(){
+  const t=$('#pq').value.trim().toUpperCase(),cur=resolve($('#q').value||'');
+  const hit=(s,extra)=>!t||s.toUpperCase().includes(t)||String(extra||'').toUpperCase().includes(t);
+  const A=Object.values(IDX).filter(r=>hit(r.symbol,r.name)).sort((x,y)=>(y.savedAt||0)-(x.savedAt||0));
+  const seen=new Set(Object.keys(IDX)),R=U.filter(([s,i])=>!seen.has(s)&&hit(s,i));
+  const eng=r=>String(r.engine||'').startsWith('ollama')?'local':'Claude';
+  $('#plist').innerHTML=`<h3>Analysed · ${A.length}</h3>`+(A.map(r=>`<button type="button" class="pi${r.symbol===cur?' on':''}" data-s="${esc(r.symbol)}"><b>${esc(r.symbol)}</b><span class="st ${status(r.symbol)}">${esc(r.quarter||'?')}</span><small>${esc(r.name||'')} · ${eng(r)}</small></button>`).join('')||'<p class="xs mute" style="margin:4px">None yet.</p>')
+    +`<h3>Not analysed · ${R.length}</h3>`+R.map(([s,i])=>`<button type="button" class="pi${s===cur?' on':''}" data-s="${esc(s)}"><b>${esc(s)}</b><span></span><small>${esc(i)}</small></button>`).join('');
+}
+
+function drawHome(){drawCoverage();drawSectors();renderSector();drawPicker()}
+const li=xs=>`<ul class="b">${arr(xs).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+function render(){
+  const a=cur.a||{},b=cur.b||{};$('#nav').classList.remove('hide');
+  const ys=arr(b.years),maxRev=Math.max(1,...ys.map(y=>num(y.revenue)||0)),maxPat=Math.max(1,...ys.map(y=>Math.abs(num(y.pat)||0)));
+  const e=String(cur.engine||''),who=e.startsWith('google:')?`Gemma (${e.slice(7)}, free)`:e.startsWith('ollama')?`Local AI (${e.slice(7)})`:'Claude';
+  const basis=arr(cur.docsUsed).length?`${who} · read ${cur.docsUsed.length} filing(s): ${cur.docsUsed.slice(0,4).join(', ')}${cur.docsUsed.length>4?'…':''}`:`From Claude's knowledge of filings to mid-2026; load new filings for later quarters.`;
+  $('#rep').innerHTML=`
+<section class="band" id="d-overview">
+ <div class="head"><div><div class="sym">${esc(a.symbol||cur.q)} · ${esc(USET.get(cur.q)||'')}</div><h1>${esc(a.name||cur.q)}</h1><p class="mute" style="margin-top:8px">${esc(a.sector||'')}</p></div>
+ <div style="display:grid;gap:8px;justify-items:end"><div class="basis">${esc(basis)}${b.confidence?` · confidence ${esc(b.confidence)}`:''} · covers ${esc(IDX[cur.q]?.quarter||a.asOfQuarter||'?')}</div><div class="row"><button type="button" class="sm" id="copy">Copy Markdown</button><button type="button" class="sm" id="dlmd">Download .md</button></div></div></div>
+ 
+ ${a.oneLiner?`<p style="font-size:18px;margin-top:14px;max-width:70ch">${esc(a.oneLiner)}</p>`:''}
+ <div class="kpis">${arr(a.kpis).map(k=>`<div class="kpi"><div class="v">${esc(k.value)}</div><div class="l">${esc(k.label)}</div>${k.sub?`<div class="xs mute">${esc(k.sub)}</div>`:''}</div>`).join('')}</div>
+ <div class="grid2" style="margin-top:16px">
+  <div class="card"><h2>Business model</h2>${a.model?`<p>${esc(a.model.summary)}</p><h3>How it makes money</h3><p>${esc(a.model.howMoney)}</p><h3>Customers</h3><p>${esc(a.model.customers)}</p><h3>Moat</h3><p style="margin:0">${esc(a.model.moat)}</p>`:''}</div>
+  <div class="card"><h2>Bull vs bear</h2><h3 class="up">Bull case</h3><p>${esc(b.bull)}</p><h3 class="dn">Bear case</h3><p>${esc(b.bear)}</p><h3>How the business shifted</h3><div class="tl">${arr(b.shifts).map(s=>`<div class="i"><b>${esc(s.from)}</b> → <b>${esc(s.to)}</b><div class="mute sm">${esc(s.why)}</div></div>`).join('')}</div></div>
+ </div>
+ <div class="tags" style="margin-top:16px">${arr(a.tags).map(t=>`<span class="tag ${cls(t.kind)}">${esc(t.t)}</span>`).join('')}</div>
+</section>
+<section class="band sec" id="d-segments"><h2>Business segments and revenue drivers</h2>
+ <div class="grid2"><div class="card"><table class="stack"><thead><tr><th>Business vertical</th><th>Products and services</th><th>Trend</th></tr></thead><tbody>${arr(a.segments).map(s=>`<tr><td><b>${esc(s.name)}</b><div class="mute sm">${esc(s.note)}</div></td><td>${esc(s.offerings)}</td><td><span class="trend ${cls(s.trend)}">${{up:'▲ up',down:'▼ down',flat:'■ flat'}[cls(s.trend)]||esc(s.trend)}</span></td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><h3>Revenue mix</h3><p class="mute sm">Share of revenue, latest year</p><div class="mix">${arr(a.segments).filter(s=>num(s.sharePct)!=null).map(s=>`<div class="r"><span>${esc(s.name)}</span><span class="t"><i style="width:${Math.min(100,Math.max(0,s.sharePct))}%"></i></span><span class="num" style="text-align:right">${s.sharePct.toFixed(0)}%</span></div>`).join('')||'<p class="mute sm">Segment split not disclosed.</p>'}</div></div></div>
+</section>
+<section class="band sec" id="d-evolution"><h2>How the last 3 years changed the company</h2>
+ <div class="yrs">${ys.map(y=>`<div class="card yr"><div class="sym">${esc(y.fy)}</div><div class="bars">
+  <div><span class="mute">Revenue</span><span class="t"><i style="width:${(num(y.revenue)||0)/maxRev*100}%;background:var(--brass)"></i></span><span class="num" style="text-align:right">${cr(y.revenue)}</span></div>
+  <div><span class="mute">PAT</span><span class="t"><i style="width:${Math.abs(num(y.pat)||0)/maxPat*100}%;background:${(num(y.pat)||0)<0?'var(--dn)':'var(--up)'}"></i></span><span class="num" style="text-align:right">${cr(y.pat)}</span></div>
+  <div><span class="mute">EBITDA %</span><span class="t"><i style="width:${Math.min(100,Math.max(0,(num(y.ebitdaMargin)||0)*2))}%;background:var(--blue)"></i></span><span class="num" style="text-align:right">${pct(y.ebitdaMargin)}</span></div></div>${li(y.highlights)}</div>`).join('')}</div>
+ <div class="card scroll" style="margin-top:16px"><table><thead><tr><th>Year</th><th class="n">Revenue</th><th class="n">Growth</th><th class="n">EBITDA</th><th class="n">EBITDA %</th><th class="n">PAT</th></tr></thead><tbody>${ys.map((y,i,A)=>{const p=i?num(A[i-1].revenue):null,g=p&&num(y.revenue)!=null?(y.revenue/p-1)*100:null;return `<tr><td class="mono">${esc(y.fy)}</td><td class="n">${cr(y.revenue)}</td><td class="n ${g==null?'':g>=0?'up':'dn'}">${g==null?'–':(g>=0?'+':'')+g.toFixed(1)+'%'}</td><td class="n">${cr(y.ebitda)}</td><td class="n">${pct(y.ebitdaMargin)}</td><td class="n">${cr(y.pat)}</td></tr>`}).join('')}</tbody></table><p class="mute xs" style="margin:10px 0 0">Consolidated where available. Check against the company's filings before relying on any figure.</p></div>
+</section>
+<section class="band sec" id="d-products"><h2>Products: launched, exited, winning, lagging</h2><div class="grid2">
+ <div class="card"><h3 class="up">Launched or added</h3><div class="tl">${arr(b.launched).map(x=>`<div class="i" style="--c:var(--up)"><span class="sym">${esc(x.fy)}</span> <b>${esc(x.item)}</b><div class="mute sm">${esc(x.detail)}</div></div>`).join('')||'<p class="mute">None reported.</p>'}</div></div>
+ <div class="card"><h3 class="dn">Exited, sold or shrunk</h3><div class="tl">${arr(b.exited).map(x=>`<div class="i" style="--c:var(--dn)"><span class="sym">${esc(x.fy)}</span> <b>${esc(x.item)}</b><div class="mute sm">${esc(x.detail)}</div></div>`).join('')||'<p class="mute">Nothing material exited.</p>'}</div></div>
+ <div class="card"><h3>Working best</h3>${arr(b.winners).map(x=>`<p><b>${esc(x.item)}</b> <span class="mute sm">${esc(x.why)}</span></p>`).join('')}</div>
+ <div class="card"><h3>Underperforming</h3>${arr(b.laggards).map(x=>`<p><b>${esc(x.item)}</b> <span class="mute sm">${esc(x.why)}</span></p>`).join('')}</div></div>
+</section>
+<section class="band sec" id="d-chain"><h2>Value chain</h2><p class="mute sm">Upstream to downstream, and where the company sits in each step</p>
+ <div class="chain">${arr(a.valueChain).map((s,i)=>`<div class="stage"><div class="mute xs mono">${i+1}</div><h3>${esc(s.stage)}</h3><span class="role ${cls(s.role)}">${esc(s.role)}</span><p class="sm">${esc(s.what)}</p><p class="mute sm" style="margin:0">${esc(s.players)}</p></div>`).join('')}</div>
+</section>
+<section class="band sec" id="d-eco"><h2>Business ecosystem</h2>${a.ecosystem?`<div class="eco">
+ <div class="card"><h3>Suppliers</h3>${li(a.ecosystem.suppliers)}</div><div class="card"><h3>Customers</h3>${li(a.ecosystem.customers)}</div>
+ <div class="card"><h3>Partners</h3>${li(a.ecosystem.partners)}</div><div class="card"><h3>Regulators and policy</h3>${li(a.ecosystem.regulators)}</div></div>
+ <div class="card" style="margin-top:12px"><h3>Competitors</h3><table class="stack"><thead><tr><th>Company</th><th>How they compare</th></tr></thead><tbody>${arr(a.ecosystem.competitors).map(c=>`<tr><td><b>${esc(c.name)}</b></td><td>${esc(c.note)}</td></tr>`).join('')}</tbody></table></div>`:''}
+</section>
+<section class="band sec" id="d-concall"><h2>What management keeps saying</h2>
+ <div class="card"><table class="stack"><thead><tr><th>Theme</th><th>What was said</th><th>Status</th></tr></thead><tbody>${arr(b.concall).map(c=>`<tr><td><b>${esc(c.theme)}</b></td><td>${esc(c.said)}</td><td><span class="st ${cls(c.status)}">${esc(c.status)}</span></td></tr>`).join('')}</tbody></table></div>
+ <div class="grid2" style="margin-top:16px"><div class="card"><h3>Guidance vs delivery</h3><table class="stack"><thead><tr><th>Item</th><th>Guided</th><th>Result</th></tr></thead><tbody>${arr(b.guidance).map(g=>`<tr><td><b>${esc(g.item)}</b></td><td>${esc(g.target)}</td><td><span class="st ${cls(g.delivery)==='n-a'?'na':cls(g.delivery)}">${esc(g.delivery)}</span></td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><h3>Capital allocation</h3>${b.capital?`<p><b>Capex.</b> ${esc(b.capital.capex)}</p><p><b>Balance sheet.</b> ${esc(b.capital.balanceSheet)}</p><p><b>Dividends.</b> ${esc(b.capital.dividends)}</p><p style="margin:0"><b>M&amp;A and fund raising.</b> ${esc(b.capital.mna)}</p>`:''}</div></div>
+</section>
+<section class="band sec" id="d-risks"><h2>Risks and what to track</h2><div class="grid2">
+ <div class="card"><table><tbody>${arr(b.risks).map(r=>`<tr><td>${esc(r.risk)}</td><td style="text-align:right"><span class="st ${cls(r.sev)}">${esc(r.sev)}</span></td></tr>`).join('')}</tbody></table></div>
+ <div class="card"><h3>KPIs to watch each quarter</h3>${arr(b.watch).map(w=>`<p><b>${esc(w.metric)}</b> <span class="mute sm">${esc(w.why)}</span></p>`).join('')}</div></div>
+ ${b.basis?`<p class="mute sm" style="margin-top:14px">${esc(b.basis)}</p>`:''}
+</section>
+`}
+function md(){
+  const a=cur.a||{},b=cur.b||{},L=[`# ${a.name||cur.q} (${a.symbol||cur.q})`,a.sector||'',a.oneLiner||'',''];
+  arr(a.kpis).forEach(k=>L.push(`- **${k.label}:** ${k.value}${k.sub?` (${k.sub})`:''}`));
+  if(a.model)L.push('','## Business model',a.model.summary,'','**How it makes money:** '+a.model.howMoney,'','**Customers:** '+a.model.customers,'','**Moat:** '+a.model.moat);
+  L.push('','## Segments','| Vertical | Products and services | Share | Trend |','|---|---|---|---|');arr(a.segments).forEach(s=>L.push(`| ${s.name} | ${s.offerings} | ${num(s.sharePct)!=null?s.sharePct+'%':'–'} | ${s.trend} |`));
+  L.push('','## Financials','| FY | Revenue | EBITDA % | PAT |','|---|---|---|---|');arr(b.years).forEach(y=>L.push(`| ${y.fy} | ${cr(y.revenue)} | ${pct(y.ebitdaMargin)} | ${cr(y.pat)} |`));
+  L.push('','## Launched');arr(b.launched).forEach(x=>L.push(`- ${x.fy}: ${x.item} — ${x.detail}`));
+  L.push('','## Exited');arr(b.exited).forEach(x=>L.push(`- ${x.fy}: ${x.item} — ${x.detail}`));
+  L.push('','## Value chain');arr(a.valueChain).forEach((s,i)=>L.push(`${i+1}. **${s.stage}** (${s.role}): ${s.what}`));
+  L.push('','## Con-call themes');arr(b.concall).forEach(c=>L.push(`- **${c.theme}** [${c.status}]: ${c.said}`));
+  L.push('','## Risks');arr(b.risks).forEach(r=>L.push(`- [${r.sev}] ${r.risk}`));
+  L.push('','**Bull:** '+(b.bull||''),'','**Bear:** '+(b.bear||''));return L.join('\n')}
+
+function srcSection(){
+  const L=arr(cur.links).filter(d=>/^https:\/\//.test(d.url||''));if(!L.length)return;
+  const s=document.createElement('section');s.className='band sec';s.id='d-src';
+  s.innerHTML=`<h2>Filings this report was built from</h2><div class="srcs">${L.map(d=>`<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.kind)} ${esc(d.q||'')} · filed ${esc(d.filed||'')}</a>`).join('')}</div><p class="xs mute" style="margin-top:12px">Generated ${new Date(cur.savedAt).toLocaleDateString('en-IN')} by ${esc(String(cur.engine||'').replace('google:',''))}. AI-extracted; verify important figures in the filings.</p>`;
+  $('#rep').appendChild(s)}
+async function openSym(q){
+  const s=resolve(q);if(!s)return;$('#q').value=s;if(location.hash!=='#c-'+s)history.replaceState(null,'','#c-'+s);route();drawPicker();
+  if(!IDX[s]){$('#nav').classList.add('hide');$('#rep').innerHTML=`<section class="band"><div class="sym">${esc(s)} · ${esc(USET.get(s)||'')}</div><h1>${esc(s)}</h1><p class="mute" style="margin-top:10px">Not analysed yet. The automatic update works through all ${U.length} companies, oldest first, so this one will appear after an upcoming run.</p></section>`;return}
+  $('#rep').innerHTML='<section class="band"><p class="mute">Loading report…</p></section>';
+  const r=await loadReport(s);if(!r){$('#rep').innerHTML='<section class="band"><p class="err">Could not load this report.</p></section>';return}
+  cur={q:s,...r};render();srcSection();
+}
+async function save(filename,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+
+function route(){const h=location.hash,d=h==='#deep-dive'||h.startsWith('#d-')||h.startsWith('#c-');$('#home').classList.toggle('hide',d);$('#dive').classList.toggle('hide',!d);$('#t-home').classList.toggle('on',!d);$('#t-dive').classList.toggle('on',d)}
+addEventListener('hashchange',()=>{route();const m=location.hash.match(/^#c-(.+)$/);if(m&&decodeURIComponent(m[1])!==$('#q').value)openSym(decodeURIComponent(m[1]))});
+
+$('#sq').addEventListener('input',drawSectors);
+$('#sgrid').addEventListener('click',e=>{const b=e.target.closest('button[data-ind]');if(!b)return;SEC=b.dataset.ind;try{localStorage.setItem('cl-sector',SEC)}catch(_){}drawSectors();renderSector();$('#sector').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+$('#sector').addEventListener('click',e=>{
+  const c=e.target.closest('[data-s]');if(c){openSym(c.dataset.s);scrollTo({top:0});return}
+  if(e.target.id==='secCsv'){const c=v=>`"${String(v??'').replace(/"/g,'""')}"`,A=symsIn(SEC).filter(s=>IDX[s]);save(`${did(SEC)}-sector.csv`,['Symbol,Company,What it does,Main segments,Latest FY,Revenue (Rs Cr),Growth %,EBITDA %,Covers,Source',...A.map(s=>{const x=IDX[s],R=RPT[s]?.r,f=latestFin(R?.b);return [s,x.name,x.oneLiner,arr(R?.a?.segments).map(g=>g.name).join('; '),f.fy||'',f.rev??'',f.g==null?'':f.g.toFixed(1),f.m??'',x.quarter||'',engName(x)].map(c).join(',')})].join('\n'))}
+});
+$('#pq').addEventListener('input',drawPicker);
+$('#plist').addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(b){openSym(b.dataset.s);if(innerWidth>900)scrollTo({top:0})}});
+$('#rep').addEventListener('click',async e=>{
+  if(e.target.id==='copy'){try{await navigator.clipboard.writeText(md());e.target.textContent='Copied'}catch(_){e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy Markdown',1500)}
+  if(e.target.id==='dlmd')save(`${did(cur.q)}-company-lens.md`,md())});
+
+route();
+Promise.all([fetch('data/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('data/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([idx,stt])=>{
+  IDX={};arr(idx).forEach(x=>{if(x?.symbol)IDX[x.symbol]=x});STATUS=stt;drawHome();
+  const m=location.hash.match(/^#c-(.+)$/);if(m)openSym(decodeURIComponent(m[1]));
+});
+}
+</script>
+</body>
+</html>

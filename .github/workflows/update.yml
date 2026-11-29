@@ -1,0 +1,66 @@
+name: Update company research
+
+on:
+  schedule:
+    # every 6 hours (IST 05:45, 11:45, 17:45, 23:45). Back-fills all 751 companies over the
+    # first few days, then mostly just checks NSE for new filings.
+    - cron: "15 0,6,12,18 * * *"
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Only these symbols, comma separated (blank = all, oldest-checked first)"
+        required: false
+        default: ""
+      sector:
+        description: "Only this sector, e.g. Telecommunication (blank = all)"
+        required: false
+        default: ""
+      force:
+        description: "Rebuild reports even when there are no new filings"
+        type: boolean
+        default: false
+      minutes:
+        description: "Time budget in minutes"
+        required: false
+        default: "320"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-research
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pypdf==5.1.0
+      - name: Fetch new filings and analyse
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          IN_SYMBOLS: ${{ github.event.inputs.symbols }}
+          IN_SECTOR: ${{ github.event.inputs.sector }}
+          IN_FORCE: ${{ github.event.inputs.force }}
+          IN_MINUTES: ${{ github.event.inputs.minutes }}
+        run: |
+          args=(--minutes "${IN_MINUTES:-320}")
+          [ -n "$IN_SYMBOLS" ] && args+=(--symbols "$IN_SYMBOLS")
+          [ -n "$IN_SECTOR" ] && args+=(--sector "$IN_SECTOR")
+          [ "$IN_FORCE" = "true" ] && args+=(--force)
+          python pipeline/lens.py "${args[@]}"
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "company-lens-bot"
+          git config user.email "company-lens-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "Research update $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done

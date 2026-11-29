@@ -1,0 +1,509 @@
+{
+ "symbol": "AZAD",
+ "industry": "Capital Goods",
+ "engine": "claude",
+ "recipe": "claude-research",
+ "savedAt": 1795969887379,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-14",
+   "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_14112026114039_Covering.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_14082026103455_SEintimation.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q3 FY26",
+   "filed": "2026-02-20",
+   "url": "https://nsearchives.nseindia.com/corporate/AZAD2356_20022026131612_coveringletter.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AZAD",
+  "name": "Azad Engineering Ltd",
+  "sector": "Capital Goods · precision turbine & aero-engine components",
+  "oneLiner": "Hyderabad maker of precision turbine airfoils and aero-engine parts, sold mainly to global OEMs like GE Vernova, Siemens Energy, MHI and Baker Hughes.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "FY26 revenue (standalone)",
+    "value": "₹590 Cr",
+    "sub": "+30% YoY; consolidated ₹603 Cr"
+   },
+   {
+    "label": "Q2 FY27 revenue",
+    "value": "₹188 Cr",
+    "sub": "+31.6% YoY, record quarter"
+   },
+   {
+    "label": "Q2 FY27 EBITDA margin",
+    "value": "37.5%",
+    "sub": "vs 36% a year ago"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹30.8 Cr",
+    "sub": "down ~5% YoY: depreciation and interest doubled"
+   },
+   {
+    "label": "Long-term contracts",
+    "value": "~₹6,500 Cr",
+    "sub": "5–7 years of customer demand, not a firm backlog"
+   },
+   {
+    "label": "Net debt (Sep 2026)",
+    "value": "₹424 Cr",
+    "sub": "0.26x equity; FCF positive expected Q4 FY27–Q1 FY28"
+   }
+  ],
+  "model": {
+   "summary": "Azad makes highly engineered, safety-critical rotating and stationary parts: turbine blades and airfoils for gas, steam and nuclear power turbines, aero-engine components, and oil & gas drilling parts. Each part must be qualified by the OEM over a long cycle, after which Azad becomes a long-term, often single-source supplier. It is now building customer-dedicated 'lean' factories in Hyderabad to convert these qualifications into volume.",
+   "howMoney": "Long-term supply contracts per part number with global OEMs, priced per piece. Revenue scales with OEM production schedules, Azad's qualified capacity, and the number of parts qualified. ~85–88% of revenue is exports.",
+   "customers": "Global turbine and engine OEMs (GE Vernova, Siemens Energy, Mitsubishi Heavy Industries, Baker Hughes, Rolls-Royce, Pratt & Whitney, Safran, Honeywell), plus BHEL and DRDO/GTRE in India.",
+   "moat": "Multi-year part qualifications and single-source contracts make switching costly for OEMs; dedicated factories tie Azad into customer roadmaps; 45% gross margins on hard-to-make hot-section parts."
+  },
+  "segments": [
+   {
+    "name": "Energy (turbines)",
+    "offerings": "Rotating and stationary airfoils, blades and vanes for gas, steam, thermal and nuclear turbines; hot-section nozzle vane segments for MHI",
+    "sharePct": 75,
+    "trend": "up",
+    "note": "Core business; gas-turbine super-cycle driven by power demand and data centres. Expected to fall to 55–60% of mix by FY30–31."
+   },
+   {
+    "name": "Aerospace & Defence",
+    "offerings": "Aero-engine components for Rolls-Royce, Pratt & Whitney Canada, Safran, Honeywell; complete expendable turbojet engines for GTRE (DRDO)",
+    "sharePct": 17,
+    "trend": "up",
+    "note": "Crossed ₹100 Cr in FY26 for the first time; ~28–32% growth; Rolls-Royce serial production expected from FY28."
+   },
+   {
+    "name": "Oil & Gas",
+    "offerings": "Drilling and wellhead components for Baker Hughes (drill bits, slips, reamers)",
+    "sharePct": 6,
+    "trend": "up",
+    "note": "Small today (<₹10 Cr in FY26); dedicated Baker Hughes plant ramps from Q4 FY27; contract extended to 2030. Energy + O&G reported together at ~81%."
+   },
+   {
+    "name": "Domestic (BHEL indigenisation)",
+    "offerings": "Gas-turbine airfoils for BHEL under a two-year rate contract",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Domestic share rose to ~12% of H1 FY27 revenue from ~6%."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Special alloys",
+    "what": "Nickel/cobalt superalloys, titanium and stainless forgings and castings",
+    "role": "outsourced",
+    "players": "Global alloy and forging suppliers, often OEM-nominated"
+   },
+   {
+    "stage": "Engineering & qualification",
+    "what": "Process development and multi-year OEM qualification of each part, including 'delta' re-qualification when parts move to new plants",
+    "role": "in-house",
+    "players": "OEM engineering teams"
+   },
+   {
+    "stage": "Precision machining",
+    "what": "5-axis CNC machining of airfoils, blades and vanes to micron tolerances",
+    "role": "in-house",
+    "players": "Six customer-dedicated facilities at Tuniki Bollaram, Hyderabad (44,800 sq m)"
+   },
+   {
+    "stage": "Special processes",
+    "what": "Coatings, heat treatment, non-destructive testing, inspection",
+    "role": "in-house",
+    "players": "Coatings capability added in FY25"
+   },
+   {
+    "stage": "Assembly & integration",
+    "what": "Complete engine assembly and integration for defence turbojets",
+    "role": "in-house",
+    "players": "GTRE / DRDO"
+   },
+   {
+    "stage": "OEM engine & turbine build",
+    "what": "Parts go into gas turbines, aero engines and drilling equipment",
+    "role": "not present",
+    "players": "GE Vernova, Siemens Energy, MHI, Rolls-Royce, Pratt & Whitney, Safran, Baker Hughes, BHEL"
+   },
+   {
+    "stage": "End users",
+    "what": "Power plants, airlines, defence forces, oil & gas operators",
+    "role": "not present",
+    "players": "Utilities, data-centre power, airlines, Indian armed forces"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Superalloy and titanium forging/casting suppliers (often OEM-approved)",
+    "CNC machine-tool makers for 5-axis machining"
+   ],
+   "customers": [
+    "GE Vernova (3 dedicated facilities)",
+    "Siemens Energy",
+    "Mitsubishi Heavy Industries (8-year single-source hot-section contract)",
+    "Baker Hughes (contract to 2030)",
+    "Rolls-Royce, Pratt & Whitney Canada, Safran (in qualification)",
+    "BHEL (two-year rate contract)",
+    "GTRE / DRDO (indigenous turbojet)"
+   ],
+   "competitors": [
+    {
+     "name": "PTC Industries",
+     "note": "Indian aerospace castings and titanium; more upstream (materials) than Azad"
+    },
+    {
+     "name": "MTAR Technologies",
+     "note": "Precision engineering for clean energy, nuclear and space; different customer set"
+    },
+    {
+     "name": "Global tier-1 suppliers (e.g. Howmet, PCC)",
+     "note": "Large incumbents in airfoils; Azad wins on cost and dedicated capacity"
+    },
+    {
+     "name": "OEM in-house shops",
+     "note": "OEMs outsource to Azad when their own capacity is stretched"
+    }
+   ],
+   "partners": [
+    "ICICI Bank and DP World (bill discounting from Q4 FY27)",
+    "One OEM paying 50% advance on purchase orders"
+   ],
+   "regulators": [
+    "DRDO / GTRE for defence engines",
+    "OEM quality systems (AS9100-type aerospace standards)",
+    "Export markets: US/EU tariff and trade policy"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Gas turbine super-cycle",
+    "kind": "pos"
+   },
+   {
+    "t": "Single-source OEM contracts",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity ramp in H2 FY27",
+    "kind": "pos"
+   },
+   {
+    "t": "Aero-engine qualifications",
+    "kind": "neu"
+   },
+   {
+    "t": "Defence turbojet engines",
+    "kind": "pos"
+   },
+   {
+    "t": "Negative free cash flow",
+    "kind": "neg"
+   },
+   {
+    "t": "Rising debt and depreciation",
+    "kind": "neg"
+   },
+   {
+    "t": "Working capital heavy",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 340.7,
+    "ebitda": null,
+    "pat": null,
+    "ebitdaMargin": null,
+    "highlights": [
+     "IPO in Dec 2023; proceeds mainly used to cut debt",
+     "Revenue +35%, ahead of 25–30% guidance"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 452.9,
+    "ebitda": 164.6,
+    "pat": 89,
+    "ebitdaMargin": 36.3,
+    "highlights": [
+     "Revenue +32.9%; ₹700 Cr QIP raised for new plants",
+     "Large contracts: MHI (~$73.5m), Rolls-Royce long-term deal",
+     "Operating cash flow turned positive (₹63 Cr)"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 590.4,
+    "ebitda": null,
+    "pat": 132.2,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Revenue +30%, PAT +49%; A&D crossed ₹100 Cr",
+     "₹392 Cr of assets capitalised; 2 dedicated plants commissioned",
+     "Called a 'transition year' of plant stabilisation"
+    ]
+   },
+   {
+    "fy": "H1 FY27",
+    "revenue": 358.3,
+    "ebitda": 134.5,
+    "pat": 67.2,
+    "ebitdaMargin": 37.5,
+    "highlights": [
+     "Revenue +29%, but PAT only +6.6% as depreciation and interest doubled",
+     "All six dedicated facilities commissioned; 2 new GE Vernova plants (Sept 2026)",
+     "Net debt up to ₹424 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "One shared plant serving many customers",
+    "to": "Six customer-dedicated lean factories (GE Vernova ×3, Siemens Energy, MHI, Baker Hughes)",
+    "why": "OEMs wanted assured, ring-fenced capacity; Azad gets volume visibility"
+   },
+   {
+    "from": "Cash-rich after QIP, earning treasury income",
+    "to": "Borrowing (₹536 Cr) and negative operating cash flow during ramp-up",
+    "why": "₹700 Cr QIP mostly spent; inventory and receivables grew with new lines"
+   },
+   {
+    "from": "Pure export component maker",
+    "to": "Also a domestic defence engine integrator and BHEL supplier",
+    "why": "Delivered India's first indigenous expendable turbojet to GTRE; BHEL indigenisation"
+   },
+   {
+    "from": "Energy ~81% of revenue",
+    "to": "Target 55–60% energy by FY30–31",
+    "why": "Aero-engine qualifications (Rolls-Royce, P&W, Safran) and oil & gas plant ramp"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Coatings capability and nuclear turbine airfoils",
+    "detail": "Serial supply of nuclear turbine airfoils to EDF/Arabelle Solutions"
+   },
+   {
+    "fy": "FY26",
+    "item": "Dedicated lean facilities for Siemens Energy and MHI",
+    "detail": "Two of the dedicated plants commissioned during the year"
+   },
+   {
+    "fy": "FY27",
+    "item": "Baker Hughes dedicated oil & gas facility",
+    "detail": "Inaugurated April 2026; revenue ramp from Q4 FY27"
+   },
+   {
+    "fy": "FY27",
+    "item": "Two new GE Vernova gas-turbine facilities",
+    "detail": "Inaugurated September 2026; GE Vernova now has three dedicated plants"
+   },
+   {
+    "fy": "FY27",
+    "item": "MHI hot-section nozzle vane segments",
+    "detail": "Work started under an eight-year single-source contract"
+   },
+   {
+    "fy": "FY27",
+    "item": "Complete turbojet engine for GTRE",
+    "detail": "India's first indigenous expendable turbojet delivered; second engine next"
+   },
+   {
+    "fy": "FY27",
+    "item": "BHEL long-term source approval",
+    "detail": "Two-year rate contract ~₹53 Cr for gas-turbine airfoils"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "Saudi Arabia expansion for Baker Hughes",
+    "detail": "Deprioritised in favour of the Hyderabad dedicated facility"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Energy turbine airfoils",
+    "why": "~81% of revenue, growing ~30%+, with dedicated plants for all major gas-turbine OEMs"
+   },
+   {
+    "item": "Margins",
+    "why": "EBITDA margin 37.5% in Q2 FY27, above the 33–35% long-term guide"
+   },
+   {
+    "item": "Guidance delivery",
+    "why": "Beat 25–30% growth guidance in FY24, FY25 and FY26"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Net profit",
+    "why": "Q2 FY27 PAT fell ~5% YoY: depreciation ₹21.8 Cr (2x), finance cost ₹12.2 Cr (2x), treasury income down to ₹4.7 Cr"
+   },
+   {
+    "item": "Cash flow",
+    "why": "Operating cash flow after tax negative ₹46 Cr in H1 FY27; inventory ₹425 Cr, receivables ₹402 Cr"
+   },
+   {
+    "item": "Aero-engine production",
+    "why": "Rolls-Royce first qualification batch still not delivered; serial revenue pushed to FY28"
+   },
+   {
+    "item": "Oil & Gas",
+    "why": "Under ₹10 Cr in FY26; real numbers only from Q4 FY27"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity ramp-up timing",
+    "said": "Throughput from Q3 FY27, revenue from Q4 FY27, full ramp by Q2 FY28 (another speaker said H1 FY28); a 2–3 week delay acknowledged (Q2 FY27)",
+    "status": "recurring"
+   },
+   {
+    "theme": "25%+ growth guidance",
+    "said": "Reiterated every call; FY27 guided 25%+ and H1 delivered 29% (Q2 FY27)",
+    "status": "recurring"
+   },
+   {
+    "theme": "₹6,500 Cr order book",
+    "said": "Repeated since Q3 FY26; in Q2 FY27 management clarified it is 5–7 years of contracted customer demand, not a firm backlog",
+    "status": "recurring"
+   },
+   {
+    "theme": "FY28 revenue run-rate",
+    "said": "Installed capacity supports ARR above ₹1,300 Cr by end-FY28, called a conservative floor (Q4 FY26, Q2 FY27)",
+    "status": "new"
+   },
+   {
+    "theme": "Cash flow and working capital",
+    "said": "FCF positive from Q4 FY27 or Q1 FY28; 50% OEM advance (~$4.5m) and bill discounting lines added (Q2 FY27)",
+    "status": "new"
+   },
+   {
+    "theme": "Aero-engine qualifications",
+    "said": "Rolls-Royce first, then Pratt & Whitney Canada and Safran; production from FY28 (Q4 FY26, Q2 FY27)",
+    "status": "recurring"
+   },
+   {
+    "theme": "Defence engine programme",
+    "said": "GTRE turbojet milestone 'weeks away' in Q4 FY26; delivered by Q2 FY27, testing restricted",
+    "status": "recurring"
+   },
+   {
+    "theme": "Treasury income from QIP",
+    "said": "Supported PAT in FY26; fell from ₹12.7 Cr to ₹4.7 Cr as cash went into capex",
+    "status": "faded"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth FY24–FY26",
+    "target": "25–30% each year",
+    "delivery": "met"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "33–35% long term",
+    "delivery": "met"
+   },
+   {
+    "item": "FY27 revenue growth",
+    "target": "25%+",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY28 revenue run-rate",
+    "target": "Above ₹1,300 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Free cash flow",
+    "target": "Positive from Q4 FY27 / Q1 FY28",
+    "delivery": "pending"
+   },
+   {
+    "item": "Rolls-Royce first batch",
+    "target": "H2 FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹392 Cr capitalised in FY26; ₹139 Cr capex in H1 FY27; FY27 plan ~₹180–190 Cr. FY29+ capex depends on new customer programmes and may need another QIP.",
+   "balanceSheet": "Net worth ₹1,620 Cr; borrowings ₹536 Cr (term loan ₹341 Cr, working capital ₹196 Cr); cash ₹113 Cr; net debt ₹424 Cr (0.26x equity, 1.6x EBITDA).",
+   "dividends": "No meaningful dividend; cash is going into capacity.",
+   "mna": "IPO Dec 2023 (₹240 Cr fresh issue, used to repay debt); QIP ₹700 Cr (₹622 Cr used). Subsidiaries Azad VTC and Azad Prime."
+  },
+  "watch": [
+   {
+    "metric": "Quarterly revenue vs ₹1,300 Cr ARR path",
+    "why": "Shows whether the new plants are actually ramping from Q4 FY27"
+   },
+   {
+    "metric": "Operating and free cash flow",
+    "why": "The main bear point; promised to turn positive by Q4 FY27–Q1 FY28"
+   },
+   {
+    "metric": "Inventory and receivable days",
+    "why": "Inventory ₹425 Cr and receivables ₹402 Cr are growing faster than sales"
+   },
+   {
+    "metric": "Rolls-Royce / P&W / Safran qualification news",
+    "why": "Gates the shift of mix toward aerospace"
+   },
+   {
+    "metric": "Depreciation and interest vs EBITDA",
+    "why": "Decides whether PAT growth catches up with revenue growth"
+   },
+   {
+    "metric": "Baker Hughes oil & gas revenue",
+    "why": "First material year is FY27"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Ramp-up delays at new plants push revenue out while costs (people, depreciation, interest) are already in the P&L",
+    "sev": "high"
+   },
+   {
+    "risk": "Negative free cash flow and rising debt if working capital keeps growing",
+    "sev": "high"
+   },
+   {
+    "risk": "High concentration in a few global turbine OEMs and exports (~85%+)",
+    "sev": "med"
+   },
+   {
+    "risk": "Aero-engine qualifications can slip; long cycles",
+    "sev": "med"
+   },
+   {
+    "risk": "Rich valuation leaves little room for execution misses",
+    "sev": "med"
+   },
+   {
+    "risk": "Currency and trade-tariff changes on exports",
+    "sev": "low"
+   }
+  ],
+  "bull": "Every major gas-turbine OEM has sold out capacity into a power and data-centre demand boom, and Azad has built them dedicated factories under multi-year, often single-source contracts. If the plants ramp to the ₹1,300 Cr+ run-rate by FY28 at 35%+ margins, profit could roughly double while aerospace qualifications add a second leg.",
+  "bear": "The order book is contracted demand rather than firm orders, and profits are already lagging revenue as depreciation and interest double. Cash flow has been negative, debt is rising, and inventory and receivables are swelling; any slip in the ramp or in aero qualifications would hit a richly valued stock.",
+  "basis": "Built by Claude from Azad's Q2 FY27 earnings-call transcript (NSE filing, Nov 2026), Q4 FY26 and Q3 FY26 call summaries, and reported quarterly results (FY24 to H1 FY27). Standalone figures unless stated. FY24 PAT and FY26 EBITDA left blank because sources conflict; check the annual report.",
+  "confidence": "medium"
+ }
+}

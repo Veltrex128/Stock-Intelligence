@@ -1,0 +1,361 @@
+{
+ "symbol": "ASHOKA",
+ "industry": "Construction",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991477591,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_13112026172110_ABL_Q2FY27_Earnings_Call_Transcript_131126.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_05112026231720_ABL_Investor_Presentation_H1_FY27.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_05112026230827_ABL_Press_Release_H1FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_32087_ASHOKA_2025_2026_U_13065693_26092026160724.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_18082026172901_ABL_Q1FY27_Earnings_Call_Transcript_180826.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-05-22",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_22052026015253_ABL_BSE_NSE__Investor_Presentation_Q4_FY2026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28591_ASHOKA_2024_2025_A_8676991_05092025170238.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25899_ASHOKA_2023_2024_05092024194137.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASHOKA",
+  "name": "Ashoka Buildcon Limited",
+  "sector": "Construction · Infrastructure Development",
+  "oneLiner": "Integrated infrastructure developer specializing in EPC, HAM, and BOT projects across roads, railways, power transmission, and building construction.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Standalone Total Income",
+    "value": "₹1,356 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Standalone EBITDA",
+    "value": "₹134 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Standalone PAT",
+    "value": "₹38 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹15,964 Cr",
+    "sub": "As of Sep 2026"
+   },
+   {
+    "label": "Standalone Debt",
+    "value": "₹1,169 Cr",
+    "sub": "As of Sep 2026"
+   }
+  ],
+  "model": {
+   "summary": "Ashoka Buildcon is a diversified infrastructure player with over 50 years of experience in executing complex EPC and HAM projects. The company is currently focused on deleveraging its balance sheet through the strategic monetization of its BOT and HAM project portfolios. It is actively diversifying its revenue streams by expanding into Power T&D, railways, and TBCB projects to mitigate risks associated with the road sector.",
+   "howMoney": "Revenue is generated primarily through Engineering, Procurement, and Construction (EPC) contracts, Hybrid Annuity Model (HAM) projects, and Build-Operate-Transfer (BOT) concessions for government and private clients.",
+   "customers": "Primary customers include the National Highways Authority of India (NHAI), REC Power Development and Consultancy Limited, Rail Vikas Nigam Limited, and various state-level infrastructure corporations.",
+   "moat": "Extensive 50-year track record in project execution, a diversified order book across multiple infrastructure verticals, and a proven ability to monetize assets to maintain capital efficiency."
+  },
+  "segments": [
+   {
+    "name": "Road EPC",
+    "offerings": "Highway and road construction services",
+    "sharePct": 51.2,
+    "trend": "flat",
+    "note": "Core revenue driver; 38.7% of current order book"
+   },
+   {
+    "name": "Power T&D",
+    "offerings": "Power transmission and distribution infrastructure",
+    "sharePct": 22.94,
+    "trend": "up",
+    "note": "Strategic growth vertical; 23.9% of order book"
+   },
+   {
+    "name": "Railways",
+    "offerings": "Railway infrastructure and track construction",
+    "sharePct": 13.57,
+    "trend": "up",
+    "note": "Expanding segment; 10.4% of order book"
+   },
+   {
+    "name": "Road HAM",
+    "offerings": "Hybrid Annuity Model road projects",
+    "sharePct": 8.6,
+    "trend": "flat",
+    "note": "9.0% of order book"
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel, cement, bitumen, aggregates",
+    "role": "outsourced",
+    "players": "Third-party vendors"
+   },
+   {
+    "stage": "Engineering & Design",
+    "what": "Project planning and technical design",
+    "role": "in-house",
+    "players": "Ashoka Buildcon"
+   },
+   {
+    "stage": "Procurement",
+    "what": "Equipment and material acquisition",
+    "role": "in-house",
+    "players": "Ashoka Buildcon"
+   },
+   {
+    "stage": "Construction",
+    "what": "Execution of EPC/HAM/BOT projects",
+    "role": "in-house",
+    "players": "Ashoka Buildcon"
+   },
+   {
+    "stage": "Operations & Maintenance",
+    "what": "Toll collection and road maintenance",
+    "role": "in-house",
+    "players": "Ashoka Buildcon"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Infrastructure usage",
+    "role": "not present",
+    "players": "Public and commercial road users"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel manufacturers",
+    "Cement producers",
+    "Equipment suppliers"
+   ],
+   "customers": [
+    "NHAI",
+    "REC Power Development and Consultancy Limited",
+    "Rail Vikas Nigam Limited",
+    "North Eastern Railway",
+    "MPRDC",
+    "TNRDC",
+    "KSRDC"
+   ],
+   "competitors": [
+    {
+     "name": "Other large EPC contractors",
+     "note": "Competitive bidding for government infrastructure projects"
+    }
+   ],
+   "partners": [
+    "Project SPVs"
+   ],
+   "regulators": [
+    "Ministry of Road Transport and Highways",
+    "NHAI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Asset Monetization",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Sector Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Supply Chain Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Road Sector Headwinds",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 9798.0,
+    "ebitda": null,
+    "pat": 521.0,
+    "ebitdaMargin": 9.0,
+    "highlights": [
+     "Consolidated revenue growth driven by new project execution",
+     "Profitability impacted by higher operating expenses"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 10037.0,
+    "ebitda": 673.0,
+    "pat": 1734.0,
+    "ebitdaMargin": 6.7,
+    "highlights": [
+     "Robust order book maintained",
+     "Strong demand in roads, railways, and power sectors"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 7520.0,
+    "ebitda": 2061.0,
+    "pat": 2576.0,
+    "ebitdaMargin": 27.4,
+    "highlights": [
+     "Strategic monetization of BOT and HAM assets",
+     "Disciplined execution despite sectoral headwinds"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Heavy reliance on Road EPC",
+    "to": "Diversification into Power T&D and Railways",
+    "why": "Slowing growth in the road sector due to NHAI project appraisal and land availability issues"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "TBCB Projects",
+    "detail": "Secured first Tariff Based Competitive Bidding project in Power T&D"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "BOT/HAM Portfolio",
+    "detail": "Monetized multiple assets including Kharar–Ludhiana, Ranastalam–Anandpuram, and various Tollway BOT projects"
+   },
+   {
+    "fy": "FY27",
+    "item": "Ashoka Purestudy Technologies",
+    "detail": "Diluted stake from 59% to 39.33%"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Power T&D",
+    "why": "Strong structural growth and renewable energy evacuation demand"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Road EPC",
+    "why": "Sectoral slowdown due to NHAI project award pace and land availability"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Asset monetization",
+    "said": "Focus on debt reduction through sale of BOT/HAM assets",
+    "status": "recurring"
+   },
+   {
+    "theme": "Diversification",
+    "said": "Expanding into TBCB and Railways to mitigate road sector risks",
+    "status": "new"
+   },
+   {
+    "theme": "Viksit Bharat vision",
+    "said": "Alignment with government infrastructure schemes",
+    "status": "faded"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Standalone Revenue Growth",
+    "target": "10%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Order Inflow",
+    "target": "₹3,000 Cr - ₹5,000 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹125 Cr for FY27",
+   "balanceSheet": "Focus on debt reduction; Standalone debt ₹1,169 Cr as of Sep-26",
+   "dividends": "",
+   "mna": "Strategic dilution of non-core assets"
+  },
+  "watch": [
+   {
+    "metric": "Order Inflow",
+    "why": "Critical for maintaining execution visibility amidst road sector slowdown"
+   },
+   {
+    "metric": "Standalone Debt",
+    "why": "Key indicator of success in asset monetization strategy"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Traffic risk in BOT projects",
+    "sev": "high"
+   },
+   {
+    "risk": "Government project award pace",
+    "sev": "high"
+   },
+   {
+    "risk": "Execution delays",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful diversification into Power T&D and Railways combined with aggressive debt reduction through asset monetization could lead to a leaner, more profitable balance sheet.",
+  "bear": "Continued slowdown in NHAI project awards and supply chain uncertainties could lead to revenue stagnation and margin pressure.",
+  "basis": "This report was built by an AI model from 8 filings including annual reports, transcripts, and press releases.",
+  "confidence": "high"
+ }
+}

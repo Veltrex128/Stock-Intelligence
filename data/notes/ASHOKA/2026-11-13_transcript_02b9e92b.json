@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106859124",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_13112026172110_ABL_Q2FY27_Earnings_Call_Transcript_131126.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon reported flat standalone revenue for H1 FY27 and is targeting 10% annual growth despite a challenging road sector environment. The company is diversifying into Power T&D and railways, securing its first TBCB project, while focusing on debt reduction through asset monetization.",
+  "business": "Construction and infrastructure development company specializing in roads, railways, power transmission and distribution (PT&D), and building EPC.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Standalone Total Income",
+    "value": "₹1,356 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹134 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹38 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹1,609 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹-119 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Road EPC",
+    "comment": "51.2% of Q2 FY27 revenue"
+   },
+   {
+    "name": "Power T&D",
+    "comment": "22.94% of Q2 FY27 revenue"
+   },
+   {
+    "name": "Railways",
+    "comment": "13.57% of Q2 FY27 revenue"
+   },
+   {
+    "name": "Road HAM",
+    "comment": "8.6% of Q2 FY27 revenue"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Standalone Revenue Growth",
+    "target": "10%"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "10%-10.5% (long-term average)"
+   },
+   {
+    "item": "Order Inflow",
+    "target": "₹3,000 Cr - ₹5,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹125 Cr",
+  "orderBook": "₹17,222 Cr",
+  "demand": "Road sector growth is slowing due to NHAI's focus on project appraisal and land availability; strong structural growth seen in Power T&D and renewable energy evacuation.",
+  "margins": "Q2 FY27 standalone EBITDA margin was 9.88%; expected to improve to 9%-9.5% in H2 FY27.",
+  "customers": [
+   "NHAI",
+   "REC Power Development and Consultancy Limited"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Traffic risk in BOT projects",
+   "Government project award pace",
+   "Execution delays"
+  ],
+  "themes": [
+   "Asset monetization",
+   "Debt reduction",
+   "Diversification into TBCB and Railways",
+   "Portfolio streamlining"
+  ]
+ }
+}

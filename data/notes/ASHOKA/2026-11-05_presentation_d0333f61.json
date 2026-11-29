@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106849105",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_05112026231720_ABL_Investor_Presentation_H1_FY27.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon is a construction company with over 50 years of experience, specializing in highways, power transmission, and railways. For Q2 FY27, the company reported a total revenue of ₹1,356 Cr and an EBITDA of ₹134 Cr, while maintaining an order book of ₹15,964 Cr.",
+  "business": "Construction and infrastructure development, including road EPC, HAM, BOT projects, power transmission and distribution, and railway infrastructure.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹1,356 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹134 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹51 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Debt",
+    "value": "₹1,169 Cr",
+    "period": "Sep-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Road EPC",
+    "comment": "38.7% of order book"
+   },
+   {
+    "name": "Power T&D",
+    "comment": "23.9% of order book"
+   },
+   {
+    "name": "Railways",
+    "comment": "10.4% of order book"
+   },
+   {
+    "name": "Road HAM",
+    "comment": "9.0% of order book"
+   },
+   {
+    "name": "Building EPC",
+    "comment": "5.9% of order book"
+   },
+   {
+    "name": "SPV",
+    "comment": "12.1% of order book"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹15,964 Cr",
+  "demand": "null",
+  "margins": "EBITDA margin 9.9% for Q2 FY27",
+  "customers": [
+   "North Eastern Railway",
+   "REC Power Development and Consultancy Limited",
+   "MPRDC",
+   "TNRDC",
+   "KSRDC"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory norms",
+   "Technological changes",
+   "Growth and expansion plans",
+   "Cash flow projections"
+  ],
+  "themes": [
+   "Infrastructure development",
+   "Power transmission",
+   "Highway construction"
+  ]
+ }
+}

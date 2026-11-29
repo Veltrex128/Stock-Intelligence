@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "seq:106748504",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_18082026172901_ABL_Q1FY27_Earnings_Call_Transcript_180826.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon reported flat Q1 FY27 standalone revenue of ₹1,320 Cr and lowered its annual growth guidance from 20% to 10-15% due to supply chain uncertainties. The company is focusing on portfolio streamlining through asset monetization and strategic dilution of its stake in Ashoka Purestudy Technologies.",
+  "business": "Infrastructure development and construction company specializing in roads, railways, power T&D, and building EPC projects.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Standalone Total Income",
+    "value": "₹1,320 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹126 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹31.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹1,534 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹292 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹127 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Road EPC",
+    "comment": "Contributed 49.3% of Q1 FY27 revenue."
+   },
+   {
+    "name": "Road HAM",
+    "comment": "Contributed 10.2% of Q1 FY27 revenue."
+   },
+   {
+    "name": "Power T&D",
+    "comment": "Contributed 18.4% of Q1 FY27 revenue."
+   },
+   {
+    "name": "Railway",
+    "comment": "Contributed 11.5% of Q1 FY27 revenue."
+   },
+   {
+    "name": "Building EPC and others",
+    "comment": "Contributed 10.7% of Q1 FY27 revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "10% to 15%"
+   },
+   {
+    "item": "Order Inflow",
+    "target": "₹6,000 Cr to ₹8,000 Cr"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "9.5% to 10.5%"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Diluted stake in Ashoka Purestudy Technologies Private Limited from 59% to 39.33%"
+  ],
+  "capex": "₹125 Cr for FY27",
+  "orderBook": "₹15,251 Cr as of 30th June 2026",
+  "demand": "Management noted flat performance in Q1 due to supply chain uncertainties.",
+  "margins": "Standalone EBITDA margin at 9.5%; consolidated EBITDA margin at 19.0%.",
+  "customers": [
+   "Central Housing and Planning Authority Republic of Guyana",
+   "Chhattisgarh State Development Corporation"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supply chain uncertainties",
+   "Project execution delays"
+  ],
+  "themes": [
+   "Asset monetization",
+   "Portfolio streamlining",
+   "Industrial park development"
+  ]
+ }
+}

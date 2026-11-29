@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106635183",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-05-22",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_22052026015253_ABL_BSE_NSE__Investor_Presentation_Q4_FY2026.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon is an infrastructure development company focused on road EPC, HAM projects, and power transmission. In FY26, the company focused on capital efficiency by monetizing several BOT and HAM project portfolios to strengthen its balance sheet.",
+  "business": "Infrastructure development, construction, and operation of roads, highways, power transmission, and distribution projects.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹5,952 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹636 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹320 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone Debt",
+    "value": "₹1,127 Cr",
+    "period": "Mar-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Road EPC",
+    "comment": "46.3% of order book"
+   },
+   {
+    "name": "Road HAM",
+    "comment": "10.6% of order book"
+   },
+   {
+    "name": "Building EPC",
+    "comment": "9.3% of order book"
+   },
+   {
+    "name": "Railways",
+    "comment": "30.2% of order book"
+   },
+   {
+    "name": "Power T&D",
+    "comment": "3.7% of order book"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Kharar–Ludhiana HAM",
+   "Ranastalam–Anandpuram HAM",
+   "Ankleshwar–Manubar Expressway HAM",
+   "Khairatunda–Barwa Adda Road HAM",
+   "Kandi–Ramsanpalle HAM",
+   "Ashoka Highways (Bhandara) BOT",
+   "Ashoka Highways (Durg) BOT",
+   "Ashoka Belgaum Dharwad Tollway BOT",
+   "Ashoka Sambalpur Baragarh Tollway BOT",
+   "Ashoka Dhankuni Kharagpur Tollway BOT"
+  ],
+  "capex": "null",
+  "orderBook": "₹7,291 Cr",
+  "demand": "null",
+  "margins": "10.7% EBITDA margin (FY26)",
+  "customers": [
+   "Central Govt",
+   "State Govt"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Asset Monetization",
+   "Debt Reduction",
+   "Capital Efficiency"
+  ]
+ }
+}

@@ -2293,6 +2293,43 @@
   "file": "ASHOKLEY"
  },
  {
+  "symbol": "ASHOKA",
+  "industry": "Construction",
+  "name": "Ashoka Buildcon Limited",
+  "oneLiner": "Integrated infrastructure developer specializing in EPC, HAM, and BOT projects across roads, railways, power transmission, and building construction.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Asset Monetization",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Sector Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Supply Chain Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Road Sector Headwinds",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795991477591,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASHOKA"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

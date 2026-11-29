@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25899_ASHOKA_2023_2024_05092024194137.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25899_ASHOKA_2023_2024_05092024194137.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon Limited is a construction and infrastructure development company focused on highways, railways, power T&D, and buildings. In FY24, the company recorded consolidated revenue growth driven by new project execution, though profitability was impacted by higher operating expenses and project-specific challenges.",
+  "business": "The company operates in the infrastructure sector, primarily engaged in construction and contract-related activities, BOT/Annuity projects, and real estate sales.",
+  "plants": "The company maintains a gross value of Fixed Assets including Property Plant & Equipment (PPE), Intangible Assets, CWIP and Right of use of ₹951.08 Cr as of March 31, 2024.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹9,798.46 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹8,100.48 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹521.23 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹293.94 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Construction and Contract Related Activities",
+    "comment": "Primary EPC business segment."
+   },
+   {
+    "name": "BOT/Annuity projects",
+    "comment": "Concession-based infrastructure projects."
+   },
+   {
+    "name": "Sale (including Real Estate)",
+    "comment": "Real estate development and sales activities."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "CGD business",
+   "Road project SPVs"
+  ],
+  "capex": "₹154.45 Cr added during FY24.",
+  "orderBook": "Total Order Inflow during FY24 was ₹1,649.62 Cr (Roads and bridges: ₹1,003.92 Cr; Power T&D: ₹645.70 Cr).",
+  "demand": "Strong demand driven by government infrastructure investment in highways, railways, and power sectors.",
+  "margins": "Standalone EBITDA margin of 9% and PAT margin of 5.65% for FY24.",
+  "customers": [
+   "National Highway Authority of India (NHAI)",
+   "State highway authorities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Climate Change",
+   "Environmental Impact",
+   "Supply chain management",
+   "Health & Safety",
+   "Market risk",
+   "Liquidity risk",
+   "Regulatory risk",
+   "Human resource risk",
+   "Commodity price risk"
+  ],
+  "themes": [
+   "Infrastructure development",
+   "Asset monetization",
+   "Viksit Bharat vision",
+   "PM Gati Shakti scheme"
+  ]
+ }
+}

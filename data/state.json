@@ -861,5 +861,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:29:45+00:00"
+ },
+ "ASHOKA": {
+  "seen": {
+   "seq:106859124": "2026-11-13_transcript_02b9e92b.json",
+   "seq:106849105": "2026-11-05_presentation_d0333f61.json",
+   "seq:106849058": "2026-11-05_press_295b12ba.json",
+   "seq:106748504": "2026-08-18_transcript_369f0a65.json",
+   "seq:106635183": "2026-05-22_presentation_0809d84c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_32087_ASHOKA_2025_2026_U_13065693_26092026160724.pdf": "2026-08-31_annual_e30cdfdd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28591_ASHOKA_2024_2025_A_8676991_05092025170238.pdf": "2025-08-31_annual_67cf2afa.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25899_ASHOKA_2023_2024_05092024194137.pdf": "2024-08-31_annual_f6d48c26.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:31:09+00:00"
  }
 }

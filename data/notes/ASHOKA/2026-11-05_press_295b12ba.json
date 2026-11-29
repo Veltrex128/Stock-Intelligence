@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106849058",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKA_05112026230827_ABL_Press_Release_H1FY27.pdf",
+ "note": {
+  "summary": "Ashoka Buildcon reported a standalone total income of ₹1,356 Cr for Q2 FY27, reflecting a 4.12% YoY growth. However, the company experienced a decline in profitability with EBITDA falling to ₹133.9 Cr and PAT to ₹37.9 Cr compared to the previous year.",
+  "business": "Integrated EPC, BOT, and HAM infrastructure developer with over 50 years of experience in roads, highways, railways, and power transmission sectors.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹1,356 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹133.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹37.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Debt",
+    "value": "₹1,169 Cr",
+    "period": "As of Sep 30, 2026"
+   },
+   {
+    "metric": "Consolidated Debt",
+    "value": "₹2,781 Cr",
+    "period": "As of Sep 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Road EPC",
+    "comment": "₹6,173 Cr (38.7% of order book)"
+   },
+   {
+    "name": "Power T&D",
+    "comment": "₹3,820 Cr (23.9% of order book)"
+   },
+   {
+    "name": "SPV",
+    "comment": "₹1,928 Cr (12.1% of order book)"
+   },
+   {
+    "name": "Railways",
+    "comment": "₹1,666 Cr (10.4% of order book)"
+   },
+   {
+    "name": "Road HAM",
+    "comment": "₹1,436 Cr (9.0% of order book)"
+   },
+   {
+    "name": "Building EPC",
+    "comment": "₹941 Cr (5.9% of order book)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹15,964 Cr",
+  "demand": "",
+  "margins": "9.8% EBITDA margin for Q2 FY27",
+  "customers": [
+   "National Highways Authority of India (NHAI)",
+   "REC Power Development and Consultancy Limited",
+   "Rail Vikas Nigam Limited",
+   "North Eastern Railway"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Infrastructure Development",
+   "EPC",
+   "HAM",
+   "BOT",
+   "Power Transmission"
+  ]
+ }
+}

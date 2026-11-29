@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31448_AVALON_2025_2026_A_3142067_04092026203920.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31448_AVALON_2025_2026_A_3142067_04092026203920.pdf",
+ "note": {
+  "summary": "Avalon Technologies delivered strong growth in FY26, with revenue increasing 46% to ₹1,603 Cr and PAT rising 78% to ₹113 Cr. The company continues to focus on industrial automation, power solutions, and scaling new programs across its 15 manufacturing facilities.",
+  "business": "Avalon Technologies is an integrated electronic manufacturing services (EMS) company providing design and production solutions for sectors including mobility, industrial, aerospace, and defence.",
+  "plants": "15 facilities with over 575,000 sq. ft. of design and production space and 65 production lines.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,603 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,098 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹173 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹115 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹113 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹63 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrials (Power & Automation)",
+    "comment": "Largest contributor, increasing from 30% in FY25 to 34% in FY26."
+   },
+   {
+    "name": "Mobility/Transportation",
+    "comment": "Includes Railways, Automotive, and Electric Vehicles."
+   },
+   {
+    "name": "Others",
+    "comment": "Includes Aerospace, Telecom & Satellite, Medical, Solar, Digital Infrastructure, and Defence."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹2,196 Cr with an execution cycle of 12–14 months, plus long-term contracts of ₹1,245 Cr.",
+  "demand": "Strong demand driven by industrial automation, power solutions, and long-term customer programs.",
+  "margins": "EBITDA margin of 10.8% in FY26 (vs 10.5% in FY25); PAT margin of 6.9% in FY26 (vs 5.7% in FY25).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Operating leverage",
+   "Cost efficiency",
+   "Scaling new programs"
+  ]
+ }
+}

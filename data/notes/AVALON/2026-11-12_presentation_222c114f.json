@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106857950",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_12112026225914_Q2IP_Final.pdf",
+ "note": {
+  "summary": "Avalon Technologies reported strong performance in Q2 FY27 with its ninth consecutive quarter of sequential growth, achieving a 37.4% YoY revenue increase to ₹525 Cr. The company is expanding its manufacturing footprint through a new MOU with the Tamil Nadu government and a strategic joint venture with Zollner Elektronik AG.",
+  "business": "Avalon is a fully integrated Electronic Manufacturing Services (EMS) company providing design and manufacturing services, including box-build, PCB assembly, and complex system integration.",
+  "plants": "Facilities located in SEZ and DTA in India; signed MOU for 25 acres of land in Tamil Nadu for future expansion.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹525 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹66 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹40 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROCE",
+    "value": "24.2%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrials",
+    "comment": "10% of H1 FY27 revenue"
+   },
+   {
+    "name": "Communication",
+    "comment": "29% of H1 FY27 revenue"
+   },
+   {
+    "name": "Clean Energy",
+    "comment": "20% of H1 FY27 revenue"
+   },
+   {
+    "name": "Medical & Others",
+    "comment": "8% of H1 FY27 revenue"
+   },
+   {
+    "name": "Railways",
+    "comment": "34% of H1 FY27 revenue (combined with Automotive/Aerospace/Digital Infrastructure/Telecom/Defense)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹2,367 Cr",
+  "demand": "Strong demand across diverse segments including clean energy, communication, and industrial sectors.",
+  "margins": "EBITDA margin of 12.6% and Gross margin of 34.1% for Q2 FY27.",
+  "customers": [
+   "Global customers in Industrials",
+   "Communication",
+   "Clean Energy",
+   "Medical",
+   "Railways",
+   "Automotive",
+   "Aerospace",
+   "Digital Infrastructure",
+   "Telecom & Satellite",
+   "Electric Vehicle",
+   "Defense"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Zollner Elektronik AG"
+  ],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Industry competition",
+   "Technological changes",
+   "Market risks"
+  ],
+  "themes": [
+   "Box-build contribution",
+   "Hybrid manufacturing model",
+   "Capital light model",
+   "Export-oriented growth"
+  ]
+ }
+}

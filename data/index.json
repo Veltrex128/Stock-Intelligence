@@ -2696,6 +2696,43 @@
   "file": "AIIL"
  },
  {
+  "symbol": "AVALON",
+  "industry": "Capital Goods",
+  "name": "Avalon Technologies Limited",
+  "oneLiner": "Integrated EMS provider offering end-to-end design, PCB assembly, and box-build solutions for high-growth sectors like mobility, clean energy, and industrials.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Box-build focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Capital light model",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer concentration risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Electronification growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Hybrid manufacturing",
+    "kind": "neu"
+   },
+   {
+    "t": "Macroeconomic sensitivity",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992646167,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AVALON"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

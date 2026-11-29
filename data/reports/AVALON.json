@@ -1,0 +1,343 @@
+{
+ "symbol": "AVALON",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992646167,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_19112026184349_Q2FY27_Trns.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_12112026225914_Q2IP_Final.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31448_AVALON_2025_2026_A_3142067_04092026203920.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-11",
+   "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_11082026190411_Q1FY27_Trns.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_04082026221116_Q1FY27IP.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28334_AVALON_2024_2025_A_12810502_03092025192501.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25385_AVALON_2023_2024_31082024192039.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AVALON",
+  "name": "Avalon Technologies Limited",
+  "sector": "Capital Goods · Electronic Manufacturing Services (EMS)",
+  "oneLiner": "Integrated EMS provider offering end-to-end design, PCB assembly, and box-build solutions for high-growth sectors like mobility, clean energy, and industrials.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹525 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹66 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹40 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "ROCE",
+    "value": "24.2%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹2,367 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Avalon Technologies operates as a fully integrated EMS provider, leveraging a hybrid manufacturing model to deliver complex system integration and box-build solutions. The company focuses on high-mix, flexible volume production, catering to mission-critical sectors including railways, clean energy, and aerospace. By maintaining a capital-light infrastructure across India and the USA, Avalon captures value through the entire product lifecycle from design to final assembly.",
+   "howMoney": "Revenue is generated through end-to-end manufacturing services including PCB design, assembly, cable harnesses, sheet metal fabrication, and complex box-build integration for global OEMs.",
+   "customers": "Global and domestic OEMs in sectors such as Railways, Automotive, Aerospace, Clean Energy, Medical, and Defense.",
+   "moat": "Deep vertical integration, high-mix flexible manufacturing capabilities, and long-term customer relationships with complex engineering requirements."
+  },
+  "segments": [
+   {
+    "name": "Railways",
+    "offerings": "Electronic systems, sub-assemblies, and integrated components for rail transport.",
+    "sharePct": 34,
+    "trend": "up",
+    "note": "Combined with Automotive, Aerospace, Digital Infrastructure, Telecom, and Defense."
+   },
+   {
+    "name": "Communication",
+    "offerings": "Communication hardware and system integration.",
+    "sharePct": 29,
+    "trend": "up",
+    "note": "Based on H1 FY27 revenue contribution."
+   },
+   {
+    "name": "Clean Energy",
+    "offerings": "Power electronics and energy management systems.",
+    "sharePct": 20,
+    "trend": "up",
+    "note": "Based on H1 FY27 revenue contribution."
+   },
+   {
+    "name": "Industrials",
+    "offerings": "Industrial automation and power solutions.",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Based on H1 FY27 revenue contribution."
+   },
+   {
+    "name": "Medical & Others",
+    "offerings": "Medical devices and specialized electronic assemblies.",
+    "sharePct": 8,
+    "trend": "up",
+    "note": "Based on H1 FY27 revenue contribution."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Design & Engineering",
+    "what": "New product development and PCB design",
+    "role": "in-house",
+    "players": "Avalon Engineering Team"
+   },
+   {
+    "stage": "Component Sourcing",
+    "what": "Procurement of raw materials and electronic components",
+    "role": "partner",
+    "players": "Global electronic component distributors"
+   },
+   {
+    "stage": "PCB Assembly",
+    "what": "Surface mount and through-hole technology assembly",
+    "role": "in-house",
+    "players": "Avalon Manufacturing Units"
+   },
+   {
+    "stage": "Fabrication",
+    "what": "Sheet metal, plastics, and cable harness manufacturing",
+    "role": "in-house",
+    "players": "Avalon Manufacturing Units"
+   },
+   {
+    "stage": "Box-Build Integration",
+    "what": "Final system assembly and testing",
+    "role": "in-house",
+    "players": "Avalon Manufacturing Units"
+   },
+   {
+    "stage": "Logistics & Delivery",
+    "what": "Supply chain management and final delivery to OEM",
+    "role": "partner",
+    "players": "Logistics providers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global electronic component suppliers"
+   ],
+   "customers": [
+    "Collins Aerospace",
+    "Faiveley Transport",
+    "CE+T",
+    "TMEIC",
+    "Cummins"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic EMS players",
+     "note": "General industry competition"
+    }
+   ],
+   "partners": [
+    "Zollner Elektronik AG",
+    "Zepco Technologies"
+   ],
+   "regulators": [
+    "SEBI",
+    "NSE",
+    "Tamil Nadu Government"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Box-build focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Capital light model",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer concentration risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Electronification growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Hybrid manufacturing",
+    "kind": "neu"
+   },
+   {
+    "t": "Macroeconomic sensitivity",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 867.0,
+    "ebitda": 63.0,
+    "pat": 28.0,
+    "ebitdaMargin": 7.3,
+    "highlights": [
+     "Challenging year due to US operations losses",
+     "Indian manufacturing remained robust with 12.7% EBITDA margin",
+     "Focus on vertical integration and box-build solutions"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1098.0,
+    "ebitda": 115.0,
+    "pat": 63.0,
+    "ebitdaMargin": 10.5,
+    "highlights": [
+     "Strong growth driven by mobility, clean energy, and industrial sectors",
+     "Capex-light model maintained",
+     "New export-focussed facility in Chennai"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1603.0,
+    "ebitda": 173.0,
+    "pat": 113.0,
+    "ebitdaMargin": 10.8,
+    "highlights": [
+     "46% revenue growth and 78% PAT growth",
+     "Operating leverage and cost efficiency gains",
+     "Order book reached ₹2,196 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Loss-making US operations",
+    "to": "Export-oriented growth from India",
+    "why": "To improve consolidated margins and leverage Indian manufacturing cost advantages"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Export-focussed facility",
+    "detail": "New facility in Chennai to support global demand"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Railways and Industrial segments",
+    "why": "Consistent high demand and contribution to revenue mix"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "US Operations (FY24)",
+    "why": "High fixed costs and macro headwinds led to losses"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Box-build contribution",
+    "said": "Increasing focus on complex system integration",
+    "status": "recurring"
+   },
+   {
+    "theme": "Hybrid manufacturing model",
+    "said": "Combining design and manufacturing across India and US",
+    "status": "recurring"
+   },
+   {
+    "theme": "Export-oriented growth",
+    "said": "Strategic focus on global markets",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "16% to 20% (FY24)",
+    "delivery": "missed"
+   }
+  ],
+  "capital": {
+   "capex": "Asset-light model; ₹57.8 Cr in FY25",
+   "balanceSheet": "Focus on maintaining low debt through capital-light operations",
+   "dividends": "null",
+   "mna": "Strategic joint venture with Zollner Elektronik AG"
+  },
+  "watch": [
+   {
+    "metric": "Order Book",
+    "why": "Indicator of future revenue visibility and execution cycle"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "why": "Tracking operating leverage and cost efficiency"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Customer concentration",
+    "sev": "high"
+   },
+   {
+    "risk": "Macroeconomic performance (India/International)",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book growth and successful transition to high-margin box-build services in the EMS space.",
+  "bear": "High customer concentration and potential for margin compression if operating leverage reverses.",
+  "basis": "Built by an AI model from 7 filings including Q2 FY27 transcript/presentation, Q1 FY27 transcript/presentation, and FY24-FY26 annual reports.",
+  "confidence": "high"
+ }
+}

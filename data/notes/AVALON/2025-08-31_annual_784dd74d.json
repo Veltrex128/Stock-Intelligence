@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28334_AVALON_2024_2025_A_12810502_03092025192501.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28334_AVALON_2024_2025_A_12810502_03092025192501.pdf",
+ "note": {
+  "summary": "Avalon Technologies is an electronics manufacturing services company that provides end-to-end solutions including box-build, PCB assembly, and design. The company experienced strong growth in FY2025, driven by demand across mobility, clean energy, and industrial sectors, while maintaining a capex-light model.",
+  "business": "Electronics Manufacturing Services (EMS) provider offering design, engineering, and manufacturing services including box-build, PCB assembly, and cable harnesses.",
+  "plants": "15 manufacturing units with over 575,000 sq ft of space, including one new export-focussed facility in Chennai and one new plant under construction as of March 31, 2025.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,098 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹867 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹115 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹63 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹63 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹28 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mobility / Transportation",
+    "comment": "Comprises railways, automotive, and aerospace; 27% of revenue."
+   },
+   {
+    "name": "Clean Energy",
+    "comment": "20% of revenue."
+   },
+   {
+    "name": "Communications",
+    "comment": "8% of revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New export-focussed facility in Chennai"
+  ],
+  "exits": [],
+  "capex": "₹57.8 Cr in FY2025",
+  "orderBook": "₹1,761 Cr",
+  "demand": "Robust demand from customers in India and the US, with 42% YoY revenue growth recorded from Q2 to Q4 FY2025.",
+  "margins": "EBITDA margin of 10.5% and Gross margin of 35.8% for FY2025.",
+  "customers": [
+   "Global and domestic clients across mobility, clean energy, and industrial sectors"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Zepco Technologies"
+  ],
+  "risks": [
+   "Customer concentration risk due to reliance on a limited number of key clients"
+  ],
+  "themes": [
+   "Electronification",
+   "Capex-light model",
+   "Brownfield expansion"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106725275",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AVALON2022_04082026221116_Q1FY27IP.pdf",
+ "note": {
+  "summary": "Avalon Technologies is a leading Indian EMS player providing high-mix, flexible volume manufacturing services across diverse industries. The company reported strong Q1 FY27 performance with sequential growth, improved margins, and a robust order book of ₹2,208 Cr.",
+  "business": "Electronic Manufacturing Services (EMS) provider offering PCB design, assembly, plastics, cable assembly, magnetics, and box-build solutions.",
+  "plants": "13 manufacturing units across Chennai and Bengaluru (India) and Atlanta (USA), with over 615k sq. ft. of facilities and 65 production lines.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹484 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹58 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "RoCE",
+    "value": "23.4%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Clean Energy",
+    "comment": "25% of revenue in Q1 FY27"
+   },
+   {
+    "name": "Mobility / Transportation",
+    "comment": "32% of revenue in Q1 FY27"
+   },
+   {
+    "name": "Industrials",
+    "comment": "4% of revenue in Q1 FY27"
+   },
+   {
+    "name": "Communication",
+    "comment": "10% of revenue in Q1 FY27"
+   },
+   {
+    "name": "Medical & Others",
+    "comment": "29% of revenue in Q1 FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Asset light model",
+  "orderBook": "₹2,208 Cr",
+  "demand": "Driven by increased electronification, Industry 4.0, IoT, and supply chain diversification to India and US.",
+  "margins": "EBITDA margin 12.0%, Gross margin 34.7%, PAT margin 7.2% for Q1 FY27.",
+  "customers": [
+   "Collins Aerospace",
+   "Faiveley Transport",
+   "CE+T",
+   "TMEIC",
+   "Cummins"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Industry competition",
+   "Technological changes",
+   "Market risks"
+  ],
+  "themes": [
+   "Make in India",
+   "Hybrid manufacturing model",
+   "High-mix flexible volume",
+   "Electronification"
+  ]
+ }
+}

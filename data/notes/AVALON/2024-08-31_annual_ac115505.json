@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25385_AVALON_2023_2024_31082024192039.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25385_AVALON_2023_2024_31082024192039.pdf",
+ "note": {
+  "summary": "Avalon Technologies is an electronics manufacturing services provider that offers end-to-end box-build solutions. The company faced a challenging fiscal year 2024 due to lower revenues and higher fixed costs, particularly impacting its US operations, while its Indian manufacturing business remained robust.",
+  "business": "Electronics Manufacturing Services (EMS) provider offering PCB design, analysis and assembly, new product development, cable assembly, wire harness, sheet metal fabrication, injection molded plastics, magnetics, testing, and logistics.",
+  "plants": "14 manufacturing units across US and India with 575,000+ sq. ft. of design and manufacturing facilities.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹867 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹945 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹62 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹113 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹28 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹53 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Indian Manufacturing",
+    "comment": "Contributes 77% of total business, highly profitable with 12.7% EBITDA margins and 8.5% PAT margins."
+   },
+   {
+    "name": "US Operations",
+    "comment": "Experienced losses that negatively impacted consolidated results."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "16% to 20%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Asset-light model; includes two new plants under construction.",
+  "orderBook": "₹1,366 Cr",
+  "demand": "Driven by power, clean energy, railways, aerospace, and medical sectors.",
+  "margins": "Gross margin 36.3%, EBITDA margin 7.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "US macro environment shifts",
+   "Operational leverage impact from fixed costs",
+   "Foreign exchange risk"
+  ],
+  "themes": [
+   "Vertical integration",
+   "Industry 4.0",
+   "Box-build solutions"
+  ]
+ }
+}

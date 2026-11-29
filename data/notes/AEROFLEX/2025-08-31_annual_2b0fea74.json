@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26894_AEROFLEX_2024_2025_U_14072025124840.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26894_AEROFLEX_2024_2025_U_14072025124840.pdf",
+ "note": {
+  "summary": "Aeroflex Industries Limited reported a strong financial performance in FY25 with double-digit growth across revenue, EBITDA, and PAT. The company is expanding its assembly-based solutions, bolstered by the acquisition of Hyd-Air Engineering Private Limited, and increasing its global market reach.",
+  "business": "Aeroflex Industries Limited is a leading manufacturer of Metallic Flexible Flow Solutions (including stainless-steel flexible hoses, assemblies, and metal bellows) catering to sectors like aerospace, oil & gas, hydrogen, solar, robotics, EVs, and defense.",
+  "plants": "Production capacity increased to 16.5 Mn mtrs with a capacity utilisation of 75.14%. Facilities include 40 assembly stations and 6 composite hoses lines.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹376.23 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹317.89 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹81.58 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹65.65 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹52.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹41.73 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹378.76 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹321.80 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "SS Flexible Hoses (with & without Braiding)",
+    "comment": "Contributes 48% of global market breakdown by region/product"
+   },
+   {
+    "name": "Assemblies & Others",
+    "comment": "Contributes 52% of global market breakdown; high-growth segment targeted for 60-70% revenue share over next 3-4 years"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue share from assembly business",
+    "target": "60–70% over the next 3–4 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust demand from North and South America, Europe, and accelerating Industry 4.0 and industrial automation in India.",
+  "margins": "EBITDA margin at 21.54%, PAT margin at 13.86% for FY25.",
+  "customers": [
+   "Mazagon Dockyard",
+   "SAIL",
+   "BHEL",
+   "JSW",
+   "Arcelor Mittal"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in demand and supply dynamics of the stainless-steel industry",
+   "Market risks including interest rate risk, price risk, and currency rate risk",
+   "Geopolitical challenges affecting international trade"
+  ],
+  "themes": [
+   "Capacity Expansion",
+   "Vertical Integration",
+   "Hyd-Air Acquisition",
+   "Global Expansion",
+   "Industry 4.0"
+  ]
+ }
+}

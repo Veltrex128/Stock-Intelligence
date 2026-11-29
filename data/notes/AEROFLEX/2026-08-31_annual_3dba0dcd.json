@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29466_AEROFLEX_2025_2026_A_14347317_27062026163212.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29466_AEROFLEX_2025_2026_A_14347317_27062026163212.pdf",
+ "note": {
+  "summary": "Aeroflex Industries Limited reported a record performance in FY26 with total income increasing 17% year-on-year to ₹443.29 Cr and revenue from operations growing to ₹441.94 Cr. EBITDA rose by 26.2% to ₹99.74 Cr, driven by strong growth in the assemblies segment and the introduction of SFN skid assemblies, while maintaining a robust, debt-free balance sheet.",
+  "business": "Manufacture and supply of precision-engineered metallic hoses, piping systems, expansion joints, metal bellows, and SFN skid assemblies for thermal management, data centres, and industrial applications.",
+  "plants": "Installed manufacturing capacity for SS flexible hoses stood at 17.5 million metres per annum as of 31 March 2026, with a capacity expansion to 20 million metres per annum on track for completion by Q2FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹441.94 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹376.23 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹99.74 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹55.5 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹443.29 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "SS Flexible Hoses",
+    "comment": "Contributed 43% of product revenue in FY26 (49% in FY25)."
+   },
+   {
+    "name": "Assemblies & Others",
+    "comment": "Includes revenue from Metal Bellows and Hyd-Air divisions; contributed 52% in FY26 (51% in FY25)."
+   },
+   {
+    "name": "SFN Skid Assemblies",
+    "comment": "New vertical introduced in FY26, contributing 5% of product revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "SFN Skid Assemblies"
+  ],
+  "exits": [],
+  "capex": "Ongoing capacity expansion to 20 million metres per annum by Q2FY27 funded through internal cash and bank balances of approximately ₹70 crore.",
+  "orderBook": "",
+  "demand": "Strong demand from data-centre cooling technologies, AI-driven digital infrastructure, and global industrial markets across over 90 countries.",
+  "margins": "EBITDA margin expanded by 156 basis points to 22.6% in FY26 from 21.0% in FY25; cash profit margin stood at 18.4%.",
+  "customers": [
+   "Steel and other metals",
+   "Data centres",
+   "Oil, natural gas and energy",
+   "Ports and terminals",
+   "New-age industries",
+   "Petrochemicals and chemicals"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory risk",
+   "Market risk",
+   "Financial risk",
+   "Currency risk",
+   "Commodity fluctuation risk",
+   "Environmental risk",
+   "Supply chain risk",
+   "Operational risk",
+   "Cybersecurity risk",
+   "Safety risk",
+   "Export and geopolitical risk",
+   "Foreign exchange risk"
+  ],
+  "themes": [
+   "Data-centre cooling",
+   "AI-driven digital infrastructure",
+   "Global footprint expansion"
+  ]
+ }
+}

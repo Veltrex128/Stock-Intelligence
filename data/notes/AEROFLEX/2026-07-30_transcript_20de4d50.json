@@ -1,0 +1,115 @@
+{
+ "v": 3,
+ "key": "seq:106717847",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_30072026185811_ailintimationsigned.pdf",
+ "note": {
+  "summary": "Aeroflex reported a strong Q1 FY27 with consolidated revenue of INR145.97 crores, up 72.4% year-on-year, driven by core and emerging businesses like SFN skid assemblies and flexible hoses. EBITDA stood at INR33.5 crores with margins expanding to 23.04%, while profit after tax reached INR18.79 crores, up 162%. Management highlighted scaling initiatives including liquid cooling, capacity expansions, and increasing penetration in international markets such as data center applications in Europe.",
+  "business": "Manufactures metallic flexible hoses, hose assemblies, bellows, and SFN skid assemblies.",
+  "plants": "Taloja, Chakan",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹145.97 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹33.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "23.04%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹18.79 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "13%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Profit",
+    "value": "₹26.64 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Profit Margin",
+    "value": "18.25%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SFN Skid Assemblies Revenue",
+    "value": "₹32.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Flexible hose capacity utilization",
+    "value": "65%-66%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Skid capacity expansion budget",
+    "value": "₹48 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Flexible Hose Business",
+    "comment": "Grew 41% Y-o-Y; hose form margins range between 16% to 20%."
+   },
+   {
+    "name": "Assemblies and Value-Added Products",
+    "comment": "Grew at a faster pace; fittings and assembly products accounted for 63% of the business; margins range between 22% to 26% (fire hose assemblies range between 23% to 26%)."
+   },
+   {
+    "name": "SFN Skid Assemblies",
+    "comment": "Reached INR32.4 crores, contributing approximately 23% of total revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Peak revenue potential from flexible hose including assemblies",
+    "target": "₹650 Cr to ₹675 Cr"
+   },
+   {
+    "item": "Blended EBITDA margin target over the next few years",
+    "target": "25%"
+   },
+   {
+    "item": "Skid assembly capacity expansion target",
+    "target": "15,000 skids per annum from 2,000 skids per annum"
+   }
+  ],
+  "launches": [
+   "New facility coming up in Chakan",
+   "Liquid cooling business"
+  ],
+  "exits": [],
+  "capex": "Budgeted ₹48 crores to increase skid capacity from 2,000 to 15,000 skids per annum",
+  "orderBook": "",
+  "demand": "Strong demand from traditional industries and data centre applications in Europe, supported by detailed discussions with customers.",
+  "margins": "Blended EBITDA margin of 23.04% in Q1 FY27, targeting 25% over the next few years.",
+  "customers": [
+   "Largest customer in U.S.A."
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Capacity expansion",
+   "Data centre applications in Europe",
+   "Operating leverage and margin improvement",
+   "Skid assemblies scaling"
+  ]
+ }
+}

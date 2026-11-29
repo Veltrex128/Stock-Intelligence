@@ -1220,6 +1220,43 @@
   "file": "AEQUS"
  },
  {
+  "symbol": "AEROFLEX",
+  "industry": "Capital Goods",
+  "name": "Aeroflex Industries Limited",
+  "oneLiner": "Manufacturer of advanced metallic flexible flow solutions, hose assemblies, metal bellows, and liquid cooling skid assemblies for data centers and industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Data Center Cooling",
+    "kind": "pos"
+   },
+   {
+    "t": "AI Computing Demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Corporate Restructuring",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Trade Risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795982840926,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AEROFLEX"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

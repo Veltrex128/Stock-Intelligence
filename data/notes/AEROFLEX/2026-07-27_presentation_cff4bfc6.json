@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "key": "seq:106712506",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_27072026192448_InvestorPresentationsigned.pdf",
+ "note": {
+  "summary": "Aeroflex reported its highest-ever quarterly performance in Q1 FY27 with a consolidated total income of ₹145.97 Cr and PAT of ₹18.79 Cr, driven by strong growth across core flexible hoses and the rapid acceleration of its liquid cooling solutions business. The company expanded skid assembly capacity to 9,000 skids per annum to capitalize on the booming AI data center infrastructure demand.",
+  "business": "Manufacture of stainless-steel flexible hoses, assemblies, metal bellows, fittings, and SFN skid assemblies for liquid cooling solutions in data centers and industrial applications.",
+  "plants": "Skid assembly capacity expanded from 6,000 to 9,000 skids per annum, with plans to scale further to 15,000 skids per annum.",
+  "numbers": [
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹145.97 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Total Income",
+    "value": "₹84.67 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹33.49 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹15.48 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated Profit After Tax (PAT)",
+    "value": "₹18.79 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Profit After Tax (PAT)",
+    "value": "₹7.17 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "SFN Skid Assemblies Revenue",
+    "value": "₹32.40 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SFN Skid Assemblies Volume",
+    "value": "1,040 skids",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹139.01 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "SS Flexible Hoses with & without Braiding",
+    "comment": "Core business grew 40.53% YoY"
+   },
+   {
+    "name": "Assemblies & Others (including fittings, metal bellows)",
+    "comment": "Grew 36.96% YoY"
+   },
+   {
+    "name": "SFN Skid Assemblies",
+    "comment": "Generated revenue of ₹32.40 Cr with 1,040 skids sold in Q1 FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by rapid growth of AI workloads, higher rack densities, and the global transition from air cooling to advanced liquid cooling systems in data centers.",
+  "margins": "Consolidated EBITDA Margin: 23.04%, Consolidated PAT Margin: 12.87% for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Reliance Jio",
+   "Adani",
+   "TCS",
+   "Capital Land",
+   "Nxtra",
+   "STT GDC India",
+   "CtrlS",
+   "Yotta"
+  ],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth",
+   "Domestic and international competition",
+   "Economic growth in India and abroad",
+   "Ability to attract and retain highly skilled professionals",
+   "Time and cost over-runs on contracts",
+   "Management of international operations",
+   "Government policies and regulations",
+   "Interest and other fiscal costs"
+  ],
+  "themes": [
+   "Liquid Cooling",
+   "AI Data Centers",
+   "Data Center Infrastructure",
+   "High-Density Computing"
+  ]
+ }
+}

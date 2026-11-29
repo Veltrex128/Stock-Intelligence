@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "seq:106832858",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_28102026183347_investorpresentationsigned.pdf",
+ "note": {
+  "summary": "Aeroflex reported its highest-ever quarterly financial performance in Q2 FY27, with total income crossing ₹200 Cr for the first time at ₹207.68 Cr (up 87% YoY) and PAT reaching ₹36.56 Cr (up 157% YoY). The company announced capacity expansions in SS Hose & Braiding and Liquid Cooling Skid Assemblies, alongside the merger of Hyd-Air Engineering.",
+  "business": "Manufacturer of stainless steel flexible flow solutions, SS hose assemblies, fittings, metal bellows, and liquid cooling skid assemblies for data centers and industrial applications.",
+  "plants": "SS Hose & Braiding Division capacity expanded to 20 million meters p.a.; Liquid Cooling Skid Assemblies capacity expanded to 12,000 pieces p.a.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Total Income",
+    "value": "₹207.68 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹50.34 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA Margin",
+    "value": "24.27%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹36.56 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Total Income",
+    "value": "₹353.66 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹83.83 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹55.35 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total investment for announced capacity expansion by March 2028",
+    "value": "₹202 Cr",
+    "period": "March 2028 target"
+   }
+  ],
+  "segments": [
+   {
+    "name": "SS Flexible Hoses Assemblies & Others",
+    "comment": "Contributed 66% of revenue in Q2 FY27"
+   },
+   {
+    "name": "Skid Assemblies",
+    "comment": "Contributed 25% of revenue in Q2 FY27"
+   },
+   {
+    "name": "SFN",
+    "comment": "Contributed 9% of revenue in Q2 FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "SS Hose & Braiding capacity expansion to 30 million meters p.a. by March 2028",
+    "target": "30 million meters p.a."
+   },
+   {
+    "item": "Liquid Cooling Skid Assemblies capacity expansion to 30,000 pieces p.a. by March 2028",
+    "target": "30,000 pieces p.a."
+   }
+  ],
+  "launches": [
+   "Innovative technology for automatically generating 3D CAD models of braided hose assemblies (Indian patent granted)"
+  ],
+  "exits": [],
+  "capex": "₹202 Cr total investment announced to reach 30 million meters p.a. SS hose capacity and 30,000 pieces p.a. liquid cooling skid assemblies capacity by March 2028",
+  "orderBook": "",
+  "demand": "Strong sustained demand across product portfolio, particularly driven by data center liquid cooling (AI and high-performance computing), ports, and terminals in the US and Europe",
+  "margins": "Q2 FY27 EBITDA margin at 24.27% (up 93 bps YoY); Q2 FY27 PAT margin at 17.60%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth",
+   "Domestic and international competition",
+   "Economic growth in India and abroad",
+   "Time and cost over-runs on contracts",
+   "Government policies and actions, regulations",
+   "Interest and other fiscal costs"
+  ],
+  "themes": [
+   "Data Center Liquid Cooling",
+   "AI & High-Density Computing",
+   "Capacity Expansion",
+   "Corporate Restructuring/Merger"
+  ]
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "symbol": "AEROFLEX",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982840926,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_02112026164626_coveringlettertranscriptsigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_28102026183347_investorpresentationsigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29466_AEROFLEX_2025_2026_A_14347317_27062026163212.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_30072026185811_ailintimationsigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_27072026192448_InvestorPresentationsigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26894_AEROFLEX_2024_2025_U_14072025124840.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24118_AEROFLEX_2023_2024_1106202414494.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AEROFLEX",
+  "name": "Aeroflex Industries Limited",
+  "sector": "Capital Goods · Industrial Machinery",
+  "oneLiner": "Manufacturer of advanced metallic flexible flow solutions, hose assemblies, metal bellows, and liquid cooling skid assemblies for data centers and industries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Income",
+    "value": "₹207.68 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹50.34 Cr",
+    "sub": "Margin 24.27% in Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹36.56 Cr",
+    "sub": "Margin 17.60% in Q2 FY27"
+   },
+   {
+    "label": "H1 FY27 Total Income",
+    "value": "₹353.66 Cr",
+    "sub": "Up from previous periods"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹83.83 Cr",
+    "sub": "Margin 23.77%"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹55.35 Cr",
+    "sub": "Margin 15.65%"
+   }
+  ],
+  "model": {
+   "summary": "Aeroflex designs and manufactures high-precision metallic flexible flow solutions, including stainless steel flexible hoses, assemblies, bellows, and liquid cooling skid assemblies. The company has successfully scaled its business into high-growth segments such as AI data center liquid cooling infrastructure and specialized industrial applications across global markets. Backed by ongoing capacity expansions and strong operational efficiencies, Aeroflex delivers robust revenue growth and improving operating margins.",
+   "howMoney": "Generates revenue through the sale of precision-engineered stainless-steel flexible hoses, braided hoses, value-added hose assemblies, fittings, metal bellows, and customized liquid cooling skid assemblies to global industrial and technology customers.",
+   "customers": "Serves over 90 countries, with major data center and infrastructure customers including Reliance Jio, Adani, TCS, Capital Land, Nxtra, STT GDC India, CtrlS, and Yotta, alongside a largest customer in the U.S.A.",
+   "moat": "Proprietary design and manufacturing capabilities with integrated in-house testing, patented automated 3D CAD generation for braided hose assemblies, extensive global reach, and established leadership in emerging high-performance data center liquid cooling solutions."
+  },
+  "segments": [
+   {
+    "name": "Metal flexible hose business / SS Flexible Hoses",
+    "offerings": "Stainless steel flexible hoses with and without braiding, hose form products",
+    "sharePct": 43,
+    "trend": "up",
+    "note": "Revenues increased by 40% YoY in H1 FY27; core manufacturing foundation."
+   },
+   {
+    "name": "Assemblies and other value-added products",
+    "offerings": "Value-added hose assemblies, fittings, metal bellows, and Hyd-Air division products",
+    "sharePct": 52,
+    "trend": "up",
+    "note": "Registered 44% YoY growth in H1 FY27; targeted for higher revenue share."
+   },
+   {
+    "name": "Liquid Cooling Skid Assemblies (SFN)",
+    "offerings": "SFN skid assemblies for liquid cooling solutions in data centers and high-density computing",
+    "sharePct": 25,
+    "trend": "up",
+    "note": "Contributed 24% to revenue in H1 FY27; accelerated by AI data center demand."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procurement of stainless steel strips, wire, and related raw materials",
+    "role": "outsourced",
+    "players": "Stainless-steel industry suppliers"
+   },
+   {
+    "stage": "Component Fabrication",
+    "what": "Manufacturing of stainless steel flexible hoses, stripwound hoses, and braiding",
+    "role": "in-house",
+    "players": "Aeroflex Taloja and Chakan facilities"
+   },
+   {
+    "stage": "Value-Added Assemblies",
+    "what": "Production of custom hose assemblies, fittings, and metal bellows",
+    "role": "in-house",
+    "players": "Aeroflex assembly stations"
+   },
+   {
+    "stage": "Skid Assembly Integration",
+    "what": "Integration of liquid cooling skid systems for data center infrastructure",
+    "role": "in-house",
+    "players": "Aeroflex SFN division"
+   },
+   {
+    "stage": "Quality Testing & Design",
+    "what": "Automated 3D CAD modeling and pressure/thermal testing",
+    "role": "in-house",
+    "players": "Aeroflex R&D and engineering teams"
+   },
+   {
+    "stage": "Global Distribution",
+    "what": "Supply of flow solutions to over 90 countries across US, Europe, and domestic markets",
+    "role": "in-house",
+    "players": "Aeroflex international distribution network"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Stainless-steel raw material mills and strip manufacturers"
+   ],
+   "customers": [
+    "Reliance Jio",
+    "Adani",
+    "TCS",
+    "Capital Land",
+    "Nxtra",
+    "STT GDC India",
+    "CtrlS",
+    "Yotta",
+    "U.S.A. major industrial customers"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic and international manufacturers of flexible hoses and industrial flow solutions",
+     "note": "Competes on precision engineering, quality compliance, and delivery timelines globally."
+    }
+   ],
+   "partners": [
+    "Hyd-Air Engineering Private Limited (Wholly-owned subsidiary / merged entity)"
+   ],
+   "regulators": [
+    "Indian regulatory bodies and international trade authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Data Center Cooling",
+    "kind": "pos"
+   },
+   {
+    "t": "AI Computing Demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Corporate Restructuring",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical Trade Risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 317.9,
+    "ebitda": 65.7,
+    "pat": 41.7,
+    "ebitdaMargin": 20.7,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹321.75 Cr.",
+     "EBITDA grew to ₹65.65 Cr with margins at 20.40%.",
+     "Supported by initial public offering (IPO) proceeds to expand operational capabilities."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 376.2,
+    "ebitda": 81.6,
+    "pat": 52.5,
+    "ebitdaMargin": 21.7,
+    "highlights": [
+     "Revenue from operations grew to ₹376.23 Cr.",
+     "EBITDA increased to ₹81.58 Cr with EBITDA margin at 21.54%.",
+     "Acquisition of Hyd-Air Engineering Private Limited and increased production capacity to 16.5 million meters."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 441.9,
+    "ebitda": 99.7,
+    "pat": 55.5,
+    "ebitdaMargin": 22.6,
+    "highlights": [
+     "Revenue from operations reached ₹441.94 Cr.",
+     "EBITDA expanded 26.2% YoY to ₹99.74 Cr, with EBITDA margin improving to 22.60%.",
+     "Introduced SFN skid assemblies vertical for thermal management and data centres."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Primarily basic stainless steel flexible hose manufacturing",
+    "to": "Value-added assemblies, metal bellows, and high-tech liquid cooling skid systems for AI data centers",
+    "why": "Higher realizations and margins from value-added products and booming demand for data center liquid cooling infrastructure."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "SFN Skid Assemblies",
+    "detail": "New vertical introduced for thermal management and data centres."
+   },
+   {
+    "fy": "FY27",
+    "item": "Automated 3D CAD model generation technology",
+    "detail": "Innovative technology for automatically generating 3D CAD models of braided hose assemblies (Indian patent granted)."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Assemblies and Value-Added Products",
+    "why": "Account for over half of revenue with higher margins ranging between 22% to 26%."
+   },
+   {
+    "item": "Liquid Cooling / SFN Skid Assemblies",
+    "why": "Rapidly scaling vertical driven by global transition to liquid cooling in AI and high-density computing data centers."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Standalone unbraided hose form",
+    "why": "Lower margins (16% to 20%) compared to value-added assemblies and skid systems."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Data Center Liquid Cooling",
+    "said": "Strong traction in high-performance data center infrastructure with liquid cooling contributing significantly to revenues.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Expansion",
+    "said": "Aggressive scaling of both stainless steel flexible flow solutions and skid assemblies supported by multi-crore capex plans.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Corporate Restructuring/Merger",
+    "said": "Merger of wholly-owned subsidiary Hyd-Air Engineering to consolidate operations.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Top line for FY30",
+    "target": "₹1,500 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full year revenue for FY27",
+    "target": "₹715 Cr to ₹725 Cr at the least",
+    "delivery": "pending"
+   },
+   {
+    "item": "Blended EBITDA margin",
+    "target": "25% and slightly upwards",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹202 Cr announced for expanding SS hose capacity to 30 million meters p.a. and liquid cooling skid assemblies to 30,000 pieces p.a. by March 2028.",
+   "balanceSheet": "Robust, debt-free balance sheet with healthy cash profits.",
+   "dividends": "",
+   "mna": "Merger of wholly-owned subsidiary Hyd-Air Engineering Private Limited."
+  },
+  "watch": [
+   {
+    "metric": "Skid Assemblies Capacity Utilization",
+    "why": "Crucial driver for top-line growth and operating leverage realization."
+   },
+   {
+    "metric": "Liquid Cooling Revenue Contribution",
+    "why": "Monitors the adoption pace of AI data center infrastructure solutions."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Fluctuations in stainless steel raw material prices and currency rates",
+    "sev": "med"
+   },
+   {
+    "risk": "International competition and geopolitical trade challenges",
+    "sev": "med"
+   },
+   {
+    "risk": "Time and cost over-runs on major expansion contracts",
+    "sev": "low"
+   }
+  ],
+  "bull": "Rapid acceleration in AI workloads and data center rack densities is driving a structural shift from air cooling to advanced liquid cooling solutions. Aeroflex is capitalizing on this through high-margin SFN skid assemblies and value-added hose assemblies, backed by multi-year capacity expansions and a strong debt-free balance sheet.",
+  "bear": "The company remains exposed to commodity price cycles of stainless steel, currency fluctuations, and international trade friction across its export markets in the US and Europe. Delays in executing announced capacity expansions could also impact growth targets.",
+  "basis": "This report was built by an AI model from 7 regulatory filings including annual reports, quarterly transcripts, and investor presentations.",
+  "confidence": "high"
+ }
+}

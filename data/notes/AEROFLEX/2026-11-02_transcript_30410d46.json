@@ -1,0 +1,179 @@
+{
+ "v": 3,
+ "key": "seq:106839826",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_02112026164626_coveringlettertranscriptsigned.pdf",
+ "note": {
+  "summary": "Aeroflex reported its best-ever quarterly results with revenue crossing the INR200 crores milestone for the first time, driven by strong demand across verticals, particularly liquid cooling and data center infrastructure. The company announced capacity expansions for stainless steel flexible flow solutions and skid assemblies, along with the merger of its wholly-owned subsidiary Hyd-Air Engineering.",
+  "business": "Provider of advanced flow control, stainless steel flexible flow solutions, hose assemblies, skid assemblies, and liquid cooling solutions.",
+  "plants": [
+   {
+    "plant": "Taloja facility",
+    "capacity": "Stainless steel flexible flow solutions capacity at 20 million meters per annum, expanding to 30 million meters per annum by March 2028."
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "INR200 crores",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Metal flexible hose revenue growth",
+    "value": "40%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Assemblies and other value-added products growth",
+    "value": "44%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Liquid cooling vertical revenue contribution",
+    "value": "24%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Stainless steel flexible flow solutions expansion investment",
+    "value": "INR124 crores",
+    "period": "By March 2028"
+   },
+   {
+    "metric": "Skid assemblies expansion investment",
+    "value": "INR202 crores",
+    "period": "By December 2026"
+   },
+   {
+    "metric": "Incremental revenue potential from additional capacities at peak utilization",
+    "value": "INR500 crores to INR550 crores per year",
+    "period": "Peak capacity"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "INR50.34 crores",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA margin",
+    "value": "24.27%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Profit after tax",
+    "value": "INR36.56 crores",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT margin",
+    "value": "17.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Total income",
+    "value": "INR353.66 crores",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "INR83.83 crores",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA margins",
+    "value": "23.77%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit after tax",
+    "value": "INR55.35 crores",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT margin",
+    "value": "15.65%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Depreciation expense reduction from change in depreciation method",
+    "value": "INR8.41 crores",
+    "period": "Q2 and H1 FY27"
+   },
+   {
+    "metric": "H1 bellows revenue",
+    "value": "INR9 crores",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "FY30 expected top line",
+    "value": "INR1,500 crores",
+    "period": "FY30"
+   },
+   {
+    "metric": "Full year sales growth target",
+    "value": "60%",
+    "period": "FY27"
+   },
+   {
+    "metric": "Full year revenue target",
+    "value": "INR715 crores to INR725 crores",
+    "period": "FY27"
+   },
+   {
+    "metric": "SS hoses peak revenue at peak utilization",
+    "value": "INR850 crores to INR900 crores",
+    "period": "Peak utilization"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Metal flexible hose business",
+    "comment": "Delivered strong growth with revenues increasing by 40% YoY in H1 FY27."
+   },
+   {
+    "name": "Assemblies and other value-added products",
+    "comment": "Registered a growth of 44% YoY in H1 FY27."
+   },
+   {
+    "name": "Liquid cooling vertical",
+    "comment": "Contributed 24% to revenue in H1 FY27, driven by adoption in high-performance data centers."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capacity utilization for skids business",
+    "target": "40% to 50% for FY27"
+   },
+   {
+    "item": "Top line for FY30",
+    "target": "INR1,500 crores"
+   },
+   {
+    "item": "Operating margins",
+    "target": "25% and slightly upwards"
+   },
+   {
+    "item": "Full year revenue",
+    "target": "INR715 crores to INR725 crores at the least"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "INR124 crores for stainless steel flexible flow solutions expansion to 30 million meters by March 2028; INR202 crores for skid assemblies expansion to 15,000 units per annum by December 2026.",
+  "orderBook": "",
+  "demand": "Strong demand for core products, high-precision engineered flow solutions, and increasing traction in the liquid cooling vertical and high-performance data center infrastructure.",
+  "margins": "EBITDA margin stood at 24.27% for Q2 FY27 and 23.77% for H1 FY27. PAT margin stood at 17.6% for Q2 FY27 and 15.65% for H1 FY27. Long-term margin target is 25% and upwards.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Data Center Infrastructure",
+   "Liquid Cooling",
+   "Capacity Expansion",
+   "Merger and Acquisition"
+  ]
+ }
+}

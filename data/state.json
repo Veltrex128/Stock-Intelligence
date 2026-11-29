@@ -488,5 +488,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:05:41+00:00"
+ },
+ "AEROFLEX": {
+  "seen": {
+   "seq:106839826": "2026-11-02_transcript_30410d46.json",
+   "seq:106832858": "2026-10-28_presentation_18c97276.json",
+   "seq:106717847": "2026-07-30_transcript_20de4d50.json",
+   "seq:106712506": "2026-07-27_presentation_cff4bfc6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29466_AEROFLEX_2025_2026_A_14347317_27062026163212.pdf": "2026-08-31_annual_3dba0dcd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26894_AEROFLEX_2024_2025_U_14072025124840.pdf": "2025-08-31_annual_2b0fea74.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24118_AEROFLEX_2023_2024_1106202414494.pdf": "2024-08-31_annual_9ebd0aa5.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:07:12+00:00"
  }
 }

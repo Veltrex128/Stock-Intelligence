@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24118_AEROFLEX_2023_2024_1106202414494.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24118_AEROFLEX_2023_2024_1106202414494.pdf",
+ "note": {
+  "summary": "Aeroflex Industries Limited reported strong financial performance for FY24, achieving consolidated revenue from operations of ₹321.75 Cr and robust growth in profitability. The company expanded its market reach and operational capabilities, supported by proceeds from its initial public offering (IPO).",
+  "business": "Aeroflex Industries Limited manufactures and supplies environment-friendly metallic flexible solutions, including stainless steel flexible hoses, assemblies, and composite hoses used for fluid and chemical transfer across diverse industries.",
+  "plants": "State-of-the-art manufacturing facility located in Taloja, Navi Mumbai, featuring 13.5 million metres of installed capacity and over 80 production lines.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹321.75 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹269.4 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹65.65 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹54.1 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹41.73 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹30.2 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Steel",
+    "comment": "24% of revenue breakup by industry"
+   },
+   {
+    "name": "Oil and Natural Gas",
+    "comment": "16% of revenue breakup by industry"
+   },
+   {
+    "name": "Petrochemicals",
+    "comment": "16% of revenue breakup by industry"
+   },
+   {
+    "name": "Refinery",
+    "comment": "8% of revenue breakup by industry"
+   },
+   {
+    "name": "Mining",
+    "comment": "6% of revenue breakup by industry"
+   },
+   {
+    "name": "New Age Industries",
+    "comment": "30% of revenue breakup by industry"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sustained demand across traditional and emerging industries such as aerospace, oil and gas, fire fighting solutions, solar, robotics, and electric vehicles.",
+  "margins": "EBITDA margin stands at 20.40%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk comprising interest rate risk, price risk, and currency rate risk",
+   "Credit risk",
+   "Liquidity risk"
+  ],
+  "themes": [
+   "IPO fund utilization",
+   "Capacity expansion",
+   "Global footprint"
+  ]
+ }
+}

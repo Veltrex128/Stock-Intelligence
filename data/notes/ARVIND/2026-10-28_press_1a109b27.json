@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106831794",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_28102026123708_Arvind.pdf",
+ "note": {
+  "summary": "Arvind Limited reported record quarterly revenue of ₹2,919 Cr and EBITDA of ₹331 Cr for Q2 FY27, representing 23% and 27% year-on-year growth respectively. The performance was driven by strong momentum in the Advanced Materials Business (AMB) and integrated textile operations, despite headwinds from elevated input and freight costs.",
+  "business": "Arvind is a textile to retail conglomerate focused on textiles, apparels, advanced materials, environmental solutions, telecom, and Omni-channel commerce, operating as an integrated solutions provider with fiber-to-fashion capabilities.",
+  "plants": "Greenfield garmenting facility at Varanasi (Phase 1 commissioned); global denim design and marketing hub in Amsterdam.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,919 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹331 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹123 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "11.4%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Textile",
+    "comment": "Reported revenue of ₹1,999 Cr with EBITDA of ₹190 Cr; volume growth in denim and woven fabrics."
+   },
+   {
+    "name": "Garmenting",
+    "comment": "Reported revenue of ₹577 Cr with 9% volume growth."
+   },
+   {
+    "name": "Advanced Materials Business (AMB)",
+    "comment": "Reported revenue of ₹805 Cr (up 81%) and EBITDA of ₹119 Cr (up 97%); 15% margin."
+   },
+   {
+    "name": "Dalco-GFT",
+    "comment": "Contributed revenue of ₹256 Cr and EBITDA of ₹41 Cr; 16% margin."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AMB India Revenue and EBITDA growth",
+    "target": "~18%"
+   },
+   {
+    "item": "AMB India Margin",
+    "target": "14-15%"
+   },
+   {
+    "item": "Dalco Margin",
+    "target": "15-16%"
+   },
+   {
+    "item": "Textile Revenue growth",
+    "target": "Early double-digit"
+   },
+   {
+    "item": "Full year FY27 Capex",
+    "target": "Over ₹500 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹372 Cr spent in H1 FY27; full year FY27 expected to exceed ₹500 Cr.",
+  "orderBook": "",
+  "demand": "Healthy volume momentum in AMB and textile businesses; festive order inflows in India; cautious demand in Western markets.",
+  "margins": "Consolidated EBITDA margin at 11.4%; textile margins impacted by ~75 bps due to input cost inflation.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle East-led volatility in energy, freight and input costs",
+   "Global uncertainties",
+   "Cautious consumer demand in Western markets"
+  ],
+  "themes": [
+   "Vertical integration",
+   "Advanced Materials growth",
+   "Credit rating upgrade to AA",
+   "Global footprint expansion"
+  ]
+ }
+}

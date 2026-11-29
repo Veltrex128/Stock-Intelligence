@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "seq:106831798",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_28102026123923_Arvind.pdf",
+ "note": {
+  "summary": "Arvind reported double-digit revenue growth in Q2 FY27, driven by strong performance in both its textile and advanced materials segments. The company successfully integrated the Dalco-GFT acquisition and inaugurated a new greenfield garmenting facility in Varanasi to expand its capacity.",
+  "business": "Arvind is a diversified textile and advanced materials company engaged in manufacturing denim, woven fabrics, garments, and high-performance technical textiles including composites, industrial, and human protection materials.",
+  "plants": "Varanasi garmenting facility (10 lines in Phase 1, ~65,000 sq ft); AOG 4th line commissioned; CSM line and carbon pultrusion facility operational.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,919 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹331 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹123 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Textiles",
+    "comment": "Revenue of ₹1,999 Cr; EBITDA margin 9.5%; growth driven by denim volumes and woven fabric realizations."
+   },
+   {
+    "name": "Advanced Materials India",
+    "comment": "Revenue of ₹550 Cr; EBITDA margin 14.2%; strong demand in mobility and industrial sectors."
+   },
+   {
+    "name": "Dalco-GFT",
+    "comment": "Revenue of ₹256 Cr; EBITDA margin 16.0%; recently acquired and integrated."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost escalation transmission",
+    "target": "Expected to yield positive results in Q3 and Q4"
+   }
+  ],
+  "launches": [
+   "Varanasi greenfield garmenting facility",
+   "CSM line",
+   "Carbon pultrusion facility"
+  ],
+  "exits": [],
+  "capex": "₹75 Cr for Phase 1 of Varanasi facility",
+  "orderBook": "",
+  "demand": "Strong demand in defense, aerospace, renewable energy, and domestic textile markets; mixed signals in US market.",
+  "margins": "Textile EBITDA margin impacted by ~75 bps due to raw material and utility cost increases.",
+  "customers": [
+   "Defense and para military forces"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Increase in raw material prices",
+   "Higher interest rates",
+   "Inflation",
+   "Fuel cost escalation"
+  ],
+  "themes": [
+   "Verticalization",
+   "Acquisition integration",
+   "Capacity expansion",
+   "Input cost transmission"
+  ]
+ }
+}

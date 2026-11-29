@@ -1,0 +1,337 @@
+{
+ "symbol": "ARVIND",
+ "industry": "Textiles",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991067669,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_02112026175444_Arvind.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_28102026123923_Arvind.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_28102026123708_Arvind.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_19082026141445_Arvind_transcrip_intimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_12082026173523_Intimation_for_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26963_ARVIND_2024_2025_A_16072025163329.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24335_ARVIND_2023_2024_06072024133549.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ARVIND",
+  "name": "Arvind Limited",
+  "sector": "Textiles · Textiles & Apparel",
+  "oneLiner": "A diversified textile-to-apparel conglomerate with integrated fiber-to-fashion capabilities and a growing advanced materials business.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue from Operations",
+    "value": "₹2,919 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹331 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹123 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "11.4%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Arvind operates as an integrated textile solutions provider, leveraging its scale in denim and woven fabrics alongside a high-growth Advanced Materials Business (AMB). The company has successfully diversified into technical textiles, including composites and human protection, while expanding its garmenting footprint through greenfield projects like the Varanasi facility. Recent performance is characterized by strong volume growth and the successful integration of the Dalco-GFT acquisition, despite global inflationary headwinds.",
+   "howMoney": "Revenue is generated through the sale of denim, woven fabrics, garments, and high-performance technical textiles (composites, industrial, and human protection materials).",
+   "customers": "Global apparel brands, defense and paramilitary forces, and industrial/mobility sector clients.",
+   "moat": "Deep vertical integration from fiber to fashion, strong R&D in advanced materials, and established global design hubs (e.g., Amsterdam)."
+  },
+  "segments": [
+   {
+    "name": "Textiles",
+    "offerings": "Denim, woven fabrics, and garments",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Driven by denim volumes and woven fabric realizations."
+   },
+   {
+    "name": "Advanced Materials Business (AMB)",
+    "offerings": "Composites, industrial, human protection, and geo-textiles",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Strong demand in mobility and industrial sectors; includes Dalco-GFT."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Fiber and chemical procurement",
+    "role": "in-house",
+    "players": ""
+   },
+   {
+    "stage": "Spinning",
+    "what": "Yarn production",
+    "role": "in-house",
+    "players": ""
+   },
+   {
+    "stage": "Fabric Manufacturing",
+    "what": "Denim and woven fabric production",
+    "role": "in-house",
+    "players": ""
+   },
+   {
+    "stage": "Garmenting",
+    "what": "Apparel assembly",
+    "role": "in-house",
+    "players": "Varanasi facility, Bangladesh partner"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Global logistics and sales",
+    "role": "in-house",
+    "players": "London office, Amsterdam hub"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Retail and industrial consumption",
+    "role": "not present",
+    "players": "Global brands, Defense forces"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    ""
+   ],
+   "customers": [
+    "Defense and para military forces",
+    "Renewable energy sector"
+   ],
+   "competitors": [
+    {
+     "name": "Global/Domestic Textile Manufacturers",
+     "note": "Market participants in denim and woven segments"
+    }
+   ],
+   "partners": [
+    "Garment manufacturer in Bangladesh"
+   ],
+   "regulators": [
+    "SEBI",
+    "Stock Exchanges"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Demand Uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Advanced Materials Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Reduction Focus",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 7738.0,
+    "ebitda": 886.0,
+    "pat": 353.0,
+    "ebitdaMargin": 11.4,
+    "highlights": [
+     "Volume decline in denim and woven fabrics",
+     "Growth in knits and garments",
+     "Debt reduction of ₹77 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 8329.0,
+    "ebitda": 919.0,
+    "pat": 367.0,
+    "ebitdaMargin": 11.0,
+    "highlights": [
+     "8% revenue growth despite industrial action",
+     "Focus on sustainability and operational discipline",
+     "Woven segment revenue grew to ₹2,611 Cr"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 9303.0,
+    "ebitda": 1061.0,
+    "pat": 427.0,
+    "ebitdaMargin": 11.4,
+    "highlights": [
+     "Record consolidated revenue and EBITDA",
+     "Net debt reduction of ₹112 Cr",
+     "Advanced Materials segment revenue ₹1,839 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional textile focus",
+    "to": "Diversified textile and Advanced Materials (AMB) conglomerate",
+    "why": "To capture high-growth industrial, mobility, and defense sectors"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Varanasi garmenting facility",
+    "detail": "Greenfield facility with 10 lines in Phase 1"
+   },
+   {
+    "fy": "FY27",
+    "item": "CSM line and Carbon pultrusion facility",
+    "detail": "Operationalized for Advanced Materials segment"
+   },
+   {
+    "fy": "FY27",
+    "item": "Flannel and Corduroy",
+    "detail": "New product additions to textile portfolio"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Advanced Materials Business (AMB)",
+    "why": "High EBITDA margins (14-15%) and strong demand in defense and mobility"
+   },
+   {
+    "item": "Dalco-GFT",
+    "why": "Successful integration contributing 16% EBITDA margin"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Textile segment margins",
+    "why": "Impacted by 75 bps due to raw material and utility cost inflation"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Verticalization",
+    "said": "Focus on integrated fiber-to-fashion capabilities",
+    "status": "recurring"
+   },
+   {
+    "theme": "Input cost transmission",
+    "said": "Managing cost escalation through pricing strategies",
+    "status": "new"
+   },
+   {
+    "theme": "Credit rating upgrade",
+    "said": "Achieved AA rating",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AMB India Revenue/EBITDA growth",
+    "target": "~18%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full year FY27 Capex",
+    "target": ">₹500 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹372 Cr spent in H1 FY27; FY27 target >₹500 Cr",
+   "balanceSheet": "Net debt reduced by ₹112 Cr in FY26; Credit rating upgraded to AA",
+   "dividends": null,
+   "mna": "Acquisition and integration of Dalco-GFT"
+  },
+  "watch": [
+   {
+    "metric": "Western market demand",
+    "why": "Signals remain cautious impacting textile export volumes"
+   },
+   {
+    "metric": "Energy and freight costs",
+    "why": "Middle East-led volatility poses risk to margins"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material and energy price inflation",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical supply chain disruptions",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong growth in Advanced Materials and successful integration of acquisitions driving margin expansion and debt reduction.",
+  "bear": "High sensitivity to global discretionary demand and potential margin compression from persistent input cost inflation.",
+  "basis": "Built by an AI model from 8 filings including annual reports (FY24-FY26) and quarterly transcripts/presentations (Q1-Q2 FY27).",
+  "confidence": "high"
+ }
+}

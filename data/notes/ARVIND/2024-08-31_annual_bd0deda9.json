@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24335_ARVIND_2023_2024_06072024133549.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24335_ARVIND_2023_2024_06072024133549.pdf",
+ "note": {
+  "summary": "Arvind Limited is a major Indian textile company that experienced a mixed performance in FY24, with growth in knits and garments offset by volume declines in denim and woven fabrics. The company improved its operating profit margins through efficiency gains and reduced its debt-to-equity ratio by repaying ₹77 Cr of debt.",
+  "business": "Arvind Limited is engaged in the manufacturing and sale of textiles, including denim, woven fabrics, knits, and garments.",
+  "plants": "The company operates multiple textile manufacturing facilities, but specific plant locations and total production capacity figures are not disclosed in the provided report.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,738 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,382 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹886 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹845 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹353 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹417 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Denim & Woven",
+    "comment": "Experienced volume decline as key customers deferred buying and reduced lot sizes."
+   },
+   {
+    "name": "Knits Fabric and Garments",
+    "comment": "Showed steady volume growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "Not specified",
+  "demand": "Demand for denim and woven fabrics declined due to inventory management by customers; fabric price realization stabilized after five quarters of decline.",
+  "margins": "Operating profit margin improved to 8.0% in FY24 from 7.1% in FY23 due to higher volumes, efficiency improvements, and operating leverage.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Volume reduction in denim and woven segments",
+   "Price deflation",
+   "Inventory management by customers"
+  ],
+  "themes": [
+   "Debt reduction",
+   "Operational efficiency",
+   "Textile market volatility"
+  ]
+ }
+}

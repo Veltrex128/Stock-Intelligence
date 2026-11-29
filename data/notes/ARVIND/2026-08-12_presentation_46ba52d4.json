@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106739506",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ARVIND1_12082026173523_Intimation_for_Presentation.pdf",
+ "note": {
+  "summary": "Arvind reported a strong Q1 FY27 with consolidated revenue growth of 25% YoY, driven by robust volume growth in textiles and the acquisition of Dalco-GFT. Despite margin pressures from rising raw material costs and geopolitical supply chain disruptions, the company achieved a 39% increase in EBITDA and a 47% rise in PAT.",
+  "business": "Arvind is a diversified textile and advanced materials company engaged in the manufacturing of denim, woven fabrics, garments, and advanced material products including human protection, industrials, composites, and geo-textiles.",
+  "plants": "Manufacturing footprint includes facilities in India and a new partnership in Bangladesh; capacity includes garmenting (11 Mn pcs/quarter), denim (17.5 Mn meters/quarter), and wovens (31.2 Mn meters/quarter).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹2,501 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹258 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹80 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Closing Net Debt",
+    "value": "₹1,172 Cr",
+    "period": "31st Mar 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Textiles",
+    "comment": "Revenue of ₹1,735 Cr; growth driven by denim and woven volume increases of 34% and 7% respectively."
+   },
+   {
+    "name": "Advanced Materials Business (AMB)",
+    "comment": "Revenue of ₹650 Cr; includes Dalco-GFT consolidation; strong performance in human protection, industrials, and composites."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full Year FY27 Capex",
+    "target": "₹450 Cr to 500 Cr"
+   }
+  ],
+  "launches": [
+   "Flannel",
+   "Corduroy"
+  ],
+  "exits": [],
+  "capex": "₹450 Cr to 500 Cr for FY27",
+  "orderBook": "",
+  "demand": "Robust demand across textiles and advanced materials; garmenting volume crossed 11 Mn pieces.",
+  "margins": "Consolidated EBITDA margin at 10.3%; Textile EBITDA margin at 8.0%; AMB EBITDA margin at 15.0%.",
+  "customers": [
+   "Renewable segment customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Garment manufacturer in Bangladesh"
+  ],
+  "risks": [
+   "Geopolitical uncertainties",
+   "Disruption in shipping channels",
+   "Increased input/raw material costs",
+   "Residual tariff-related pricing pressures"
+  ],
+  "themes": [
+   "Inorganic growth via Dalco-GFT acquisition",
+   "Verticalization",
+   "Operational leverage",
+   "Global expansion via London office"
+  ]
+ }
+}

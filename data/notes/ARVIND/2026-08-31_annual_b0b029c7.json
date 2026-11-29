@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30677_ARVIND_2025_2026_A_24686383_26082026183424.pdf",
+ "note": {
+  "summary": "Arvind Limited achieved record consolidated revenue and EBITDA in FY26, driven by growth in textiles and advanced materials. The company successfully reduced net debt by ₹112 Cr and improved return ratios despite global trade volatility and inflationary pressures.",
+  "business": "Arvind Limited is a diversified textile and apparel company engaged in the manufacturing of denim, woven fabrics, and garments, alongside a growing advanced materials business.",
+  "plants": "The company operates textile manufacturing facilities with a denim volume capacity of 136 million metres and woven fabric capacity of 60 million metres.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,303 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,329 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,061 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹919 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹427 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹367 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Textiles",
+    "comment": "Revenue of ₹6,897 Cr, up 12% YoY."
+   },
+   {
+    "name": "Advanced Materials",
+    "comment": "Revenue of ₹1,839 Cr with 15.1% EBITDA margin."
+   },
+   {
+    "name": "Woven",
+    "comment": "Revenue of ₹2,833 Cr, volume of 135.8 million metres."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "Double-digit growth"
+   },
+   {
+    "item": "Advanced Materials growth",
+    "target": "High double-digit"
+   },
+   {
+    "item": "Garments growth",
+    "target": "Mid-teen"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹486 Cr",
+  "orderBook": "Healthy levels with a robust inquiry pipeline",
+  "demand": "Resilient demand for Textiles and Advanced Materials despite global uncertainties",
+  "margins": "EBITDA margin of 11.4%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Trade volatility",
+   "Tariff-linked pressures",
+   "Elevated inflationary pressures",
+   "Discretionary consumption volatility"
+  ],
+  "themes": [
+   "Debt reduction",
+   "Operating leverage",
+   "Working capital discipline"
+  ]
+ }
+}

@@ -2145,6 +2145,43 @@
   "file": "ARVINDFASN"
  },
  {
+  "symbol": "ARVIND",
+  "industry": "Textiles",
+  "name": "Arvind Limited",
+  "oneLiner": "A diversified textile-to-apparel conglomerate with integrated fiber-to-fashion capabilities and a growing advanced materials business.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Demand Uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Advanced Materials Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Reduction Focus",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795991067669,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ARVIND"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

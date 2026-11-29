@@ -1,0 +1,70 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26963_ARVIND_2024_2025_A_16072025163329.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26963_ARVIND_2024_2025_A_16072025163329.pdf",
+ "note": {
+  "summary": "Arvind Limited reported an 8% revenue growth in FY25 despite industrial action, supported by tight operating and financial discipline. The company maintained its focus on sustainability, achieving a No.1 position in India in the S&P DJSI assessment.",
+  "business": "Arvind Limited is a textile company engaged in the manufacturing and sale of woven fabrics and other textile products.",
+  "plants": "The company operates a pilot plant for spinning which was fully utilized during the year.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹8,329 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹7,738 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹919 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹886 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹367 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹353 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Woven",
+    "comment": "Segment revenues increased by 4% from ₹2,518 Cr in FY24 to ₹2,611 Cr in FY25."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company limited capital expenditure to necessary limits during the year.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Operating Profit Margin was 8.5% in FY25 compared to 8.0% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Industrial action"
+  ],
+  "themes": [
+   "Sustainability",
+   "Debt reduction",
+   "Operational discipline"
+  ]
+ }
+}

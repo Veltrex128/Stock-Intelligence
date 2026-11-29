@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24224_CENTURYTEX_2023_2024_28062024173930.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24224_CENTURYTEX_2023_2024_28062024173930.pdf",
+ "note": {
+  "summary": "Century Textiles and Industries Limited operates across multiple segments including pulp and paper, real estate through subsidiaries like Birla Estates, and previously textiles which was discontinued during the year. For FY24, the company reported consolidated revenue from operations of ₹4,513.54 Cr and a profit after tax of ₹60.38 Cr.",
+  "business": "Manufacture of pulp and paper, real estate development, and previously textiles.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,513.54 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,831.82 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹376.60 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹60.38 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹264.55 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pulp and Paper",
+    "comment": "Contributed a major chunk of the overall revenue."
+   },
+   {
+    "name": "Real Estate",
+    "comment": "Operated via subsidiaries like Birla Estates Private Limited."
+   },
+   {
+    "name": "Textile Business",
+    "comment": "Discontinued during the year, resulting in a provision for impairment."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Textile business"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Operating Margin: 5.86%, Net Profit Margin: 1.13%",
+  "customers": [],
+  "competitors": [
+   "International suppliers in the virgin board packaging market"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Tough price competition from international suppliers in the virgin board packaging market resulting in volume and cost pressures",
+   "Risk of higher imports in writing, printing, copier, and board segments"
+  ],
+  "themes": [
+   "Discontinuation of textile division",
+   "Real estate inventory growth",
+   "Increase in debt due to NCDs, LRD, and term loans"
+  ]
+ }
+}

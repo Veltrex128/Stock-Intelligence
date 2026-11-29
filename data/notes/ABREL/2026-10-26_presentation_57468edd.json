@@ -1,0 +1,146 @@
+{
+ "v": 3,
+ "key": "seq:106828295",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_26102026133527_Intimation.pdf",
+ "note": {
+  "summary": "Aditya Birla Real Estate reported an increase in H1 FY27 total income to ₹355 Cr, up 309% YoY, driven by strong residential absorption and sales momentum across MMR, Pune, Bengaluru, and NCR markets. The company achieved a milestone of ₹10,000 Cr in cumulative collections and expanded its footprint with a new JDA in Hinjewadi Phase 1, Pune.",
+  "business": "Real estate development and leasing",
+  "plants": "Not applicable",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Total Income",
+    "value": "₹355 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Total Income",
+    "value": "₹87 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Total Income",
+    "value": "₹268 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Total Income",
+    "value": "₹31 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Collection Value",
+    "value": "₹1,465 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Collection Value",
+    "value": "₹1,057 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Collection Value",
+    "value": "₹752 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Collection Value",
+    "value": "₹512 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Birla Tisya EBITDA Recognized",
+    "value": "₹181 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Birla Navya EBITDA Recognized",
+    "value": "₹39 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Booking Value",
+    "value": "₹298 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Booking Value",
+    "value": "₹329 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Booking Value",
+    "value": "₹890 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Total Absorption",
+    "value": "₹4,75,443 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Total Launches",
+    "value": "₹4,34,313 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Total Absorption",
+    "value": "₹2,38,717 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Total Launches",
+    "value": "₹2,13,090 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Gross Lease Rental (Birla Aurora & Birla Centurion)",
+    "value": "₹37 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Gross Lease Rental (Birla Aurora & Birla Centurion)",
+    "value": "₹19 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Residential Real Estate",
+    "comment": "Focus markets include MMR, Pune, Bengaluru, and NCR with steady sustenance sales and new project additions."
+   },
+   {
+    "name": "Commercial Real Estate / Leasing",
+    "comment": "Includes leasing assets like Birla Aurora and Birla Centurion."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Birla Taranya",
+   "Khar Redevelopment",
+   "Birla Navya (Golf Course Extension)",
+   "Birla Punya (Wellesley Road)",
+   "Birla Evam (Manjri)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Residential demand remains positive with absorption increasing by 13% YoY across the four focus markets in Q2 FY27.",
+  "margins": "Birla Tisya EBITDA Margin at 28%; Birla Navya EBITDA Margin at 35%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IFC",
+   "MEC"
+  ],
+  "risks": [],
+  "themes": [
+   "Residential real estate growth",
+   "Tier-1 city market dynamics",
+   "Sustenance sales momentum"
+  ]
+ }
+}

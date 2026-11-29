@@ -920,6 +920,43 @@
   "file": "ABLBL"
  },
  {
+  "symbol": "ABREL",
+  "industry": "Realty",
+  "name": "Aditya Birla Real Estate Limited",
+  "oneLiner": "Aditya Birla Real Estate develops residential and commercial properties across MMR, Pune, Bengaluru, and NCR, while maintaining salt and chemical operations.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Redevelopment Portfolio Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Commercial Office Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Cash Flow Discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Land Acquisition Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Tighter Financial Conditions",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795982107371,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ABREL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "seq:106741365",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_13082026135207_Intimation.pdf",
+ "note": {
+  "summary": "Aditya Birla Real Estate (ABREL) reported strong performance in Q1 FY27 with collection values rising to ₹713 Cr and booking values at ₹329 Cr. The company successfully concluded the divestment of its Century Pulp and Paper undertaking to ITC Ltd on August 1, 2026. ABREL continues to expand its residential footprint across MMR, Pune, Bengaluru, and NCR.",
+  "business": "Real estate development and leasing",
+  "plants": "50 kW capacity solar power plant commissioned at Birla Evam, Pune",
+  "numbers": [
+   {
+    "metric": "Collection Value Q1 FY27",
+    "value": "₹713 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Collection Value Q1 FY26",
+    "value": "₹545 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Booking Value Q1 FY27",
+    "value": "₹329 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Booking Value Q4 FY26",
+    "value": "₹4,288 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Booking Value Q1 FY26",
+    "value": "₹422 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Net Leasing Income Q1 FY27",
+    "value": "₹34.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Leasing Income Q4 FY26",
+    "value": "₹33.5 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Net Leasing Income Q1 FY26",
+    "value": "₹27.5 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Area Sold Q1 FY27",
+    "value": "0.4 Mn Sq ft",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Area Sold Q4 FY26",
+    "value": "3.0 Mn Sq ft",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Area Sold Q1 FY26",
+    "value": "0.3 Mn Sq ft",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Century Pulp & Paper Divestment Consideration",
+    "value": "₹3,498 Cr",
+    "period": "2026-08-01"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Real Estate",
+    "comment": "Core business focusing on residential and commercial developments across MMR, Pune, Bengaluru, and NCR."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Birla Niyaara (Tower C)",
+   "Birla Taranya",
+   "Khar Redevelopment",
+   "Birla Navya",
+   "Birla Punya",
+   "Birla Evam"
+  ],
+  "exits": [
+   "Century Pulp and Paper undertaking"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Buyer preferences continue to shift towards premium, well-connected, and lifestyle-oriented developments.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "ITC Ltd",
+   "Mitsubishi Estate Co. Ltd.",
+   "IFC"
+  ],
+  "risks": [],
+  "themes": [
+   "Portfolio Realignment",
+   "ESG",
+   "Net Zero commitment",
+   "Market Consolidation"
+  ]
+ }
+}

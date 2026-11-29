@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29523_ABREL_2025_2026_A_14069417_01072026190940.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29523_ABREL_2025_2026_A_14069417_01072026190940.pdf",
+ "note": {
+  "summary": "Aditya Birla Real Estate Limited (ABREL) operates primarily in the real estate sector alongside salt and chemicals, while its pulp and paper operations have been classified as discontinued. In FY26, the company launched 8 new projects across NCR, MMR, Bengaluru, and Pune, achieving strong collection efficiency and total area sold of 5.5 million sq. ft. by its real estate division.",
+  "business": "Real estate development, leasing, and salt and chemicals",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹407.18 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹1,218.88 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit / (Loss) after tax (Consolidated)",
+    "value": "₹(114.82) Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit / (Loss) after tax (Consolidated)",
+    "value": "₹(157.44) Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹260.84 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹323.08 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit / (Loss) after tax (Standalone)",
+    "value": "₹351.89 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit / (Loss) after tax (Standalone)",
+    "value": "₹(23.75) Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Real Estates",
+    "comment": "Includes sale of land, construction, TDR, and leased properties"
+   },
+   {
+    "name": "Others",
+    "comment": "Includes Salt and Chemicals"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "8 projects across NCR, MMR, Bengaluru, and Pune"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sustained demand following strong response at launch",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IFC",
+   "Mitsubishi Estate"
+  ],
+  "risks": [
+   "Credit risk",
+   "Market dynamics"
+  ],
+  "themes": [
+   "Inventory-led Growth"
+  ]
+ }
+}

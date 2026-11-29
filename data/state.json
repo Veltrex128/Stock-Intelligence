@@ -390,5 +390,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:53:13+00:00"
+ },
+ "ABREL": {
+  "seen": {
+   "seq:106837226": "2026-10-30_transcript_1165f314.json",
+   "seq:106828295": "2026-10-26_presentation_57468edd.json",
+   "seq:106750845": "2026-08-20_transcript_cd0b7954.json",
+   "seq:106741365": "2026-08-13_presentation_3b553746.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29523_ABREL_2025_2026_A_14069417_01072026190940.pdf": "2026-08-31_annual_4a9b5076.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26775_ABREL_2024_2025_A_07072025172903.pdf": "2025-08-31_annual_8bfe95be.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24224_CENTURYTEX_2023_2024_28062024173930.pdf": "2024-08-31_annual_694ff600.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:54:59+00:00"
  }
 }

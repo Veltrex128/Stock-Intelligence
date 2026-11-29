@@ -1,0 +1,121 @@
+{
+ "v": 3,
+ "key": "seq:106750845",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-20",
+ "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_20082026134506_NSEBSEINTIMATION.pdf",
+ "note": {
+  "summary": "Aditya Birla Real Estate (ABREL) reported strong collections of ₹713 Cr in Q1 FY27, up 31% YoY, driven by robust demand in residential real estate, particularly in MMR, Bengaluru, and Pune. The company successfully completed the divestment of Century Pulp and Paper to ITC, bringing its net debt down to nearly zero and strengthening its financial position for future business development. Management remains confident in meeting medium-term growth targets and expanding its residential redevelopment and high-value housing portfolios.",
+  "business": "Real estate development and construction, focusing on residential and commercial segments across major Indian markets including MMR, NCR, Pune, and Bengaluru.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Overall collection",
+    "value": "₹713 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Overall collection",
+    "value": "₹445 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Birla Taranya booking value",
+    "value": "₹1,000 Cr",
+    "period": "First 3 months post RERA"
+   },
+   {
+    "metric": "Pune booking value contribution",
+    "value": "₹119 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total residential redevelopment portfolio potential GDV",
+    "value": "₹4,300 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Vashi Navi Mumbai redevelopment project potential GDV",
+    "value": "₹2,600 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Medium-term pre-sales target",
+    "value": "₹15,000 Cr",
+    "period": "Next 2 to 3 years"
+   },
+   {
+    "metric": "FY26 pre-sales",
+    "value": "₹8,000 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "ITC divestment consideration received",
+    "value": "₹3,325 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Thane project land outflow",
+    "value": "₹125 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CapEx",
+    "value": "₹7 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Residential Real Estate",
+    "comment": "Strong demand in high-value housing, employment-led corridors, and infrastructure-driven micro markets; MMR leading in volume, Bengaluru showing healthy absorption."
+   },
+   {
+    "name": "Commercial Real Estate",
+    "comment": "Strong performance with office segment recording strongest quarterly gross leasing performance, led by global capability centers and flexible workspace operators."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Project margins",
+    "target": "25%-30%"
+   },
+   {
+    "item": "Tower-1 margins",
+    "target": "+40%"
+   },
+   {
+    "item": "Medium-term pre-sales",
+    "target": "₹15,000 Cr over next 2 to 3 years"
+   }
+  ],
+  "launches": [
+   "Birla Punya Phase-2",
+   "Birla Evam",
+   "Birla Trimaya Phase-4",
+   "Birla Taranya"
+  ],
+  "exits": [
+   "Century Pulp and Paper (divested to ITC)"
+  ],
+  "capex": "₹7 Cr",
+  "orderBook": "",
+  "demand": "Resilient domestic demand with strong growth concentrated in high-value housing, premium housing, and employment-led corridors.",
+  "margins": "Project margins expected in the range of 25%-30%; Tower-1 margins around (+40%).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "External headwinds from geopolitical tensions",
+   "Inflation and headline CPI fluctuations",
+   "Competition and overbidding in land acquisition"
+  ],
+  "themes": [
+   "Redevelopment portfolio scaling",
+   "Debt reduction via divestment",
+   "Premium housing structural shift"
+  ]
+ }
+}

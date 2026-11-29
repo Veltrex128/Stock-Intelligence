@@ -1,0 +1,215 @@
+{
+ "v": 3,
+ "key": "seq:106837226",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_30102026185740_NSEBSEINTIMATION.pdf",
+ "note": {
+  "summary": "ABREL reported a strong 1HFY27 performance with total income increasing 309% Y-o-Y to ₹355 Cr, supported by solid residential demand in key urban markets like MMR and Bengaluru. Management is focusing on long-term shareholder value, including deferring the launch of Birla Niyaara to the next financial year to achieve approximately ₹1,900 Cr of net GDV accretion. The company also maintains active business development with significant GDV additions across MMR.",
+  "business": "Real estate development and commercial leasing across Indian residential and commercial markets.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "1QFY27 GDP growth",
+    "value": "7.8%",
+    "period": "1QFY27"
+   },
+   {
+    "metric": "FY27 GDP growth forecast",
+    "value": "7.1%",
+    "period": "FY27"
+   },
+   {
+    "metric": "Headline CPI inflation",
+    "value": "5.4%",
+    "period": "September"
+   },
+   {
+    "metric": "MMR residential sales",
+    "value": "₹59,500 Cr",
+    "period": "2QFY27"
+   },
+   {
+    "metric": "Commercial office leasing",
+    "value": "21 million square feet",
+    "period": "2QFY27"
+   },
+   {
+    "metric": "9 months leasing volume",
+    "value": "66.4 million square feet",
+    "period": "9 months"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹355 Cr",
+    "period": "1HFY27"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹268 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Collections",
+    "value": "₹1,465 Cr",
+    "period": "1HFY27"
+   },
+   {
+    "metric": "Collections",
+    "value": "₹752 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Cumulative collection",
+    "value": "₹10,000 Cr",
+    "period": "Cumulative"
+   },
+   {
+    "metric": "Birla Tisya EBITDA",
+    "value": "₹181 Cr",
+    "period": null
+   },
+   {
+    "metric": "Birla Tisya EBITDA margin",
+    "value": "28%",
+    "period": null
+   },
+   {
+    "metric": "Birla Navya EBITDA",
+    "value": "₹39 Cr",
+    "period": null
+   },
+   {
+    "metric": "Birla Navya EBITDA margin",
+    "value": "35%",
+    "period": null
+   },
+   {
+    "metric": "2QFY27 booking value",
+    "value": "₹298 Cr",
+    "period": "2QFY27"
+   },
+   {
+    "metric": "Net GDV of revised plan",
+    "value": "₹1,900 Cr",
+    "period": null
+   },
+   {
+    "metric": "Total sales for launched projects combined",
+    "value": "₹24,500 Cr",
+    "period": null
+   },
+   {
+    "metric": "Collections for launched projects",
+    "value": "₹9,000 Cr",
+    "period": null
+   },
+   {
+    "metric": "Top line for deal",
+    "value": "₹1,650 Cr",
+    "period": null
+   },
+   {
+    "metric": "Business development GDV addition",
+    "value": "₹4,200 Cr",
+    "period": "Year"
+   },
+   {
+    "metric": "Vashi deal GDV",
+    "value": "₹2,600 Cr",
+    "period": null
+   },
+   {
+    "metric": "Hinjewadi deal GDV",
+    "value": "₹1,600 Cr",
+    "period": null
+   },
+   {
+    "metric": "Khar project GDV",
+    "value": "₹1,600 Cr",
+    "period": "March"
+   },
+   {
+    "metric": "Niyaara Tower C extra value",
+    "value": "₹1,900 Cr",
+    "period": null
+   },
+   {
+    "metric": "FY27 presales revised",
+    "value": "₹5,000 Cr to ₹6,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "GDV addition",
+    "value": "₹7,000 Cr",
+    "period": "Last 6 to 7 months"
+   },
+   {
+    "metric": "Additional GDV addition target",
+    "value": "₹3,000 Cr to ₹5,000 Cr",
+    "period": null
+   },
+   {
+    "metric": "Construction cost expected for entire financial year",
+    "value": "₹1,300 Cr",
+    "period": "FY"
+   },
+   {
+    "metric": "Funding cash balances including mutual funds",
+    "value": "₹1,400 Cr to ₹1,500 Cr",
+    "period": null
+   },
+   {
+    "metric": "Target rentals",
+    "value": "₹1,500 Cr",
+    "period": null
+   },
+   {
+    "metric": "Operational rentals",
+    "value": "₹150 Cr",
+    "period": null
+   }
+  ],
+  "segments": [
+   {
+    "name": "Residential",
+    "comment": "MMR, Bengaluru, Pune, and NCR drove pan-India sales. Strong demand for projects above ₹1 crore."
+   },
+   {
+    "name": "Commercial Office",
+    "comment": "Remained strong in 2QFY27 reaching 21 million square feet, driven by GCCs and Grade A/green-certified assets."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Business development GDV addition target",
+    "target": "₹10,000 Cr to ₹15,000 Cr"
+   }
+  ],
+  "launches": [
+   "Birla Taranya",
+   "Birla Niyaara",
+   "Birla Navya"
+  ],
+  "exits": [],
+  "capex": "Capex starts from this year for commercial assets, covering design, approvals, and FSI premiums, totaling ₹1,400 Cr over the next 3 to 4 years.",
+  "orderBook": "",
+  "demand": "Domestic demand remains supportive of the real estate sector. Segments above ₹1 crore show strong resilience led by new launches.",
+  "margins": "EBITDA margin for projects ranges from 25% to 30%. Birla Niyaara margins are 40% and above.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical tensions",
+   "Elevated energy prices",
+   "Tighter financial conditions"
+  ],
+  "themes": [
+   "Redevelopment portfolio growth",
+   "Commercial office leasing expansion",
+   "Cash flow and margin discipline"
+  ]
+ }
+}

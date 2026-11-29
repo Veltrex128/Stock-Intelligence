@@ -1,0 +1,53 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26775_ABREL_2024_2025_A_07072025172903.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26775_ABREL_2024_2025_A_07072025172903.pdf",
+ "note": {
+  "summary": "Aditya Birla Real Estate Limited (formerly Century Textiles and Industries Limited) operates in the real estate and previously textile sectors through its subsidiaries like Birla Estates Private Limited. For FY25, the company reported consolidated revenue from operations of ₹1,218.88 Cr and a net loss after tax of ₹157.44 Cr.",
+  "business": "Real estate development and property management through subsidiaries and joint ventures.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,218.88 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,100.58 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹(157.44) Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹60.38 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Closure of textile operations"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk including interest rate risk, currency risk and other price risk"
+  ],
+  "themes": []
+ }
+}

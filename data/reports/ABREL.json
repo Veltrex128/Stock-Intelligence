@@ -1,0 +1,383 @@
+{
+ "symbol": "ABREL",
+ "industry": "Realty",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982107371,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_30102026185740_NSEBSEINTIMATION.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_26102026133527_Intimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29523_ABREL_2025_2026_A_14069417_01072026190940.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-20",
+   "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_20082026134506_NSEBSEINTIMATION.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/CENTURYTEX_13082026135207_Intimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26775_ABREL_2024_2025_A_07072025172903.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24224_CENTURYTEX_2023_2024_28062024173930.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ABREL",
+  "name": "Aditya Birla Real Estate Limited",
+  "sector": "Real Estate · Realty",
+  "oneLiner": "Aditya Birla Real Estate develops residential and commercial properties across MMR, Pune, Bengaluru, and NCR, while maintaining salt and chemical operations.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Income (1HFY27)",
+    "value": "₹355 Cr",
+    "sub": "Up 309% YoY"
+   },
+   {
+    "label": "Collections (1HFY27)",
+    "value": "₹1,465 Cr",
+    "sub": "Cumulative over ₹10,000 Cr"
+   },
+   {
+    "label": "Q2 FY27 Booking Value",
+    "value": "₹298 Cr",
+    "sub": "Driven by urban markets"
+   },
+   {
+    "label": "FY27 Presales Guidance",
+    "value": "₹5,000 Cr to ₹6,000 Cr",
+    "sub": "Revised outlook"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Birla Real Estate Limited operates primarily in residential development, commercial leasing, and salt and chemicals. It generates revenue through property sales, residential project construction, and lease rentals from commercial assets like Birla Aurora and Birla Centurion. The company leverages joint development agreements and strategic land acquisitions in core urban micro-markets.",
+   "howMoney": "Revenues are earned through residential property sales, booking values upon project milestones, commercial lease rentals, and sales from the salt and chemicals segment.",
+   "customers": "Homebuyers seeking premium and high-value residential units across MMR, Bengaluru, Pune, and NCR, alongside corporate tenants leasing Grade A commercial office spaces.",
+   "moat": "Strong brand equity associated with the Aditya Birla Group, extensive urban land bank access, robust joint development partnerships, and solid execution capabilities in major Tier-1 cities."
+  },
+  "segments": [
+   {
+    "name": "Residential Real Estate",
+    "offerings": "Residential apartments, plotted developments, and high-value housing projects including Birla Niyaara, Birla Tisya, Birla Navya, Birla Taranya, Birla Punya, and Birla Evam.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Driven by strong demand for projects above ₹1 crore in MMR, Pune, Bengaluru, and NCR."
+   },
+   {
+    "name": "Commercial Real Estate / Leasing",
+    "offerings": "Grade A commercial office leasing assets including Birla Aurora and Birla Centurion.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Supported by robust office leasing performance led by global capability centers and flexible workspace operators."
+   },
+   {
+    "name": "Others (Salt and Chemicals)",
+    "offerings": "Salt and chemical products.",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Secondary operating segment alongside the core real estate business."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Land Acquisition & Business Development",
+    "what": "Sourcing and acquiring land parcels or entering into Joint Development Agreements (JDAs) in key urban micro-markets.",
+    "role": "in-house",
+    "players": "Landowners, Channel Partners"
+   },
+   {
+    "stage": "Design & Approvals",
+    "what": "Architectural planning, engineering design, securing statutory approvals, and managing FSI premiums.",
+    "role": "in-house",
+    "players": "Architects, Municipal Regulators"
+   },
+   {
+    "stage": "Construction & Development",
+    "what": "Execution of civil works, structural development, and installation of amenities like solar power plants.",
+    "role": "outsourced",
+    "players": "Contractors, Engineering Consultants"
+   },
+   {
+    "stage": "Sales & Marketing",
+    "what": "Marketing residential launches, booking management, and customer relationship management.",
+    "role": "in-house",
+    "players": "Channel Partners, Brokerage Networks"
+   },
+   {
+    "stage": "Property Management & Leasing",
+    "what": "Managing commercial office leasing, tenant relations, and asset operations for rental income.",
+    "role": "in-house",
+    "players": "Corporate Tenants, Facility Managers"
+   },
+   {
+    "stage": "Handover & Collections",
+    "what": "Customer possession handovers and milestone-linked collection realization.",
+    "role": "in-house",
+    "players": "Homebuyers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Civil contractors",
+    "Architectural design firms",
+    "Material suppliers"
+   ],
+   "customers": [
+    "Retail homebuyers",
+    "Global Capability Centers (GCCs)",
+    "Corporate office tenants"
+   ],
+   "competitors": [
+    {
+     "name": "Other Tier-1 Indian Real Estate Developers",
+     "note": "Competing for land acquisitions, joint development opportunities, and residential market share across MMR, Bengaluru, Pune, and NCR."
+    }
+   ],
+   "partners": [
+    "Mitsubishi Estate Co. Ltd. (MEC)",
+    "International Finance Corporation (IFC)",
+    "ITC Ltd"
+   ],
+   "regulators": [
+    "RERA",
+    "Municipal and urban development authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Redevelopment Portfolio Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Commercial Office Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Cash Flow Discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Land Acquisition Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Tighter Financial Conditions",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1100.6,
+    "ebitda": 376.6,
+    "pat": 60.4,
+    "ebitdaMargin": 34.2,
+    "highlights": [
+     "Discontinuation of textile business",
+     "Real estate inventory growth through Birla Estates",
+     "Pulp and paper contributed major chunk of overall revenue"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1218.9,
+    "ebitda": null,
+    "pat": 157.4,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated revenue declined following corporate restructuring/discontinuations",
+     "Reported consolidated net loss after tax",
+     "Continued real estate development via subsidiaries and JVs"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 407.2,
+    "ebitda": null,
+    "pat": 114.82,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Launched 8 new projects across NCR, MMR, Bengaluru, and Pune",
+     "Pulp and paper operations classified as discontinued",
+     "Real estate division achieved total area sold of 5.5 million sq. ft."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Diversified conglomerate with significant exposure to textiles and pulp & paper",
+    "to": "Pure-play real estate development and leasing company (Aditya Birla Real Estate Limited)",
+    "why": "Strategic realignment to focus on high-growth real estate sector, including the closure of textiles and divestment of Century Pulp and Paper."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "8 new projects across NCR, MMR, Bengaluru, and Pune",
+    "detail": "Expanded residential footprint through multiple launches"
+   },
+   {
+    "fy": "FY27",
+    "item": "Birla Taranya",
+    "detail": "Launched in Q1/Q2 FY27, achieving strong booking value post RERA"
+   },
+   {
+    "fy": "FY27",
+    "item": "Birla Niyaara (Tower C)",
+    "detail": "Premium residential tower launch in MMR"
+   },
+   {
+    "fy": "FY27",
+    "item": "Khar Redevelopment",
+    "detail": "Redevelopment project in MMR with high potential GDV"
+   },
+   {
+    "fy": "FY27",
+    "item": "Birla Navya (Golf Course Extension) & Birla Punya (Wellesley Road)",
+    "detail": "New phase/project expansions in NCR and Pune"
+   },
+   {
+    "fy": "FY27",
+    "item": "Birla Evam (Manjri)",
+    "detail": "Pune residential project featuring a 50 kW capacity solar power plant"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY24",
+    "item": "Textile business",
+    "detail": "Discontinued during the year, resulting in a provision for impairment"
+   },
+   {
+    "fy": "FY26",
+    "item": "Pulp and Paper operations",
+    "detail": "Classified as discontinued operations ahead of divestment"
+   },
+   {
+    "fy": "FY27",
+    "item": "Century Pulp and Paper undertaking",
+    "detail": "Successfully divested to ITC Ltd on August 1, 2026, bringing net debt down to nearly zero"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Residential Real Estate (MMR, Bengaluru, Pune, NCR)",
+    "why": "Strong housing demand for properties above ₹1 crore and robust sustenance sales driving collections and absorption."
+   },
+   {
+    "title": "Commercial Leasing (Birla Aurora & Birla Centurion)",
+    "why": "Consistent rental income supported by GCCs and Grade A/green-certified office demand."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Legacy industrial divisions (Textiles and Pulp & Paper)",
+    "why": "Implying margin pressures and heavy capital intensity, ultimately leading to complete divestment/discontinuation."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Redevelopment portfolio growth",
+    "said": "Aggressive scaling of residential redevelopment projects, particularly in MMR with large GDV potential like Vashi and Khar.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Commercial office leasing expansion",
+    "said": "Focus on growing rental income targeting ₹1,500 Cr with capital expenditure spread over the next 3 to 4 years.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt reduction via divestment",
+    "said": "Net debt brought down to nearly zero following the ₹3,325 Cr to ₹3,498 Cr proceeds from the ITC divestment.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Project margins",
+    "target": "25%-30% (Tower-1 margins over 40%)",
+    "delivery": "met"
+   },
+   {
+    "item": "Medium-term pre-sales",
+    "target": "₹15,000 Cr over next 2 to 3 years",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 pre-sales revised",
+    "target": "₹5,000 Cr to ₹6,000 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,400 Cr over next 3 to 4 years for commercial assets covering design, approvals, and FSI premiums; ₹1,300 Cr construction cost expected for FY27.",
+   "balanceSheet": "Net debt reduced to nearly zero following ITC pulp & paper divestment consideration (₹3,325 Cr received); funding cash balances including mutual funds stand at ₹1,400 Cr to ₹1,500 Cr.",
+   "dividends": "Not specified in the notes.",
+   "mna": "Divestment of Century Pulp and Paper to ITC Ltd; ongoing JDA additions such as Hinjewadi Phase 1, Pune and MMR redevelopment deals."
+  },
+  "watch": [
+   {
+    "metric": "Pre-sales and Booking Value",
+    "why": "Key indicator of residential demand momentum and trajectory toward medium-term targets."
+   },
+   {
+    "metric": "Collections efficiency",
+    "why": "Ensures healthy cash flow generation to fund ongoing construction and land acquisitions."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical tensions and elevated energy prices",
+    "sev": "med"
+   },
+   {
+    "risk": "Tighter financial conditions and headline CPI inflation fluctuations",
+    "sev": "med"
+   },
+   {
+    "risk": "Intense competition and overbidding in land acquisition / JV opportunities",
+    "sev": "high"
+   }
+  ],
+  "bull": "Transformation into a pure-play, zero-net-debt real estate powerhouse (Aditya Birla Real Estate) backed by strong brand equity, rapid scale-up in MMR/Bengaluru/Pune redevelopment portfolios, and robust commercial leasing upside.",
+  "bear": "Cyclical downturn in Indian residential real estate, execution delays in large-scale projects like Birla Niyaara, and aggressive land bidding inflating land acquisition costs.",
+  "basis": "This report was built by an AI model from 7 filings (annual reports FY24-FY26, Q1/Q2 FY27 presentations and transcripts).",
+  "confidence": "high"
+ }
+}

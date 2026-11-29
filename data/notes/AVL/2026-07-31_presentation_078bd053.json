@@ -1,0 +1,156 @@
+{
+ "v": 3,
+ "key": "seq:106719106",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_31072026152103_IPFianlJune_2026.pdf",
+ "note": {
+  "summary": "AVL reported a strong Q1 FY27 with revenue growing 26.8% YoY and EBITDA rising 38.7% YoY, while expanding its retail network to 210 stores across Bihar, Uttar Pradesh, and Jharkhand, with new entries into Chhattisgarh and planned expansion into Madhya Pradesh and West Bengal. The company demonstrates robust operating momentum with an 18% SSSG rebound and reduced inventory levels.",
+  "business": "Consumer services and retail company specializing in consumer durables and electronics appliances across the Hindi Heartland of India.",
+  "plants": "Expanded to 210 stores across Bihar, Uttar Pradesh, and Jharkhand.",
+  "numbers": [
+   {
+    "metric": "Revenue Growth YoY",
+    "value": "26.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Growth YoY",
+    "value": "38.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "10.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT Growth YoY",
+    "value": "40.0%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Store Count",
+    "value": "210",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SSSG",
+    "value": "18%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Inventory",
+    "value": "₹663 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹2,672 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹228 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "8.5%",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹117 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "4.4%",
+    "period": "FY26"
+   },
+   {
+    "metric": "Retail Footprint",
+    "value": "914 (Sq ft in 000)",
+    "period": "FY26"
+   },
+   {
+    "metric": "Bill Cuts",
+    "value": "1,190 (Nos. in Lacs)",
+    "period": "FY26"
+   },
+   {
+    "metric": "Average Selling Price",
+    "value": "₹22,088",
+    "period": "FY26"
+   },
+   {
+    "metric": "Working Capital Days",
+    "value": "98",
+    "period": "FY26"
+   },
+   {
+    "metric": "Inventory Days",
+    "value": "124",
+    "period": "FY26"
+   },
+   {
+    "metric": "Payable Days",
+    "value": "26",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Debt to EBITDA",
+    "value": "0.3",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Debt to Equity",
+    "value": "0.1",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bihar",
+    "comment": "Accounts for 72% of sales mix"
+   },
+   {
+    "name": "Uttar Pradesh",
+    "comment": "Accounts for 16% of sales mix"
+   },
+   {
+    "name": "Jharkhand",
+    "comment": "Accounts for 11% of sales mix"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Chhattisgarh"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand for fully automated washing machines, washer dryers, 4-star and 5-star ACs with 2 tons capacity, frost-free refrigerators, French door/SBS capacity, and premium/mid-tier home entertainment products.",
+  "margins": "EBITDA margin improved to 10.4% in Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "fiscal policy",
+   "competition",
+   "inflationary pressures",
+   "climate",
+   "general economic conditions affecting demand/supply and price conditions"
+  ],
+  "themes": [
+   "Consumer Durables",
+   "Retail Expansion",
+   "Hindi Heartland",
+   "Organised Retail Shift",
+   "Premiumisation"
+  ]
+ }
+}

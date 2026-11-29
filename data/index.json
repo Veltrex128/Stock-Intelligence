@@ -1031,6 +1031,43 @@
   "file": "CPPLUS"
  },
  {
+  "symbol": "AVL",
+  "industry": "Consumer Services",
+  "name": "Aditya Vision Limited",
+  "oneLiner": "A leading consumer durables and electronics retail chain operating physical stores across the Hindi Heartland of India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Store Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Market Share Gains",
+    "kind": "pos"
+   },
+   {
+    "t": "Working Capital Discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Climate & Weather Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Inflationary Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Intense Competition",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795982389354,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AVL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,164 @@
+{
+ "v": 3,
+ "key": "seq:106847681",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_05112026171258_Earning_call_Transcript_Upload05112026.pdf",
+ "note": {
+  "summary": "Aditya Vision reported its best-ever Q2 performance with revenue growing 28% year-on-year to ₹586 Cr for Q2 FY27 and 27% to ₹1,779 Cr for H1 FY27, staying ahead of its long-term revenue growth aspiration of 20%-25%. Growth was driven by an extended summer season boosting air conditioner sales, followed by mobile phones and refrigerators, despite macroeconomic headwinds and localized disruptions. Same-store sales growth for H1 FY27 stood at 18%, and the store network reached 214 stores across Bihar, Uttar Pradesh, Jharkhand, and Chhattisgarh.",
+  "business": "Consumer durables retail chain operating stores in the heartland of India.",
+  "plants": "214 stores across Bihar (120 stores), Uttar Pradesh (56 stores), Jharkhand (33 stores), and Chhattisgarh (5 stores) as of September 30, 2026.",
+  "numbers": [
+   {
+    "metric": "Q2 FY 2027 Revenue",
+    "value": "₹586 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY 2027 Revenue (exact)",
+    "value": "₹586.23 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Revenue",
+    "value": "₹1,779 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Revenue (exact)",
+    "value": "₹1,778.91 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY 2027 EBITDA",
+    "value": "₹45.65 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 EBITDA",
+    "value": "₹170.13 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY 2027 Profit After Tax (PAT)",
+    "value": "₹18.47 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Profit After Tax (PAT)",
+    "value": "₹95.69 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Same-store sales growth (SSSG)",
+    "value": "18%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY 2026 Same-store sales growth (SSSG)",
+    "value": "2%",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Inventory as of Sept 30, 2026",
+    "value": "₹865 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Inventory as of March 31, 2026",
+    "value": "₹840 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Borrowings as of Sept 30, 2026",
+    "value": "₹293 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Borrowings as of March 31, 2026",
+    "value": "₹331 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Q2 FY 2027 Gross Profit",
+    "value": "₹95.59 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Gross Profit",
+    "value": "₹287.42 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY 2027 Profit Before Tax",
+    "value": "₹24.26 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY 2027 Profit Before Tax",
+    "value": "₹127.08 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "CAPEX per store",
+    "value": "₹0.9 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bihar",
+    "comment": "Contributed approximately 73% of Q2 revenue with 120 stores across all 38 districts."
+   },
+   {
+    "name": "Uttar Pradesh",
+    "comment": "Contributed 15% of Q2 revenue with 56 stores across 32 districts."
+   },
+   {
+    "name": "Jharkhand",
+    "comment": "Contributed 11% of Q2 revenue with 33 stores across 22 districts."
+   },
+   {
+    "name": "Chhattisgarh",
+    "comment": "Contributed 1% of Q2 revenue with 5 stores across 3 districts."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term revenue growth aspiration",
+    "target": "20%-25%"
+   },
+   {
+    "item": "Normal gross margin guidance",
+    "target": "15%-15.5%"
+   },
+   {
+    "item": "Annual EBITDA margin guidance",
+    "target": "8%-10%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Around ₹0.9 Cr per store (may increase by 10%-15% at best).",
+  "orderBook": "",
+  "demand": "Underlying demand remained resilient despite headwinds like floods and cyclones in Bihar, inflation, and geopolitical issues; slow initially in October/festive start but expected to pick up during main festivities.",
+  "margins": "Gross margin expanded 125 bps to 16.3% in Q2 FY27 (with ~75-80 bps coming from price rises); EBITDA margin improved by 21 bps to 7.8%; PAT margin improved by 37 bps to 3.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Prolonged West Asia crisis",
+   "Disruptions in energy supplies",
+   "Sharp rise in global crude oil prices",
+   "Flood and cyclone-related disruptions in Bihar",
+   "Rising prices of essential staples and cooking gas"
+  ],
+  "themes": [
+   "Festive stocking",
+   "Store expansion",
+   "Working capital discipline"
+  ]
+ }
+}

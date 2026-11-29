@@ -1,0 +1,126 @@
+{
+ "v": 3,
+ "key": "seq:106731409",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_07082026163834_EarningCall_TransciptJune_2026Upload.pdf",
+ "note": {
+  "summary": "Aditya Vision reported a strong Q1 FY27 with revenue growing 27% Y-o-Y to ₹1,193 Cr, driven by robust demand, expanding store network, and market share gains. EBITDA expanded to ₹124 Cr with margins improving to 10.4%, while Profit After Tax grew 40% Y-o-Y to ₹77 Cr.",
+  "business": "Consumer electronics retail chain selling appliances, ACs, refrigerators, washing machines, mobile phones, and laptops across multiple states in India.",
+  "plants": "210 stores operated as of June 30, 2026 (120 in Bihar, 33 in Jharkhand, 54 in Uttar Pradesh, 3 in Chhattisgarh)",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,193 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹124 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "10.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹77 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "6.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "16.1%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Same-Store Sales Growth (SSSG)",
+    "value": "18%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Inventory",
+    "value": "₹663 Cr",
+    "period": "As of June 30, 2026"
+   },
+   {
+    "metric": "Working Capital Loan / Short-term Borrowing",
+    "value": "₹175 Cr",
+    "period": "As of June 30, 2026"
+   },
+   {
+    "metric": "Volume Growth",
+    "value": "19%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average Selling Price (ASP) Growth",
+    "value": "8%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bihar",
+    "comment": "Largest revenue contributor at 72% for Q1 FY27, covering all 38 districts with 120 stores."
+   },
+   {
+    "name": "Uttar Pradesh (UP)",
+    "comment": "Second largest revenue contributor at 16% for Q1 FY27, covering 30 of 75 districts with 54 stores."
+   },
+   {
+    "name": "Jharkhand",
+    "comment": "Contributed 11% to revenue in Q1 FY27, covering 22 of 24 districts with 33 stores."
+   },
+   {
+    "name": "Chhattisgarh",
+    "comment": "Covers 2 out of 33 districts with 3 stores."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Revenue Growth",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "Annual EBITDA Margin",
+    "target": "8% to 10%"
+   },
+   {
+    "item": "Gross Margin",
+    "target": "15% to 16%"
+   },
+   {
+    "item": "Store Openings",
+    "target": "More than 30 stores"
+   }
+  ],
+  "launches": [
+   "Expansion into peripheral cities like Siliguri, Asansol, and Durgapur in West Bengal",
+   "Planned entry into Madhya Pradesh (MP) and West Bengal over the next 12 to 18 months"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand across key product categories, led by air conditioners (AC contribution around 42% of overall sales with ~35% growth); refrigerators, washing machines, and panels saw 10%-12% growth.",
+  "margins": "Gross margin expanded by ~75 bps Y-o-Y to 16.1%; EBITDA margin expanded by ~89-90 bps Y-o-Y to 10.4%; PAT margin improved by 61 bps to 6.5%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Market share gains",
+   "Retail footprint expansion",
+   "Inventory optimization",
+   "Working capital discipline"
+  ]
+ }
+}

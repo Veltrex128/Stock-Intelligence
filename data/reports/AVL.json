@@ -1,0 +1,351 @@
+{
+ "symbol": "AVL",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982389354,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_05112026171258_Earning_call_Transcript_Upload05112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_30102026152020_Upload_IP_30092026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30286_AVL_2025_2026_A_13855532_10082026194853.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_07082026163834_EarningCall_TransciptJune_2026Upload.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_31072026152103_IPFianlJune_2026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26580_AVL_2024_2025_A_20062025155823.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AVL",
+  "name": "Aditya Vision Limited",
+  "sector": "Consumer Services · Consumer Electronics Retailing",
+  "oneLiner": "A leading consumer durables and electronics retail chain operating physical stores across the Hindi Heartland of India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹1,779 Cr",
+    "sub": "Up 27% YoY"
+   },
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹586 Cr",
+    "sub": "Up 28% YoY"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹170 Cr",
+    "sub": "Margin at 7.8% for Q2"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹96 Cr",
+    "sub": "Up 41% YoY"
+   },
+   {
+    "label": "Store Network",
+    "value": "214 Stores",
+    "sub": "As of September 30, 2026"
+   },
+   {
+    "label": "H1 FY27 SSSG",
+    "value": "18%",
+    "sub": "Compared to 2% in H1 FY26"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Vision operates a dense physical retail chain specializing in consumer durables, large appliances, digital gadgets, and small appliances. The company utilizes a creeping cluster approach, expanding outwards from core geographies into underpenetrated markets in the Hindi Heartland. It generates revenues through direct consumer retail sales via cash-and-carry and finance-backed purchases across its growing store footprint.",
+   "howMoney": "Retail markup on consumer electronics, large appliances, and digital gadgets sold directly to customers through physical stores, supported by direct OEM supply chains and customer financing partnerships.",
+   "customers": "Retail consumers across regional markets including Bihar, Uttar Pradesh, Jharkhand, Chhattisgarh, and peripheral expansion regions in West Bengal and Madhya Pradesh.",
+   "moat": "Deep regional penetration with cluster dominance in underpenetrated Tier-2 and Tier-3 cities, strong direct OEM relationships (85% direct supply), and established customer trust through service initiatives like Aditya Seva and Aditya Suraksha."
+  },
+  "segments": [
+   {
+    "name": "Large Appliances",
+    "offerings": "Air conditioners, refrigerators, washing machines, panels, and home entertainment solutions",
+    "sharePct": 60,
+    "trend": "up",
+    "note": "Contributed 60% of product mix in H1 FY27; heavily driven by seasonal AC sales and frost-free refrigerators."
+   },
+   {
+    "name": "Digital Gadgets",
+    "offerings": "Mobile phones, laptops, and related digital devices",
+    "sharePct": 23,
+    "trend": "flat",
+    "note": "Contributed 23% of product mix in H1 FY27."
+   },
+   {
+    "name": "Small & Other Appliances",
+    "offerings": "Small home appliances and other consumer utility products",
+    "sharePct": 17,
+    "trend": "down",
+    "note": "Contributed 17% of product mix in H1 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material & Manufacturing",
+    "what": "Sourcing components and manufacturing finished consumer appliances and electronics",
+    "role": "outsourced",
+    "players": "100+ OEMs (85% direct OEM supply, 15% distributors/C&F agents)"
+   },
+   {
+    "stage": "Primary Distribution",
+    "what": "Transporting goods from manufacturing plants to regional hubs and warehouses",
+    "role": "partner",
+    "players": "OEM logistics partners and distributors"
+   },
+   {
+    "stage": "Inventory Management & Warehousing",
+    "what": "Holding and managing stock across operational networks (₹865 Cr inventory as of Sept 30, 2026)",
+    "role": "in-house",
+    "players": "Aditya Vision Limited"
+   },
+   {
+    "stage": "Retail Store Operations",
+    "what": "Display, marketing, and sales execution across 214 physical retail stores",
+    "role": "in-house",
+    "players": "Aditya Vision Limited"
+   },
+   {
+    "stage": "Customer Financing & Billing",
+    "what": "Facilitating consumer loans, digital payments, and processing over 1.19 crore bill cuts",
+    "role": "partner",
+    "players": "Banks and Non-Banking Financial Companies (NBFCs)"
+   },
+   {
+    "stage": "After-Sales Service",
+    "what": "Providing product maintenance, warranty support, and customer service initiatives",
+    "role": "in-house",
+    "players": "Aditya Seva and Aditya Suraksha initiatives"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "100+ OEMs (Direct OEM supply accounts for 85%)",
+    "Distributors and C&F agents (15%)"
+   ],
+   "customers": [
+    "Retail consumers across Bihar, Uttar Pradesh, Jharkhand, Chhattisgarh, Madhya Pradesh, and West Bengal"
+   ],
+   "competitors": [
+    {
+     "name": "Regional and national consumer durable players",
+     "note": "Competing for market share in organised and unorganised consumer retail across the Hindi Heartland."
+    }
+   ],
+   "partners": [
+    "Consumer finance providers and banks for loan penetration"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs (MCA)",
+    "State and Central tax authorities (GST)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Store Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Market Share Gains",
+    "kind": "pos"
+   },
+   {
+    "t": "Working Capital Discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Climate & Weather Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Inflationary Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Intense Competition",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1743.0,
+    "ebitda": 143.0,
+    "pat": 78.0,
+    "ebitdaMargin": 8.2,
+    "highlights": [
+     "Strong top-line expansion with revenue reaching ₹1,743 Cr.",
+     "PAT grew to ₹78 Cr, supported by solid demand in core territories.",
+     "Maintained store expansion momentum in the Hindi Heartland."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2260.0,
+    "ebitda": 204.0,
+    "pat": 105.0,
+    "ebitdaMargin": 9.0,
+    "highlights": [
+     "Achieved 30% YoY revenue growth to ₹2,260 Cr, driven by aggressive store expansion.",
+     "Overcame sluggish demand in Q3 FY25 with a record-breaking Q4 FY25.",
+     "Expanded retail footprint to 175 stores covering 7,50,100 sq. ft."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2672.0,
+    "ebitda": 228.0,
+    "pat": 117.0,
+    "ebitdaMargin": 8.5,
+    "highlights": [
+     "Delivered an 18% growth in revenue from operations to ₹2,672 Cr.",
+     "EBITDA increased to ₹228 Cr and PAT rose to ₹117 Cr.",
+     "Expanded store count to 207 stores with a total retail footprint of 9,13,725 sq. ft."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Concentration heavily centered within Bihar and immediate neighboring districts",
+    "to": "Geographic expansion into Uttar Pradesh, Jharkhand, Chhattisgarh, and early entry into Madhya Pradesh and West Bengal",
+    "why": "To capture unorganized market share and replicate the successful Hindi Heartland cluster retail model across contiguous states."
+   },
+   {
+    "from": "Moderate product mix in large appliances",
+    "to": "Higher product mix concentration in Large Appliances (reaching 64% in FY26)",
+    "why": "Driven by rising premiumization trends, hot summers, and strong demand for ACs, refrigerators, and washing machines."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Chhattisgarh state entry",
+    "detail": "Opened initial stores in Chhattisgarh as part of the contiguous regional expansion."
+   },
+   {
+    "fy": "FY27",
+    "item": "West Bengal and Madhya Pradesh entry",
+    "detail": "Expanded into peripheral cities like Siliguri, Asansol, and Durgapur in West Bengal, and initiated planned entry into Madhya Pradesh."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Air Conditioners (ACs)",
+    "why": "Benefited heavily from extended summer seasons and premiumization towards 4-star and 5-star capacities, driving significant volume and value growth."
+   },
+   {
+    "item": "Large Appliances segment",
+    "why": "Grew to comprise 64% of product mix in FY26, supported by strong direct OEM supply relationships and robust consumer demand."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Digital Gadgets segment",
+    "why": "Saw a relative reduction in overall product mix percentage (down to 21% in FY26 from 24% in FY25) as large appliances outperformed."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Store expansion",
+    "said": "Continued focus on the creeping cluster approach to open new stores across underpenetrated markets in the Hindi Heartland and adjacent states.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Working capital discipline",
+    "said": "Maintaining tight control over inventory and working capital days despite scaling operations and expanding store counts.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Market share gains",
+    "said": "Gaining market share from unorganized local players due to better product availability, direct OEM pricing, and customer trust.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term revenue growth aspiration",
+    "target": "20%-25%",
+    "delivery": "met"
+   },
+   {
+    "item": "Annual EBITDA margin",
+    "target": "8%-10%",
+    "delivery": "met"
+   },
+   {
+    "item": "Store Openings",
+    "target": "More than 30 stores annually",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "Around ₹0.9 Cr per store for new store rollouts, with potential 10%-15% variation.",
+   "balanceSheet": "Maintained conservative leverage with Net Debt to Equity at 0.1 and Net Debt to EBITDA at 0.3 as of FY26; short-term borrowings at ₹175 Cr and total borrowings at ₹293 Cr as of Sept 30, 2026.",
+   "dividends": "Not explicitly detailed in notes besides general capital allocation discipline.",
+   "mna": "Organic expansion via creeping cluster approach; no major acquisitions reported."
+  },
+  "watch": [
+   {
+    "metric": "Same-Store Sales Growth (SSSG)",
+    "why": "Indicates core store health and organic demand resilience (stood at 18% in H1 FY27)."
+   },
+   {
+    "metric": "Working Capital and Inventory Levels",
+    "why": "Crucial for monitoring liquidity and cash conversion cycles across expansive retail store networks (inventory stood at ₹865 Cr as of Sept 30, 2026)."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Seasonal fluctuations in consumer demand and weather anomalies (e.g., floods/cyclones in Bihar)",
+    "sev": "med"
+   },
+   {
+    "risk": "Intense competition from regional and national consumer durable players",
+    "sev": "med"
+   },
+   {
+    "risk": "Macroeconomic pressures including inflation in essentials, fuel/LPG price hikes, and geopolitical disruptions",
+    "sev": "low"
+   }
+  ],
+  "bull": "Aditya Vision is a dominant consumer durables retailer in the underpenetrated Hindi Heartland, consistently outperforming its 20%-25% revenue growth target through a proven creeping cluster store expansion model, strong direct OEM relationships, and rising consumer premiumization.",
+  "bear": "The company remains vulnerable to regional weather disruptions (such as floods in Bihar), localized discretionary spending slowdowns due to food and fuel inflation, and execution risks as it steps outside its core geography into new states like West Bengal and Madhya Pradesh.",
+  "basis": "This report was built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

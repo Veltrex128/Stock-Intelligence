@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30286_AVL_2025_2026_A_13855532_10082026194853.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30286_AVL_2025_2026_A_13855532_10082026194853.pdf",
+ "note": {
+  "summary": "Aditya Vision Limited reported an 18% growth in revenue from operations to ₹2,672 Cr for FY26, driven by resilient demand in underpenetrated markets across the Hindi Heartland. EBITDA grew 12% to ₹228 Cr and PAT increased by 10.8% to ₹117 Cr, supported by strategic store expansion and disciplined execution.",
+  "business": "Consumer durables and electronics retailer operating a chain of retail stores in the Hindi Heartland.",
+  "plants": "Retail footprint of 9,13,725 sq. ft. across 207 stores (118 in Bihar, 33 in Jharkhand, 53 in Uttar Pradesh, 3 in Chhattisgarh).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,260 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,672 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹204 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹228 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹105 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹117 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Large Appliances",
+    "comment": "Accounted for 64% of product mix in FY26 (up from 60% in FY25)"
+   },
+   {
+    "name": "Digital Gadgets",
+    "comment": "Accounted for 21% of product mix in FY26 (down from 24% in FY25)"
+   },
+   {
+    "name": "Small & Other Appliances",
+    "comment": "Accounted for 15% of product mix in FY26 (down from 16% in FY25)"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Entry into Madhya Pradesh and West Bengal underway"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by festive demand, economic tailwinds, direct benefit transfers, GST rationalization, rising personal loan penetration, and salary revisions.",
+  "margins": "EBITDA margin stood at 8.5% in FY26 compared to 9% in FY25; PAT margin stood at 4.4% in FY26 compared to 4.7% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "100+ OEMs (85% direct OEM supply, 15% distributors/C&F agents)"
+  ],
+  "partners": [],
+  "risks": [
+   "External macroeconomic pressures",
+   "Adverse weather conditions impacting seasonal demand"
+  ],
+  "themes": [
+   "Creeping Cluster Approach",
+   "Cash-and-carry retail model",
+   "Customer service initiatives like Aditya Seva and Aditya Suraksha"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26580_AVL_2024_2025_A_20062025155823.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26580_AVL_2024_2025_A_20062025155823.pdf",
+ "note": {
+  "summary": "Aditya Vision reported a strong performance in FY25 with 30% year-over-year revenue growth, driven by store expansion and customer-centricity. Despite sluggish demand in Q3 FY25, the company achieved its best fourth quarter in history, expanding its retail footprint and entering new regional markets.",
+  "business": "Consumer services and retail company specializing in home appliances, electronics, and digital gadgets through physical retail stores.",
+  "plants": "Retail footprint of 7,50,100 sq. ft. across 175 stores (as of FY25)",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,260 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,743 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹204 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹143 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹107 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹78 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹167 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹105 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home and Entertainment Solutions",
+    "comment": "Contributed 64% of product mix in FY25 (down from 66% in FY24)"
+   },
+   {
+    "name": "Digital Gadgets",
+    "comment": "Contributed 21% of product mix in FY25 (flat compared to FY24)"
+   },
+   {
+    "name": "Others",
+    "comment": "Contributed 15% of product mix in FY25 (up from 13% in FY24)"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue CAGR",
+    "target": "20-25% over the next 3-5 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sluggish demand across the country in Q3 FY25 followed by a record-breaking Q4 FY25",
+  "margins": "",
+  "customers": [
+   "Retail consumers across regions like Uttar Pradesh and Bihar"
+  ],
+  "competitors": [
+   "Regional and national consumer durable players"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Competition from regional and national players",
+   "Seasonal fluctuations in consumer demand leading to inventory imbalances and revenue volatility"
+  ],
+  "themes": [
+   "Market Penetration",
+   "Store Expansion",
+   "Top-line Growth",
+   "Healthy Return Ratios and Cash Flow"
+  ]
+ }
+}

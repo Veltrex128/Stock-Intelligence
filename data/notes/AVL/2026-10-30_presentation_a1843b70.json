@@ -1,0 +1,121 @@
+{
+ "v": 3,
+ "key": "seq:106836408",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/ADITYAVISION_30102026152020_Upload_IP_30092026.pdf",
+ "note": {
+  "summary": "AVL delivered a record Q2 performance in FY27 with revenue growth of 28% YoY to ₹586 Cr, EBITDA margins expanding to 7.8%, and PAT rising 45% YoY to ₹18 Cr. The company expanded its retail footprint to 214 stores across 214 stores and entered three new states (Chhattisgarh, Madhya Pradesh, and West Bengal) during H1 FY27.",
+  "business": "Consumer services and retail company operating stores for large appliances, digital gadgets, and small & other appliances.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue from Operations",
+    "value": "₹586 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Revenue from Operations",
+    "value": "₹458 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹46 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹35 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Net Profit",
+    "value": "₹18 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Net Profit",
+    "value": "₹13 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Revenue from Operations",
+    "value": "₹1,779 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Revenue from Operations",
+    "value": "₹1,398 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹170 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBITDA",
+    "value": "₹124 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 Net Profit",
+    "value": "₹96 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Net Profit",
+    "value": "₹68 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total Equity",
+    "value": "₹768 Cr",
+    "period": "Sept-26"
+   },
+   {
+    "metric": "Total Assets",
+    "value": "₹1,533 Cr",
+    "period": "Sept-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Large Appliances",
+    "comment": "60% of product mix in H1 FY27"
+   },
+   {
+    "name": "Digital Gadgets",
+    "comment": "23% of product mix in H1 FY27"
+   },
+   {
+    "name": "Small & Other Appliances",
+    "comment": "17% of product mix in H1 FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Discretionary spending impacted in Q2 by macro factors including Bihar floods, staples inflation, durables price hikes, and fuel/LPG price hikes.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fiscal policy",
+   "competition",
+   "inflationary pressures",
+   "climate",
+   "general economic conditions affecting demand/supply and price conditions"
+  ],
+  "themes": [
+   "Consumer Services",
+   "Retail Expansion"
+  ]
+ }
+}

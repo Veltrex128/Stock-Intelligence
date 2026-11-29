@@ -1,0 +1,343 @@
+{
+ "symbol": "AJANTPHARM",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983224670,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AJANTPHARM_04112026114303_Writtentranscriptofcall04112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29404_AJANTPHARM_2025_2026_A_9211972_18062026105542.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/AJANTPHARM_03082026163139_Writtentranscriptofcall03082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26568_AJANTPHARM_2024_2025_A_18062025142021.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25980_AJANTPHARM_2023_2024_0609202416057.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AJANTPHARM",
+  "name": "Ajanta Pharma Limited",
+  "sector": "Healthcare · Pharmaceuticals",
+  "oneLiner": "Specialty pharmaceutical company engaged in developing, manufacturing, and marketing branded and generic pharmaceuticals globally.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹5,452.86 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹1,056.00 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹1,395 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Adjusted EBITDA Margin",
+    "value": "27%",
+    "sub": "FY26"
+   },
+   {
+    "label": "PAT Margin",
+    "value": "19%",
+    "sub": "FY26"
+   }
+  ],
+  "model": {
+   "summary": "Ajanta Pharma operates as a specialty pharmaceutical company focused on developing, manufacturing, and marketing high-quality pharmaceutical formulations. It derives revenues primarily from branded generics across India, Asia, and Africa, as well as generic sales in the United States and institutional businesses. Growth is anchored by a strong portfolio in chronic therapies and continuous manufacturing enhancements like automated shrink-wrapping and the new liquid plant at Pithampur.",
+   "howMoney": "The company makes money through the sale of pharmaceutical formulations, spanning branded generics in India and emerging markets (Asia and Africa), generic products in the US market, and institutional business operations.",
+   "customers": "Patients, medical practitioners, hospitals, distributors, and institutional clients across India, the USA, and over 30 emerging market countries in Asia and Africa.",
+   "moat": "A well-diversified geographic footprint, strong positioning in chronic therapeutic segments like ophthalmology, cardiology, and dermatology, and a robust track record of new product launches and facility automation."
+  },
+  "segments": [
+   {
+    "name": "India Branded Generics",
+    "offerings": "Specialty pharmaceutical formulations focusing on therapeutic segments including ophthalmology, cardiology, dermatology, and pain management.",
+    "sharePct": 31,
+    "trend": "up",
+    "note": "Sales reached ₹1,654 Cr in FY26 compared to ₹1,452 Cr in FY25 (14% growth)."
+   },
+   {
+    "name": "USA Generics",
+    "offerings": "Generic pharmaceutical products distributed in the United States market.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Sales reached ₹1,557 Cr in FY26 compared to ₹1,047 Cr in FY25 (49% growth)."
+   },
+   {
+    "name": "Asia Branded Generics",
+    "offerings": "Branded generic pharmaceutical products across Asian emerging markets.",
+    "sharePct": 0,
+    "trend": "down",
+    "note": "Sales recorded ₹1,175 Cr in FY26 compared to ₹1,191 Cr in FY25 (1% decline due to Middle East supply chain disruptions)."
+   },
+   {
+    "name": "Africa Branded Generics",
+    "offerings": "Branded generic pharmaceutical products across African emerging markets.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Sales recorded ₹861 Cr in FY26 compared to ₹750 Cr in FY25 (15% growth)."
+   },
+   {
+    "name": "Africa Institutional",
+    "offerings": "Institutional pharmaceutical business operations in Africa.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Sales recorded ₹160 Cr in FY26 compared to ₹147 Cr in FY25 (9% growth)."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Product Development",
+    "what": "Developing specialty pharmaceutical formulations and pipeline products for regulated and emerging markets.",
+    "role": "in-house",
+    "players": "Ajanta Pharma R&D"
+   },
+   {
+    "stage": "Active Pharmaceutical Ingredient & Raw Material Sourcing",
+    "what": "Procuring inputs and raw materials required for manufacturing formulations.",
+    "role": "partner",
+    "players": "Third-party chemical and API suppliers"
+   },
+   {
+    "stage": "Manufacturing and Formulation",
+    "what": "Producing finished pharmaceutical formulations, liquids, and specialty products at manufacturing plants like Pithampur.",
+    "role": "in-house",
+    "players": "Ajanta Pharma manufacturing facilities"
+   },
+   {
+    "stage": "Packaging and Automation",
+    "what": "Packaging and utilizing automated shrink-wrapping technology for ophthalmic and dermatology products.",
+    "role": "in-house",
+    "players": "Ajanta Pharma facilities"
+   },
+   {
+    "stage": "Distribution and Marketing",
+    "what": "Marketing products to medical practitioners and distributing across India, USA, Asia, and Africa.",
+    "role": "in-house",
+    "players": "Ajanta Pharma sales teams and distribution networks"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Dispensing medicines to patients via pharmacies, hospitals, and institutional channels.",
+    "role": "outsourced",
+    "players": "Pharmacies, hospitals, and institutional partners"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Third-party API and raw material vendors"
+   ],
+   "customers": [
+    "Patients",
+    "Hospitals",
+    "Medical practitioners",
+    "Institutional clients in Africa"
+   ],
+   "competitors": [
+    {
+     "name": "Other Indian Pharmaceutical Formulations & Branded Generics Companies",
+     "note": "Competes across domestic and international branded/generic markets."
+    }
+   ],
+   "partners": [
+    "Global distribution partners",
+    "Logistics and supply chain providers"
+   ],
+   "regulators": [
+    "SEBI",
+    "BSE",
+    "NSE",
+    "Relevant international health and drug regulatory authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Branded Generics",
+    "kind": "pos"
+   },
+   {
+    "t": "Chronic Therapies",
+    "kind": "pos"
+   },
+   {
+    "t": "Manufacturing Automation",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Currency & Credit Risk",
+    "kind": "neu"
+   },
+   {
+    "t": "US Generics Growth",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4209.0,
+    "ebitda": 1172.0,
+    "pat": 816.0,
+    "ebitdaMargin": 27.8,
+    "highlights": [
+     "Specialty pharmaceuticals formulation company with well-diversified Branded Generics across India, Asia, and Africa",
+     "India Branded Generics contributed 31% to total revenue with sales of ₹1,308 Cr; chronic therapies account for 65% of sales",
+     "Asia Branded Generics sales reached ₹1,057 Cr with chronic therapies representing about 75% of the portfolio",
+     "Africa Branded Generics & Institutional sales reached ₹585 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4648.1,
+    "ebitda": 1268.0,
+    "pat": 920.4,
+    "ebitdaMargin": 27.3,
+    "highlights": [
+     "10% increase in consolidated revenue from operations driven by branded generics and other segments",
+     "New liquid plant at Pithampur established",
+     "32 new product launches in the Indian Pharmaceutical Market (IPM), including 8 first-to-market",
+     "13 new products launched in Africa"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 5452.9,
+    "ebitda": 1498.0,
+    "pat": 1056.0,
+    "ebitdaMargin": 27.5,
+    "highlights": [
+     "India Branded Generics sales reached ₹1,654 Cr (14% growth)",
+     "Asia Branded Generics sales reached ₹1,175 Cr (1% decline due to supply chain disruptions from Middle East geopolitics)",
+     "Africa Branded Generics sales reached ₹861 Cr (15% growth)",
+     "USA Generics sales reached ₹1,557 Cr (49% growth)",
+     "Africa Institutional sales reached ₹160 Cr (9% growth)",
+     "Automated shrink-wrapping technology introduced at one of the facilities for ophthalmic and dermatology products"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Lower US Generics base",
+    "to": "Strong growth in USA Generics reaching ₹1,557 Cr in FY26",
+    "why": "Robust product launches and scale in the US market"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "IPM products",
+    "detail": "32 new products launched in the Indian Pharmaceutical Market (IPM), including 8 first-to-market"
+   },
+   {
+    "fy": "FY25",
+    "item": "Africa products",
+    "detail": "13 new products launched in Africa"
+   },
+   {
+    "fy": "FY26",
+    "item": "US products",
+    "detail": "8 new products launched in the US in the last 15 months leading up to FY26"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "USA Generics",
+    "why": "Grew by 49% in FY26 to reach ₹1,557 Cr supported by new product launches"
+   },
+   {
+    "item": "India Branded Generics",
+    "why": "Showed consistent growth, reaching ₹1,654 Cr in FY26 backed by chronic therapies"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Asia Branded Generics",
+    "why": "Sales declined by 1% in FY26 due to supply chain disruptions from Middle East geopolitics"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Branded Generics expansion",
+    "said": "Focus on expanding branded generics across India, Asia, and Africa with emphasis on chronic therapies.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Automation in manufacturing",
+    "said": "Introduction of automated shrink-wrapping technology at facilities for ophthalmic and dermatology products.",
+    "status": "new"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "₹160 Cr in FY24, ₹318 Cr in FY25 (including maintenance capex, new liquid plant at Pithampur, new office in Andheri, and brand acquisition cost), and ₹8.79 Cr in FY26",
+   "balanceSheet": "Managed credit risk, liquidity risk, market risk, and currency risk",
+   "dividends": "",
+   "mna": "Brand acquisition cost incurred in FY25"
+  },
+  "watch": [
+   {
+    "metric": "USA Generics growth rate",
+    "why": "Key growth driver following 49% surge in FY26"
+   },
+   {
+    "metric": "Asia Branded Generics recovery",
+    "why": "To monitor normalization post Middle East geopolitical supply chain disruptions"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical situation in the Middle East causing supply chain disruptions",
+    "sev": "high"
+   },
+   {
+    "risk": "Credit risk, liquidity risk, market risk, and currency risk",
+    "sev": "med"
+   },
+   {
+    "risk": "Intensifying downside risks in global and emerging market economies",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong structural growth in India Branded Generics and robust scaling of USA Generics (49% growth in FY26) alongside high EBITDA margins around 27%",
+  "bear": "Vulnerability to geopolitical disruptions in regions like the Middle East affecting Asia Branded Generics, alongside intensifying global macroeconomic risks",
+  "basis": "This report was built by an AI model from 5 filings including annual reports for FY24, FY25, FY26 and earnings transcripts for Q1 FY27 and Q2 FY27.",
+  "confidence": "high"
+ }
+}

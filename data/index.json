@@ -1368,6 +1368,43 @@
   "file": "AFFLE"
  },
  {
+  "symbol": "AJANTPHARM",
+  "industry": "Healthcare",
+  "name": "Ajanta Pharma Limited",
+  "oneLiner": "Specialty pharmaceutical company engaged in developing, manufacturing, and marketing branded and generic pharmaceuticals globally.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Branded Generics",
+    "kind": "pos"
+   },
+   {
+    "t": "Chronic Therapies",
+    "kind": "pos"
+   },
+   {
+    "t": "Manufacturing Automation",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Currency & Credit Risk",
+    "kind": "neu"
+   },
+   {
+    "t": "US Generics Growth",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983224670,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AJANTPHARM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

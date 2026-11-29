@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29404_AJANTPHARM_2025_2026_A_9211972_18062026105542.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29404_AJANTPHARM_2025_2026_A_9211972_18062026105542.pdf",
+ "note": {
+  "summary": "Ajanta Pharma Limited is a specialty pharmaceutical company engaged in the manufacture and sale of pharmaceutical products, operating in branded generics and institutional segments across India, Asia, Africa, and the USA. For FY26, the company reported consolidated revenue from operations of ₹5,452.86 Cr and a profit after tax of ₹1,056.00 Cr.",
+  "business": "Manufacture and sale of pharmaceutical products (pharmaceutical formulations)",
+  "plants": "Automated shrink-wrapping technology introduced at one of the facilities for ophthalmic and dermatology products",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,452.86 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,648.10 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹1,395 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹1,260 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹1,498 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹1,268 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1,056.00 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹920.39 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Branded Generics",
+    "comment": "Sales of ₹1,654 Cr in FY26 compared to ₹1,452 Cr in FY25; 14% growth"
+   },
+   {
+    "name": "Asia Branded Generics",
+    "comment": "Sales of ₹1,175 Cr in FY26 compared to ₹1,191 Cr in FY25; 1% decline due to supply chain disruptions from Middle East geopolitics"
+   },
+   {
+    "name": "Africa Branded Generics",
+    "comment": "Sales of ₹861 Cr in FY26 compared to ₹750 Cr in FY25; 15% growth"
+   },
+   {
+    "name": "USA Generics",
+    "comment": "Sales of ₹1,557 Cr in FY26 compared to ₹1,047 Cr in FY25; 49% growth"
+   },
+   {
+    "name": "Africa Institutional",
+    "comment": "Sales of ₹160 Cr in FY26 compared to ₹147 Cr in FY25; 9% growth"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "8 new products launched in the US in the last 15 months"
+  ],
+  "exits": [],
+  "capex": "Capital expenditure amount in respect to Capital Expenditure was ₹8.79 Cr in FY26 and ₹7.41 Cr in FY25",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Adjusted EBITDA margin stood at 27% in FY26; PAT margin stood at 19% in FY26",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk",
+   "Currency risk",
+   "Geopolitical situation in the Middle East causing supply chain disruptions"
+  ],
+  "themes": [
+   "Branded Generics",
+   "Automation in manufacturing"
+  ]
+ }
+}

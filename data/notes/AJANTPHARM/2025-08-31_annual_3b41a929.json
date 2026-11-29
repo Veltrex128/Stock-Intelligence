@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26568_AJANTPHARM_2024_2025_A_18062025142021.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26568_AJANTPHARM_2024_2025_A_18062025142021.pdf",
+ "note": {
+  "summary": "Ajanta Pharma reported a 10% increase in consolidated revenue from operations to ₹4,648 Cr for FY25, driven by growth in branded generics and other segments. EBITDA grew by 7% to ₹1,260 Cr, while Profit After Tax (PAT) increased by 13% to ₹920 Cr.",
+  "business": "Ajanta Pharma is a specialty pharmaceutical company engaged in developing, manufacturing, and marketing branded generics and generic pharmaceuticals across India, the US, and over 30 emerging market countries in Asia and Africa, focusing on therapeutic segments like ophthalmology, cardiology, dermatology, and pain management.",
+  "plants": "New liquid plant at Pithampur",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,648 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,209 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,260 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,172 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹920 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹816 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Branded Generics",
+    "comment": "Well-diversified business spread across India and 30+ other emerging market countries in Asia and Africa, covering more than eight major therapeutic segments."
+   },
+   {
+    "name": "US Generics",
+    "comment": "Generic pharmaceutical business operating in the United States."
+   },
+   {
+    "name": "Africa Institutional",
+    "comment": "Institutional business operations in Africa."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "32 new product launches in the Indian Pharmaceutical Market (IPM), including 8 first-to-market",
+   "13 new products launched in Africa"
+  ],
+  "exits": [],
+  "capex": "₹318 Cr for FY25 including maintenance capex, new liquid plant at Pithampur, new office in Andheri, and brand acquisition cost; estimated at about ₹300 Cr for FY26",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin at 27% and PAT margin at 20% for FY25",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Intensifying downside risks in global and emerging market economies",
+   "Credit risk from trade receivables and financial instruments"
+  ],
+  "themes": [
+   "Branded Generics expansion",
+   "Chronic therapies portfolio growth"
+  ]
+ }
+}

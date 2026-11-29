@@ -1,0 +1,123 @@
+{
+ "v": 3,
+ "key": "seq:106840174",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/AMIORG_02112026180307_TranscriptmergedSigned.pdf",
+ "note": {
+  "summary": "Acutaas reported strong Q2 FY27 performance with a revenue of ₹436.9 Cr, up 42.7% year-on-year, driven by the Pharmaceutical Intermediate business. Management raised its full-year revenue growth guidance to around 30% and EBITDA margin guidance to 38%-40% for FY27, while setting a target to reach ₹2,000 Cr in CDMO revenue by FY2030.",
+  "business": "Healthcare and specialty chemicals company manufacturing advanced pharmaceutical intermediates, CDMO products, and specialty/semiconductor/battery chemicals.",
+  "plants": "Plant in South Korea for semiconductor chemicals; facility at Ankleshwar",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹436.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Advanced Pharmaceutical Intermediate Revenue",
+    "value": "₹402.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Specialty Chemical Revenue",
+    "value": "₹34.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Gross Profit",
+    "value": "₹271.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹176.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹123.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹766.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹289.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹198.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 CAPEX for electronic-grade chemicals",
+    "value": "₹100.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 CAPEX for second phase of electrolyte additive",
+    "value": "₹45.0 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Advanced Pharmaceutical Intermediate / CDMO",
+    "comment": "Delivered robust performance with revenue of ₹402.0 Cr in Q2 FY27, a 53.1% Y-o-Y growth, supported by core pharmaceutical business and ramp-up of new products."
+   },
+   {
+    "name": "Specialty Chemical",
+    "comment": "Revenue was ₹34.9 Cr, down 20% Y-o-Y due to phasing out of old commodity products and temporary shipment pauses in the BFC business."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth guidance for current year",
+    "target": "Around 30%"
+   },
+   {
+    "item": "EBITDA margin guidance for FY27",
+    "target": "38%-40%"
+   },
+   {
+    "item": "CDMO revenue target by FY2030",
+    "target": "₹2,000 Cr"
+   }
+  ],
+  "launches": [
+   "Semiconductor chemicals plant in South Korea"
+  ],
+  "exits": [
+   "Old commodity products in Specialty Chemicals"
+  ],
+  "capex": "H1 FY27 CAPEX included ₹100 Cr for electronic-grade chemicals and ₹45 Cr for the second phase of electrolyte additive CAPEX, plus maintenance CAPEX (excluding planned R&D CAPEX and land acquisition). Future land acquisition planned as Ankleshwar plant utilization may fill up by 2028.",
+  "orderBook": "",
+  "demand": "Strong order demand from U.S. customers in BFC, alongside new orders from Korean and Japanese customers.",
+  "margins": "Gross margin expanded by 637 bps Y-o-Y to 62.1%. EBITDA margins were at 40.3% (up 914 bps Y-o-Y). PAT margins were at 28.2% (expansion of 472 bps Y-o-Y).",
+  "customers": [
+   "U.S. customers in BFC",
+   "Korean customers",
+   "Japanese customers",
+   "Bayer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Industry cycles moving up and down",
+   "Ownership changes of U.S. customers causing temporary shipment pauses"
+  ],
+  "themes": [
+   "Semiconductor chemicals expansion",
+   "CDMO growth",
+   "Capacity utilization",
+   "Margin expansion"
+  ]
+ }
+}

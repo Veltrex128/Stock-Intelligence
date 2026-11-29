@@ -1,0 +1,156 @@
+{
+ "v": 3,
+ "key": "seq:106714068",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AMIORG_28072026182421_TranscriptSWmergedsigned.pdf",
+ "note": {
+  "summary": "Acutaas reported a strong Q1 FY27 with revenue reaching ₹329.7 Cr, up 59.1% year-on-year, driven by robust performance in the Advanced Pharmaceutical Intermediates segment. Management remains confident in delivering 25% revenue growth for the full year with stable margins, supported by new projects in battery chemicals and specialty chemicals despite minor transition gaps in legacy products.",
+  "business": "Healthcare and specialty chemicals, manufacturing Advanced Pharmaceutical Intermediates, CDMO products, commodity chemicals, BFC, and battery chemicals (electrolyte additives).",
+  "plants": "Sachin unit (capacity utilization 83%, includes pilot plant); Unit 2 at Ankleshwar (capacity utilization 23%, expected to fill in 3 years by FY28); Unit 3 at Jhagadia (capacity utilization 55%, includes battery chemical project site); electrolyte additive capacity at 2,000 metric tons for VC and 2,000 metric tons for FEC (total 4,000 metric tons).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹329.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Advanced Pharmaceutical Intermediates revenue",
+    "value": "₹292.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Core Pharmaceutical Intermediates revenue",
+    "value": "₹37 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹56 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex at Indichem site",
+    "value": "₹15 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex at ACL site (including battery chemical, pilot plant, maintenance)",
+    "value": "₹41 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross profit",
+    "value": "₹190.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "57.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹113.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "34.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹74.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT margin",
+    "value": "22.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Planned FY27 capex (spillover electrolyte additives and pilot plant)",
+    "value": "₹50 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Planned FY27 maintenance capex",
+    "value": "₹40 to ₹45 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Specialty Chemicals margin",
+    "value": "24%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pharma business margin",
+    "value": "36%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capacity utilization Sachin unit",
+    "value": "83%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capacity utilization Ankleshwar Unit 2",
+    "value": "23%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capacity utilization Jhagadia Unit 3",
+    "value": "55%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Advanced Pharmaceutical Intermediates",
+    "comment": "Delivered robust revenue of ₹292.7 crores in Q1 FY27, reflecting 76.5% year-on-year growth, driven by strong CDMO growth."
+   },
+   {
+    "name": "Core Pharmaceutical Intermediates",
+    "comment": "Revenue stood at ₹37 crores for the quarter, declining 10.6% year-on-year."
+   },
+   {
+    "name": "Specialty Chemical / Commodity Chemical",
+    "comment": "Commodity chemical revenue declined in line with expectations, expected to be offset by BFC, battery chemicals, and new specialty chemical products."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year revenue growth",
+    "target": "25%"
+   },
+   {
+    "item": "Full year EBITDA margin",
+    "target": "Similar level to full year FY26"
+   }
+  ],
+  "launches": [
+   "New specialty chemical products",
+   "Battery chemical project (electrolyte additives VC and FEC)"
+  ],
+  "exits": [],
+  "capex": "₹56 Cr in Q1 FY27; FY27 planned capex includes ~₹50 Cr for electrolyte additives spillover and pilot plant plus ₹40 to ₹45 Cr for maintenance, alongside additional R&D capex and land acquisition.",
+  "orderBook": "",
+  "demand": "Strong demand across Advanced Pharmaceutical Intermediates, CDMO, and emerging battery chemicals; commodity chemicals declining as expected.",
+  "margins": "Gross margin expanded 466 bps YoY to 57.9%; EBITDA margin expanded 973 bps YoY to 34.3% due to gross margin expansion and operational efficiencies; Spec Chem margin at 24% and Pharma margin at 36%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle East crisis potentially impacting raw material supply and logistics",
+   "Transition gap between phasing out old products and ramping up new ones in specialty chemicals"
+  ],
+  "themes": [
+   "Strong revenue and margin expansion",
+   "Pivot towards battery chemicals (electrolyte additives) and CDMO",
+   "Capacity expansion and land acquisition for future pharma needs"
+  ]
+ }
+}

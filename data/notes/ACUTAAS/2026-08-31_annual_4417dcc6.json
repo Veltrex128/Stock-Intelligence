@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf",
+ "note": {
+  "summary": "Acutaas Chemicals Limited delivered strong consolidated performance in FY26, driven by robust growth in its core Advance Pharma Intermediates business. Revenue from operations reached ₹1,339.4 Cr with an operating EBITDA of ₹480.4 Cr and a profit after tax of ₹356.4 Cr, reflecting substantial year-on-year expansion.",
+  "business": "Manufacture and supply of advance pharma intermediates and specialty chemicals.",
+  "plants": "not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,339.4 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,006.9 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹480.4 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹232.1 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹356.4 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹160.4 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Advance Pharma Intermediates",
+    "comment": "Core business, recorded a growth of 37.5% year-on-year."
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Registered a growth of 8.0% over the previous year."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Operating EBITDA margin improved to 35.9% in FY26 compared to 23.0% in FY25. PAT margin improved to 26.6% in FY26 compared to 15.9% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global uncertainty driven by trade tariff issues and conflict in the Middle East"
+  ],
+  "themes": [
+   "Advance Pharma Intermediates growth",
+   "Export performance"
+  ]
+ }
+}

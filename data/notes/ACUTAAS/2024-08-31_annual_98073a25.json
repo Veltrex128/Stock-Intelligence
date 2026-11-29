@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25294_AMIORG_2023_2024_29082024185446.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25294_AMIORG_2023_2024_29082024185446.pdf",
+ "note": {
+  "summary": "Ami Organics Limited manufactures and distributes chemical and pharmaceutical products domestically and globally, maintaining production facilities in Gujarat and Uttar Pradesh. The company navigates various market and raw material risks by utilizing multiple vendors and avoiding long-term supplier contracts. In FY24, it reported solid performance with substantial export revenues and a diverse customer base spanning multiple countries.",
+  "business": "Manufacture and distribution of chemical and pharmaceutical products, including APIs and specialty chemicals.",
+  "plants": "Production facilities located in Gujarat and Uttar Pradesh",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,997 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,647 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Exports",
+    "comment": "Contributed 56% of revenue in FY24"
+   },
+   {
+    "name": "Domestic",
+    "comment": "Contributed 44% of revenue in FY24"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Finland",
+   "Italy",
+   "US",
+   "China",
+   "Germany",
+   "Spain",
+   "Israel"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material risk (difficulty in obtaining raw materials and increased costs)",
+   "Demand risk",
+   "Industry risk",
+   "Management and operations risk",
+   "Business risks",
+   "Finance risks",
+   "Market risk",
+   "Regulatory risk",
+   "Liquidity risk",
+   "Technology risk",
+   "Interest rate risk",
+   "Currency risk",
+   "Other price risk"
+  ],
+  "themes": [
+   ""
+  ]
+ }
+}

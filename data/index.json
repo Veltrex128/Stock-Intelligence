@@ -534,6 +534,47 @@
   "file": "ACE"
  },
  {
+  "symbol": "ACUTAAS",
+  "industry": "Healthcare",
+  "name": "Acutaas Chemicals Limited",
+  "oneLiner": "Global manufacturer of advanced pharmaceutical intermediates, CDMO products, and specialty/semiconductor/battery chemicals.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "CDMO Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Semiconductor Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Battery Chemicals Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer Ownership Transition",
+    "kind": "neg"
+   },
+   {
+    "t": "Commodity Phase-out",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical Logistics Risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795981059090,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ACUTAAS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

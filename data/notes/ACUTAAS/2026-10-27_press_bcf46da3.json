@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106829929",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AMIORG_27102026125648_PressrealeaseSigned.pdf",
+ "note": {
+  "summary": "Acuatas Chemicals Limited reported strong financial results for Q2 FY27, with revenue from operations reaching ₹436.9 Cr, up 42.7% YoY, and PAT at ₹123.1 Cr, up 71.4% YoY. The company also inaugurated its South Korea manufacturing facility ahead of schedule and raised its FY27 revenue growth guidance to around 30% alongside an EBITDA margin guidance of 38-40%.",
+  "business": "Leading global manufacturer of advance pharmaceutical intermediates and speciality chemicals serving industries including pharmaceuticals, semiconductors, battery chemicals, personal care, agrochemicals, and fine chemicals.",
+  "plants": "South Korea manufacturing facility (equipped to produce high-purity chemicals used in photoresists, semiconductor packaging materials, etching materials and other semiconductor applications)",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue from Operations",
+    "value": "₹436.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Gross Profit",
+    "value": "₹271.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹176.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹123.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue from Operations",
+    "value": "₹766.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Gross Profit",
+    "value": "₹462.4 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹289.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹198.1 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharmaceutical Intermediates",
+    "comment": "Continued momentum drove the performance"
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Softer performance offset the pharmaceutical intermediates momentum"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 revenue growth",
+    "target": "Around 30%"
+   },
+   {
+    "item": "FY27 EBITDA margin",
+    "target": "38-40% range"
+   }
+  ],
+  "launches": [
+   "South Korea manufacturing facility inauguration"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust order pipeline and improved revenue visibility",
+  "margins": "Q2 FY27 gross margin at 62.1%, EBITDA margin at 40.3%, PAT margin at 28.2%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Known and unknown risks and uncertainties that may affect forward-looking results"
+  ],
+  "themes": [
+   "Semiconductor ecosystem expansion",
+   "Strong financial growth"
+  ]
+ }
+}

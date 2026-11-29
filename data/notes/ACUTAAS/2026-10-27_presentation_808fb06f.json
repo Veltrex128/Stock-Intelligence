@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106829940",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AMIORG_27102026130054_PresentationSignedFinal.pdf",
+ "note": {
+  "summary": "Acutaas reported strong Q2 FY27 results with revenue reaching ₹436.9 Cr, up 42.7% YoY, driven by growth in its Pharmaceutical Intermediates business. The company inaugurated its South Korea manufacturing facility ahead of schedule and revised its FY27 revenue growth guidance upward to around 30%.",
+  "business": "Healthcare company operating in Pharmaceutical Intermediates (including CDMO and Core Advanced intermediates) and Specialty Chemicals.",
+  "plants": "South Korea manufacturing facility inaugurated in Q2 FY27, equipped to produce high-purity chemicals for photoresists, semiconductor packaging materials, etching materials and other semiconductor applications.",
+  "numbers": [
+   {
+    "metric": "Revenue for Q2 FY27",
+    "value": "₹436.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA for Q2 FY27",
+    "value": "₹176.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT for Q2 FY27",
+    "value": "₹123.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue for H1 FY27",
+    "value": "₹766.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA for H1 FY27",
+    "value": "₹289.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT for H1 FY27",
+    "value": "₹198.1 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Advance Intermediates / Pharmaceutical Intermediates",
+    "comment": "CDMO as well as Core Advanced intermediate business delivered robust growth"
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Decline in Commodity chemicals revenue part of strategy to gradually phase out products; BFC business impacted by change in ownership of US customer"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 revenue growth guidance",
+    "target": "around 30%"
+   },
+   {
+    "item": "EBITDA margin guidance",
+    "target": "38-40% range"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Q2 FY27 EBITDA margin at 40.3% and PAT margin at 28.2%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "General economic and business conditions in India and abroad",
+   "Ability to successfully implement strategy",
+   "Research & development efforts",
+   "Growth & expansion plans and technological changes",
+   "Changes in the value of the Rupee and other currencies",
+   "Changes in Indian and international interest rates",
+   "Change in laws and regulations applying to pharmaceutical and chemical industries",
+   "Increasing competition",
+   "Changes in political conditions",
+   "Changes in foreign exchange control regulations"
+  ],
+  "themes": [
+   "Semiconductor ecosystem expansion",
+   "Pharmaceutical Intermediates growth"
+  ]
+ }
+}

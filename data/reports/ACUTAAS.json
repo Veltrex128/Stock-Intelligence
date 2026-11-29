@@ -1,0 +1,355 @@
+{
+ "symbol": "ACUTAAS",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795981059090,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_02112026180307_TranscriptmergedSigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_27102026130054_PresentationSignedFinal.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_27102026125648_PressrealeaseSigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-28",
+   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_28072026182421_TranscriptSWmergedsigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/AMIORG_24072026130627_PresentationcoveringSWsigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25294_AMIORG_2023_2024_29082024185446.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ACUTAAS",
+  "name": "Acutaas Chemicals Limited",
+  "sector": "Healthcare · Specialty Chemicals",
+  "oneLiner": "Global manufacturer of advanced pharmaceutical intermediates, CDMO products, and specialty/semiconductor/battery chemicals.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹436.9 Cr",
+    "sub": "Up 42.7% YoY"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹176.0 Cr",
+    "sub": "Margin at 40.3%"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹123.1 Cr",
+    "sub": "Up 71.4% YoY"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹766.6 Cr",
+    "sub": "H1 FY27 performance"
+   },
+   {
+    "label": "CDMO Revenue Target",
+    "value": "₹2,000 Cr",
+    "sub": "Target by FY2030"
+   }
+  ],
+  "model": {
+   "summary": "Acutaas Chemicals Limited operates as a healthcare and specialty chemicals company manufacturing advanced pharmaceutical intermediates, custom development and manufacturing (CDMO) products, and electronic-grade semiconductor and battery chemicals. The company leverages multiple manufacturing units in Gujarat and Uttar Pradesh, alongside a newly inaugurated facility in South Korea, to serve a diversified global customer base across the U.S., Europe, and Asia. Robust financial performance is driven by strong scaling in its advanced pharmaceutical and CDMO segments, supplemented by strategic expansions into electrolyte additives and semiconductor materials.",
+   "howMoney": "Revenues are generated through the manufacture and sale of advanced pharmaceutical intermediates, core pharmaceutical intermediates, CDMO services, specialty and commodity chemicals, fine chemicals (BFC), and electronic-grade specialty/battery chemicals (such as VC and FEC electrolyte additives).",
+   "customers": "Global pharmaceutical companies, U.S. customers in BFC, Korean and Japanese customers, and Bayer, spanning regions including the U.S., Finland, Italy, China, Germany, Spain, Israel, and domestic markets.",
+   "moat": "Strong technological capabilities in complex chemical synthesis, established global customer relationships across regulated markets, specialized infrastructure including dedicated pilot plants and international manufacturing presence in South Korea, and robust operating margins backed by process efficiencies and a shift toward high-value CDMO and electronic-grade products."
+  },
+  "segments": [
+   {
+    "name": "Advanced Pharmaceutical Intermediate / CDMO",
+    "offerings": "Advanced pharmaceutical intermediates, core pharmaceutical intermediates, and custom development and manufacturing (CDMO) solutions.",
+    "sharePct": 92.0,
+    "trend": "up",
+    "note": "Delivered robust revenue of ₹402.0 Cr in Q2 FY27, reflecting 53.1% Y-o-Y growth driven by core pharma and CDMO ramp-up."
+   },
+   {
+    "name": "Specialty Chemical",
+    "offerings": "Specialty chemicals, fine chemicals (BFC), battery chemicals (electrolyte additives VC and FEC), and electronic-grade semiconductor chemicals.",
+    "sharePct": 8.0,
+    "trend": "down",
+    "note": "Q2 FY27 revenue stood at ₹34.9 Cr, down 20% Y-o-Y due to intentional phasing out of old commodity products and temporary shipment pauses in BFC."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procuring basic chemical feedstocks and raw materials from multiple vendors without long-term contracts.",
+    "role": "in-house",
+    "players": "Multiple third-party chemical vendors"
+   },
+   {
+    "stage": "R&D and Pilot Plant Scale-up",
+    "what": "Developing synthesis pathways and scaling processes in pilot facilities.",
+    "role": "in-house",
+    "players": "Acutaas R&D and pilot plants (Sachin unit)"
+   },
+   {
+    "stage": "Chemical Synthesis & Manufacturing",
+    "what": "Manufacturing advanced pharmaceutical intermediates, fine chemicals, and electronic-grade specialty/battery chemicals.",
+    "role": "in-house",
+    "players": "Plants in Sachin, Ankleshwar (Unit 2), Jhagadia (Unit 3), Uttar Pradesh, and South Korea"
+   },
+   {
+    "stage": "Quality Control & Packaging",
+    "what": "Testing high-purity chemicals for photoresists, semiconductor packaging, etching, and pharma compliance.",
+    "role": "in-house",
+    "players": "Acutaas internal quality assurance teams"
+   },
+   {
+    "stage": "Global Distribution & Logistics",
+    "what": "Transporting chemical products domestically and internationally to global customer hubs.",
+    "role": "partner",
+    "players": "Third-party logistics and shipping partners"
+   },
+   {
+    "stage": "End Customer Application",
+    "what": "Utilization of intermediates in APIs, medications, agrochemicals, batteries, and semiconductors.",
+    "role": "outsourced",
+    "players": "U.S., European, Korean, and Japanese customers (including Bayer)"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Multiple independent chemical and raw material vendors"
+   ],
+   "customers": [
+    "U.S. customers in BFC",
+    "Korean customers",
+    "Japanese customers",
+    "Bayer",
+    "Finland, Italy, China, Germany, Spain, and Israel clients"
+   ],
+   "competitors": [
+    {
+     "name": "Global and domestic specialty chemical/CDMO players",
+     "note": "Competing across pharmaceutical intermediates and electronic-grade chemical markets."
+    }
+   ],
+   "partners": [
+    "Enchem Ami Organics",
+    "Subsidiaries including Ami Organics Limited, Baba Advance Materials, Ami Organics Electrolytes, Baba Fine Chemical"
+   ],
+   "regulators": [
+    "Indian Chemical Council (Responsible Care certification)",
+    "Environmental and pharmaceutical regulatory bodies in India and export jurisdictions"
+   ]
+  },
+  "tags": [
+   {
+    "t": "CDMO Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Semiconductor Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Battery Chemicals Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer Ownership Transition",
+    "kind": "neg"
+   },
+   {
+    "t": "Commodity Phase-out",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical Logistics Risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 701.4,
+    "ebitda": null,
+    "pat": 43.7,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated revenue reached ₹701.37 Cr",
+     "PAT stood at ₹43.68 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1006.9,
+    "ebitda": 232.1,
+    "pat": 160.4,
+    "ebitdaMargin": 23.1,
+    "highlights": [
+     "Revenue increased to ₹1,008.17 Cr",
+     "PAT expanded to ₹160.42 Cr",
+     "Significant debt repayment and higher turnover achieved"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1339.4,
+    "ebitda": 480.4,
+    "pat": 356.4,
+    "ebitdaMargin": 35.9,
+    "highlights": [
+     "Revenue grew to ₹1,339.4 Cr driven by core Advance Pharma Intermediates",
+     "Operating EBITDA reached ₹480.4 Cr with margin at 35.9%",
+     "PAT surged to ₹356.4 Cr with margin at 26.6%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Commodity and traditional specialty chemical reliance",
+    "to": "Advanced pharmaceutical intermediates, CDMO, and high-purity battery/semiconductor chemicals",
+    "why": "Strategic phase-out of low-margin commodity products in favor of high-value CDMO and electronic/battery-grade materials."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Semiconductor chemicals plant in South Korea",
+    "detail": "Inaugurated ahead of schedule to produce high-purity chemicals for photoresists, semiconductor packaging, and etching applications."
+   },
+   {
+    "fy": "FY27",
+    "item": "Battery chemical project (electrolyte additives VC and FEC)",
+    "detail": "Established a total capacity of 4,000 metric tons at Jhagadia Unit 3."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Old commodity products in Specialty Chemicals",
+    "detail": "Gradually phased out legacy commodity lines to optimize product mix and margins."
+   }
+  ],
+  "winners": [
+   {
+    "item": "Advanced Pharmaceutical Intermediates and CDMO",
+    "why": "Delivered robust multi-quarter growth, strong order demand from U.S. customers, and high gross margins."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Specialty/Commodity Chemicals and BFC business",
+    "why": "Impacted by the intentional phase-out of commodity products and temporary shipment pauses due to U.S. customer ownership changes."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "CDMO Growth & Pipeline",
+    "said": "Setting aggressive long-term targets, including ₹2,000 Cr in CDMO revenue by FY2030.",
+    "status": "new"
+   },
+   {
+    "theme": "Semiconductor & Battery Chemicals Expansion",
+    "said": "Scaling up South Korea facility and electrolyte additives capacity (VC and FEC) at Jhagadia.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Utilization",
+    "said": "Sachin unit at 83%, Ankleshwar Unit 2 at 23% expected to fill in 3 years by FY28, and Jhagadia Unit 3 at 55%.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 revenue growth",
+    "target": "Around 30%",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 EBITDA margin",
+    "target": "38%-40%",
+    "delivery": "pending"
+   },
+   {
+    "item": "CDMO revenue by FY2030",
+    "target": "₹2,000 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "H1 FY27 saw ₹100 Cr for electronic-grade chemicals, ₹45 Cr for electrolyte additive phase two, plus maintenance and pilot plant capex.",
+   "balanceSheet": "Active debt repayment history in prior years; ongoing land acquisition planning for future pharma expansion as Ankleshwar utilization nears capacity.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "CDMO segment growth rate",
+    "why": "Key driver for achieving the ₹2,000 Cr FY2030 target."
+   },
+   {
+    "metric": "Ramp-up of South Korea and battery chemical facilities",
+    "why": "Determines the success of the diversification into semiconductor and EV battery ecosystems."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Ownership changes or transition pauses of key U.S. customers impacting shipments",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitical tensions and Middle East conflicts affecting raw material supply and logistics",
+    "sev": "med"
+   },
+   {
+    "risk": "Transition gaps between phasing out old commodity products and scaling new ones",
+    "sev": "low"
+   }
+  ],
+  "bull": "Strong structural tailwinds in CDMO and Advanced Pharma Intermediates combined with successful high-margin diversification into semiconductor and battery chemicals could accelerate profitability and justify premium multiples.",
+  "bear": "Customer concentration, potential delays in the adoption of newly launched electronic/battery-grade chemicals, and geopolitical headwinds could disrupt supply chains and pressure margin expansion.",
+  "basis": "This company report was built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

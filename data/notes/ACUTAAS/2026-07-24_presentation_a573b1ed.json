@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "seq:106709481",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/AMIORG_24072026130627_PresentationcoveringSWsigned.pdf",
+ "note": {
+  "summary": "Acutaas Chemicals Limited reported strong Q1 FY27 financial results with a 59.1% YoY increase in revenue from operations to ₹329.7 Cr and a 70.4% YoY increase in PAT to ₹75.0 Cr. The company remains confident of delivering 25% revenue growth for the full year with stable margins, backed by robust performance in CDMO, advanced intermediates, and specialty chemicals.",
+  "business": "The company operates in the specialty chemicals sector, manufacturing advance intermediates, pharma intermediates, and specialty chemicals.",
+  "plants": "Registered office located at Plot No. 440/4, 5 & 6, Road No. 82/A, GIDC Sachin, Dist. Surat - 394230, Gujarat, India.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations for Q1 FY27",
+    "value": "₹329.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA for Q1 FY27",
+    "value": "₹113.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT for Q1 FY27",
+    "value": "₹75.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Operations for Q1 FY26",
+    "value": "₹207.2 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA for Q1 FY26",
+    "value": "₹50.9 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "PAT for Q1 FY26",
+    "value": "₹44.0 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Market Cap",
+    "value": "₹28,869 Cr",
+    "period": "As on 30th June 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Advance Intermediates & Pharma Intermediates",
+    "comment": "CDMO continues strong growth momentum; Core Advanced intermediate business delivered robust growth"
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Strong growth in BFC offset by muted performance in commodity chemicals"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year revenue growth",
+    "target": "25% revenue growth with stable margins"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin for Q1 FY27 was 34.3% and PAT margin was 22.7%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "General economic and business conditions in India and abroad",
+   "Ability to successfully implement strategy",
+   "Research & development efforts",
+   "Growth & expansion plans and technological changes",
+   "Changes in the value of the Rupee and other currencies",
+   "Changes in Indian and international interest rates",
+   "Change in laws and regulations",
+   "Increasing competition",
+   "Changes in political conditions",
+   "Changes in foreign exchange control regulations in India"
+  ],
+  "themes": [
+   "CDMO growth",
+   "Responsible Care certification from Indian Chemical Council",
+   "Great Place to Work certification"
+  ]
+ }
+}

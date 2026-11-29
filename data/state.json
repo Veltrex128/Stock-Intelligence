@@ -258,5 +258,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:36:11+00:00"
+ },
+ "ACUTAAS": {
+  "seen": {
+   "seq:106840174": "2026-11-02_transcript_ae11c650.json",
+   "seq:106829940": "2026-10-27_presentation_808fb06f.json",
+   "seq:106829929": "2026-10-27_press_bcf46da3.json",
+   "seq:106714068": "2026-07-28_transcript_8efad979.json",
+   "seq:106709481": "2026-07-24_presentation_a573b1ed.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30845_ACUTAAS_2025_2026_A_6849601_29082026205833.pdf": "2026-08-31_annual_4417dcc6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28086_ACUTAAS_2024_2025_A_8262208_01092025194340.pdf": "2025-08-31_annual_75afe205.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25294_AMIORG_2023_2024_29082024185446.pdf": "2024-08-31_annual_98073a25.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:37:31+00:00"
  }
 }

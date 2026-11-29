@@ -1,0 +1,70 @@
+{
+ "v": 3,
+ "key": "seq:106724842",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BSE1_04082026185534_NSEintimation.pdf",
+ "note": {
+  "summary": "BSE is a leading financial market infrastructure institution in India, operating a stock exchange with diverse segments including equity, derivatives, and mutual funds. For Q1 FY27, the company reported a consolidated net profit of ₹873 Cr and consolidated revenue of ₹1,707 Cr, reflecting strong growth in its core operations.",
+  "business": "BSE operates as a stock exchange providing services for trading in equity, debt, derivatives, and mutual funds, alongside regulatory, compliance, and investor grievance management.",
+  "plants": "BSE operates in 721 cities across India with 1,283 registered members and 84,150 mutual fund distributors.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,707 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Net Profit",
+    "value": "₹873 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,187 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹1,474 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transaction Charges",
+    "comment": "Primary revenue driver, contributing ₹1,294 Cr in Q1 FY27."
+   },
+   {
+    "name": "Listing Services",
+    "comment": "Generated ₹100 Cr in Q1 FY27."
+   },
+   {
+    "name": "Other Operating Income",
+    "comment": "Generated ₹80 Cr in Q1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Consolidated Net Margin for Q1 FY27 was 51%.",
+  "customers": [
+   "1,283 Trading Members",
+   "84,150 Mutual Fund Distributors",
+   "50 Mutual Funds"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Financial Market Infrastructure",
+   "Digital Transformation",
+   "Regulatory Compliance"
+  ]
+ }
+}

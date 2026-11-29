@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106854939",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-11",
+ "url": "https://nsearchives.nseindia.in/corporate/BSE1_11112026122425_NSeintimation11112026.pdf",
+ "note": {
+  "summary": "BSE reported strong H1 FY27 performance with a 49% year-on-year revenue growth to ₹3,257 Cr and a 53% increase in net profit to ₹1,680 Cr. The exchange continues to expand its market infrastructure, driven by robust transaction volumes in equity, derivatives, and the BSE StAR MF platform.",
+  "business": "BSE is a stock exchange providing services for equity, derivatives, mutual fund distribution, and clearing house operations.",
+  "plants": "Not applicable; BSE operates as a financial market infrastructure provider.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue H1 FY27",
+    "value": "₹3,257 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Operational Revenue H1 FY27",
+    "value": "₹2,999 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Transaction Charges Revenue H1 FY27",
+    "value": "₹2,456 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA H1 FY27",
+    "value": "₹2,019 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Profit H1 FY27",
+    "value": "₹1,680 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Equity Cash ADTV",
+    "value": "₹10,494 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transaction Charges",
+    "comment": "Includes equity cash, equity derivatives, mutual fund, and clearing house segments; grew 60%."
+   },
+   {
+    "name": "Other Operating Income",
+    "comment": "Includes data dissemination, co-location, order throttle charges, and index services; grew 23%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "65% to 70%"
+   }
+  ],
+  "launches": [
+   "BSE focused IT index derivatives"
+  ],
+  "exits": [],
+  "capex": "Not specified, but company is committed to expanding colocation infrastructure.",
+  "orderBook": "Main board IPO pipeline of over 150 companies targeting ₹1.5 lakh Cr in fundraising.",
+  "demand": "Strong momentum in cash and derivatives markets; mutual fund industry AUM reached ₹82.64 lakh Cr.",
+  "margins": "Operating EBITDA margin expanded to 67%; management views 65-70% as sustainable.",
+  "customers": [
+   "Household investors",
+   "Institutional investors",
+   "Brokers",
+   "SMEs"
+  ],
+  "competitors": [
+   "NSE"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory changes",
+   "Market structural changes",
+   "Variable regulatory and clearing fees",
+   "Uncertainty in market participation"
+  ],
+  "themes": [
+   "Capital market expansion",
+   "Digital transformation",
+   "Investor base growth",
+   "Platform efficiency"
+  ]
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "symbol": "BSE",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795993869754,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_11112026122425_NSeintimation11112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_04112026181604_NSEIntimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-10",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_10082026115817_NSEIntimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_04082026185534_NSEintimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27090_BSE_2024_2025_A_24072025103555.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24153_BSE_2023_2024_2006202415751.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BSE",
+  "name": "BSE Limited",
+  "sector": "Financial Services · Stock Exchange",
+  "oneLiner": "BSE is a leading financial market infrastructure institution providing trading, clearing, settlement, and listing services for equity, derivatives, and mutual funds.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue (H1 FY27)",
+    "value": "₹3,257 Cr",
+    "sub": "Year-on-year growth"
+   },
+   {
+    "label": "Net Profit (H1 FY27)",
+    "value": "₹1,680 Cr",
+    "sub": "53% increase YoY"
+   },
+   {
+    "label": "Operating EBITDA (H1 FY27)",
+    "value": "₹2,019 Cr",
+    "sub": "67% margin"
+   },
+   {
+    "label": "Equity Cash ADTV (Q2 FY27)",
+    "value": "₹10,494 Cr",
+    "sub": "Average Daily Turnover"
+   }
+  ],
+  "model": {
+   "summary": "BSE operates as a critical financial market infrastructure provider, generating revenue primarily through transaction charges on its trading platforms. The company leverages high operating leverage and digital infrastructure to scale its equity, derivatives, and mutual fund distribution businesses. Profitability is further supported by listing fees, data dissemination, and treasury income from clearing and settlement funds.",
+   "howMoney": "Revenue is earned via transaction charges on trading volumes, annual listing fees from corporates, data dissemination fees, co-location services, and treasury income on settlement funds.",
+   "customers": "The customer base includes retail and institutional investors, stockbrokers, clearing members, mutual fund distributors, and SME/corporate issuers.",
+   "moat": "BSE maintains a strong competitive position through its established brand, extensive network of 1,283 trading members, and deep integration into the Indian financial ecosystem."
+  },
+  "segments": [
+   {
+    "name": "Transaction Charges",
+    "offerings": "Equity cash, equity derivatives, mutual fund distribution (StAR MF), and clearing house operations",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Primary revenue driver; grew 60% in H1 FY27."
+   },
+   {
+    "name": "Other Operating Income",
+    "offerings": "Data dissemination, co-location, order throttle charges, and index services",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Includes services from BSE Index Services Private Limited."
+   },
+   {
+    "name": "Services to Corporates",
+    "offerings": "Listing fees for equity, debt, and mutual funds",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Contributed ₹267 Cr in H1 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Market Access",
+    "what": "Trading members and brokers connectivity",
+    "role": "in-house",
+    "players": "1,283 registered members"
+   },
+   {
+    "stage": "Trading Platform",
+    "what": "Execution of equity, derivatives, and debt trades",
+    "role": "in-house",
+    "players": "BSE Trading System"
+   },
+   {
+    "stage": "Clearing & Settlement",
+    "what": "Risk management and trade settlement",
+    "role": "in-house",
+    "players": "BSE Clearing House"
+   },
+   {
+    "stage": "Depository Services",
+    "what": "Holding and transfer of securities",
+    "role": "partner",
+    "players": "Central Depository Services (India) Limited"
+   },
+   {
+    "stage": "Data & Indexing",
+    "what": "Market data dissemination and index creation",
+    "role": "in-house",
+    "players": "BSE Index Services Private Limited"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Retail and institutional investment",
+    "role": "not present",
+    "players": "Household and institutional investors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology infrastructure providers",
+    "Data service vendors"
+   ],
+   "customers": [
+    "Retail investors",
+    "Foreign Portfolio Investors (FPI)",
+    "SME issuers",
+    "Stockbrokers"
+   ],
+   "competitors": [
+    {
+     "name": "NSE",
+     "note": "Primary competitor in Indian exchange space"
+    }
+   ],
+   "partners": [
+    "Central Depository Services (India) Limited",
+    "India International Exchange (IFSC) Limited"
+   ],
+   "regulators": [
+    "Securities and Exchange Board of India (SEBI)",
+    "Reserve Bank of India (RBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capital market expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory changes",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Retail participation growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1021.0,
+    "ebitda": 489.5,
+    "pat": 753.4,
+    "ebitdaMargin": 47.9,
+    "highlights": [
+     "Significant growth in transaction charges and treasury income",
+     "One-time gain from partial disposal of investment"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2957.0,
+    "ebitda": 1869.0,
+    "pat": 1322.0,
+    "ebitdaMargin": 63.2,
+    "highlights": [
+     "Acquisition of Asia Index Private Limited",
+     "Strong growth in securities services"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4834.0,
+    "ebitda": 3469.0,
+    "pat": 2487.0,
+    "ebitdaMargin": 71.8,
+    "highlights": [
+     "Surge in equity derivatives activity",
+     "Divestment of BSE Institute Limited and EBIX Insuretech"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Diversified conglomerate with training and software units",
+    "to": "Focused financial market infrastructure provider",
+    "why": "Strategic divestment of non-core assets like BSE Institute and EBIX Insuretech to improve operating leverage"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "BSE Sensex Next 30 index derivatives",
+    "detail": "Expansion of index-based product suite"
+   },
+   {
+    "fy": "FY26",
+    "item": "BSE Focused Midcap Index derivatives",
+    "detail": "Targeting midcap market participation"
+   },
+   {
+    "fy": "FY27",
+    "item": "BSE Focused IT Index derivatives",
+    "detail": "Product innovation for hedging technology portfolios"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "BSE Institute Limited",
+    "detail": "Divested May 1, 2025"
+   },
+   {
+    "fy": "FY26",
+    "item": "EBIX Insuretech Private Limited",
+    "detail": "Divested December 8, 2025"
+   },
+   {
+    "fy": "FY27",
+    "item": "Marketing partnership with Deutsche Börse",
+    "detail": "Effective January 1, 2027"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Equity Derivatives Segment",
+    "why": "Primary driver of volume growth and operating leverage"
+   },
+   {
+    "item": "BSE StAR MF",
+    "why": "Dominant mutual fund distribution platform with consistent growth"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-core software and training services",
+    "why": "Divested to focus on core exchange operations"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capital market expansion",
+    "said": "Strong primary market pipeline with 150+ companies targeting ₹1.5 lakh Cr",
+    "status": "recurring"
+   },
+   {
+    "theme": "Operating margins",
+    "said": "Management views 65-70% EBITDA margin as sustainable",
+    "status": "new"
+   },
+   {
+    "theme": "Regulatory environment",
+    "said": "Risks from variable regulatory and clearing fees",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "65% to 70%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Cash Market Share",
+    "target": "Meaningfully double-digit by beginning of CY2027",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Committed to expanding colocation infrastructure",
+   "balanceSheet": "Strong cash position supported by high operating profits",
+   "dividends": "Not specified",
+   "mna": "Focus on strategic acquisitions like Asia Index Private Limited"
+  },
+  "watch": [
+   {
+    "metric": "Equity Cash ADTV",
+    "why": "Key indicator of retail and institutional participation"
+   },
+   {
+    "metric": "Regulatory Fees",
+    "why": "Direct impact on net profitability"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Regulatory changes and variable clearing fees",
+    "sev": "high"
+   },
+   {
+    "risk": "Market structural changes and competition from NSE",
+    "sev": "high"
+   }
+  ],
+  "bull": "Sustained growth in derivatives volumes and successful capture of double-digit cash market share, combined with high operating leverage.",
+  "bear": "Significant regulatory intervention or fee structure changes that compress margins, coupled with market share loss to NSE.",
+  "basis": "Built by an AI model from 7 filings (Q2 FY27 transcript/presentation, Q1 FY27 transcript/presentation, FY26 annual report, FY25 annual report, FY24 annual report).",
+  "confidence": "high"
+ }
+}

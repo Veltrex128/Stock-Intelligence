@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "seq:106845179",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BSE1_04112026181604_NSEIntimation.pdf",
+ "note": {
+  "summary": "BSE reported strong financial performance for H1 FY27 with consolidated revenue of ₹3,257 Cr and a net profit of ₹1,680 Cr. The company continues to maintain high operating margins, supported by robust transaction charges and investment income.",
+  "business": "BSE is a financial services company operating as a stock exchange, providing services including trading, clearing, settlement, and services to corporates.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹3,257 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Net Profit",
+    "value": "₹1,680 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹2,019 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹2,823 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Net Profit",
+    "value": "₹1,575 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transaction Charges",
+    "comment": "Primary revenue driver contributing ₹2,456 Cr in H1 FY27."
+   },
+   {
+    "name": "Services To Corporates",
+    "comment": "Contributed ₹267 Cr in H1 FY27."
+   },
+   {
+    "name": "Treasury Income",
+    "comment": "Income on clearing and settlement funds amounting to ₹77 Cr in H1 FY27."
+   },
+   {
+    "name": "Other Operating Income",
+    "comment": "Contributed ₹200 Cr in H1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Consolidated Net Margin for H1 FY27 was 52%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Financial Services",
+   "Stock Exchange",
+   "Digital Infrastructure"
+  ]
+ }
+}

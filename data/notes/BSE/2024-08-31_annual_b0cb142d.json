@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24153_BSE_2023_2024_2006202415751.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24153_BSE_2023_2024_2006202415751.pdf",
+ "note": {
+  "summary": "BSE is a leading financial market infrastructure institution in India, operating a stock exchange and providing clearing, settlement, and data services. The company reported significant growth in FY24, driven by increased transaction charges and treasury income, alongside a one-time gain from the partial disposal of an investment.",
+  "business": "BSE operates as a stock exchange providing securities services, listing services for corporates, data dissemination, and software solutions. It also operates through subsidiaries in clearing and settlement, technology, and training.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,390.03 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹815.53 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹489.5 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹286.58 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹771.66 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹205.65 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Securities services",
+    "comment": "Includes transaction charges, clearing and settlement services, and treasury income."
+   },
+   {
+    "name": "Services to corporates",
+    "comment": "Includes annual listing fees for equity, debt, and mutual funds."
+   },
+   {
+    "name": "Data dissemination fees",
+    "comment": "Revenue from providing market data."
+   },
+   {
+    "name": "Training institute",
+    "comment": "Revenue from BSE Institute Limited."
+   },
+   {
+    "name": "Sale of software",
+    "comment": "Revenue from software licenses, development, and maintenance."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Financial Market Infrastructure",
+   "Regulatory Fees",
+   "Digital Transformation",
+   "Transaction Volume Growth"
+  ]
+ }
+}

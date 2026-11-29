@@ -2963,6 +2963,43 @@
   "file": "BLS"
  },
  {
+  "symbol": "BSE",
+  "industry": "Financial Services",
+  "name": "BSE Limited",
+  "oneLiner": "BSE is a leading financial market infrastructure institution providing trading, clearing, settlement, and listing services for equity, derivatives, and mutual funds.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capital market expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory changes",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Retail participation growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795993869754,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BSE"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

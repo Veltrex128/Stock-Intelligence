@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27090_BSE_2024_2025_A_24072025103555.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27090_BSE_2024_2025_A_24072025103555.pdf",
+ "note": {
+  "summary": "BSE is a leading financial services company operating a stock exchange, providing securities services, data dissemination, and corporate services. The company has seen significant growth in its consolidated revenue and profitability, driven by increased activity in securities services and strategic acquisitions like Asia Index Private Limited.",
+  "business": "BSE operates a stock exchange providing trading, clearing, and settlement services, along with data dissemination, index services, and IT services for the financial markets.",
+  "plants": "Not applicable as the company is a financial services provider.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,606.43 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,020.98 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,655.65 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹489.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,112.45 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹753.39 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Securities Services",
+    "comment": "Primary revenue driver, contributing 73% of consolidated income."
+   },
+   {
+    "name": "Services to Corporates",
+    "comment": "Provides various services to listed companies."
+   },
+   {
+    "name": "Data Dissemination Fees",
+    "comment": "Revenue from providing market data."
+   },
+   {
+    "name": "Index related services",
+    "comment": "New segment following the acquisition of Asia Index Private Limited."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated EBITDA margin for FY25 was 58% compared to 38% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory changes",
+   "Technology infrastructure failure",
+   "Market volatility"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Strategic acquisitions",
+   "Market expansion"
+  ]
+ }
+}

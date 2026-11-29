@@ -1,0 +1,104 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29957_BSE_2025_2026_A_15352240_23072026103201.pdf",
+ "note": {
+  "summary": "BSE is a financial services company operating a stock exchange in India, providing platforms for equity, derivatives, debt, and mutual fund trading. In FY26, the company experienced significant growth in revenue, driven primarily by a surge in equity derivatives activity, while maintaining strong operating leverage.",
+  "business": "BSE operates a stock exchange providing services for trading in equity, equity derivatives, currency derivatives, debt instruments, and mutual funds (StAR MF). It also provides listing services, index services, and technology solutions for financial markets.",
+  "plants": "Not applicable as the company is a service-based financial exchange.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,834 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,957 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,469 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,869 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,487 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,322 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Equity Derivatives Segment (EDX)",
+    "comment": "Includes futures and options trading; experienced significant volume growth."
+   },
+   {
+    "name": "StAR MF",
+    "comment": "Mutual fund distribution platform."
+   },
+   {
+    "name": "Debt Market Segment (DMS)",
+    "comment": "Includes NDS-RST platform for corporate bonds and retail trading of NCDs."
+   },
+   {
+    "name": "Index Services",
+    "comment": "Provided by BSE Index Services Private Limited."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "BSE Sensex Next 30 index derivatives",
+   "BSE Focused Midcap Index derivatives"
+  ],
+  "exits": [
+   "BSE Institute Limited (divested May 1, 2025)",
+   "EBIX Insuretech Private Limited (divested December 8, 2025)"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand for equity derivatives and corporate bond trading platforms.",
+  "margins": "PBT margin on total income was 63.8% in FY26 compared to 50.7% in FY25.",
+  "customers": [
+   "Clearing Members",
+   "Stockbrokers",
+   "Foreign Portfolio Investors (FPI)",
+   "Foreign Institutional Investors (FII)",
+   "Retail investors"
+  ],
+  "competitors": [
+   "National Stock Exchange of India (NSE)"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Central Depository Services (India) Limited (Associate)",
+   "India International Exchange (IFSC) Limited"
+  ],
+  "risks": [
+   "Geopolitical conflict spillovers",
+   "Global financial market volatility",
+   "Adverse weather-related events",
+   "Regulatory changes",
+   "Actuarial risks (investment, interest rate, demographic, salary)"
+  ],
+  "themes": [
+   "Operating leverage",
+   "Digital transformation",
+   "Market share growth in corporate bonds",
+   "Growth in index-related services"
+  ]
+ }
+}

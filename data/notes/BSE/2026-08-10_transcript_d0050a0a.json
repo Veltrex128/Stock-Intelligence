@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "seq:106734029",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/BSE1_10082026115817_NSEIntimation.pdf",
+ "note": {
+  "summary": "BSE reported its best-ever quarterly results in Q1 FY27, marking 14 consecutive quarters of record revenue growth. The company saw significant expansion in transaction volumes, particularly in derivatives, and is actively expanding its market footprint through new product launches like the Focused IT Index.",
+  "business": "BSE is a financial services company operating a stock exchange, providing trading platforms for equity, derivatives, mutual funds, and debt instruments, alongside clearing and settlement services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,707 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operational Revenue",
+    "value": "₹1,566 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,046 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹873 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average Daily Turnover (Equity Cash)",
+    "value": "₹9,955 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average Daily Premium Turnover (Derivatives)",
+    "value": "₹29,615 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transaction Charges",
+    "comment": "Includes equity cash, equity derivatives, mutual fund, and clearing house segments; grew 80% to ₹1,328 Cr."
+   },
+   {
+    "name": "Other Operating Income",
+    "comment": "Includes data dissemination, co-location, and index services; grew 40% to ₹98 Cr."
+   },
+   {
+    "name": "BSE Star MF",
+    "comment": "Mutual fund distribution platform; revenue grew 20% to ₹73.3 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cash Market Share",
+    "target": "Meaningfully double-digit by beginning of calendar year 2027"
+   }
+  ],
+  "launches": [
+   "BSE Focused IT Index derivatives"
+  ],
+  "exits": [
+   "Marketing partnership with Deutsche Börse (effective Jan 1, 2027)"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand for hedging and tactical risk management in technology portfolios; robust primary market pipeline with over 250 companies seeking IPOs.",
+  "margins": "Operating EBITDA margin expanded to 67% from 65%; Net profit margin at 51%.",
+  "customers": [
+   "Retail investors",
+   "Foreign Portfolio Investors (FPIs)",
+   "SME issuers"
+  ],
+  "competitors": [
+   "NSE"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Deutsche Börse"
+  ],
+  "risks": [
+   "Regulatory fees",
+   "Clearing and unsettlement expenses",
+   "RBI circulars impacting growth",
+   "Provision for bad debts"
+  ],
+  "themes": [
+   "Digitalization of capital markets",
+   "Retail participation expansion",
+   "Product innovation in derivatives",
+   "Self-sustaining domestic market growth"
+  ]
+ }
+}

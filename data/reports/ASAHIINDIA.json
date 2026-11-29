@@ -1,0 +1,300 @@
+{
+ "symbol": "ASAHIINDIA",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991267970,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ASAHIINDIA_03112026190543_IPPR_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30786_ASAHIINDIA_2025_2026_U_23124675_28082026172513.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27515_ASAHIINDIA_2024_2025_A_19082025235537.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24935_ASAHIINDIA_2023_2024_13082024233416.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASAHIINDIA",
+  "name": "Asahi India Glass Limited",
+  "sector": "Automobile and Auto Components · Auto Components",
+  "oneLiner": "Integrated glass manufacturer providing automotive, architectural, and consumer glass solutions for vehicles and construction industries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Income",
+    "value": "₹1,591 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹351.4 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹167.3 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "22.1%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Asahi India Glass is a dominant player in the Indian automotive glazing market, leveraging deep vertical integration and capacity expansion to serve major OEMs. The company operates across the value chain from float glass manufacturing to specialized automotive and architectural glass fabrication. Growth is driven by the premiumization of the Indian automotive sector and strategic investments in new manufacturing facilities like Patan and Soniyana.",
+   "howMoney": "Revenue is generated through the sale of automotive glass (glazing for passenger/commercial vehicles) and architectural/float glass products to construction and industrial sectors.",
+   "customers": "Major automotive OEMs including Maruti Suzuki, M&M, Toyota, KIA Motors, and Ashok Leyland, alongside construction and white goods manufacturers.",
+   "moat": "Market leadership with approximately 80% share in the passenger car automotive glass segment, supported by deep localization and integrated manufacturing capabilities."
+  },
+  "segments": [
+   {
+    "name": "Automotive Glass",
+    "offerings": "Glazing solutions for passenger cars, commercial vehicles, railways, and off-highway applications.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Benefited from 12 new car model launches in Q2 FY27."
+   },
+   {
+    "name": "Float Glass",
+    "offerings": "Float glass and architectural glass solutions.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Driven by better product mix and full capacity utilization at F2 plant."
+   },
+   {
+    "name": "Others",
+    "offerings": "Consumer glass and other specialized glass products.",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": ""
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Silica sand, soda ash, and other minerals",
+    "role": "partner",
+    "players": "Global and domestic suppliers"
+   },
+   {
+    "stage": "Float Glass Manufacturing",
+    "what": "Production of base glass sheets",
+    "role": "in-house",
+    "players": "AIS (Soniyana, Taloja plants)"
+   },
+   {
+    "stage": "Glass Processing",
+    "what": "Tempering, laminating, and value-added coating",
+    "role": "in-house",
+    "players": "AIS (Patan, Chennai, Roorkee plants)"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Distribution to OEMs and aftermarket",
+    "role": "in-house",
+    "players": "11 advanced warehouses"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Installation in vehicles or buildings",
+    "role": "not present",
+    "players": "OEM assembly lines, construction contractors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global mineral suppliers"
+   ],
+   "customers": [
+    "Maruti Suzuki",
+    "M&M",
+    "Toyota",
+    "KIA Motors",
+    "Ashok Leyland",
+    "Whirlpool India"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese float glass manufacturers",
+     "note": "Threat of dumping low-quality glass in the ASEAN/Indian region"
+    }
+   ],
+   "partners": [
+    "Automotive OEMs"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Import Dumping Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Energy Cost Volatility",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4340.6,
+    "ebitda": 747.2,
+    "pat": 325.1,
+    "ebitdaMargin": 17.2,
+    "highlights": [
+     "Implementation of Step Up strategy",
+     "Focus on deep localization"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4594.2,
+    "ebitda": 766.0,
+    "pat": 371.3,
+    "ebitdaMargin": 16.7,
+    "highlights": [
+     "Focus on safety-focused glazing",
+     "Infrastructure and capacity investment"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4668.0,
+    "ebitda": 917.0,
+    "pat": 330.0,
+    "ebitdaMargin": 19.6,
+    "highlights": [
+     "Commissioning of Soniyana float glass plant",
+     "Strengthening balance sheet via QIP"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Capacity expansion phase",
+    "to": "Operational stabilization and deleveraging",
+    "why": "Completion of major float glass projects and QIP fundraise"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "FRG (Fire Rated Glass) plant",
+    "detail": "Operationalized new manufacturing facility"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Automotive Glass Segment",
+    "why": "Maintained ~80% market share in passenger vehicles and benefited from premiumization"
+   },
+   {
+    "item": "Float Glass Segment",
+    "why": "F2 and F3 plants operating at high capacity with improved realizations"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Automotive Glass Margins",
+    "why": "Operating margins compressed from 12.05% in FY25 to 10.90% in FY26"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Premiumization",
+    "said": "Driving growth in automotive glass segment",
+    "status": "recurring"
+   },
+   {
+    "theme": "Vertical Integration",
+    "said": "Core strategy for cost efficiency",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Expansion",
+    "said": "Commissioning of Patan and Chennai facilities",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capex FY25",
+    "target": "₹1,500 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹901 Cr in FY24; ₹666 Cr in FY26",
+   "balanceSheet": "Strengthened via September 2025 QIP",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Float glass realizations",
+    "why": "Key driver for Architectural glass profitability"
+   },
+   {
+    "metric": "Energy costs",
+    "why": "High impact on manufacturing margins"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Dumping of low-quality float glass from Chinese manufacturers",
+    "sev": "high"
+   },
+   {
+    "risk": "Inflationary pressure on logistics and energy",
+    "sev": "med"
+   }
+  ],
+  "bull": "Dominant 80% market share in automotive glass combined with successful capacity expansion in float glass provides strong operating leverage.",
+  "bear": "High sensitivity to raw material/energy costs and potential margin erosion from low-cost Chinese imports in the float glass segment.",
+  "basis": "Built by an AI model from 4 filings (Q2 FY27 presentation, FY26 Annual Report, FY25 Annual Report, FY24 Annual Report).",
+  "confidence": "high"
+ }
+}

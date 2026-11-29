@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106842649",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ASAHIINDIA_03112026190543_IPPR_sd.pdf",
+ "note": {
+  "summary": "Asahi India Glass reported strong Q2 FY27 performance with a 36.9% YoY revenue growth to ₹1,591 Cr and EBITDA margin expansion to 22.1%. The company benefited from robust passenger vehicle demand and improved float glass realizations, while commissioning new capacity at Patan and Chennai.",
+  "business": "Asahi India Glass Limited is an integrated glass company manufacturing automotive glass, float glass, and architectural glass solutions for the automotive and construction industries.",
+  "plants": "The company operates 15 manufacturing units and 11 advanced warehouses across India, including key facilities in Patan (tempered operations), Chennai (laminated capacity), Soniyana (F3 float plant), Taloja, and Roorkee.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹1,591 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹351.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹167.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Total Income",
+    "value": "₹3,010.1 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive Glass",
+    "comment": "Revenue of ₹1,065.9 Cr in Q2 FY27; benefited from passenger vehicle demand and 12 new car model launches."
+   },
+   {
+    "name": "Float Glass",
+    "comment": "Revenue of ₹608.1 Cr in Q2 FY27; driven by better product mix and F2 operating at full capacity."
+   },
+   {
+    "name": "Others",
+    "comment": "Revenue of ₹244.3 Cr in Q2 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Supported OEM customers with 12 new car model launches during the quarter"
+  ],
+  "exits": [],
+  "capex": "Significant resources invested in expanding manufacturing capacities, including Phase III tempered operations at Patan and expanded laminated capacities at Chennai.",
+  "orderBook": null,
+  "demand": "Sustained demand backed by growth and premiumization of the automotive industry in India.",
+  "margins": "EBITDA margin expanded to 22.1% in Q2 FY27 from 17.1% in Q2 FY26; PAT margin steady at 10.5%.",
+  "customers": [
+   "Maruti Suzuki",
+   "TELCO",
+   "M&M",
+   "Toyota"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Inflationary pressure on logistics, manpower, and consumables",
+   "Elevated energy costs"
+  ],
+  "themes": [
+   "Premiumization",
+   "Vertical integration",
+   "Renewable energy procurement",
+   "Capacity expansion"
+  ]
+ }
+}

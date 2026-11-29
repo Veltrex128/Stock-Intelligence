@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27515_ASAHIINDIA_2024_2025_A_19082025235537.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27515_ASAHIINDIA_2024_2025_A_19082025235537.pdf",
+ "note": {
+  "summary": "Asahi India Glass Limited is a leading manufacturer of automotive and architectural glass solutions in India. The company serves major vehicle manufacturers and construction sectors, focusing on safety-focused glazing and value-added glass products.",
+  "business": "The company manufactures and supplies automotive glass (for passenger cars, commercial vehicles, railways, and off-highway applications) and architectural glass (float glass and value-added glass products).",
+  "plants": "The company operates multiple manufacturing facilities across India, though specific plant locations and total production capacity in units are not explicitly disclosed in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,594.25 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,340.59 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹371.27 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹327.98 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive Glass",
+    "comment": "Revenue of ₹2,989.72 Cr in FY25; provides glazing solutions for vehicles."
+   },
+   {
+    "name": "Architectural Glass",
+    "comment": "Revenue of ₹1,266.55 Cr in FY25; includes float glass and value-added glass products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company continues to invest in infrastructure and capacity, supported by broader industry trends in domestic capital expenditure.",
+  "orderBook": "",
+  "demand": "Demand is driven by the automotive sector and infrastructure development in India.",
+  "margins": "The Automotive Glass SBU reported an operating profit of ₹360.33 Cr, while the Architectural Glass SBU reported ₹200.82 Cr for FY25.",
+  "customers": [
+   "Maruti Suzuki India Ltd.",
+   "Ashok Leyland",
+   "KIA Motors",
+   "Whirlpool India Ltd.",
+   "Honda Cars India Ltd."
+  ],
+  "competitors": [
+   "Chinese float glass manufacturers (identified as a dumping threat in the ASEAN region)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Foreign currency risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Credit risk",
+   "Dumping of low-quality float glass from Chinese companies",
+   "Fluctuating raw material costs"
+  ],
+  "themes": [
+   "AtmaNirbhar",
+   "ESG",
+   "Safety-focused glazing",
+   "Operational efficiency"
+  ]
+ }
+}

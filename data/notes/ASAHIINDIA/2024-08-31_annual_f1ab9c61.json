@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24935_ASAHIINDIA_2023_2024_13082024233416.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24935_ASAHIINDIA_2023_2024_13082024233416.pdf",
+ "note": {
+  "summary": "Asahi India Glass Limited is a leading manufacturer of automotive, architectural, and consumer glass in India. The company is currently implementing a 'Step Up' strategy focusing on deep localization and capacity expansion in the automotive segment.",
+  "business": "Manufacturing of automotive glass, architectural glass, and consumer glass.",
+  "plants": "2 new Float plants (starting), FRG (fire rated glass) plant (operational); capacity: null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,340.59 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,018.76 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹747.22 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹811.24 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹325.05 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹361.67 Cr",
+    "period": "FY23 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive Glass",
+    "comment": "Captures ~75% market share in passenger car segment; focuses on high value-added products and premiumization."
+   },
+   {
+    "name": "Architectural Glass",
+    "comment": ""
+   },
+   {
+    "name": "Consumer Glass",
+    "comment": ""
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capex",
+    "target": "~₹1,500 Crs in FY 2024-25"
+   }
+  ],
+  "launches": [
+   "FRG (fire rated glass) plant"
+  ],
+  "exits": [],
+  "capex": "₹901 Cr in FY 2023-24",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Automobile manufacturers (passenger vehicles, commercial vehicles, trucks, buses, railways, metros, tractors, off-highway vehicles, three wheelers)",
+   "White goods segment"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Surge in imports at dumping prices",
+   "Addition to capacity in India",
+   "Cost increases in raw materials and energy",
+   "Margins compression",
+   "Global protectionism",
+   "Mid-East War",
+   "Ukraine War"
+  ],
+  "themes": [
+   "Step Up",
+   "Premiumization",
+   "Deep localization program"
+  ]
+ }
+}

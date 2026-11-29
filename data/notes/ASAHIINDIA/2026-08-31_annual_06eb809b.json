@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30786_ASAHIINDIA_2025_2026_U_23124675_28082026172513.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30786_ASAHIINDIA_2025_2026_U_23124675_28082026172513.pdf",
+ "note": {
+  "summary": "Asahi India Glass (AIS) is a leading automotive and architectural glass manufacturer in India. During FY26, the company focused on expanding its manufacturing capacity, including the commissioning of the Soniyana float glass plant, while strengthening its balance sheet through a September 2025 QIP.",
+  "business": "Asahi India Glass Limited is an integrated glass solutions company primarily engaged in the manufacturing of automotive glass and architectural glass products.",
+  "plants": "The company operates multiple facilities, including the newly commissioned Soniyana float glass plant (F3).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,668 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,312 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹917 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹766 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹330 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹389 Cr",
+    "period": "FY25 Standalone"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive Glass",
+    "comment": "Recorded sales of ₹3,369.31 Cr with a market share of approximately 80%."
+   },
+   {
+    "name": "Architectural Glass",
+    "comment": "Recorded revenue of ₹1,261.95 Cr, supported by the new Soniyana float glass plant."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹666.26 Cr invested during FY26.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Automotive Glass operating margin was 10.90% in FY26 compared to 12.05% in FY25.",
+  "customers": [
+   "OEM customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Input cost pressures",
+   "Foreign exchange movements",
+   "Stabilisation of recently expanded operations"
+  ],
+  "themes": [
+   "Vertical integration",
+   "Deleveraging",
+   "ESG-linked procurement",
+   "Green-fund projects"
+  ]
+ }
+}

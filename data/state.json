@@ -828,5 +828,15 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:24:21+00:00"
+ },
+ "ASAHIINDIA": {
+  "seen": {
+   "seq:106842649": "2026-11-03_presentation_6e9edaf2.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30786_ASAHIINDIA_2025_2026_U_23124675_28082026172513.pdf": "2026-08-31_annual_06eb809b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27515_ASAHIINDIA_2024_2025_A_19082025235537.pdf": "2025-08-31_annual_ce8a9684.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24935_ASAHIINDIA_2023_2024_13082024233416.pdf": "2024-08-31_annual_f1ab9c61.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:27:41+00:00"
  }
 }

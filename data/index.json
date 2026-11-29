@@ -2182,6 +2182,43 @@
   "file": "ARVIND"
  },
  {
+  "symbol": "ASAHIINDIA",
+  "industry": "Automobile and Auto Components",
+  "name": "Asahi India Glass Limited",
+  "oneLiner": "Integrated glass manufacturer providing automotive, architectural, and consumer glass solutions for vehicles and construction industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Vertical Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Import Dumping Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Energy Cost Volatility",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795991267970,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASAHIINDIA"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,343 @@
+{
+ "symbol": "BAJAJ-AUTO",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795993938951,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_27072026164331_Transcript_of_Earning_Conference_Call_Q1_FY27.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q3 FY26",
+   "filed": "2026-03-26",
+   "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_26032026124122_SE_BMAG_PR_Annual_Report_Mar_26_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BAJAJ-AUTO",
+  "name": "Bajaj Auto Limited",
+  "sector": "Automobile · Auto Components",
+  "oneLiner": "Leading manufacturer of motorcycles, three-wheelers, and electric vehicles with a strong global export presence and premium brand portfolio.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹20,000 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹4,172 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹3,354 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Export Volume",
+    "value": "780,000 units",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "20.9%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bajaj Auto operates as a diversified automotive manufacturer with a focus on premium motorcycles, electric two-wheelers, and three-wheelers. The company leverages strategic partnerships with KTM and Triumph to drive premiumization while scaling its Chetak EV brand. Financial performance is supported by strong export volumes and operating leverage, complemented by vehicle financing services.",
+   "howMoney": "Revenue is generated through the sale of motorcycles, three-wheelers, and electric vehicles in domestic and international markets, supplemented by spare parts sales and vehicle financing.",
+   "customers": "Everyday commuters, delivery personnel, and retail consumers across India and international markets in LATAM and MENA.",
+   "moat": "Dominant market share in three-wheelers (90% in CNG passenger), strong brand equity in premium segments (Pulsar, KTM, Triumph), and successful scaling of EV infrastructure."
+  },
+  "segments": [
+   {
+    "name": "Motorcycles",
+    "offerings": "Pulsar, Boxer, KTM, Triumph, Husqvarna, GASGAS",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Strong growth in 150cc+ segment and premium pro-biking."
+   },
+   {
+    "name": "Three-Wheelers",
+    "offerings": "CNG passenger and cargo vehicles",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Maintains 90% market share in CNG passenger segment."
+   },
+   {
+    "name": "Electric Vehicles",
+    "offerings": "Chetak, electric three-wheelers",
+    "sharePct": 30,
+    "trend": "up",
+    "note": "Chetak brand grew 80% YoY; achieving double-digit EBITDA margins."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel, aluminum, rubber, electronic components",
+    "role": "partner",
+    "players": "Global and domestic commodity suppliers"
+   },
+   {
+    "stage": "R&D and Design",
+    "what": "Product engineering for ICE and EV platforms",
+    "role": "in-house",
+    "players": "Bajaj Auto R&D, KTM/Triumph collaboration"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Assembly of motorcycles and three-wheelers",
+    "role": "in-house",
+    "players": "Bajaj Auto manufacturing facilities"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Logistics to dealerships",
+    "role": "partner",
+    "players": "Regional distributors and dealers"
+   },
+   {
+    "stage": "Financing",
+    "what": "Vehicle loans for customers",
+    "role": "in-house",
+    "players": "Bajaj Auto Consumer Lending (BACL)"
+   },
+   {
+    "stage": "After-sales",
+    "what": "Spare parts and maintenance",
+    "role": "in-house",
+    "players": "Authorized service centers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global commodity suppliers",
+    "Electronic component manufacturers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "Delivery boys",
+    "International distributors"
+   ],
+   "competitors": [
+    {
+     "name": "Not specified",
+     "note": "Company filings do not explicitly name direct competitors."
+    }
+   ],
+   "partners": [
+    "KTM",
+    "Triumph",
+    "J.P. Morgan SE",
+    "HSBC",
+    "DBS Bank Limited",
+    "MUFG Bank Ltd"
+   ],
+   "regulators": [
+    "Ministry of Road Transport and Highways",
+    "Automotive Research Association of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "EV scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Export growth",
+    "kind": "pos"
+   },
+   {
+    "t": "PLI incentive benefits",
+    "kind": "pos"
+   },
+   {
+    "t": "Hyperinflationary environment",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity constraints",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 44870.0,
+    "ebitda": 8825.0,
+    "pat": 7708.0,
+    "ebitdaMargin": 19.7,
+    "highlights": [
+     "Record financial performance",
+     "Launch of Triumph Speed 400 and Scrambler 400X",
+     "Export recovery in H2"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 50995.0,
+    "ebitda": 10101.0,
+    "pat": 7325.0,
+    "ebitdaMargin": 19.8,
+    "highlights": [
+     "Strong domestic demand",
+     "Continued focus on premiumization and EV transition"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 62905.0,
+    "ebitda": 12019.0,
+    "pat": 10744.0,
+    "ebitdaMargin": 19.1,
+    "highlights": [
+     "Record consolidated revenue",
+     "Successful restructuring of Bajaj Mobility AG",
+     "Strong Chetak EV growth"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional ICE motorcycle focus",
+    "to": "Diversified premium and EV-led portfolio",
+    "why": "Strategic pivot to capture higher margins in premium segments and capitalize on EV adoption"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Triumph Speed 400, Scrambler 400X",
+    "detail": "Entry into premium mid-size motorcycle segment"
+   },
+   {
+    "fy": "FY26",
+    "item": "KTM 990 RC R, 1390 Super Adventure S Evo",
+    "detail": "High-performance global motorcycle launches"
+   },
+   {
+    "fy": "FY27",
+    "item": "Boxer 125 heavy-duty, Adventure 350, Duke 250",
+    "detail": "Expansion of premium and utility motorcycle range"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "MV Agusta, KTM X-Bow, Bicycle segment",
+    "detail": "Divestment/exit as part of Bajaj Mobility AG restructuring"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Electric Vehicles (Chetak)",
+    "why": "Rapid scaling and double-digit EBITDA margins"
+   },
+   {
+    "item": "Three-Wheelers",
+    "why": "Dominant market share (90% in CNG passenger)"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Financing segment",
+    "why": "Reported losses in FY24"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Premiumization",
+    "said": "Strong growth in 150cc+ and Pro-Biking segments",
+    "status": "recurring"
+   },
+   {
+    "theme": "PLI Incentive",
+    "said": "Significant margin support for EV segment",
+    "status": "new"
+   },
+   {
+    "theme": "Export recovery",
+    "said": "Highest-ever quarterly export revenue in Q2 FY27",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EV PLI Incentive",
+    "target": "18% for H2 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Exports",
+    "target": "250,000 units per month",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹500 Cr (FY26) to ₹800 Cr (FY24)",
+   "balanceSheet": "Strong cash position with surplus management",
+   "dividends": "Active shareholder returns via dividends and buybacks",
+   "mna": "Restructuring of Bajaj Mobility AG"
+  },
+  "watch": [
+   {
+    "metric": "EBITDA Margin",
+    "why": "Indicator of operating leverage and PLI benefit efficacy"
+   },
+   {
+    "metric": "Export Volumes",
+    "why": "Key driver of record revenue growth"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Hyperinflationary cost environment",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical uncertainties",
+    "sev": "med"
+   }
+  ],
+  "bull": "Sustained margin expansion through EV scale and premiumization, coupled with record export volumes.",
+  "bear": "Capacity constraints and potential margin erosion from hyperinflationary commodity costs.",
+  "basis": "Built by an AI model from 5 filings (Q2 FY27, Q1 FY27, FY26 Annual, Q3 FY26 Press, FY24 Annual).",
+  "confidence": "high"
+ }
+}

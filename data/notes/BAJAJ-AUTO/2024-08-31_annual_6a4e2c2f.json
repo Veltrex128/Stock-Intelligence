@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf",
+ "note": {
+  "summary": "Bajaj Auto is a leading Indian manufacturer of motorcycles and three-wheelers, achieving record financial performance in FY2024. The company has successfully expanded its market share in both domestic and international segments through a diverse product portfolio including premium bikes and electric vehicles.",
+  "business": "Bajaj Auto manufactures and sells motorcycles, three-wheelers, and electric vehicles, operating in both domestic and international markets.",
+  "plants": "The company operates multiple manufacturing facilities for motorcycles and three-wheelers, though specific capacity figures per plant are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹44,870 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹36,455 Cr",
+    "period": "FY23 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,825 Cr",
+    "period": "FY24 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,551 Cr",
+    "period": "FY23 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹7,708 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,060 Cr",
+    "period": "FY23 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Core business involving motorcycles, three-wheelers, and electric vehicles."
+   },
+   {
+    "name": "Financing",
+    "comment": "Newer segment reporting a loss of ₹25 Cr in FY24."
+   },
+   {
+    "name": "Investment and others",
+    "comment": "Includes surplus cash management and other non-automotive activities."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Triumph Speed 400",
+   "Triumph Scrambler 400X"
+  ],
+  "exits": [],
+  "capex": "₹800 Cr",
+  "orderBook": "",
+  "demand": "Strong domestic demand with double-digit growth for eight consecutive quarters; exports faced macroeconomic challenges but recovered in the second half.",
+  "margins": "Operating EBITDA margin at 19.7%, up 180 basis points YoY.",
+  "customers": [
+   "Domestic retail consumers",
+   "International distributors in LATAM and MENA regions"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Macroeconomic conditions in overseas markets",
+   "Fluctuations in raw material costs",
+   "Sensitivity to interest rate and salary escalation changes"
+  ],
+  "themes": [
+   "Premiumization",
+   "Electric Vehicle transition",
+   "Export recovery",
+   "Shareholder returns"
+  ]
+ }
+}

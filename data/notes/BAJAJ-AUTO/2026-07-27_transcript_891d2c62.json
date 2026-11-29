@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106711969",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_27072026164331_Transcript_of_Earning_Conference_Call_Q1_FY27.pdf",
+ "note": {
+  "summary": "Bajaj Auto delivered a record-breaking Q1 FY27 with all-time high volumes of 1.4 million units and revenue of ₹17,244 Cr. The company achieved strong growth across its electric vehicle, export, and premium motorcycle segments, maintaining a 20.9% EBITDA margin despite inflationary pressures.",
+  "business": "Manufacturer of motorcycles, three-wheelers, and electric two-wheelers, with significant operations in exports and vehicle financing.",
+  "plants": "Capacity constraints mentioned for certain models in India and overseas; specific plant locations not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹17,244 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,596 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹3,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹21,689 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹3,226 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "BACL Assets Under Management",
+    "value": "₹20,000 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electric Vehicles",
+    "comment": "30% of domestic revenue; Chetak brand grew 80% YoY."
+   },
+   {
+    "name": "Exports",
+    "comment": "40% of total revenue; 732,000 units exported in Q1."
+   },
+   {
+    "name": "Pro-Biking",
+    "comment": "Includes KTM and Triumph; domestic volumes nearly 40,000 units."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Exports",
+    "target": "Pass 250,000 units per month"
+   }
+  ],
+  "launches": [
+   "Two new brands in the 125cc segment"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Robust demand across ICE and EV segments, particularly in exports and premium motorcycles (150cc-400cc).",
+  "margins": "20.9% EBITDA margin, up 10 basis points sequentially.",
+  "customers": [
+   "Delivery boys",
+   "Everyday commuters"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Hyperinflationary commodity environment",
+   "Capacity constraints",
+   "Market volatility"
+  ],
+  "themes": [
+   "Electric mobility growth",
+   "Premiumization",
+   "Export market expansion",
+   "Financial services scaling"
+  ]
+ }
+}

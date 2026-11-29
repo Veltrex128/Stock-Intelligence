@@ -1095,5 +1095,23 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:11:01+00:00"
+ },
+ "BAGMANE": {
+  "seen": {},
+  "fails": {},
+  "checked": "2026-11-29T23:11:15+00:00"
+ },
+ "BAJAJ-AUTO": {
+  "seen": {
+   "seq:106839855": "2026-11-02_transcript_aded50c6.json",
+   "seq:106711969": "2026-07-27_transcript_891d2c62.json",
+   "seq:106569182": "2026-03-26_press_88012278.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf": "2026-08-31_annual_b5d09d48.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24163_BAJAJ-AUTO_2023_2024_2106202418557.pdf": "2024-08-31_annual_6a4e2c2f.json"
+  },
+  "fails": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_26883_BAJAJ-AUTO_2024_2025_A_12072025202033.pdf": 1
+  },
+  "checked": "2026-11-29T23:12:12+00:00"
  }
 }

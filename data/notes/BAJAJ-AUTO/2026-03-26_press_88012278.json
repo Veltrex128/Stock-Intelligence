@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "seq:106569182",
+ "kind": "press",
+ "q": "Q3 FY26",
+ "filed": "2026-03-26",
+ "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_26032026124122_SE_BMAG_PR_Annual_Report_Mar_26_Signed.pdf",
+ "note": {
+  "summary": "Bajaj Auto's subsidiary, Bajaj Mobility AG (formerly PIERER Mobility AG), reported a successful turnaround in 2025 following intensive restructuring, achieving a net profit of ₹5,900 Cr. The company significantly reduced debt and inventory while securing new financing to support future growth in 2026.",
+  "business": "Global leader in premium motorcycles and holding company of KTM AG, managing brands including KTM, Husqvarna Motorcycles, and GASGAS.",
+  "plants": "Headquartered in Austria; global production and sales organization.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹10,090 Cr",
+    "period": "FY 2025"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,740 Cr",
+    "period": "FY 2025"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹5,900 Cr",
+    "period": "FY 2025"
+   },
+   {
+    "metric": "EBIT",
+    "value": "₹7,480 Cr",
+    "period": "FY 2025"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Motorcycles",
+    "comment": "Focus on high-performance racing, street, offroad, and travel-oriented models."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Profitability",
+    "target": "Improvement through efficiency gains and streamlined structures"
+   }
+  ],
+  "launches": [
+   "KTM 990 RC R",
+   "KTM 1390 Super Adventure S Evo",
+   "New LC4 models",
+   "Updated Husqvarna 701 models"
+  ],
+  "exits": [
+   "MV Agusta",
+   "KTM X-Bow",
+   "Bicycle segment"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong recovery in H2 2025 with retail sales increasing by 60% compared to H1; Q1 2026 sales volume is more than double the previous year.",
+  "margins": null,
+  "customers": [
+   "Global rider base in over 70 countries"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "J.P. Morgan SE",
+   "HSBC",
+   "DBS Bank Limited",
+   "MUFG Bank Ltd",
+   "interwetten.news"
+  ],
+  "risks": [
+   "Geopolitical uncertainties"
+  ],
+  "themes": [
+   "Restructuring",
+   "Refinancing",
+   "Motorsport dominance",
+   "Inventory reduction"
+  ]
+ }
+}

@@ -3000,6 +3000,43 @@
   "file": "BSE"
  },
  {
+  "symbol": "BAJAJ-AUTO",
+  "industry": "Automobile and Auto Components",
+  "name": "Bajaj Auto Limited",
+  "oneLiner": "Leading manufacturer of motorcycles, three-wheelers, and electric vehicles with a strong global export presence and premium brand portfolio.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "EV scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Export growth",
+    "kind": "pos"
+   },
+   {
+    "t": "PLI incentive benefits",
+    "kind": "pos"
+   },
+   {
+    "t": "Hyperinflationary environment",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity constraints",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795993938951,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJAJ-AUTO"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

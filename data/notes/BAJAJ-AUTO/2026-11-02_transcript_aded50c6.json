@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106839855",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_02112026165236_Transcript_of_Earning_Conference_Call_Q2_FY27.pdf",
+ "note": {
+  "summary": "Bajaj Auto reported record-breaking Q2 FY27 performance with revenue exceeding ₹20,000 Cr and EBITDA surpassing ₹4,000 Cr, driven by strong growth in exports and the premium motorcycle and EV segments. The company achieved its highest-ever quarterly export revenue and continues to see margin expansion through operating leverage and PLI incentives.",
+  "business": "Automobile and auto components manufacturer, specializing in motorcycles, three-wheelers, and electric vehicles.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹20,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,172 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹3,354 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Export Volume",
+    "value": "780,000 units",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Spares Revenue",
+    "value": "₹2,000 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Motorcycles",
+    "comment": "Strong growth in 150cc+ segment; 125cc segment market share recovery ongoing."
+   },
+   {
+    "name": "Three-Wheelers",
+    "comment": "90% market share in CNG passenger vehicles; 50% in cargo segment."
+   },
+   {
+    "name": "Electric Vehicles",
+    "comment": "Chetak and electric 3-wheelers showing double-digit EBITDA margins."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EV PLI Incentive Rate",
+    "target": "18% for H2 FY27"
+   }
+  ],
+  "launches": [
+   "Boxer 125 heavy-duty upgrade",
+   "Adventure 350",
+   "Duke 250"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Double-digit growth expected for Sep-Dec period; festive registrations grew 10% in initial 16 days.",
+  "margins": "EBITDA margin held steady at 20.9%.",
+  "customers": [],
+  "competitors": [
+   "Not specified"
+  ],
+  "suppliers": [],
+  "partners": [
+   "KTM",
+   "Triumph"
+  ],
+  "risks": [
+   "Hyperinflationary cost environment",
+   "Challenging operating environment"
+  ],
+  "themes": [
+   "Export growth",
+   "Premiumization",
+   "Electric vehicle scaling",
+   "PLI incentive benefits"
+  ]
+ }
+}

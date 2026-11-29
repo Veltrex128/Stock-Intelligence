@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29442_BAJAJ-AUTO_2025_2026_A_23800060_25062026131543.pdf",
+ "note": {
+  "summary": "Bajaj Auto Limited is a leading Indian automobile manufacturer specializing in motorcycles and three-wheelers. In FY2026, the company achieved record financial performance with consolidated revenue of ₹62,905 Cr and a robust EBITDA margin of 20.5%.",
+  "business": "Bajaj Auto manufactures and sells motorcycles, three-wheelers, and electric vehicles (EVs) under brands like Pulsar, Chetak, KTM, and Triumph, while also maintaining a significant export presence.",
+  "plants": "The report does not specify individual plant locations or total production capacity in units.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹62,905 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹50,995 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Standalone)",
+    "value": "₹12,019 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Standalone)",
+    "value": "₹10,101 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹10,744 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹7,325 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Includes motorcycles, three-wheelers, and commercial vehicles."
+   },
+   {
+    "name": "Financial Services",
+    "comment": "Included in consolidated revenue from contracts with customers."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹500 Cr",
+  "orderBook": null,
+  "demand": "Domestic motorcycle industry grew 6.6% in FY2026; domestic three-wheeler market remains strong with 73.8% market share.",
+  "margins": "EBITDA margin at 20.5% for FY2026.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "KTM",
+   "Triumph"
+  ],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk (including foreign exchange risk)"
+  ],
+  "themes": [
+   "Electric Vehicle growth (Chetak)",
+   "Export market expansion",
+   "Shareholder returns via dividend and buyback"
+  ]
+ }
+}

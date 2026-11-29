@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106440613",
+ "kind": "transcript",
+ "q": "Q2 FY26",
+ "filed": "2025-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKYLAMINE_12112025222047_finalfileforbse.pdf",
+ "note": {
+  "summary": "Alkyl Amines reported a subdued first half for FY26 due to demand pressures, geopolitical actions by the US, and aggressive Chinese competition affecting both domestic and export markets. Despite flat topline revenue, the company managed margins to maintain profitability. Volume growth is expected to remain below the normal 10% to 15% range for the full year.",
+  "business": "Manufacture of aliphatic amines, amine derivatives, and other specialty chemicals including acetonitrile.",
+  "plants": "Kurkumbh (Capex ongoing for a new product); Acetonitrile plant with ~30,000 tons capacity.",
+  "numbers": [
+   {
+    "metric": "Direct US export exposure",
+    "value": "4%",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Direct US export share of total sales",
+    "value": "1%",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "New product capital expenditure",
+    "value": "₹120 Cr",
+    "period": "FY26-27"
+   },
+   {
+    "metric": "Asset turnover ratio for new product capacity",
+    "value": "1.5",
+    "period": ""
+   },
+   {
+    "metric": "Acetonitrile plant capacity utilization",
+    "value": "60%-70%",
+    "period": ""
+   },
+   {
+    "metric": "Total methylamine market capacity",
+    "value": "1,50,000 tons",
+    "period": ""
+   },
+   {
+    "metric": "Total methylamine market demand",
+    "value": "80,000 to 90,000 tons",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Methylamines",
+    "comment": "Impacted more than ethylamines due to merchant market overhang and capacity additions including Aarti Drugs."
+   },
+   {
+    "name": "Ethylamines",
+    "comment": "Largely focused domestically with marginal impact, though pharma customers have some global demand impact."
+   },
+   {
+    "name": "Acetonitrile",
+    "comment": "Prices improved marginally but challenged by Chinese price drops; potential demand tied to new drug launches like GLP-1 (semaglutide)."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New product at Kurkumbh with commercialization expected in Q1 FY27"
+  ],
+  "exits": [],
+  "capex": "₹120 Cr for the Kurkumbh project with mechanical completion expected in February-March 2026.",
+  "orderBook": "",
+  "demand": "Subdued across agrochemical, pharmaceutical, and other industries due to geopolitical pressures and US tariff impacts.",
+  "margins": "Managed to retain profitability despite flat topline and price pressures.",
+  "customers": [
+   "Pharma customers"
+  ],
+  "competitors": [
+   "Chinese competitors",
+   "Aarti Drugs",
+   "Balaji"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "US government tariffs and geopolitical pressures",
+   "Chinese aggressive pricing and dumping",
+   "Capacity overhang in methylamines"
+  ],
+  "themes": [
+   "Demand slowdown",
+   "US tariffs",
+   "Capacity overhand",
+   "Export pressures"
+  ]
+ }
+}

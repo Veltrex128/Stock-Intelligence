@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26516_ALKYLAMINE_2024_2025_A_06062025143503.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26516_ALKYLAMINE_2024_2025_A_06062025143503.pdf",
+ "note": {
+  "summary": "Alkyl Amines Chemicals Limited reported a revenue from operations of ₹1,571.82 Cr for FY25, representing an increase from ₹1,440.61 Cr in FY24. Profit after tax also grew to ₹186.11 Cr for FY25 compared to ₹148.87 Cr in the previous fiscal year.",
+  "business": "The company is engaged in the manufacturing and selling of specialty chemicals, specifically amines and amine derivatives.",
+  "plants": "Patalganga unit has developed 5,010 m2 area for green belt and planted approx. 203+ various species of plants.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,571.82 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,440.61 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹320.89 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹265.79 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹186.11 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹148.87 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Specialty Chemicals",
+    "comment": "The company operates in only one primary business segment as per IND AS 108."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Chemical industry growth is expected to focus more on Asia.",
+  "margins": null,
+  "customers": [],
+  "competitors": [
+   "Chinese manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global competition from Chinese manufacturers in agrochemicals and pharmaceuticals sectors",
+   "Change in USA tariffs impacting volumes and margins",
+   "Volatility in input prices for raw materials and utilities",
+   "Commodity price risks and foreign exchange risks"
+  ],
+  "themes": [
+   "Specialty Chemicals"
+  ]
+ }
+}

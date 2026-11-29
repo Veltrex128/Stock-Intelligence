@@ -1,0 +1,373 @@
+{
+ "symbol": "ALKYLAMINE",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983469179,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29370_ALKYLAMINE_2025_2026_A_2570597_09062026182246.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q4 FY26",
+   "filed": "2026-05-13",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKYLAMINE_13052026131401_SETranscript.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY26",
+   "filed": "2025-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKYLAMINE_12112025222047_finalfileforbse.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26516_ALKYLAMINE_2024_2025_A_06062025143503.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24111_ALKYLAMINE_2023_2024_08062024134210.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ALKYLAMINE",
+  "name": "Alkyl Amines Chemicals Limited",
+  "sector": "Materials · Specialty Chemicals",
+  "oneLiner": "Manufactures aliphatic amines, amine derivatives, and specialty chemicals like acetonitrile, serving pharmaceuticals and agrochemicals.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Revenue from Operations",
+    "value": "₹1,535.86 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹316.30 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹180.00 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Capacity Utilization",
+    "value": "60% to 85%",
+    "sub": "FY26"
+   },
+   {
+    "label": "Planned Capex",
+    "value": "₹80 Cr to ₹90 Cr",
+    "sub": "FY27"
+   }
+  ],
+  "model": {
+   "summary": "Alkyl Amines Chemicals Limited produces specialty chemicals, aliphatic amines, and amine derivatives across multiple production sites including Kurkumbh, Dahej, and Patalganga. The company derives a significant portion of its sales from the pharmaceutical and agrochemical sectors, though its financial performance has recently faced headwinds from global competition and Chinese dumping pressures. To sustain its operations and drive future growth, the company continues to execute targeted capacity expansions, specialty chemical projects, and maintain Zero Liquid Discharge infrastructure.",
+   "howMoney": "The company monetizes by manufacturing and selling aliphatic amines, amine derivatives, and specialty chemicals (such as acetonitrile, ethylamines, and methylamines) to downstream pharmaceutical, agrochemical, and industrial customers.",
+   "customers": "Pharmaceutical and agrochemical sector customers, including global and domestic players.",
+   "moat": "Established manufacturing scale with multiple production sites featuring Zero Liquid Discharge (ZLD) infrastructure, specialized product capabilities in aliphatic amines, and a diversified product portfolio serving critical downstream industries."
+  },
+  "segments": [
+   {
+    "name": "Pharma",
+    "offerings": "Specialty chemicals, amines, and derivatives supplied to pharmaceutical applications",
+    "sharePct": 55,
+    "trend": "flat",
+    "note": "Accounts for about 50% to 60% of sales."
+   },
+   {
+    "name": "Agro",
+    "offerings": "Amines and derivatives supplied to agrochemical applications",
+    "sharePct": 17,
+    "trend": "down",
+    "note": "Accounts for about 15% to 20% of sales; impacted by monsoon and El Nino concerns."
+   },
+   {
+    "name": "Methylamines",
+    "offerings": "Methylamine products",
+    "sharePct": 0,
+    "trend": "down",
+    "note": "Margins face pressure from merchant market overhang and overcapacity."
+   },
+   {
+    "name": "Ethylamines",
+    "offerings": "Ethylamine products",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Largely focused domestically with marginal impact."
+   },
+   {
+    "name": "Acetonitrile",
+    "offerings": "Acetonitrile specialty chemical",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Challenged by Chinese price drops; anti-dumping duty expected to aid recovery."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Procurement",
+    "what": "Sourcing basic chemical raw materials and utilities",
+    "role": "in-house",
+    "players": "Various chemical suppliers"
+   },
+   {
+    "stage": "Power Generation",
+    "what": "Generating solar and renewable power for operations",
+    "role": "in-house",
+    "players": "Bhoom Solar Plant, Gujarat 3.5 MW solar plant"
+   },
+   {
+    "stage": "Manufacturing & Processing",
+    "what": "Producing aliphatic amines, amine derivatives, ethylamines, methylamines, and specialty chemicals",
+    "role": "in-house",
+    "players": "Kurkumbh, Dahej, and Patalganga plants"
+   },
+   {
+    "stage": "Environmental Management",
+    "what": "Maintaining Zero Liquid Discharge and green belt areas",
+    "role": "in-house",
+    "players": "Company ZLD infrastructure across sites"
+   },
+   {
+    "stage": "Distribution & Sales",
+    "what": "Supplying finished chemical products to domestic and export markets",
+    "role": "in-house",
+    "players": "Direct logistics and global distribution networks"
+   },
+   {
+    "stage": "End Use Application",
+    "what": "Utilization of amines in pharmaceutical and agrochemical formulations",
+    "role": "outsourced",
+    "players": "Pharmaceutical and agrochemical sector customers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Various chemical and utility providers"
+   ],
+   "customers": [
+    "Agrochemicals sector customers",
+    "Pharmaceuticals sector customers"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese manufacturers",
+     "note": "Engaged in aggressive pricing and dumping pressures in acetonitrile and other sectors"
+    },
+    {
+     "name": "Balaji Amines",
+     "note": "Domestic competitor in amines"
+    },
+    {
+     "name": "Aarti Industries",
+     "note": "Specialty chemical competitor"
+    },
+    {
+     "name": "RCF",
+     "note": "Chemical sector competitor"
+    },
+    {
+     "name": "Aarti Drugs",
+     "note": "Competitor contributing to methylamine capacity additions"
+    }
+   ],
+   "partners": [],
+   "regulators": [
+    "Government authorities handling anti-dumping duties and environmental compliance"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Zero Liquid Discharge",
+    "kind": "pos"
+   },
+   {
+    "t": "Anti-dumping Duty Acetonitrile",
+    "kind": "pos"
+   },
+   {
+    "t": "Chinese Dumping Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Methylamine Overcapacity",
+    "kind": "neg"
+   },
+   {
+    "t": "Renewable Solar Power",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1440.6,
+    "ebitda": 265.8,
+    "pat": 148.9,
+    "ebitdaMargin": 18.5,
+    "highlights": [
+     "Commissioned new Ethyl Amines plant at Kurkumbh with an investment of ₹400 Cr",
+     "Expanded solar power capacity reaching 8.5 MW total",
+     "Performance impacted by global competition and Chinese dumping of chemicals like Acetonitrile"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1571.8,
+    "ebitda": 320.9,
+    "pat": 186.1,
+    "ebitdaMargin": 20.4,
+    "highlights": [
+     "Revenue increased from ₹1,440.61 Cr in FY24 to ₹1,571.82 Cr",
+     "PAT grew to ₹186.11 Cr compared to ₹148.87 Cr in FY24",
+     "Growth driven by stable specialty chemical demand"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1535.9,
+    "ebitda": 316.3,
+    "pat": 180.0,
+    "ebitdaMargin": 20.6,
+    "highlights": [
+     "Total income down 2% and PAT down 3% due to global competition and dumping pressures",
+     "Maintained Zero Liquid Discharge capabilities across production sites",
+     "Executed specialty chemical projects and capacity expansions at Kurkumbh and Dahej"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Aggressive capacity expansion phase with large investments like the ₹400 Cr Ethyl Amines plant in FY24",
+    "to": "Cautious and moderate capital expenditure ranging between ₹80 Cr to ₹90 Cr in FY27",
+    "why": "Managed capacity overhang, particularly in methylamines, and focused on completing specific new product lines at Dahej and Kurkumbh"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "New Ethyl Amines plant",
+    "detail": "Commissioned at Kurkumbh site with an investment of ₹400 crore"
+   },
+   {
+    "fy": "FY27",
+    "item": "New product plant at Kurkumbh / Dahej",
+    "detail": "Specialty chemical project at Dahej and new product plant at Kurkumbh with mechanical completion in early 2026 and commercialization by early Q2 FY27"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Ethylamines",
+    "why": "Largely focused domestically with manageable impact despite broader market pressures"
+   },
+   {
+    "item": "Specialty chemical projects",
+    "why": "New capacity additions targeted at high-value segments like upcoming drug launches (e.g., GLP-1/semaglutide precursors)"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Methylamines",
+    "why": "Suffered from heavy merchant market overhang and overcapacity driven by domestic competitors like Aarti Drugs and general market supply"
+   },
+   {
+    "item": "Acetonitrile",
+    "why": "Impacted by high import volumes, Chinese price drops, and aggressive dumping"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Chinese Dumping and Global Competition",
+    "said": "Aggressive Chinese competition and dumping in agrochemical and pharmaceutical sectors create pricing pressure and business uncertainty.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Overhang in Methylamines",
+    "said": "Methylamine margins face pressure from overcapacity and merchant market overhang.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Anti-dumping duty on Acetonitrile",
+    "said": "Expected to aid future recovery and mitigate Chinese import pressures.",
+    "status": "new"
+   },
+   {
+    "theme": "Zero Liquid Discharge & ESG",
+    "said": "Maintains ZLD capabilities across production sites like Kurkumbh and Dahej alongside solar energy expansions.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "volume growth",
+    "target": "5% to 10% for FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹80 Cr to ₹90 Cr planned for FY27 to finish the new product plant at Dahej and engineering projects; ₹120 Cr allocated previously for the Kurkumbh project.",
+   "balanceSheet": "Maintains sufficient existing capacity with cautious capital expenditure.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Acetonitrile import volumes and anti-dumping duty implementation",
+    "why": "Crucial for pricing power and margin recovery in key derivatives."
+   },
+   {
+    "metric": "Methylamine capacity utilization and market demand balance",
+    "why": "Overcapacity in the industry puts pressure on blended realizations."
+   },
+   {
+    "metric": "Agrochemical and Pharmaceutical sector demand",
+    "why": "Sectors account for the vast majority of sales (Pharma 50-60%, Agro 15-20%)."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Global competition and dumping from Chinese manufacturers in agrochemicals and pharmaceuticals",
+    "sev": "high"
+   },
+   {
+    "risk": "Raw material price volatility and geopolitical conflicts affecting input and finished goods prices",
+    "sev": "med"
+   },
+   {
+    "risk": "Overcapacity in methylamines causing margin pressures",
+    "sev": "med"
+   },
+   {
+    "risk": "Changes in US tariffs and export market pressures",
+    "sev": "med"
+   },
+   {
+    "risk": "Environmental compliance and greenhouse gas emissions management",
+    "sev": "low"
+   }
+  ],
+  "bull": "Alkyl Amines is a leading domestic player in aliphatic amines with robust ZLD infrastructure and strategic renewable energy assets. Expected anti-dumping duties on Acetonitrile and new specialty chemical capacities coming on stream at Dahej and Kurkumbh can drive volume growth back to 5-10% and restore margin expansion.",
+  "bear": "Aggressive Chinese dumping and persistent overcapacity in methylamines from domestic competitors (such as Aarti Drugs) can keep realisations depressed. Subdued demand in key agrochemical and pharmaceutical end-markets combined with geopolitical volatility may constrain profitability and asset turnover.",
+  "basis": "This company report was built by an AI model from 5 filings (annual reports for FY24, FY25, FY26 and earnings transcripts for Q2 FY26, Q4 FY26).",
+  "confidence": "high"
+ }
+}

@@ -576,5 +576,16 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:16:26+00:00"
+ },
+ "ALKYLAMINE": {
+  "seen": {
+   "seq:106620224": "2026-05-13_transcript_cfa83e15.json",
+   "seq:106440613": "2025-11-12_transcript_67795077.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29370_ALKYLAMINE_2025_2026_A_2570597_09062026182246.pdf": "2026-08-31_annual_faaa570e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26516_ALKYLAMINE_2024_2025_A_06062025143503.pdf": "2025-08-31_annual_5b1e600f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24111_ALKYLAMINE_2023_2024_08062024134210.pdf": "2024-08-31_annual_1bbf11d9.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:17:25+00:00"
  }
 }

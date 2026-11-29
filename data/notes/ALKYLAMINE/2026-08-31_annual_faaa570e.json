@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29370_ALKYLAMINE_2025_2026_A_2570597_09062026182246.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29370_ALKYLAMINE_2025_2026_A_2570597_09062026182246.pdf",
+ "note": {
+  "summary": "Alkyl Amines Chemicals Limited reported a slight decrease in financial performance for FY26, with total income down 2% and profit after tax dropping 3% due to global competition and dumping pressures, though anti-dumping duty on Acetonitrile is expected to aid future recovery. The company maintains Zero Liquid Discharge capabilities across its production sites and is executing specialty chemical projects and capacity expansions.",
+  "business": "Manufacture of specialty chemicals, including aliphatic amines and related products.",
+  "plants": "Three production sites (including Kurkumbh and Dahej with Zero Liquid Discharge capabilities)",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,535.86 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,571.82 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹316.30 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹320.89 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹180.00 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹186.11 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Primary business segment of the company"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Specialty chemical project at Dahej expected to be commissioned by early Q2 - FY 2026-27, alongside equipment upgrades and capacity expansions at all three production sites.",
+  "orderBook": "",
+  "demand": "Impacted by global competition from Chinese manufacturers in the agrochemical and pharmaceutical sectors, leading to business uncertainty and high import volumes of Acetonitrile.",
+  "margins": "",
+  "customers": [],
+  "competitors": [
+   "Chinese manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global competition from Chinese manufacturers resulting in business uncertainty",
+   "Green House Gas Emissions / Energy Management",
+   "Environmental compliance",
+   "Suppliers Sustainability",
+   "Ethics and Governance",
+   "Human Rights and Community Relations"
+  ],
+  "themes": [
+   "Zero Liquid Discharge",
+   "Anti-dumping duty on Acetonitrile",
+   "ESG and Sustainability"
+  ]
+ }
+}

@@ -1479,6 +1479,43 @@
   "file": "ALKEM"
  },
  {
+  "symbol": "ALKYLAMINE",
+  "industry": "Chemicals",
+  "name": "Alkyl Amines Chemicals Limited",
+  "oneLiner": "Manufactures aliphatic amines, amine derivatives, and specialty chemicals like acetonitrile, serving pharmaceuticals and agrochemicals.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Zero Liquid Discharge",
+    "kind": "pos"
+   },
+   {
+    "t": "Anti-dumping Duty Acetonitrile",
+    "kind": "pos"
+   },
+   {
+    "t": "Chinese Dumping Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Methylamine Overcapacity",
+    "kind": "neg"
+   },
+   {
+    "t": "Renewable Solar Power",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795983469179,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ALKYLAMINE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

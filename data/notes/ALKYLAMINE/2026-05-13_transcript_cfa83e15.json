@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "seq:106620224",
+ "kind": "transcript",
+ "q": "Q4 FY26",
+ "filed": "2026-05-13",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKYLAMINE_13052026131401_SETranscript.pdf",
+ "note": {
+  "summary": "Alkyl Amines Chemicals Limited reported flat volumes with a minor drop, while raw material and finished goods prices rose due to geopolitical conflicts. The company anticipates normal volume growth of 5% to 10% for the next year, supported by sufficient existing capacity and cautious capital expenditure.",
+  "business": "Manufactures aliphatic amines, amine derivatives, and specialty chemicals including acetonitrile, ethylamines, and methylamines.",
+  "plants": "Plants located in regions including Dahej with capacity of 30,000 tonnes between 2 plants.",
+  "numbers": [
+   {
+    "metric": "capacity utilization",
+    "value": "60% to 85%",
+    "period": "FY26"
+   },
+   {
+    "metric": "volume growth guidance",
+    "value": "5% to 10%",
+    "period": "FY27"
+   },
+   {
+    "metric": "planned capex",
+    "value": "₹80 Cr to ₹90 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharma",
+    "comment": "Accounts for about 50% to 60% of sales."
+   },
+   {
+    "name": "Agro",
+    "comment": "Accounts for about 15% to 20% of sales."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "volume growth",
+    "target": "5% to 10%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹80 Cr to ₹90 Cr for finishing the new product plant at Dahej and engineering projects",
+  "orderBook": "",
+  "demand": "User demand remains stable currently, though potential demand destruction or challenges remain a risk if higher pricing persists; agro sector faces some monsoon and El Nino concerns.",
+  "margins": "Margins initially widen due to cheaper raw material inventories, but settle down to regular competitive levels. Methylamine margins face pressure from overcapacity.",
+  "customers": [],
+  "competitors": [
+   "Balaji Amines",
+   "Aarti Industries",
+   "RCF"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "raw material price volatility",
+   "geopolitical war impacts",
+   "demand destruction from higher pricing",
+   "overcapacity in methylamines",
+   "monsoon and El Nino concerns affecting agro sector"
+  ],
+  "themes": [
+   "pricing pressure",
+   "capacity overhang",
+   "raw material inflation"
+  ]
+ }
+}

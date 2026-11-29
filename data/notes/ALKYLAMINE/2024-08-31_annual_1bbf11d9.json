@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24111_ALKYLAMINE_2023_2024_08062024134210.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24111_ALKYLAMINE_2023_2024_08062024134210.pdf",
+ "note": {
+  "summary": "Alkyl Amines Chemicals Limited reported a consolidated (or standalone) decrease in revenue and net profit for FY24 compared to FY23, driven by global competition and Chinese dumping of chemicals like Acetonitrile. To meet growing demand, the company successfully commissioned a new Ethyl Amines plant at Kurkumbh with an investment of ₹400 crore and expanded its solar power capacity.",
+  "business": "Manufacture and sale of aliphatic amines, amine derivatives, and other specialty chemicals.",
+  "plants": "Plants located at Patalganga (MIDC Patalganga Industrial Area, Raigad, Maharashtra) and Kurkumbh (MIDC Kurkumbh Industrial Area, Pune, Maharashtra) with ZLD infrastructure. New Ethyl Amines plant at Kurkumbh commissioned with an investment of ₹400 crore. Also operates a Bhoom Solar Plant and a 3.5 MW solar power plant in Gujarat (total solar capacity reached 8.5 MW).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,441 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,683 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹266 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹357 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹149 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹229 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Chemicals",
+    "comment": "Manufacture of aliphatic amines, amine derivatives, and specialty chemicals."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New Ethyl Amines plant at Kurkumbh site"
+  ],
+  "exits": [],
+  "capex": "₹400 crores invested for the newly set up plant for enhancing manufacturing capacity of Ethyl Amines at the Kurkumbh site.",
+  "orderBook": "",
+  "demand": "Growing demand for company's products, though impacted in certain sectors by Chinese competition and dumping.",
+  "margins": "Under pressure due to low price imports and dumping of Acetonitrile from China.",
+  "customers": [
+   "Agrochemicals sector customers",
+   "Pharmaceuticals sector customers"
+  ],
+  "competitors": [
+   "Chinese manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Marketing risks",
+   "Supply Chain risks",
+   "Commercial risks",
+   "Operations and Safety risks",
+   "Human Resource risks",
+   "Compliance risks",
+   "Financial risks",
+   "Ethics and Governance Risk",
+   "Green House Gas Emissions / Climate Change Risk"
+  ],
+  "themes": [
+   "ZLD infrastructure",
+   "Renewable Energy / Solar Power Expansion",
+   "Anti-dumping duty applications against Chinese imports"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106735695",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLO_10082026222511_AMS_Earning_calls_transcript10082026.pdf",
+ "note": {
+  "summary": "Apollo Micro Systems reported its strongest June quarter with consolidated revenue of ₹251 Cr and a standalone PAT of ₹28 Cr. The company is aggressively expanding its defense manufacturing footprint through the acquisition of a 41.33% stake in Premier Explosives Limited for ₹1,550 Cr. Management maintains a revenue growth guidance of 40%-45% for the current financial year.",
+  "business": "Defense and aerospace electronics manufacturing, including sub-systems for missiles, guided weapons, and actuation systems.",
+  "plants": "Unit 3 (under development for export capabilities).",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹156 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹251 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹28 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹54 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "R&D Spend",
+    "value": "₹72.53 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense Electronics",
+    "comment": "Focus on missile and guided weapon value chain, including QRSAM, MIGM, and Pinaka systems."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "40% to 45% CAGR"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Proceeds from fundraise allocated for acquisition (₹2,500 Cr) and working capital/corporate purposes (₹500 Cr).",
+  "orderBook": "Consolidated order book of ₹1,704 Cr as of August 8, 2026.",
+  "demand": "Strong demand in defense sector driven by QRSAM, MIGM, and Pinaka programs.",
+  "margins": "Standalone EBITDA margin of 31% and PAT margin of 18% for Q1 FY27.",
+  "customers": [
+   "HAL",
+   "Prime Minister Office (appreciation expected)"
+  ],
+  "competitors": [
+   "GOCL"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Premier Explosives Limited",
+   "Ideal Explosives Limited"
+  ],
+  "risks": [
+   "Quarterly fluctuations in defense orders",
+   "Execution timelines for Make-II projects"
+  ],
+  "themes": [
+   "Indigenization",
+   "Atmanirbhar Bharat",
+   "Defense manufacturing ecosystem expansion",
+   "Export readiness"
+  ]
+ }
+}

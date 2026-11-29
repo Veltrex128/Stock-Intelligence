@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31932_APOLLO_2025_2026_A_16150267_08092026194426.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31932_APOLLO_2025_2026_A_16150267_08092026194426.pdf",
+ "note": {
+  "summary": "Apollo Micro Systems Limited is an engineering company specializing in the design, development, and manufacturing of complex, mission-critical electronic and electromechanical systems for the defence and aerospace sectors. The company has demonstrated strong financial growth, driven by India's defence modernization and increased indigenous production.",
+  "business": "Design, development, and manufacturing of electronic and electromechanical systems for defence and aerospace applications, including explosives manufacturing.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹765 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹562 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹231 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹133 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹121 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹57 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Single segment",
+    "comment": "The company operates as a single segment focused on defence and aerospace electronics."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "",
+    "target": ""
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by national security imperatives, armed forces modernization, and a strategic shift to reduce import dependency in the Indian defence sector.",
+  "margins": "EBITDA margin of 30.23% in FY26 compared to 23.71% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Apollo Defence Industries Private Limited",
+   "Ananya SIP RF Technologies Private Limited",
+   "Apollo Strategic Technologies Private Limited",
+   "IDL Explosives Limited",
+   "Shauryastra Defence Systems Private Limited"
+  ],
+  "risks": [
+   "Execution and technology risk on complex, qualification-driven systems",
+   "Raw material and supply chain input cost volatility",
+   "Elevated working capital intensity",
+   "Regulatory and licensing obligations under the Explosives Act, 1884",
+   "Cybersecurity threats to classified programme data"
+  ],
+  "themes": [
+   "Defence modernization",
+   "Indigenization",
+   "Operational efficiency",
+   "Capital productivity"
+  ]
+ }
+}

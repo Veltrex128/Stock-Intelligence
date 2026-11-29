@@ -1,0 +1,70 @@
+{
+ "v": 3,
+ "key": "seq:106827613",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-24",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLO_24102026163833_AMS_Investorpresentation_30092026.pdf",
+ "note": {
+  "summary": "Apollo Micro Systems reported record-breaking financial performance for Q2 and H1 FY27, driven by strong growth in the defense sector. The company achieved its highest-ever half-yearly revenue, EBITDA, and PAT, supported by its participation in over 150 indigenous defense programs.",
+  "business": "Apollo Micro Systems is a defense electronics company specializing in the design, development, and manufacturing of mission-critical electronic systems for land, water, air, and space applications, including missile programs and weapon systems.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Consolidated Revenue",
+    "value": "₹639.44 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Consolidated EBITDA",
+    "value": "₹164.91 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Consolidated PAT",
+    "value": "₹71.37 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Consolidated Revenue",
+    "value": "₹388.15 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Consolidated EBITDA",
+    "value": "₹111.18 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹1,765 Cr",
+    "period": "As of 30-Sep-2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense Electronics",
+    "comment": "Includes participation in missile programs, naval programs, and weapon systems."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹1,765 Cr",
+  "demand": "Driven by ongoing global conflicts and state efforts to replenish or expand arsenals.",
+  "margins": "Consolidated EBITDA margin 25.8%, PAT margin 11.2% for H1 FY27.",
+  "customers": [
+   "DRDO"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Indigenization",
+   "Defense Modernization",
+   "Aatmanirbhar Bharat"
+  ]
+ }
+}

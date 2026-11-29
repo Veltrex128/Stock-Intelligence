@@ -1,0 +1,312 @@
+{
+ "symbol": "APOLLO",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990485088,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLO_28102026115457_Transcript_of_Conference_call30092026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-24",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLO_24102026163833_AMS_Investorpresentation_30092026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-29",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLO_29092026092928_AMS_IP_Intimation_29092026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31932_APOLLO_2025_2026_A_16150267_08092026194426.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-10",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLO_10082026222511_AMS_Earning_calls_transcript10082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27572_APOLLO_2024_2025_A_22082025144627.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25700_APOLLO_2023_2024_04092024175845.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APOLLO",
+  "name": "Apollo Micro Systems Limited",
+  "sector": "Capital Goods · Defense Electronics",
+  "oneLiner": "Designs, develops, and manufactures mission-critical electronic and electro-mechanical systems for defense, aerospace, and space applications.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹639.44 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹164.91 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹71.37 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹1,765 Cr",
+    "sub": "As of 30-Sep-2026"
+   },
+   {
+    "label": "Revenue Growth Guidance",
+    "value": "40%-45%",
+    "sub": "FY27 Target"
+   }
+  ],
+  "model": {
+   "summary": "Apollo Micro Systems specializes in high-end electronic and electro-mechanical solutions for the defense and space sectors. The company leverages indigenous R&D to support critical programs like missiles, weapon systems, and naval platforms. Growth is underpinned by strong government defense spending and the 'Aatmanirbhar Bharat' initiative.",
+   "howMoney": "Revenue is generated through the design, development, and manufacturing of custom-built electronic sub-systems and weapon integration services for government and defense agencies.",
+   "customers": "Primarily the Government of India, including DRDO and HAL.",
+   "moat": "Deep integration into indigenous defense programs (150+ programs) and specialized R&D capabilities in mission-critical electronic systems."
+  },
+  "segments": [
+   {
+    "name": "Defense and Aerospace Electronics",
+    "offerings": "Missile programs, naval programs, weapon systems, actuation systems, and guided weapon sub-systems.",
+    "sharePct": 100,
+    "trend": "up",
+    "note": "Company operates as a single segment focused on strategic electronics."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Design",
+    "what": "Custom electronic and electro-mechanical design",
+    "role": "in-house",
+    "players": "Apollo Micro Systems"
+   },
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Electronic components and mechanical parts",
+    "role": "partner",
+    "players": "Global and domestic electronic component suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "PCB assembly and sub-system fabrication",
+    "role": "in-house",
+    "players": "Apollo Micro Systems (Unit-III)"
+   },
+   {
+    "stage": "Weapon Integration",
+    "what": "Integration of electronics into weapon platforms",
+    "role": "in-house",
+    "players": "Apollo Micro Systems"
+   },
+   {
+    "stage": "Testing and Qualification",
+    "what": "Validation for defense standards",
+    "role": "in-house",
+    "players": "Apollo Micro Systems"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Supply to defense agencies",
+    "role": "partner",
+    "players": "DRDO, HAL"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global electronic component distributors"
+   ],
+   "customers": [
+    "DRDO",
+    "HAL"
+   ],
+   "competitors": [
+    {
+     "name": "BEL",
+     "note": "Major public sector defense electronics player"
+    },
+    {
+     "name": "HAL",
+     "note": "Aerospace and defense manufacturing"
+    },
+    {
+     "name": "GOCL",
+     "note": "Competitor in explosives and defense-related segments"
+    }
+   ],
+   "partners": [
+    "Premier Explosives Limited",
+    "Ideal Explosives Limited",
+    "Apollo Defence Industries Private Limited"
+   ],
+   "regulators": [
+    "Ministry of Defence",
+    "Department of Defence Production"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Defense Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Aatmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "High Working Capital",
+    "kind": "neg"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Strategic Electronics",
+    "kind": "pos"
+   },
+   {
+    "t": "Order Book Growth",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 371.6,
+    "ebitda": 86.5,
+    "pat": 31.1,
+    "ebitdaMargin": 23.3,
+    "highlights": [
+     "Strong growth in defense and space sectors",
+     "Capacity enhancement initiatives"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 562.0,
+    "ebitda": 133.0,
+    "pat": 57.0,
+    "ebitdaMargin": 23.7,
+    "highlights": [
+     "Commissioned new weapon integration facility at Unit-III",
+     "Focus on strategic electronics"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 765.0,
+    "ebitda": 231.0,
+    "pat": 121.0,
+    "ebitdaMargin": 30.2,
+    "highlights": [
+     "Significant margin expansion",
+     "Increased indigenous production focus"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play electronics design",
+    "to": "Integrated weapon systems and explosives manufacturing",
+    "why": "Strategic expansion into the defense value chain via acquisitions and facility upgrades"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Weapon Integration Facility",
+    "detail": "New manufacturing hub at Unit-III for consolidated production"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Missile and Guided Weapon Systems",
+    "why": "Strong demand from programs like QRSAM, MIGM, and Pinaka"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Make-II Projects",
+    "why": "Execution timelines remain a challenge"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Indigenization/Aatmanirbhar Bharat",
+    "said": "Core driver of order book growth and government support",
+    "status": "recurring"
+   },
+   {
+    "theme": "Export Readiness",
+    "said": "Focus on expanding footprint through new export-oriented units",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "40%-45%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Significant investment in Unit-III and acquisition of 41.33% stake in Premier Explosives for ₹1,550 Cr",
+   "balanceSheet": "Elevated working capital intensity noted",
+   "dividends": "null",
+   "mna": "Acquisition of 41.33% stake in Premier Explosives Limited"
+  },
+  "watch": [
+   {
+    "metric": "Order Book",
+    "why": "Key indicator of revenue visibility in defense sector"
+   },
+   {
+    "metric": "Working Capital Cycle",
+    "why": "High intensity is a recurring risk to cash flow"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Execution and technology risk on complex systems",
+    "sev": "high"
+   },
+   {
+    "risk": "Regulatory/Licensing under Explosives Act",
+    "sev": "med"
+   }
+  ],
+  "bull": "Aggressive expansion into the explosives and weapon integration space provides a larger addressable market and higher margin potential.",
+  "bear": "High dependence on government defense expenditure and potential delays in execution of complex, qualification-driven projects.",
+  "basis": "It was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

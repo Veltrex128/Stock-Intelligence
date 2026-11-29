@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25700_APOLLO_2023_2024_04092024175845.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25700_APOLLO_2023_2024_04092024175845.pdf",
+ "note": {
+  "summary": "Apollo Micro Systems Limited is a technology-based company providing solutions for complex customer problems in the defence and space sectors. The company has demonstrated strong financial growth, with a 24.91% increase in revenue and a 66.08% increase in PAT in FY24 compared to FY23.",
+  "business": "The company designs, develops, and manufactures electronic, electromechanical, and engineering solutions for defence and space applications.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹371.63 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹297.53 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹86.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹62.18 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹31.11 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹18.74 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence and Space",
+    "comment": "Focuses on electronic and electromechanical solutions for security and space applications."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "EBITDA margins",
+    "target": "22%-24%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "null",
+  "demand": "Driven by emerging opportunities in the defence sector and government commitment to domestic defence production.",
+  "margins": "EBITDA margin was 23.27% in FY24 compared to 20.90% in FY23.",
+  "customers": [],
+  "competitors": [
+   "HAL",
+   "BEL"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Employee retention risk",
+   "Market risk (interest rate, equity price, commodity/real estate risk)",
+   "Credit risk",
+   "Liquidity risk",
+   "Requirement of higher working capital"
+  ],
+  "themes": [
+   "Defence indigenization",
+   "Technology-based solutions",
+   "Capacity enhancement"
+  ]
+ }
+}

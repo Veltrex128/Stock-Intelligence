@@ -1960,6 +1960,43 @@
   "file": "APOLLOHOSP"
  },
  {
+  "symbol": "APOLLO",
+  "industry": "Capital Goods",
+  "name": "Apollo Micro Systems Limited",
+  "oneLiner": "Designs, develops, and manufactures mission-critical electronic and electro-mechanical systems for defense, aerospace, and space applications.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Defense Indigenization",
+    "kind": "pos"
+   },
+   {
+    "t": "Aatmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "High Working Capital",
+    "kind": "neg"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Strategic Electronics",
+    "kind": "pos"
+   },
+   {
+    "t": "Order Book Growth",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795990485088,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "APOLLO"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

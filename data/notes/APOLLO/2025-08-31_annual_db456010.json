@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27572_APOLLO_2024_2025_A_22082025144627.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27572_APOLLO_2024_2025_A_22082025144627.pdf",
+ "note": {
+  "summary": "Apollo Micro Systems Limited is a company focused on defence and strategic electronics, providing advanced technology solutions. The company has demonstrated strong financial growth, driven by a disciplined cost structure and a strategic focus on value-accretive segments in the defence sector.",
+  "business": "The company engages in the design, development, and manufacturing of electronic and electro-mechanical solutions for defence, space, and homeland security applications.",
+  "plants": "The company operates a new weapon integration facility at Unit-III, which serves as the consolidated manufacturing hub.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹562.07 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹371.63 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹133.27 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹86.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹56.36 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹31.11 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence and Strategic Electronics",
+    "comment": "Focuses on developing cutting-edge technologies for defence and strategic applications."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company invested in a new weapon integration facility at Unit-III.",
+  "orderBook": "",
+  "demand": "Driven by government expenditure in defence and strategic sectors, with a target of increasing domestic defence production.",
+  "margins": "EBITDA margin of 23.5% for FY25.",
+  "customers": [
+   "Government of India (Defence sector)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global trade changes",
+   "Policy shifts",
+   "Dependence on government defence expenditure"
+  ],
+  "themes": [
+   "Defence self-reliance",
+   "Strategic electronics",
+   "Weapon integration",
+   "Operational efficiency"
+  ]
+ }
+}

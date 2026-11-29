@@ -748,5 +748,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:12:44+00:00"
+ },
+ "APOLLO": {
+  "seen": {
+   "seq:106831653": "2026-10-28_transcript_20ee1d0f.json",
+   "seq:106827613": "2026-10-24_presentation_476c3ac5.json",
+   "seq:106799358": "2026-09-29_presentation_dd5d0a71.json",
+   "seq:106735695": "2026-08-10_transcript_e06a7387.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31932_APOLLO_2025_2026_A_16150267_08092026194426.pdf": "2026-08-31_annual_9c09abd8.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27572_APOLLO_2024_2025_A_22082025144627.pdf": "2025-08-31_annual_db456010.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25700_APOLLO_2023_2024_04092024175845.pdf": "2024-08-31_annual_b38815d5.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:14:38+00:00"
  }
 }

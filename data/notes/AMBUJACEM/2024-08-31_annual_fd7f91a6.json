@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf",
+ "note": {
+  "summary": "Ambuja Cements is a leading Indian construction materials company focused on cement production with a strong emphasis on ESG standards and operational efficiency. The company achieved record financial performance in FY24, driven by robust volume growth and cost optimization initiatives across its integrated and grinding units.",
+  "business": "Ambuja Cements is primarily engaged in the manufacturing and sale of cement and cement-related products, focusing on infrastructure and housing sector demand.",
+  "plants": "The company operates 6 integrated units, 9 grinding and blending units, and 4 bulk terminals, with a capacity utilization of 81-85%. A new 4.0 MTPA grinding unit is planned for Godda, Jharkhand.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹33,160 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹6,399 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,738 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,757 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Focus on premium products and blended cement sales to improve realizations."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin",
+    "target": "35% by FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹10,000 Cr investment planned for green power projects (solar, wind, and waste heat recovery) by FY28; ₹1,000 Cr for Godda grinding unit.",
+  "orderBook": "null",
+  "demand": "Driven by sustained government capital expenditure, housing sector growth, and urbanization.",
+  "margins": "Operating EBITDA margin of 18.8% in FY24 (standalone).",
+  "customers": [
+   "Tribhuja Construction Co. Private Limited"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price risk",
+   "Currency risk",
+   "Interest rate risk"
+  ],
+  "themes": [
+   "ESG standards",
+   "Cost optimization",
+   "Green energy transition",
+   "Market expansion"
+  ]
+ }
+}

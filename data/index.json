@@ -1664,6 +1664,43 @@
   "file": "AMBER"
  },
  {
+  "symbol": "AMBUJACEM",
+  "industry": "Construction Materials",
+  "name": "Ambuja Cements Limited",
+  "oneLiner": "Leading Indian manufacturer of cement and ready-mix concrete, focusing on premium blended products and infrastructure development.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Value-led growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Energy cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability focus",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795986491105,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AMBUJACEM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "seq:106713511",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_28072026143545_ACL_Invperesentation_28072026.pdf",
+ "note": {
+  "summary": "Ambuja Cements reported a consolidated revenue of ₹9,500 Cr for Q1 FY27, with a strategic focus on value-led growth through premium products and blended cement. The company achieved a sequential cost reduction of ₹206 per metric tonne despite headwinds from the West Asia conflict.",
+  "business": "Ambuja Cements is a construction materials company primarily engaged in the manufacturing and sale of cement and clinker, with a focus on value-added products and sustainable logistics.",
+  "plants": "The company operates multiple plants with a total capacity of 40 MTPA as of June 2026, targeting an increase to 1,122 MW of green power capacity by FY28.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹9,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,589 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported PAT",
+    "value": "₹660 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cement Sales Volume",
+    "value": "17.1 MnT",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Core business segment focusing on trade sales, premium cement, and blended cement."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost Reduction",
+    "target": "₹250 PMT in FY27"
+   },
+   {
+    "item": "Cost Target",
+    "target": "₹4,250 PMT in FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Healthy cash flows continue to sustain the company’s capex programme.",
+  "orderBook": "",
+  "demand": "Sales volumes moderated as the company focused on improving trade mix and rationalizing low-margin volumes.",
+  "margins": "EBITDA margin stood at 16.7% for Q1 FY27.",
+  "customers": [],
+  "competitors": [
+   "ACC Limited",
+   "Orient Cement Ltd"
+  ],
+  "suppliers": [],
+  "partners": [
+   "EdgeConnex"
+  ],
+  "risks": [
+   "West Asia conflict",
+   "Higher packing material costs",
+   "Planned plant shutdowns"
+  ],
+  "themes": [
+   "Value-led growth",
+   "Cost optimization",
+   "Digitalization",
+   "Sustainability",
+   "Green power"
+  ]
+ }
+}

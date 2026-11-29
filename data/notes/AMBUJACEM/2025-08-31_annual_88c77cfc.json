@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf",
+ "note": {
+  "summary": "Ambuja Cements is a leading Indian construction materials company that experienced substantial growth in FY25, increasing cement and clinker sales volume by 10.1% to 65.2 million tonnes. The company is focused on expanding capacity to meet rising demand from infrastructure and housing sectors, supported by government spending.",
+  "business": "Ambuja Cements is primarily engaged in the manufacturing and sale of cement and clinker, serving retail and institutional customers.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹33,697.70 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹32,807.93 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,754.95 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,334.69 Cr",
+    "period": "FY24 (Standalone)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Largest customer base, including Individual Home Builders and ground-plus-three-storey buildings."
+   },
+   {
+    "name": "Institutional",
+    "comment": "Focuses on large-scale infrastructure and housing projects."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Industry capacity growth",
+    "target": "6% CAGR"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "",
+  "demand": "Expected to rebound in 2025 with 8% growth driven by government spending on housing and infrastructure.",
+  "margins": "Net Profit ratio improved to 19.91% in FY25 from 13.21% in FY24.",
+  "customers": [
+   "Individual Home Builders",
+   "Ground-plus-three-storey (G+3) building developers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Escalating trade uncertainties",
+   "Fluctuations in global economic growth"
+  ],
+  "themes": [
+   "Urbanisation",
+   "Rural empowerment",
+   "Infrastructure development",
+   "ESG and Climate"
+  ]
+ }
+}

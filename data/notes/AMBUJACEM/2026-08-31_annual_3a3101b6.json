@@ -1,0 +1,62 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf",
+ "note": {
+  "summary": "Ambuja Cements Limited is a leading Indian construction materials company focused on cement production and related infrastructure. The company has significantly expanded its footprint through strategic acquisitions and is committed to sustainable operations under a 'Zero Harm' safety framework.",
+  "business": "The company is primarily engaged in the manufacturing and sale of cement and cement-related products, operating through a vast network of subsidiaries and integrated facilities.",
+  "plants": "The company operates multiple plant sites across India, including captive facilities and those managed by subsidiaries like ACC and various regional concrete entities.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹40,446 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹33,989 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,558 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,835 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement and Construction Materials",
+    "comment": "Core business involving the production and distribution of cement and concrete products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not explicitly stated as a total figure, though significant investment is noted in acquisitions and subsidiary integration.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Human rights violations",
+   "Occupational health and safety hazards"
+  ],
+  "themes": [
+   "Sustainability",
+   "Zero Harm safety policy",
+   "Strategic M&A",
+   "Gender-neutral pay"
+  ]
+ }
+}

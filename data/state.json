@@ -642,5 +642,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T21:06:25+00:00"
+ },
+ "AMBUJACEM": {
+  "seen": {
+   "seq:106842089": "2026-11-03_transcript_9b9ac589.json",
+   "seq:106834142": "2026-10-29_presentation_bbf74ce8.json",
+   "seq:106722789": "2026-08-03_transcript_2a2ac223.json",
+   "seq:106713511": "2026-07-28_presentation_742a36df.json",
+   "seq:106443381": "2025-11-14_press_55b6eb9e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf": "2026-08-31_annual_3a3101b6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf": "2025-08-31_annual_88c77cfc.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf": "2024-08-31_annual_fd7f91a6.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T21:08:04+00:00"
  }
 }

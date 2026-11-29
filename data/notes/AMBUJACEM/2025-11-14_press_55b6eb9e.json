@@ -1,0 +1,64 @@
+{
+ "v": 3,
+ "key": "seq:106443381",
+ "kind": "press",
+ "q": "Q2 FY26",
+ "filed": "2025-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_14112025081348_ACL_MR_14112025.pdf",
+ "note": {
+  "summary": "Ambuja Cements Limited has become the first Indian cement company to adopt the Taskforce on Nature-related Financial Disclosures (TNFD) recommendations. The company plans to commence formal TNFD-aligned disclosures starting in FY26 as part of its broader ESG and sustainability strategy.",
+  "business": "Building materials solutions provider, including cement and concrete production, operating under the Adani Cement brand alongside subsidiaries ACC Limited, Sanghi Industries Limited, and Orient Cement Limited.",
+  "plants": "Adani Cement has approximately 107 MTPA of installed capacity.",
+  "numbers": [],
+  "segments": [
+   {
+    "name": "Cement and Concrete",
+    "comment": "Portfolio includes GRIHA-listed low-carbon cement and concrete solutions, with over 85% comprising blended green cement."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AFR use",
+    "target": "30% by FY28"
+   },
+   {
+    "item": "Green power share",
+    "target": "60% by FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Accounts for nearly 30% of the cement used in India’s housing and infrastructure projects.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "Coolbrook"
+  ],
+  "partners": [
+   "UNEP FI",
+   "UNDP",
+   "WWF",
+   "Global Canopy",
+   "Alliance for Industry Decarbonisation (AFID)",
+   "IRENA"
+  ],
+  "risks": [
+   "Nature-related risks",
+   "Climate change",
+   "Market conditions",
+   "Economic developments",
+   "Regulatory requirements"
+  ],
+  "themes": [
+   "Sustainability",
+   "ESG",
+   "Decarbonisation",
+   "Biodiversity",
+   "Water stewardship",
+   "Net Zero"
+  ]
+ }
+}

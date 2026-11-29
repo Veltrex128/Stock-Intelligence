@@ -1,0 +1,333 @@
+{
+ "symbol": "AMBUJACEM",
+ "industry": "Construction Materials",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795986491105,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_03112026165105_ACL_Investor_Transcript_03112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_29102026143804_ACL_InvestorPresentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29312_AMBUJACEM_2025_2026_A_14411072_30052026181544.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_03082026194858_ACL_Transcript_08072026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-28",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_28072026143545_ACL_Invperesentation_28072026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY26",
+   "filed": "2025-11-14",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_14112025081348_ACL_MR_14112025.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26477_AMBUJACEM_2024_2025_A_31052025201542.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24049_AMBUJACEM_2023_2024_29052024171037.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AMBUJACEM",
+  "name": "Ambuja Cements Limited",
+  "sector": "Construction Materials · Cement",
+  "oneLiner": "Leading Indian manufacturer of cement and ready-mix concrete, focusing on premium blended products and infrastructure development.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue from operations",
+    "value": "₹9,197 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating EBITDA",
+    "value": "₹1,271 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Cement sales volume",
+    "value": "16.5 MnT",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA per metric ton",
+    "value": "₹770",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net worth",
+    "value": "₹72,238 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Ambuja Cements is a major Indian construction materials provider operating under the Adani Cement brand. The company focuses on value-led growth by prioritizing high-margin trade sales and premium blended cement products. It is currently executing a large-scale capacity expansion program while investing heavily in green power and cost-optimization initiatives.",
+   "howMoney": "Revenue is generated through the sale of cement, clinker, and ready-mix concrete to retail and institutional customers, with a strategic emphasis on the trade segment.",
+   "customers": "Individual Home Builders (IHB), developers of G+3 buildings, and large-scale infrastructure and housing project contractors.",
+   "moat": "Extensive pan-India manufacturing footprint, strong brand equity, integration with subsidiary ACC and Sanghi Industries, and a focus on sustainable, low-carbon cement production."
+  },
+  "segments": [
+   {
+    "name": "Cement",
+    "offerings": "Clinker, blended cement, premium cement products",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Core segment with 74% trade share and 37% premium product share in trade sales."
+   },
+   {
+    "name": "Ready-mix concrete",
+    "offerings": "Ready-mix concrete solutions",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Network of approximately 125 plants; volume grew 19% Y-on-Y in Q2 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Limestone, coal, petcoke, fly ash",
+    "role": "in-house",
+    "players": "Captive mines and external suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Clinkerization and cement grinding",
+    "role": "in-house",
+    "players": "Integrated units and grinding units"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Transportation of cement and concrete",
+    "role": "in-house",
+    "players": "Bulk terminals and fleet"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Trade and non-trade sales channels",
+    "role": "in-house",
+    "players": "Dealer and distributor network"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Construction projects",
+    "role": "not present",
+    "players": "Individual Home Builders, infrastructure developers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Coolbrook"
+   ],
+   "customers": [
+    "Individual Home Builders",
+    "Tribhuja Construction Co. Private Limited"
+   ],
+   "competitors": [
+    {
+     "name": "ACC Limited",
+     "note": "Subsidiary and peer"
+    },
+    {
+     "name": "Orient Cement Ltd",
+     "note": "Industry peer"
+    }
+   ],
+   "partners": [
+    "EdgeConnex",
+    "Adani Total Gas Ltd",
+    "UNEP FI",
+    "UNDP",
+    "WWF",
+    "Global Canopy",
+    "Alliance for Industry Decarbonisation (AFID)",
+    "IRENA"
+   ],
+   "regulators": [
+    "Government of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Value-led growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Energy cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability focus",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 32807.9,
+    "ebitda": 6399.0,
+    "pat": 4738.0,
+    "ebitdaMargin": 19.5,
+    "highlights": [
+     "Record financial performance driven by volume growth",
+     "Focus on premium products and blended cement"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 33697.7,
+    "ebitda": null,
+    "pat": 2835.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Cement and clinker sales volume grew 10.1% to 65.2 MnT",
+     "Net profit ratio improved to 19.91%"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 40446.0,
+    "ebitda": null,
+    "pat": 3558.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Significant footprint expansion through strategic M&A",
+     "Adoption of TNFD recommendations"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Volume-led growth",
+    "to": "Value-led growth",
+    "why": "To improve margins by prioritizing trade sales and premium products over low-margin non-trade volumes"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Capacity Expansion",
+    "detail": "Commissioned 4.6 MTPA capacity in Q2 including Dahej, Salai Banwa, and Kalamboli plants"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Trade Sales",
+    "why": "Increased to 78% of total sales, driving higher margins"
+   },
+   {
+    "item": "Premium Products",
+    "why": "Comprise 37% of trade sales, supporting value-led growth"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-Trade Sales",
+    "why": "Consciously reduced to focus on higher-margin segments"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Value-led growth",
+    "said": "Focus on premium mix and trade share to drive profitability",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity expansion",
+    "said": "Aggressive commissioning of new plants to reach higher MTPA targets",
+    "status": "new"
+   },
+   {
+    "theme": "Sustainability",
+    "said": "Commitment to green power and TNFD disclosures",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Cost target",
+    "target": "₹4,250 per metric ton",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 Volume growth",
+    "target": "8%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹6,500 Cr to ₹7,000 Cr for FY27; ₹14,500 Cr+ planned for FY28-FY29",
+   "balanceSheet": "Net worth of ₹72,238 Cr as of Q2 FY27",
+   "dividends": "",
+   "mna": "Includes integration of ACC, Sanghi Industries, and Orient Cement"
+  },
+  "watch": [
+   {
+    "metric": "EBITDA per metric ton",
+    "why": "Key indicator of operational efficiency and cost control"
+   },
+   {
+    "metric": "Trade share percentage",
+    "why": "Directly correlates with margin improvement"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Elevated energy and logistics costs",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical conflicts impacting coal/petcoke prices",
+    "sev": "high"
+   }
+  ],
+  "bull": "Strong market position with Adani Cement brand, aggressive capacity expansion, and successful shift to premium trade-led sales mix.",
+  "bear": "High sensitivity to energy costs, potential for industry overcapacity, and risks associated with rapid M&A integration.",
+  "basis": "Built by an AI model from 8 filings (transcripts, presentations, and annual reports).",
+  "confidence": "high"
+ }
+}

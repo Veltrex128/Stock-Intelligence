@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106842089",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_03112026165105_ACL_Investor_Transcript_03112026.pdf",
+ "note": {
+  "summary": "Ambuja Cements reported a resilient Q2 FY27 performance, focusing on value-led growth through increased trade volumes and premium product mix despite elevated energy and logistics costs. The company is executing a calibrated expansion strategy and expects to grow volumes ahead of the industry in H2 FY27 while maintaining a self-sustainable capex program.",
+  "business": "Construction materials company primarily engaged in the manufacturing and sale of cement and ready-mix concrete.",
+  "plants": "Ready-mix concrete network of approximately 125 plants.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,197 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,271 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹236 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cement sales volume",
+    "value": "16.5 million metric ton",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA per metric ton",
+    "value": "₹770",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net worth",
+    "value": "₹72,238 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash and cash equivalents",
+    "value": "₹1,070 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Ready-mix concrete",
+    "comment": "Achieved 1.07 million cubic meters volume, up 19% Y-on-Y; EBITDA margin around 7%."
+   },
+   {
+    "name": "Cement",
+    "comment": "Trade volume grew 8.6% Y-on-Y; trade share at 74%; premium products at 37% of trade sales; blended cement share at 82%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 cost target",
+    "target": "₹4,250 per metric ton"
+   },
+   {
+    "item": "Industry demand growth",
+    "target": "6%-7% for FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "FY27 capex guidance is ₹6,500 Cr to ₹7,000 Cr; planned future capex of ₹14,500 Cr+ for FY28-FY29.",
+  "orderBook": "",
+  "demand": "Soft industry demand in H1; expected to grow ahead of industry in H2 FY27.",
+  "margins": "EBITDA margin of approximately 14%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical conflicts",
+   "Monsoon-related headwinds",
+   "Higher energy costs",
+   "Global uncertainty",
+   "Constraints in domestic coal availability"
+  ],
+  "themes": [
+   "Value-led growth",
+   "Market discipline",
+   "Calibrated expansion",
+   "Structural cost improvements",
+   "One Cement platform merger"
+  ]
+ }
+}

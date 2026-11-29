@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "seq:106722789",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-03",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_03082026194858_ACL_Transcript_08072026.pdf",
+ "note": {
+  "summary": "Ambuja Cements reported a strategic shift towards higher-margin trade sales, which now comprise 78% of total sales, leading to improved EBITDA margins of 16.7%. Despite a volume decline in Q1 FY27, management maintains an 8% volume growth guidance for the fiscal year, supported by strong July performance and ongoing capacity expansions.",
+  "business": "Construction materials company primarily engaged in the manufacturing and sale of cement and related products under the Ambuja, ACC, and Adani Cement brands.",
+  "plants": "Capacity utilization is approximately 65% overall, with specific cluster utilization: West (30%), East (25%), Central (10%), and South (10%).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹9,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,589 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹660 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹72,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Operating Cost",
+    "value": "₹4,241 per metric ton",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA per ton",
+    "value": "₹931",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Trade Sales",
+    "comment": "Increased to 78% of total sales; premium products comprise 34% of trade sales."
+   },
+   {
+    "name": "Non-Trade Sales",
+    "comment": "Consciously reduced to focus on higher-margin trade volumes."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume Growth",
+    "target": "8% for FY27"
+   },
+   {
+    "item": "Capacity Utilization",
+    "target": "70% to 75%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹6,500 Cr for FY27; projected ₹6,000 Cr to ₹7,000 Cr for FY28.",
+  "orderBook": "",
+  "demand": "Long-term demand fundamentals in India remain compelling; July trade volumes showed 8% improvement.",
+  "margins": "EBITDA margin improved 331 basis points to 16.7%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Premiumization",
+   "Cost Leadership",
+   "Green Power Transition",
+   "Value-focused Capacity Utilization"
+  ]
+ }
+}

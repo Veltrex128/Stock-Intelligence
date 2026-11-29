@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106834142",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_29102026143804_ACL_InvestorPresentation.pdf",
+ "note": {
+  "summary": "Ambuja Cements reported a consolidated revenue of ₹9,197 Cr for Q2 FY27, maintaining flat growth YoY despite a 1% decline in sales volume to 16.5 MnT. The company is aggressively expanding its capacity, commissioning 4.6 MTPA in Q2, and focusing on premium product growth and cost optimization to improve margins.",
+  "business": "Ambuja Cements is a leading Indian construction materials company, primarily engaged in the manufacturing and sale of cement and clinker, with a significant focus on blended and premium cement products.",
+  "plants": "Current capacity is 113.5 MTPA. Q2 FY27 commissioned plants: Dahej (1.2 MTPA), Salai Banwa (2.4 MTPA), Kalamboli (1.0 MTPA). Upcoming H2 FY27 ramp-ups: Bathinda (1.2 MTPA), Jodhpur Penna (2.0 MTPA). Expected H2 commissioning: Warisaliganj (2.4 MTPA).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹9,197 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,271 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT (Reported)",
+    "value": "₹236 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Sales Volume",
+    "value": "16.5 MnT",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Core business segment including clinker and cement sales, with 74% trade share and 37% premium product share in trade sales."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost per tonne (FY27)",
+    "target": "₹4,250"
+   },
+   {
+    "item": "Cost per tonne (FY28)",
+    "target": "₹4,000"
+   },
+   {
+    "item": "Premium cement share of trade sales",
+    "target": "40%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Healthy cash flows sustain the ongoing capex programme for capacity expansion of +29.7 MTPA cement and +10.3 MTPA clinker.",
+  "orderBook": "",
+  "demand": "Focus on value-led growth and increasing market share in the trade segment.",
+  "margins": "Consolidated EBITDA margin for Q2 FY27 was 13.8%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "EdgeConnex (Data center JV)",
+   "Adani Total Gas Ltd (JV with Total Energies)"
+  ],
+  "risks": [
+   "Industry volatility",
+   "Escalated geopolitical issues impacting costs",
+   "Fluctuations in imported petcoke and coal prices"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Digital transformation",
+   "Cost reduction",
+   "Premiumization"
+  ]
+ }
+}

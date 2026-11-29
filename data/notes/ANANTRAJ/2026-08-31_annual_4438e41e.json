@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29787_ANANTRAJ_2025_2026_A_7817465_14072026175939.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29787_ANANTRAJ_2025_2026_A_7817465_14072026175939.pdf",
+ "note": {
+  "summary": "Anant Raj Limited is a real estate company that experienced strong growth in FY26, driven by favorable demand-supply dynamics and a focus on premium residential projects. The company significantly improved its profitability and reduced its net debt to nil during the fiscal year.",
+  "business": "The company is engaged in the real estate sector, focusing on the development of residential and commercial properties, including premium residences in the ₹3-10 Crore range.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,512 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,060 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹723 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹532 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹557 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹426 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Real Estate",
+    "comment": "Focus on premium residential projects and general real estate development."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Improving demand-supply dynamics and healthy absorption in the Indian real estate sector.",
+  "margins": "EBITDA margin of 28.04% and PAT margin of 21.60% for FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Premiumisation",
+   "Debt reduction"
+  ]
+ }
+}

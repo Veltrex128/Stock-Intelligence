@@ -1,0 +1,344 @@
+{
+ "symbol": "ANANTRAJ",
+ "industry": "Realty",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795988081721,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_28102026195559_Investor_Presentation_28102026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29787_ANANTRAJ_2025_2026_A_7817465_14072026175939.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-11",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_11082026153928_Intimation_Investor_Presentation_11082026.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY26",
+   "filed": "2025-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_19112025131808_Transcript_19112025.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26635_ANANTRAJ_2024_2025_A_28062025220835.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24194_ANANTRAJ_2023_2024_2606202417014.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ANANTRAJ",
+  "name": "Anant Raj Limited",
+  "sector": "Realty · Real Estate Development & Digital Infrastructure",
+  "oneLiner": "A diversified real estate developer and digital infrastructure provider focusing on luxury residential projects and data center/cloud services in India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹662 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹215 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹156 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "31.72%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT Margin",
+    "value": "23.05%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Anant Raj is undergoing a strategic demerger into two entities: Anant Raj Limited for real estate and Ashok Cloud for digital infrastructure. The company leverages its land bank in the Delhi NCR region for luxury residential developments while aggressively scaling its data center capacity to 357 MW by 2032. It has achieved a net debt-free status, significantly improving its financial profile through operational efficiency and strong demand for premium housing and sovereign cloud services.",
+   "howMoney": "Revenue is generated primarily through the sale of luxury residential units (plots, villas, group housing) and annuity income from commercial leasing, IT parks, and hotels. Additionally, the company earns through colocation, IaaS, and AI-ready infrastructure services in its data center segment.",
+   "customers": "Government entities (MeitY, BSNL, Andhra Pradesh Government, Haryana Government), RailTel, TCL, CAC, and individual luxury homebuyers.",
+   "moat": "Strategic land bank in high-demand micro-markets like Sector 63A, Gurugram, combined with a first-mover advantage in sovereign cloud and AI-ready data center infrastructure."
+  },
+  "segments": [
+   {
+    "name": "Real Estate & Infrastructure",
+    "offerings": "Residential townships, luxury housing, plots, villas, commercial developments, IT parks, and hospitality.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Primary revenue driver; includes projects like The Estate One and The Estate Residences."
+   },
+   {
+    "name": "Digital Infrastructure & Cloud Services",
+    "offerings": "Data centers, colocation, IaaS, AI-ready infrastructure, and sovereign public cloud services.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "High-growth segment with 75% EBITDA margins; scaling to 357 MW capacity by 2032."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Land Acquisition",
+    "what": "Securing land parcels for development",
+    "role": "in-house",
+    "players": "Anant Raj Limited"
+   },
+   {
+    "stage": "Design & Planning",
+    "what": "Architectural and structural design",
+    "role": "in-house",
+    "players": "Anant Raj Limited"
+   },
+   {
+    "stage": "Construction",
+    "what": "Civil works and infrastructure development",
+    "role": "in-house",
+    "players": "Anant Raj Limited"
+   },
+   {
+    "stage": "Technology Integration",
+    "what": "Data center hardware and AI infrastructure",
+    "role": "partner",
+    "players": "Submer, Aditya Birla Group"
+   },
+   {
+    "stage": "Sales & Leasing",
+    "what": "Marketing and customer acquisition",
+    "role": "in-house",
+    "players": "Anant Raj Limited"
+   },
+   {
+    "stage": "Operations & Maintenance",
+    "what": "Facility management and cloud service delivery",
+    "role": "in-house",
+    "players": "Anant Raj Limited"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Construction material vendors",
+    "Hardware technology providers"
+   ],
+   "customers": [
+    "Government of India (MeitY)",
+    "BSNL",
+    "Government of Andhra Pradesh",
+    "Government of Haryana",
+    "RailTel",
+    "TCL",
+    "CAC"
+   ],
+   "competitors": [
+    {
+     "name": "General Real Estate Developers",
+     "note": "Competition in the luxury residential space in NCR."
+    },
+    {
+     "name": "Data Center Providers",
+     "note": "Competition in the colocation and cloud services market."
+    }
+   ],
+   "partners": [
+    "Aditya Birla Group",
+    "Submer",
+    "MEITY",
+    "CSC Data Services India Limited"
+   ],
+   "regulators": [
+    "RERA",
+    "Ministry of Electronics and Information Technology (MeitY)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Strategic Demerger",
+    "kind": "neu"
+   },
+   {
+    "t": "Digital Infrastructure Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Luxury Residential Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Free Status",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Competition",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1483.3,
+    "ebitda": 371.2,
+    "pat": 265.9,
+    "ebitdaMargin": 25.0,
+    "highlights": [
+     "Significant growth in profitability",
+     "Focus on debt reduction",
+     "Consolidation of subsidiaries"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2060.0,
+    "ebitda": 532.0,
+    "pat": 425.8,
+    "ebitdaMargin": 25.8,
+    "highlights": [
+     "39% revenue growth driven by project sales",
+     "Expansion into colocation and cloud services",
+     "Strong demand for luxury segments in Gurugram"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2512.0,
+    "ebitda": 723.0,
+    "pat": 557.0,
+    "ebitdaMargin": 28.8,
+    "highlights": [
+     "Achieved net debt-free status",
+     "Strong demand for premium residential projects",
+     "Aggressive data center capacity expansion"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play real estate developer",
+    "to": "Diversified real estate and digital infrastructure company",
+    "why": "Strategic pivot to capture demand for data centers, cloud services, and AI-ready infrastructure alongside luxury residential growth."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "The Estate One (Sector 63A, Gurugram)",
+    "detail": "Luxury residential project"
+   },
+   {
+    "fy": "FY27",
+    "item": "The Estate Residences",
+    "detail": "Premium residential development"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY24",
+    "item": "Springview Properties Private Limited",
+    "detail": "Divestment as part of subsidiary consolidation"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Data Center Segment",
+    "why": "High EBITDA margins of approximately 75% and strong demand for sovereign cloud services."
+   },
+   {
+    "item": "Luxury Residential (Gurugram)",
+    "why": "Strong absorption and premium pricing power in the Golf Course Extension Road micro-market."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Legacy Rental/Services",
+    "why": "Lower contribution to total revenue compared to high-growth project sales and digital infrastructure."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Strategic Demerger",
+    "said": "Demerger into Anant Raj Limited (Real Estate) and Ashok Cloud (Data Centers).",
+    "status": "new"
+   },
+   {
+    "theme": "Data Center Expansion",
+    "said": "Scaling capacity to 357 MW by 2032.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt Reduction",
+    "said": "Company achieved net debt-free status by March 2026.",
+    "status": "faded"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "IT Load Capacity",
+    "target": "63 MW by end of FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Data Center Revenue",
+    "target": "₹1,200 Cr by FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹4,500 Cr estimated for 50MW Andhra Pradesh Data Center",
+   "balanceSheet": "Net debt-free as of March 31, 2026",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Data Center Capacity Utilization",
+    "why": "Critical for justifying the high capex and achieving the 357 MW target."
+   },
+   {
+    "metric": "Residential Absorption Rates",
+    "why": "Key driver for cash flows in the real estate segment."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Technological implementation risks in data centers",
+    "sev": "high"
+   },
+   {
+    "risk": "Market demand fluctuations in luxury real estate",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful demerger unlocks value in the high-margin data center business while luxury residential continues to benefit from strong NCR demand.",
+  "bear": "Execution delays in large-scale data center projects or a cooling of the luxury real estate market in Gurugram could impact growth.",
+  "basis": "Built by an AI model from 6 filings including annual reports and quarterly presentations.",
+  "confidence": "high"
+ }
+}

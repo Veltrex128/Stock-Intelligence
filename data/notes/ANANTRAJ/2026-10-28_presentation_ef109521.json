@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106833114",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_28102026195559_Investor_Presentation_28102026.pdf",
+ "note": {
+  "summary": "Anant Raj Limited is a real estate and digital infrastructure company currently undergoing a strategic demerger into two independent entities: Anant Raj Limited for real estate and Ashok Cloud for data centers and cloud services. The company reported strong growth in Q2 FY27 with revenue of ₹662 Cr and a PAT of ₹156 Cr, driven by both its luxury residential projects and expanding data center operations.",
+  "business": "Real estate development (residential, commercial, hospitality) and digital infrastructure (data centers, cloud services, AI-ready infrastructure).",
+  "plants": "Operational 28 MW IT load data center; ongoing construction for 50 MW (Manesar), 57 MW (Panchkula), 200 MW (Rai), and 50 MW (Andhra Pradesh) data centers.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹662 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹215 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹156 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from Data Center, Infrastructure and Allied services",
+    "value": "₹115 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Real Estate & Infrastructure",
+    "comment": "Focused on residential townships, luxury housing, commercial developments, and hospitality."
+   },
+   {
+    "name": "Digital Infrastructure & Cloud Services",
+    "comment": "Focused on data centers, cloud services, AI-ready infrastructure, and sovereign public cloud."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "The Estate One (Sector 63A, Gurugram) estimated revenue",
+    "target": "₹2,180 Cr"
+   },
+   {
+    "item": "Luxury Group Housing (Sector 63A, Gurugram) estimated revenue",
+    "target": "₹2,886 Cr"
+   }
+  ],
+  "launches": [
+   "The Estate One (Sector 63A, Gurugram)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Growing demand for luxury housing in the Golf Course Extension Road micro-market of Gurugram.",
+  "margins": "EBITDA margin 31.72%; PAT margin 23.05% (Q2 FY27).",
+  "customers": [
+   "Andhra Pradesh Government"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Aditya Birla Group",
+   "Submer",
+   "MEITY"
+  ],
+  "risks": [
+   "Performance of Indian economy",
+   "Industry competition",
+   "Technological implementation risks",
+   "Market preferences"
+  ],
+  "themes": [
+   "Strategic Demerger",
+   "Digital Infrastructure Expansion",
+   "Luxury Residential Development"
+  ]
+ }
+}

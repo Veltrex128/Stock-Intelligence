@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24194_ANANTRAJ_2023_2024_2606202417014.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24194_ANANTRAJ_2023_2024_2606202417014.pdf",
+ "note": {
+  "summary": "Anant Raj Limited is a real estate company engaged in the development of residential, commercial, and infrastructure projects. The company reported significant growth in profitability for FY24, driven by operational improvements and debt reduction.",
+  "business": "The company is primarily engaged in the real estate business, including the development and construction of residential and commercial properties, as well as providing estate management services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "EBITDA",
+    "value": "₹371.25 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹244.98 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹265.93 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹151.12 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Real Estate Development",
+    "comment": "Development of residential and commercial properties."
+   },
+   {
+    "name": "Estate Management Services",
+    "comment": "Provision of management services for real estate assets."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Springview Properties Private Limited"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "EBITDA margin of 25.03% and PAT margin of 17.93% for FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Avarna Projects LLP"
+  ],
+  "risks": [
+   "Market risks associated with real estate development"
+  ],
+  "themes": [
+   "Debt reduction",
+   "Consolidation of subsidiaries"
+  ]
+ }
+}

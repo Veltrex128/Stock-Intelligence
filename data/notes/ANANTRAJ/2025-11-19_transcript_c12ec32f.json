@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106449815",
+ "kind": "transcript",
+ "q": "Q2 FY26",
+ "filed": "2025-11-19",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_19112025131808_Transcript_19112025.pdf",
+ "note": {
+  "summary": "Anant Raj reported strong financial growth for Q2 FY26, achieving a 23% year-on-year revenue increase and maintaining a near zero-debt position. The company is aggressively expanding its Data Center capacity, with significant progress in Panchkula, Manesar, and Sonipat, while maintaining robust demand for its sovereign cloud services.",
+  "business": "Real estate development and Data Center infrastructure provider.",
+  "plants": "Data Center facilities in Panchkula (7 MW IT load), Manesar (21 MW IT load), and ongoing development in Rai, Sonipat.",
+  "numbers": [
+   {
+    "metric": "Q2 FY26 Revenue",
+    "value": "₹630.79 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹177.94 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY26 PAT",
+    "value": "₹138.18 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY26 Revenue",
+    "value": "₹1,223.2 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY26 PAT",
+    "value": "₹264.08 Cr",
+    "period": "H1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Data Centers",
+    "comment": "Includes Colocation and Cloud services; EBITDA margin is approximately 75%."
+   },
+   {
+    "name": "Residential",
+    "comment": "Primary revenue contributor booked on percentage completion basis."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Data Center Revenue",
+    "target": "₹1,200 Cr by FY27"
+   }
+  ],
+  "launches": [
+   "Three major residential projects targeted for launch by Q4 FY26"
+  ],
+  "exits": [],
+  "capex": "₹126 Cr per megawatt for Data Center infrastructure",
+  "orderBook": "null",
+  "demand": "Strong demand for sovereign cloud services in North India; company reports no current challenges in demand.",
+  "margins": "Q2 FY26 EBITDA margin 27.76%; Q2 FY26 PAT margin 21.56%. Data Center segment EBITDA margin is 75%.",
+  "customers": [
+   "RailTel",
+   "TCL",
+   "CAC"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Electricity price fluctuations (mitigated by pass-through clauses in contracts)"
+  ],
+  "themes": [
+   "Data Center expansion",
+   "Sovereign Cloud",
+   "Debt reduction",
+   "Residential real estate growth"
+  ]
+ }
+}

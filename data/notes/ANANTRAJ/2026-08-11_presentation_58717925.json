@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106736655",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-11",
+ "url": "https://nsearchives.nseindia.in/corporate/ANANTRAJ_11082026153928_Intimation_Investor_Presentation_11082026.pdf",
+ "note": {
+  "summary": "Anant Raj is a diversified real estate and data center company focused on premium residential developments in the Delhi NCR region and expanding its digital infrastructure footprint. The company has achieved a net debt-free status as of March 31, 2026, and is scaling its data center capacity to 357 MW by 2032.",
+  "business": "The company operates in residential real estate (luxury housing, plots, villas, affordable housing), commercial leasing (IT parks, office space, hotels), and data center/cloud services.",
+  "plants": "Data center facilities located in Manesar, Rai, and Andhra Pradesh (planned 50MW). Current operational IT load is 28 MW, with expansion to 63 MW expected by end of FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹631.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹202.74 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹149.19 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Data Center, Infrastructure and Allied services",
+    "value": "₹90 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Residential Business",
+    "comment": "Includes luxury group housing, plots, villas, and affordable housing projects."
+   },
+   {
+    "name": "Annuity Business",
+    "comment": "Includes commercial leasing, IT parks, office space, and hotels."
+   },
+   {
+    "name": "Data Centers & Cloud",
+    "comment": "Provides colocation, IaaS, and AI-enabled infrastructure services."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Data Center Capacity",
+    "target": "357 MW IT Load by 2032"
+   },
+   {
+    "item": "IT Load Capacity",
+    "target": "63 MW by end of FY27"
+   }
+  ],
+  "launches": [
+   "The Estate Residences",
+   "Birla Phase 4",
+   "Ashok Estate (Sec 63 A, Gurugram)",
+   "The Estate Apartments 2 (Upcoming)"
+  ],
+  "exits": [],
+  "capex": "₹4,500 Cr (estimated direct investment for 50MW Data Center in Andhra Pradesh)",
+  "orderBook": "",
+  "demand": "Strong demand for premium residential projects in Sector 63A, Gurugram and increasing enterprise/government demand for sovereign cloud and data center services.",
+  "margins": "EBITDA margin 31.15%, PAT margin 22.93% for Q1 FY27.",
+  "customers": [
+   "Government of India (MeitY)",
+   "BSNL",
+   "Government of Andhra Pradesh",
+   "Government of Haryana"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Aditya Birla Group (Birla Estate Private Ltd)",
+   "Global Cloud Partner"
+  ],
+  "risks": [
+   "Market demand fluctuations",
+   "Regulatory approvals",
+   "Project execution timelines"
+  ],
+  "themes": [
+   "Data Center Expansion",
+   "Cloud Services (IaaS)",
+   "Residential Real Estate Development",
+   "Annuity Income Growth",
+   "AI-enabled Infrastructure"
+  ]
+ }
+}

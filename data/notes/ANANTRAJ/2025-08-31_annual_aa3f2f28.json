@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26635_ANANTRAJ_2024_2025_A_28062025220835.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26635_ANANTRAJ_2024_2025_A_28062025220835.pdf",
+ "note": {
+  "summary": "Anant Raj Limited is a real estate company primarily engaged in project sales, rentals, and services, with a strategic expansion into colocation and cloud services. The company experienced significant growth in FY25, with revenues increasing by 39% driven largely by project sales.",
+  "business": "The company operates in the realty sector, focusing on project sales, rentals, and services, and has entered the colocation and cloud services market.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,059.97 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹531.98 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹425.82 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,483.30 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹371.25 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹265.93 Cr",
+    "period": "FY24 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Project sales",
+    "comment": "Generated almost 95.89% of the total revenue"
+   },
+   {
+    "name": "Rentals and services",
+    "comment": "Generated 4.11% of the total revenue"
+   },
+   {
+    "name": "Colocation and cloud services",
+    "comment": "Business area expanded through a tie-up with CSC Data Services India Limited"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "strong demand for quality office spaces in NCR",
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "CSC Data Services India Limited (CDSIL)"
+  ],
+  "risks": [],
+  "themes": [
+   "luxury segments in Gurugram",
+   "office leasing in NCR",
+   "colocation and cloud services"
+  ]
+ }
+}

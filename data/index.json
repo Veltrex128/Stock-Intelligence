@@ -1738,6 +1738,43 @@
   "file": "ANANDRATHI"
  },
  {
+  "symbol": "ANANTRAJ",
+  "industry": "Realty",
+  "name": "Anant Raj Limited",
+  "oneLiner": "A diversified real estate developer and digital infrastructure provider focusing on luxury residential projects and data center/cloud services in India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Strategic Demerger",
+    "kind": "neu"
+   },
+   {
+    "t": "Digital Infrastructure Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Luxury Residential Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt Free Status",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Competition",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795988081721,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ANANTRAJ"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

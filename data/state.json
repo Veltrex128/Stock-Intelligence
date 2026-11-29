@@ -669,5 +669,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T21:21:44+00:00"
+ },
+ "ANANTRAJ": {
+  "seen": {
+   "seq:106833114": "2026-10-28_presentation_ef109521.json",
+   "seq:106736655": "2026-08-11_presentation_58717925.json",
+   "seq:106449815": "2025-11-19_transcript_c12ec32f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29787_ANANTRAJ_2025_2026_A_7817465_14072026175939.pdf": "2026-08-31_annual_4438e41e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26635_ANANTRAJ_2024_2025_A_28062025220835.pdf": "2025-08-31_annual_aa3f2f28.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24194_ANANTRAJ_2023_2024_2606202417014.pdf": "2024-08-31_annual_55b16e87.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T21:28:43+00:00"
  }
 }

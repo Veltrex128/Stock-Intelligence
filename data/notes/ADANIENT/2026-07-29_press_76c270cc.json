@@ -1,0 +1,116 @@
+{
+ "v": 3,
+ "key": "seq:106715223",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIENT_29072026145434_AELsubmissionofMediaRelease29072026_1.pdf",
+ "note": {
+  "summary": "Adani Enterprises Ltd reported consolidated total income of ₹33,546 Cr for Q1 FY27, up 50% year-on-year, with EBITDA increasing by 49% to ₹5,642 Cr. The quarter saw key milestones including the commissioning of a new 1.7 GW module line by Adani New Industries, the start of international operations at Navi Mumbai Airport, and the commencement of toll collections at the Ganga Expressway project.",
+  "business": "Adani Enterprises Ltd operates as the flagship incubator of the Adani Group, focusing on infrastructure, core platforms, primary industries, and emerging businesses such as energy ecosystems, airports, roads, data centers, copper manufacturing, and mining services.",
+  "plants": [
+   {
+    "name": "Adani New Industries Module Line",
+    "capacity": "5.7 GW total capacity (expanded by 1.7 GW in June 2026)"
+   },
+   {
+    "name": "Mundra Copper Smelting and Refining Complex",
+    "capacity": "500 KTPA"
+   },
+   {
+    "name": "Pune Data Center Phase II",
+    "capacity": "9.6 MW handed over, taking operational capacity to 65.4 MW"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹33,546 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,642 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (excluding OFAC settlement)",
+    "value": "₹1,295 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "-₹1,160 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adani Airports EBITDA",
+    "value": "₹1,633 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Copper Business EBITDA",
+    "value": "₹749 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "New Energy Ecosystem Total Income",
+    "value": "₹3,937 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "New Energy Ecosystem EBITDA",
+    "value": "₹972 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Airports Total Income",
+    "value": "₹3,763 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "QIP Funds Raised",
+    "value": "₹15,000 Cr",
+    "period": "July 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "New Energy Ecosystem",
+    "comment": "Total income at ₹3,937 Cr, down 2% YoY; EBITDA at ₹972 Cr, impacted due to non-recurring duty payment."
+   },
+   {
+    "name": "Airports",
+    "comment": "Total income at ₹3,763 Cr, up 39% YoY; EBITDA up 49% YoY to ₹1,633 Cr, driven by robust aero and non-aero revenue growth."
+   },
+   {
+    "name": "Copper",
+    "comment": "Added EBITDA of ₹749 Cr with capacity utilization increasing to 52%."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Navi Mumbai Airport started international operations w.e.f. July 15, 2026",
+   "Toll collections commenced at Ganga Expressway project from May 15, 2026",
+   "New module line of 1.7 GW commissioned by Adani New Industries",
+   "Operationalized Dhirauli Mine mining service contract in Madhya Pradesh"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Adani solar modules domestic demand fully absorbs export offtake",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Results impacted due to higher operating cost on account of increased fuel prices due to global volatility"
+  ],
+  "themes": [
+   "Infrastructure expansion",
+   "Green energy transition",
+   "Capacity ramp-up"
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29299_ADANIENT_2025_2026_A_17942605_29052026223750.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29299_ADANIENT_2025_2026_A_17942605_29052026223750.pdf",
+ "note": {
+  "summary": "Adani Enterprises Limited (AEL) has transitioned to a core infrastructure-led model with 80% of EBITDA generated from mature, long-term, and contracted businesses. Consolidated revenue from operations stood at ₹1,02,943 crore with an EBITDA of ₹16,464 crore for FY26.",
+  "business": "AEL operates as an incubator for various businesses spanning sectors including natural resources, airports, roads, copper, and PVC, with a strong focus on renewable energy and infrastructure development.",
+  "plants": "Copper Plant: 500 KTPA capacity construction; PVC Plant: 1 MMTPA capacity construction.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,02,943 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,00,365 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹16,464 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹16,722 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax (PAT attributable to shareholders)",
+    "value": "₹9,339 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax (PAT attributable to shareholders)",
+    "value": "₹7,099 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹23,056.18 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹26,708.97 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,496 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,197 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹11,378.06 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,040.23 Cr",
+    "period": "FY25 (Standalone)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Adani Natural Resources",
+    "comment": "Mining business providing end-to-end services including statutory approvals, land acquisition, mining, beneficiation, and transportation."
+   },
+   {
+    "name": "Adani Airport Holdings Limited (AAHL)",
+    "comment": "Airport operations; full-year EBITDA increased by 55% to ₹5,394 crore."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Emission intensity reduction",
+    "target": "45% reduction by 2030 (against FY21-22 base year)"
+   },
+   {
+    "item": "Energy consumption intensity reduction",
+    "target": "30% reduction by 2030 (against FY21-22 base year)"
+   },
+   {
+    "item": "Renewable energy consumption",
+    "target": "50% of electricity consumed from RE sources by 2030"
+   },
+   {
+    "item": "Water consumption intensity reduction",
+    "target": "50% reduction by 2030"
+   },
+   {
+    "item": "Waste management",
+    "target": "95% of waste diverted away from landfill by 2030"
+   }
+  ],
+  "launches": [
+   "Navi Mumbai Project construction",
+   "Ganga Expressway project construction",
+   "Copper Plant 500 KTPA construction",
+   "PVC Plant 1 MMTPA construction",
+   "Groundbreaking hydrogen truck initiative by Adani Natural Resources"
+  ],
+  "exits": [
+   "Divestment of 50% stake in Kutch Copper Tubes Limited",
+   "Divestment of 25% stake in World Plate Collective Cuisines Limited by AAHL",
+   "Discontinuation of power trading business"
+  ],
+  "capex": "₹35,900 crore",
+  "orderBook": "",
+  "demand": "Strong demand from core end-use industries such as steel and cement",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Infrastructure-led model",
+   "Renewable Energy",
+   "Digitalisation",
+   "Sustainability"
+  ]
+ }
+}

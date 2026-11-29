@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "seq:106715229",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIENT_29072026145631_AELsubmissionofMediaRelease29072026_1.pdf",
+ "note": {
+  "summary": "Adani Enterprises Ltd reported its Q1 FY27 financial results with total income increasing 50% Y-o-Y to ₹33,546 Cr and EBITDA rising 49% Y-o-Y to ₹5,642 Cr. The company achieved major operational milestones including the commissioning of a 1.7 GW solar module line, international flight operations starting at Navi Mumbai Airport, and the commencement of toll collections on the Ganga Expressway.",
+  "business": "Adani Enterprises Ltd operates as India's largest listed business incubator focusing on infrastructure, energy and utility core, transport and logistics, and primary industries like metals, mining, and new energy ecosystems.",
+  "plants": "Copper smelting and refining complex located in Mundra, Gujarat with a capacity of 500 KTPA; ANIL module line capacity expanded to 5.7 GW following the commissioning of 1.7 GW in June 2026.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹33,546 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹22,437 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,642 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,786 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹1,295 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adani Airports EBITDA",
+    "value": "₹1,633 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Copper Business EBITDA",
+    "value": "₹749 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "QIP Funds Raised",
+    "value": "₹15,000 Cr",
+    "period": "July 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "New Energy Ecosystem",
+    "comment": "Total income at ₹3,937 Cr, EBITDA at ₹972 Cr; impacted by non-recurring duty payment."
+   },
+   {
+    "name": "Airports",
+    "comment": "Total income at ₹3,763 Cr, EBITDA at ₹1,633 Cr; higher depreciation due to capitalisation of Navi Mumbai Airport."
+   },
+   {
+    "name": "Core Infra Platform",
+    "comment": "Includes New Energy Ecosystem, Airports, and Roads."
+   },
+   {
+    "name": "Long-Term Contracted Services",
+    "comment": "Includes Mining Services."
+   },
+   {
+    "name": "Primary Industry",
+    "comment": "Includes Metals, Mining, IRM & Others."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Navi Mumbai Airport international operations",
+   "Ganga Expressway project toll collections"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "960+ MW tied-up capacity for AdaniConneX Data Center including 400 MW hyperscale order in Vizag",
+  "demand": "Domestic demand fully absorbs export offtake for Adani solar modules",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Higher operating cost on account of increased fuel prices due to global volatility"
+  ],
+  "themes": [
+   "Infrastructure Growth",
+   "Green Energy Transition",
+   "Value Unlocking"
+  ]
+ }
+}

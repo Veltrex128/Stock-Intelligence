@@ -1,0 +1,64 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26463_ADANIENT_2024_2025_A_29052025234750.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26463_ADANIENT_2024_2025_A_29052025234750.pdf",
+ "note": {
+  "summary": "Adani Enterprises Limited filed its annual report for FY25, reporting consolidated revenue from operations of ₹97,894.75 Cr and a consolidated profit for the year of ₹8,004.99 Cr. The company operates across diverse sectors including metals, mining, airports, solar manufacturing, and infrastructure.",
+  "business": "Diversified business portfolio including metals, mining, solar energy manufacturing, defense systems, road infrastructure, airports, and media.",
+  "plants": "Mundra Solar PV, Mundra Solar Energy, and various mining and infrastructure assets.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹97,894.75 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹96,420.98 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Profit before exceptional items and tax + Finance Costs + Depreciation)",
+    "value": "₹16,489.36 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Profit before exceptional items and tax + Finance Costs + Depreciation)",
+    "value": "₹13,237.13 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8,004.99 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,335.27 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Metals & Mining",
+   "Solar Energy",
+   "Infrastructure",
+   "Airports"
+  ]
+ }
+}

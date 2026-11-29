@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106832036",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/nishant_joshi_adani_com_28102026143849_AELsubmissionofPresentation.pdf",
+ "note": {
+  "summary": "Adani Enterprises Ltd (AEL) reported its Q2 FY27 performance, highlighting robust growth across its core business verticals including Airports, Data Centers, and New Energy Ecosystem. The company achieved strategic milestones such as operationalizing new module manufacturing lines and expanding data center capacities, while securing strong credit ratings.",
+  "business": "A multi-decade high-growth enterprise centered around infrastructure and utility core, operating across Energy & Utility, Transport & Logistics, Data Centers, Mining, Metals, and Direct Consumer businesses.",
+  "plants": "Adani New Industries Limited (ANIL) solar module capacity of 10.0 GW (including 8.0 GW TopCon and 2.0 GW MonoPerc), cell capacity of 4.0 GW, and ingot & wafer capacity of 2.0 GW. Data Center operational capacity stands at 94.6 MW across Pune, Noida, Chennai, and Hyderabad.",
+  "numbers": [
+   {
+    "metric": "Consolidated Net Debt / Equity ratio",
+    "value": "0.70x",
+    "period": "H1-27"
+   },
+   {
+    "metric": "Total Income for AAHL (Airports)",
+    "value": "₹3,786 Cr",
+    "period": "Q2-27"
+   },
+   {
+    "metric": "Total Income for AAHL (Airports)",
+    "value": "₹3,167 Cr",
+    "period": "Q2-26"
+   },
+   {
+    "metric": "Total Income for AAHL (Airports) H1",
+    "value": "₹7,549 Cr",
+    "period": "H1-27"
+   },
+   {
+    "metric": "Total Income for AAHL (Airports) H1",
+    "value": "₹5,882 Cr",
+    "period": "H1-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Airports (AAHL)",
+    "comment": "Aero and non-aero revenue delivered robust YoY growth of 9% and 57% respectively in Q2-27."
+   },
+   {
+    "name": "Data Center (Adani ConneX)",
+    "comment": "Operational capacity reached 94.6 MW with 19.2 MW handed over in Pune and 10 MW in Noida."
+   },
+   {
+    "name": "New Energy Ecosystem (ANIL)",
+    "comment": "New Module line of 4.3 GW with TopCon technology commissioned from September 2026, taking total module line capacity to 10 GW."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Data Center Platform",
+    "target": "Committed to build a sustainable 3GW data center platform by 2031"
+   }
+  ],
+  "launches": [
+   "New Module line of 4.3 GW with TopCon technology",
+   "8 new routes and 4 new airlines added at airports"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "240 MW order received for Navi Mumbai data center, taking cumulative tied up capacity to 1.2+ GW",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Infrastructure & Utility Core",
+   "New Energy Ecosystem",
+   "Digital India"
+  ]
+ }
+}

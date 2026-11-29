@@ -612,6 +612,43 @@
   "file": "ADANIENSOL"
  },
  {
+  "symbol": "ADANIENT",
+  "industry": "Metals & Mining",
+  "name": "Adani Enterprises Limited",
+  "oneLiner": "Adani Enterprises operates as the flagship business incubator of the Adani Group, focusing on infrastructure, core platforms, and primary industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Infrastructure Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Green Energy Transition",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Ramp-up",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Fuel Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Value Unlocking",
+    "kind": "pos"
+   },
+   {
+    "t": "High Capital Intensity",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795981264400,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADANIENT"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -286,5 +286,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:39:15+00:00"
+ },
+ "ADANIENT": {
+  "seen": {
+   "seq:106842434": "2026-11-03_transcript_5eeb8276.json",
+   "seq:106832036": "2026-10-28_presentation_6e11d0fd.json",
+   "seq:106727290": "2026-08-05_transcript_a5fd5cfb.json",
+   "seq:106715229": "2026-07-29_presentation_94bc06d5.json",
+   "seq:106715223": "2026-07-29_press_76c270cc.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29299_ADANIENT_2025_2026_A_17942605_29052026223750.pdf": "2026-08-31_annual_28aa6c37.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26463_ADANIENT_2024_2025_A_29052025234750.pdf": "2025-08-31_annual_36a15086.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24053_ADANIENT_2023_2024_29052024202649.pdf": "2024-08-31_annual_e1f74767.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:40:56+00:00"
  }
 }

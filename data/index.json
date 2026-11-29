@@ -575,6 +575,43 @@
   "file": "ACUTAAS"
  },
  {
+  "symbol": "ADANIENSOL",
+  "industry": "Power",
+  "name": "Adani Energy Solutions Limited",
+  "oneLiner": "A leading utility platform engaged in power transmission, distribution, smart metering, and integrated energy solutions across India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capex Delivery",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "C&I Scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Smart Metering",
+    "kind": "pos"
+   },
+   {
+    "t": "Foreign Exchange Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Fluctuations",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795981162925,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADANIENSOL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

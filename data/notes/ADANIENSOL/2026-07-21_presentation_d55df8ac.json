@@ -1,0 +1,114 @@
+{
+ "v": 3,
+ "key": "seq:106705737",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_21072026215005_Outcome_presentation2026.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions Limited (AESL) reported its Q1 FY27 results, showcasing robust growth with operational revenue reaching ₹7,117 Cr (up 54% YoY) and EBITDA rising to ₹3,178 Cr (up 58% YoY). The company expanded its transmission network, advanced its smart metering portfolio with the planned acquisition of IntelliSmart, and saw strong performance across its distribution and energy solutions platforms.",
+  "business": "Adani Energy Solutions Limited operates as a leading utility platform in India, engaged in power transmission, power distribution (Mumbai and Mundra), smart metering, and integrated energy solutions.",
+  "plants": "Transmission network of 27,949 ckm with 4 HVDC lines.",
+  "numbers": [
+   {
+    "metric": "Operational Revenue",
+    "value": "₹7,117 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operational Revenue",
+    "value": "₹18,296 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,178 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,726 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,237 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹2,393 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹3,498 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹14,232 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹39,268 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Locked-in Tariff",
+    "value": "₹9,510 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Regulatory Asset Base (RAB)",
+    "value": "₹10,353 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "IntelliSmart Acquisition Consideration",
+    "value": "₹3,050 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission Business",
+    "comment": "Maintains 27,949 ckm network with robust system availability of 99.63% and an under-construction orderbook of ₹71,779 Cr."
+   },
+   {
+    "name": "Distribution Business (AEML Mumbai)",
+    "comment": "Serves 3.29 million customers with 3,260 MUs sold in Q1 FY27 and distribution loss at 5.16%."
+   },
+   {
+    "name": "Smart Metering Business",
+    "comment": "Has a 24.6 Mn meters orderbook with 13.4 Mn cumulative meters installed; agreement to acquire IntelliSmart."
+   },
+   {
+    "name": "Energy Solutions Platform",
+    "comment": "Assured 13,181 MUs in Q1 FY27, supplying across C&I, data centers, and utilities with ~4.0 GW supply tie-up."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,498 Cr in Q1 FY27",
+  "orderBook": "₹71,779 Cr (Transmission UC Orderbook), ₹24.6 Mn (Smart Metering Meters Orderbook)",
+  "demand": "Driven by AI Data Centers & RE-RTC Solutions with a 7.5 GW+ market opportunity",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "EdgeConnex",
+   "IntelliSmart"
+  ],
+  "risks": [],
+  "themes": [
+   "Energy Transition",
+   "Smart Metering",
+   "Transmission & Distribution",
+   "Renewable Energy"
+  ]
+ }
+}

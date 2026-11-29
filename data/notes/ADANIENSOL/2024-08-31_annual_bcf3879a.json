@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24047_ADANIENSOL_2023_2024_29052024164618.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24047_ADANIENSOL_2023_2024_29052024164618.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions Limited operates in the power sector focusing on transmission, distribution, and smart metering. For FY24, the company reported consolidated operational revenue of ₹14,217 Cr, operational EBITDA of ₹5,695 Cr, and a comparable PAT of ₹1,197 Cr.",
+  "business": "Generation and or Purchase, Transmission & Distribution of Electricity",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹1,517.35 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹688.00 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹594.91 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹170.28 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operational Revenue (Consolidated)",
+    "value": "₹14,217 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operational EBITDA (Consolidated)",
+    "value": "₹5,695 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Comparable PAT (Consolidated)",
+    "value": "₹1,197 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission",
+    "comment": "Maintains industry-leading EBITDA margin of 91%"
+   },
+   {
+    "name": "Distribution",
+    "comment": ""
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

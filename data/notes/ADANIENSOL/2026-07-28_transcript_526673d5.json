@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "key": "seq:106714298",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_28072026200812_AESL_Intimation_of_Transcript.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions reported significant growth in its transmission and energy solutions segments during Q1 FY27, while maintaining stable progress in distribution and smart metering. The company executed a quarterly capex of close to ₹3,500 Cr and completed cumulative smart meter installations of 1.34 crore units. Management highlighted robust ongoing demand driven by data centers and urban distribution centers, maintaining a strong focus on execution and capital discipline.",
+  "business": "Operates as a diversified utility platform encompassing power transmission lines, urban distribution utilities in Mundra and Mumbai, a smart metering platform, and a rapid scaling energy solutions platform.",
+  "plants": "28,000 circuit kilometers of transmission lines",
+  "numbers": [
+   {
+    "metric": "Quarterly capex",
+    "value": "₹3,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Smart meter installation base cumulatively",
+    "value": "1.34 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Smart meter order book volume",
+    "value": "2.46 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Combined smart meter portfolio with IntelliSmart",
+    "value": "4.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Long term PPA sales volume",
+    "value": "3,325 million units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Long term PPA sales revenue",
+    "value": "₹1,838 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Power management services volume",
+    "value": "1,603 million units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Power management services revenue",
+    "value": "₹16 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "C&I merchant and power trading generations revenue",
+    "value": "₹12 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating revenue from commissioned meters",
+    "value": "₹161 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission and Energy Solutions",
+    "comment": "Saw significant growth with scaling up of operations and stable execution."
+   },
+   {
+    "name": "Distribution and Smart Metering",
+    "comment": "Growing at a stable pace with rising commissioned meter revenues."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual bidding opportunity combining central and state projects",
+    "target": "₹1,00,000 Cr"
+   },
+   {
+    "item": "Annual capex addition target based on market share",
+    "target": "₹20,000 Cr to ₹25,000 Cr"
+   },
+   {
+    "item": "STU annual project volume to start with",
+    "target": "₹20,000 Cr to ₹25,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,500 Cr for the quarter",
+  "orderBook": "2.46 crore smart meters",
+  "demand": "Robust demand pipeline from data centers and massive demand growth in urban city centers requiring transmission capacity augmentation.",
+  "margins": "",
+  "customers": [
+   "Mundra",
+   "Mumbai",
+   "C&I consumers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IntelliSmart"
+  ],
+  "risks": [],
+  "themes": [
+   "Smart Metering Expansion",
+   "Transmission Infrastructure Growth",
+   "Data Center Power Demand"
+  ]
+ }
+}

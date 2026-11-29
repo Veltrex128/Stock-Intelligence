@@ -1,0 +1,140 @@
+{
+ "v": 3,
+ "key": "seq:106835987",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_30102026115242_AESL_Intimation_of_Transcript.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions reported an all-time high H1 capex of ₹7,850 Cr, supported by strong transmission project additions and scaling of the C&I energy solutions platform. Management highlighted a locked-in capex of over ₹100,000 Cr to expand the asset base by 1.3x to 1.4x over the next 4 to 5 years. The company is actively pursuing long-term PPAs, data center customers, and transmission growth driven by rising urban power demand.",
+  "business": "Power transmission, distribution, smart metering, and C&I energy solutions platform",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Asset base",
+    "value": "₹83,000 Cr",
+    "period": "current"
+   },
+   {
+    "metric": "Locked-in capex",
+    "value": "₹100,000 Cr",
+    "period": "next 4 to 5 years"
+   },
+   {
+    "metric": "H1 capex deployed",
+    "value": "₹7,850 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Transmission order book",
+    "value": "₹87,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "C&I and Energy Solutions platform revenue",
+    "value": "₹2,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "C&I and Energy Solutions platform EBITDA",
+    "value": "₹800 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Renewables tie-up capacity",
+    "value": "4 gigawatt",
+    "period": "current"
+   },
+   {
+    "metric": "Base capacity tie-up",
+    "value": "3.5 gigawatt",
+    "period": "current"
+   },
+   {
+    "metric": "MSEDCL PPA capacity",
+    "value": "2,500 megawatt",
+    "period": "current"
+   },
+   {
+    "metric": "Long-term contract sale revenue",
+    "value": "₹3,688 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Power trading revenue (margins)",
+    "value": "₹52 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "C&I customer revenue (margins)",
+    "value": "₹57 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Power management revenue (margins)",
+    "value": "₹32 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total net debt",
+    "value": "₹41,000 Cr",
+    "period": "current"
+   },
+   {
+    "metric": "Overall debt",
+    "value": "₹51,000 Cr",
+    "period": "current"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission",
+    "comment": "Added Vizag Pendurthi and Satara projects during the quarter; order book stands at ₹87,000 Cr."
+   },
+   {
+    "name": "C&I and Energy Solutions Platform",
+    "comment": "Steadily transitioning from incubation to scale with strong revenue and EBITDA delivery."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Total transmission capex in H2",
+    "target": "₹8,000 Cr to ₹9,000 Cr"
+   },
+   {
+    "item": "FY28 capex",
+    "target": "₹18,000 Cr to ₹19,000 Cr"
+   }
+  ],
+  "launches": [
+   "Vizag Pendurthi transmission project",
+   "Satara transmission project"
+  ],
+  "exits": [],
+  "capex": "₹7,850 Cr deployed in H1 FY27; locked-in capex of over ₹100,000 Cr",
+  "orderBook": "₹87,000 Cr (Transmission)",
+  "demand": "Strong demand coming from urban centers like Mumbai and Maharashtra, as well as data center customers",
+  "margins": "Expected to maintain healthy EBITDA margins with long-term PPA tie-ups, avoiding excessive exposure to short-term market volatility",
+  "customers": [
+   "MSEDCL",
+   "Data center customers",
+   "C&I clients"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Adani Power"
+  ],
+  "partners": [],
+  "risks": [
+   "Foreign exchange volatility",
+   "Interest rate fluctuations",
+   "Market volatility in short-term power trading"
+  ],
+  "themes": [
+   "Capex Delivery",
+   "Asset Expansion",
+   "C&I Scaling",
+   "Smart Metering"
+  ]
+ }
+}

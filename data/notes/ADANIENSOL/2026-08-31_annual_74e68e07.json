@@ -1,0 +1,95 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29314_ADANIENSOL_2025_2026_A_14197639_31052026195028.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29314_ADANIENSOL_2025_2026_A_14197639_31052026195028.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions Limited reported consolidated operational growth for FY26, driven by strong performance in transmission, smart metering, and steady contributions from its distribution and other segments. Annual EBITDA grew by 12.7% year-on-year to ₹8,726 Cr, supported by asset quality and disciplined O&M practices.",
+  "business": "Power transmission, distribution, smart metering, and cooling solutions.",
+  "plants": "Critical infrastructure and operational locations across India including Mumbai, Ahmedabad, Mundra, Khavda, Rewa, Mahendragarh, Jamnagar, Bhuj, Pune, and Bikaner.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹27,588.03 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹23,767.09 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,726 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Operational EBITDA",
+    "value": "₹7,407 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Operational EBITDA",
+    "value": "₹6,571 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Transmission Operational EBITDA",
+    "value": "₹4,767 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Distribution Operational EBITDA",
+    "value": "₹2,108 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹2,392.75 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹921.69 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission",
+    "comment": "Strong growth with operating EBITDA margins reaching 92%."
+   },
+   {
+    "name": "Smart Metering",
+    "comment": "Strong growth contributing to overall annual EBITDA."
+   },
+   {
+    "name": "Distribution",
+    "comment": "Steady performance and contribution."
+   },
+   {
+    "name": "Cooling Solutions",
+    "comment": "Operational presence and service offerings."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Transmission operating EBITDA margins reached 92%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Power Transmission",
+   "Smart Metering",
+   "Power Distribution"
+  ]
+ }
+}

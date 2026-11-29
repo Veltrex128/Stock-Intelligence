@@ -272,5 +272,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:37:31+00:00"
+ },
+ "ADANIENSOL": {
+  "seen": {
+   "seq:106835987": "2026-10-30_transcript_a95fd385.json",
+   "seq:106825704": "2026-10-23_presentation_7f9807ff.json",
+   "seq:106714298": "2026-07-28_transcript_526673d5.json",
+   "seq:106705737": "2026-07-21_presentation_d55df8ac.json",
+   "seq:106705478": "2026-07-21_press_0b2b8196.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29314_ADANIENSOL_2025_2026_A_14197639_31052026195028.pdf": "2026-08-31_annual_74e68e07.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26479_ADANIENSOL_2024_2025_A_31052025235630.pdf": "2025-08-31_annual_8a5a2bfe.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24047_ADANIENSOL_2023_2024_29052024164618.pdf": "2024-08-31_annual_bcf3879a.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:39:15+00:00"
  }
 }

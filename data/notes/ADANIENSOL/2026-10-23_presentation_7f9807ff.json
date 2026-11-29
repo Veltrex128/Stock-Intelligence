@@ -1,0 +1,135 @@
+{
+ "v": 3,
+ "key": "seq:106825704",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-23",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_23102026000657_Presentation_-_H1.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions (AESL) reported a strong Q2 FY27 with operational revenue surging 51% YoY to ₹7,167 Cr and EBITDA reaching a record ₹3,548 Cr, driven by growth across transmission, smart metering, and the newly included energy solutions platform. PAT for the quarter rose 145% YoY to ₹1,364 Cr.",
+  "business": "Leading utility platform driving India's energy transition, engaged in power transmission, power distribution (Mumbai and Mundra), smart metering, and end-to-end integrated energy solutions.",
+  "plants": "Transmission network of 29,802 ckm; 4 HVDC lines.",
+  "numbers": [
+   {
+    "metric": "Operational Revenue",
+    "value": "₹7,167 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operational Revenue",
+    "value": "₹14,351 Cr",
+    "period": "1H FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,548 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,726 Cr",
+    "period": "1H FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,364 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹2,600 Cr",
+    "period": "1H FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹4,353 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹7,850 Cr",
+    "period": "1H FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹41,067 Cr",
+    "period": "1HFY27"
+   },
+   {
+    "metric": "Transmission UC Orderbook",
+    "value": "₹87,222 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Smart Metering Orderbook",
+    "value": "₹24.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Transmission Operational Revenue",
+    "value": "₹1,521 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Distribution Operational Revenue",
+    "value": "₹3,181 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Smart Metering Operational Revenue",
+    "value": "₹267 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Energy Solutions Platform Operational Revenue",
+    "value": "₹2,197 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission",
+    "comment": "Robust system availability of 99.8% in Q2 FY27; secured Vizag Power Transmission Limited and Satara Power Transmission Limited."
+   },
+   {
+    "name": "Distribution (AEML)",
+    "comment": "Serving 3.29 million customer base in Mumbai and Mundra with distribution loss at 4.29%."
+   },
+   {
+    "name": "Smart Metering",
+    "comment": "Cumulative 14.8 million meters installed; ~19% market share in RDSS."
+   },
+   {
+    "name": "Energy Solutions Platform",
+    "comment": "Supplied 25,333 MUs in 1HFY27 across C&I and utilities."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Vizag Power Transmission Limited",
+   "Satara Power Transmission Limited"
+  ],
+  "exits": [],
+  "capex": "₹7,850 Cr for 1H FY27",
+  "orderBook": "₹87,222 Cr (Transmission UC Orderbook), ₹24.6 Mn meters (Smart Metering Orderbook)",
+  "demand": "AI Data Centers & RE-RTC Solutions are key demand drivers with 7.5 GW+ market opportunity",
+  "margins": "",
+  "customers": [
+   "AEML customers",
+   "C&I customers",
+   "Utilities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IntelliSmart"
+  ],
+  "risks": [],
+  "themes": [
+   "Energy Transition",
+   "Smart Metering",
+   "Power Transmission",
+   "Renewable Energy - Round the Clock (RE-RTC)"
+  ]
+ }
+}

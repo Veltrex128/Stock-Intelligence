@@ -1,0 +1,150 @@
+{
+ "v": 3,
+ "key": "seq:106705478",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_21072026185122_Press_release.pdf",
+ "note": {
+  "summary": "Adani Energy Solutions Limited (AESL) reported a solid performance for Q1 FY27, with total income rising 40% YoY to ₹9,852 Cr and EBITDA increasing 58% YoY to ₹3,178 Cr. PAT surged by 130% YoY to ₹1,237 Cr, driven by strong growth across transmission, smart metering, energy solutions platform, and distribution businesses.",
+  "business": "Power transmission, distribution, smart metering, and energy solutions platform company.",
+  "plants": "Transmission network of 27,949 ckm and 1,23,175 MVA transformation capacity across 16 states of India.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹9,852 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Income YoY Growth",
+    "value": "40%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operational Revenue",
+    "value": "₹7,117 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operational Revenue YoY Growth",
+    "value": "54%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹2,779 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA YoY Growth",
+    "value": "70%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,178 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA YoY Growth",
+    "value": "58%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,237 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT YoY Growth",
+    "value": "130%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash Profit",
+    "value": "₹1,776 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹3,498 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Transmission Operating Revenue",
+    "value": "₹1,596 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Transmission Operating EBITDA",
+    "value": "₹1,477 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Distribution Operating Revenue",
+    "value": "₹3,520 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Distribution Operating EBITDA",
+    "value": "₹587 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Smart Metering Operating Revenue",
+    "value": "₹347 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Smart Metering Operating EBITDA",
+    "value": "₹311 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Energy Solutions Platform Operating Revenue",
+    "value": "₹1,839 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Energy Solutions Platform Operating EBITDA",
+    "value": "₹590 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transmission",
+    "comment": "Operating revenue at ₹1,596 Cr, up 36% YoY; Operating EBITDA at ₹1,477 Cr with an EBITDA margin of 92%."
+   },
+   {
+    "name": "Distribution (AEML and MUL)",
+    "comment": "Operating revenue at ₹3,520 Cr, up 5% YoY; Operating EBITDA at ₹587 Cr, up 19% YoY."
+   },
+   {
+    "name": "Smart Metering",
+    "comment": "Operating revenue at ₹347 Cr, up 136% YoY; Operating EBITDA at ₹311 Cr with an EBITDA margin of 89%."
+   },
+   {
+    "name": "Energy Solutions Platform",
+    "comment": "Strong start with operating revenue of ₹1,839 Cr and operating EBITDA of ₹590 Cr driven by elongated summer."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,498 Cr in Q1 FY27",
+  "orderBook": "Transmission under construction pipeline stands at ₹71,779 crore; Smart meter order book remains at 24.6 million meters with a revenue potential of ₹29,519 crore.",
+  "demand": "Driven by elongated summer leading to higher electricity demand.",
+  "margins": "Transmission EBITDA margin: 92%; Smart Metering EBITDA margin: 89%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Smart Metering Expansion",
+   "Energy Solutions Platform Growth",
+   "Transmission Pipeline Execution"
+  ]
+ }
+}

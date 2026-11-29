@@ -1305,5 +1305,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:39:51+00:00"
+ },
+ "BELRISE": {
+  "seen": {
+   "seq:106867131": "2026-11-20_transcript_43f63320.json",
+   "seq:106859622": "2026-11-13_press_c47b03f6.json",
+   "seq:106859608": "2026-11-13_presentation_efd08e60.json",
+   "seq:106752800": "2026-08-21_transcript_23e1eacf.json",
+   "seq:106745314": "2026-08-14_presentation_00a2e1d6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31972_BELRISE_2025_2026_A_8614893_08092026220407.pdf": "2026-08-31_annual_0c7a8d1e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28016_BELRISE_2024_2025_A_7285756_01092025135608.pdf": "2025-08-31_annual_6dc7f6fb.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:41:05+00:00"
  }
 }

@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106867131",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-20",
+ "url": "https://nsearchives.nseindia.in/corporate/BELRISE_20112026112442_BELRISE_Intimation_of_Transcript_of_earnings_call_20112026.pdf",
+ "note": {
+  "summary": "Belrise reported its strongest quarter ever in Q2 FY27 with a 17% YoY revenue growth to ₹2,746.4 Cr and a PAT of ₹166.3 Cr. The company is expanding its manufacturing footprint with a new facility in Chhatrapati Sambhajinagar and continues to target mid-teens revenue growth while focusing on improving ROCE to high teens.",
+  "business": "Automobile and auto components manufacturer, with emerging presence in electronics and aerospace sectors.",
+  "plants": "New manufacturing facility in Chhatrapati Sambhajinagar for chassis assemblies (expected to generate ₹150-200 Cr annual revenue at peak).",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹2,746.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Manufacturing Revenue",
+    "value": "₹2,344.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹330.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹166.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROCE",
+    "value": "15.3%",
+    "period": "As of 30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Two-wheeler and Three-wheeler",
+    "comment": "Contributed 79.7% of manufacturing revenue in Q2 FY27."
+   },
+   {
+    "name": "Passenger Vehicles",
+    "comment": "Contributed 5.4% of manufacturing revenue in Q2 FY27."
+   },
+   {
+    "name": "Commercial Vehicles",
+    "comment": "Contributed 9.6% of manufacturing revenue in Q2 FY27."
+   },
+   {
+    "name": "Aerospace and Defense",
+    "comment": "Estimated 2.5%-3.5% of manufacturing revenue; targeted to reach >10% in medium term."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Mid-teens"
+   },
+   {
+    "item": "ROCE",
+    "target": "High teens over next couple of years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Focus on reduction as a percentage of revenue.",
+  "orderBook": "",
+  "demand": "Strong demand from OEMs; company works with top 10 two-wheeler OEMs and 12 of top 15 PV/CV OEMs.",
+  "margins": "EBITDA margin at 12.0% for Q2 FY27; manufacturing EBITDA margin at 13.5%.",
+  "customers": [
+   "Top 10 two-wheeler OEMs",
+   "12 of top 15 PV and CV OEMs",
+   "Premium two-wheeler manufacturer (South India)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Continued market uncertainty"
+  ],
+  "themes": [
+   "Disciplined capital allocation",
+   "Capacity utilization",
+   "Expansion into proprietary product segments (electronics, aerospace)"
+  ]
+ }
+}

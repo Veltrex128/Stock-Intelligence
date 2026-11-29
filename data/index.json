@@ -3592,6 +3592,43 @@
   "file": "BATAINDIA"
  },
  {
+  "symbol": "BELRISE",
+  "industry": "Automobile and Auto Components",
+  "name": "Belrise Industries Limited",
+  "oneLiner": "Integrated automotive system supplier transitioning to Tier-0.5, specializing in chassis, safety-critical systems, and expanding into aerospace, defense, and electronics.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Tier-0.5 Transition",
+    "kind": "pos"
+   },
+   {
+    "t": "Aerospace Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Powertrain Agnostic",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Uncertainty",
+    "kind": "neu"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795995674450,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BELRISE"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31972_BELRISE_2025_2026_A_8614893_08092026220407.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31972_BELRISE_2025_2026_A_8614893_08092026220407.pdf",
+ "note": {
+  "summary": "Belrise Industries is an integrated automotive system supplier headquartered in Pune, India. The company has demonstrated strong financial growth, driven by a strategic diversification from its core two-wheeler base into passenger and commercial vehicle segments.",
+  "business": "Integrated automotive system supplier providing sheet metal fabrication, stamping, and plastic processing components.",
+  "plants": "Manufacturing capacity includes 90,000+ MTPA annual production, 450+ machines with up to 1,200 T stamping capacity, 120+ machines with up to 1,800 T plastic processing capacity, and 890+ robots.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,509.1 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,153.8 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹502 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹355.4 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Two-wheeler",
+    "comment": "Core segment of the company."
+   },
+   {
+    "name": "Passenger vehicles",
+    "comment": "Grew by 37.04%, contributing 5.17% to manufacturing revenue."
+   },
+   {
+    "name": "Commercial vehicles",
+    "comment": "Expanded by 34.60%, accounting for 8.34% of manufacturing revenue."
+   },
+   {
+    "name": "Three-wheeler",
+    "comment": "Accounted for 3.16% of manufacturing revenue, growing by 4.47%."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "12.1% EBITDA margin",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "External factors affecting Defined Benefit Obligation",
+   "Regulatory changes from new Labor Codes"
+  ],
+  "themes": [
+   "Diversification",
+   "Operational Efficiency",
+   "Manufacturing Automation"
+  ]
+ }
+}

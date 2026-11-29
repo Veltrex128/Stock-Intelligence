@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "seq:106859622",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/BELRISE_13112026191557_BELRISE_Intimation_of_Press_Release_Sep_2026_Signed.pdf",
+ "note": {
+  "summary": "Belrise Industries reported a 25% YoY growth in adjusted PAT to ₹166 Cr and a 26% increase in manufacturing revenue for Q2 FY27. The company is actively diversifying beyond automotive, securing its first electronics manufacturing order for smartphone fixtures and expanding its aerospace footprint through its UK subsidiary, Chester Hall.",
+  "business": "Integrated automotive component manufacturer specializing in safety-critical systems, precision sheet metal pressing, and fabrication for 2W, 3W, 4W, commercial, and agri-vehicles, with recent diversification into electronics and aerospace.",
+  "plants": "27 manufacturing facilities across 10 Indian states and 2 countries outside India; new facilities planned at Dharwad and Chhatrapati Sambhajinagar.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,746.38 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹330.62 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adj. Profit after Tax",
+    "value": "₹166.25 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Manufacturing Revenue",
+    "value": "₹2,344.1 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "71% of manufacturing revenue is from powertrain-neutral products."
+   },
+   {
+    "name": "Electronics",
+    "comment": "Maiden entry into CNC fixtures for a large American smartphone company."
+   },
+   {
+    "name": "Aerospace",
+    "comment": "Incremental order for track beams via Chester Hall (UK)."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Healthy demand environment reported for Q2 FY27.",
+  "margins": "Consolidated EBITDA margin 12.0%; Manufacturing EBITDA margin 13.5%.",
+  "customers": [
+   "Large American smartphone company",
+   "Global aircraft OEM",
+   "Indian CV OEMs",
+   "Indian 2W & 3W OEMs",
+   "Premium 2W manufacturer in South India"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Yamato Co., Ltd., Japan"
+  ],
+  "risks": [],
+  "themes": [
+   "Diversification",
+   "Powertrain-neutrality",
+   "Electronics manufacturing",
+   "Aerospace expansion"
+  ]
+ }
+}

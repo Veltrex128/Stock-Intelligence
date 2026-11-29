@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106859608",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/BELRISE_13112026191210_BELRISE_Investor_Presentation_Sep_2026_Signed.pdf",
+ "note": {
+  "summary": "Belrise Industries Limited is an automotive component manufacturer transitioning from a Tier-1 to a Tier-0.5 system supplier. The company is expanding its footprint in the 4W/CV segments and entering the Aerospace & Defense sector through recent international acquisitions.",
+  "business": "Automotive component manufacturing including safety-critical systems, chassis, seating sub-systems, steering columns, high-tensile products, and suspensions.",
+  "plants": "Operates multiple facilities including five new facilities set up in 2026 and two marquee facilities acquired outside India for Aerospace & Defense.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,746.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹330.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹166.3 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "2W + 3W",
+    "comment": "Revenue of ₹1,867.8 Cr in Q2 FY27"
+   },
+   {
+    "name": "4W Passenger",
+    "comment": "Revenue of ₹127.4 Cr in Q2 FY27"
+   },
+   {
+    "name": "Commercial",
+    "comment": "Revenue of ₹225.4 Cr in Q2 FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "4W/CV segment revenue growth",
+    "target": "40-45% in FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in premium 2W and 4W segments; increasing penetration in CVs.",
+  "margins": "EBITDA margin of 12.0% for Q2 FY27.",
+  "customers": [
+   "Large 2W & 3W OEM",
+   "Leading Consumer Durables OEM",
+   "World’s largest Aircraft & Space OEM",
+   "Leading Combat Aircraft OEM",
+   "Leading French Aircraft Engine OEM",
+   "Premium British OEM"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Plasan Sasa"
+  ],
+  "risks": [],
+  "themes": [
+   "Aerospace & Defense pivot",
+   "Tier-0.5 supplier transition",
+   "Premiumisation",
+   "Powertrain Agnostic strategy"
+  ]
+ }
+}

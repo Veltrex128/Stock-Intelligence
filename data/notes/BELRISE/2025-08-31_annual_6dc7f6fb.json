@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28016_BELRISE_2024_2025_A_7285756_01092025135608.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28016_BELRISE_2024_2025_A_7285756_01092025135608.pdf",
+ "note": {
+  "summary": "Belrise Industries Limited is a leading automotive component manufacturer specializing in safety-critical systems for diverse vehicle segments. The company recently completed an IPO and significantly reduced its debt, while maintaining stable EBITDA margins and achieving double-digit growth in profit after tax.",
+  "business": "Manufacturing of automotive components including sheet metal, polymer, and suspension systems, as well as trading of goods. The company serves 2W, 3W, PV, CV, and Agri vehicle segments with a powertrain-agnostic product portfolio.",
+  "plants": "Manufacturing facilities include 100+ machines up to 1,800 T for plastic processing, 450+ machines up to 1,200 T for stamping, and 800+ robots for welding. Annual production capacity is 60,000+ MTPA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹829.08 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹748.27 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹102.11 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹92.83 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹35.54 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹31.38 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sheet Metal",
+    "comment": "75.49% of revenue from operations"
+   },
+   {
+    "name": "Polymer",
+    "comment": "2.52% of revenue from operations"
+   },
+   {
+    "name": "Suspension",
+    "comment": "0.52% of revenue from operations"
+   },
+   {
+    "name": "Electric-Vehicle",
+    "comment": "0.06% of revenue from operations"
+   },
+   {
+    "name": "Others",
+    "comment": "21.41% of revenue from operations (includes white goods and trading)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong growth in 3W (44%), CV (28%), and premium 2W motorcycle (105%) segments.",
+  "margins": "EBITDA margin of 12.3% for FY25.",
+  "customers": [
+   "Premium 2W motorcycle OEM",
+   "Premium four-wheeler customer",
+   "Major European OEM"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Sensitivity to discount rates and salary growth rates for defined benefit obligations",
+   "Market volatility in automotive sector"
+  ],
+  "themes": [
+   "Powertrain-agnostic portfolio",
+   "IPO and debt reduction",
+   "Export growth",
+   "Trading operations consolidation"
+  ]
+ }
+}

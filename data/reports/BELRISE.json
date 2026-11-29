@@ -1,0 +1,356 @@
+{
+ "symbol": "BELRISE",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995674450,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-20",
+   "url": "https://nsearchives.nseindia.in/corporate/BELRISE_20112026112442_BELRISE_Intimation_of_Transcript_of_earnings_call_20112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/BELRISE_13112026191210_BELRISE_Investor_Presentation_Sep_2026_Signed.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/BELRISE_13112026191557_BELRISE_Intimation_of_Press_Release_Sep_2026_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31972_BELRISE_2025_2026_A_8614893_08092026220407.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-21",
+   "url": "https://nsearchives.nseindia.in/corporate/BELRISE_21082026182356_BELRISE_Intimation_of_Transcript_of_earnings_call_21082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.in/corporate/BELRISE_14082026191146_BELRISE_Investor_Presentation_June_2026_.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28016_BELRISE_2024_2025_A_7285756_01092025135608.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BELRISE",
+  "name": "Belrise Industries Limited",
+  "sector": "Automobile and Auto Components · Auto Components",
+  "oneLiner": "Integrated automotive system supplier transitioning to Tier-0.5, specializing in chassis, safety-critical systems, and expanding into aerospace, defense, and electronics.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Revenue",
+    "value": "₹2,746.4 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹330.6 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Adjusted PAT",
+    "value": "₹166.3 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "ROCE",
+    "value": "15.3%",
+    "sub": "As of 30 Sep 2026"
+   }
+  ],
+  "model": {
+   "summary": "Belrise is an integrated manufacturer evolving from a Tier-1 to a Tier-0.5 system supplier, focusing on powertrain-neutral components. The company is aggressively diversifying its revenue base from a core two-wheeler/three-wheeler foundation into passenger vehicles, commercial vehicles, aerospace, defense, and electronics. It utilizes a high-automation manufacturing model with 27 facilities to serve global and domestic OEMs.",
+   "howMoney": "Revenue is generated through the manufacturing and sale of chassis systems, sheet metal, polymer components, and suspension systems, supplemented by new electronics and aerospace contracts.",
+   "customers": "Top 10 two-wheeler OEMs, 12 of top 15 PV/CV OEMs, global aircraft/space OEMs, and a large American smartphone company.",
+   "moat": "Extensive manufacturing footprint with high automation (890+ robots), deep integration into OEM supply chains as a Tier-0.5 partner, and a powertrain-agnostic product portfolio."
+  },
+  "segments": [
+   {
+    "name": "Two-wheeler and Three-wheeler",
+    "offerings": "Chassis assemblies, sheet metal, polymer components, suspension systems",
+    "sharePct": 79.7,
+    "trend": "up",
+    "note": "Core segment; includes strong demand from premium 2W manufacturers."
+   },
+   {
+    "name": "Commercial Vehicles",
+    "offerings": "Chassis and structural components",
+    "sharePct": 9.6,
+    "trend": "up",
+    "note": "Growing penetration in the CV segment."
+   },
+   {
+    "name": "Passenger Vehicles",
+    "offerings": "Safety-critical systems, steering columns, chassis",
+    "sharePct": 5.4,
+    "trend": "up",
+    "note": "Targeting 40-45% growth in 4W/CV segments for FY27."
+   },
+   {
+    "name": "Aerospace, Defense & Electronics",
+    "offerings": "CNC fixtures, track beams, aerospace components",
+    "sharePct": 3.0,
+    "trend": "up",
+    "note": "Strategic diversification; targeted to reach >10% of manufacturing revenue."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel, polymers, and specialized alloys",
+    "role": "in-house",
+    "players": "Global steel and polymer suppliers"
+   },
+   {
+    "stage": "Manufacturing/Fabrication",
+    "what": "Stamping, welding, plastic processing, CNC machining",
+    "role": "in-house",
+    "players": "Belrise (27 facilities)"
+   },
+   {
+    "stage": "System Assembly",
+    "what": "Chassis, steering, and safety-critical systems",
+    "role": "in-house",
+    "players": "Belrise"
+   },
+   {
+    "stage": "Quality & Testing",
+    "what": "Precision testing for automotive and aerospace standards",
+    "role": "in-house",
+    "players": "Belrise"
+   },
+   {
+    "stage": "Logistics & Distribution",
+    "what": "Just-in-time delivery to OEM assembly lines",
+    "role": "partner",
+    "players": "Third-party logistics providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Vehicle assembly and aerospace integration",
+    "role": "not present",
+    "players": "OEMs (2W, 4W, CV, Aircraft)"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel manufacturers",
+    "Polymer suppliers"
+   ],
+   "customers": [
+    "Top 10 2W OEMs",
+    "12 of top 15 PV/CV OEMs",
+    "Global Aircraft & Space OEM",
+    "American Smartphone Company"
+   ],
+   "competitors": [
+    {
+     "name": "Hyva India Private Limited",
+     "note": "Competitor in specific automotive component segments."
+    }
+   ],
+   "partners": [
+    "Plasan Sasa",
+    "Yamato Co., Ltd., Japan",
+    "Chester Hall (UK subsidiary)"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI",
+    "NSE"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Tier-0.5 Transition",
+    "kind": "pos"
+   },
+   {
+    "t": "Aerospace Pivot",
+    "kind": "pos"
+   },
+   {
+    "t": "Powertrain Agnostic",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Market Uncertainty",
+    "kind": "neu"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 748.3,
+    "ebitda": 92.8,
+    "pat": 31.4,
+    "ebitdaMargin": 12.4,
+    "highlights": [
+     "IPO completion",
+     "Debt reduction focus",
+     "Strong growth in 3W and premium 2W segments"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 829.1,
+    "ebitda": 102.1,
+    "pat": 355.4,
+    "ebitdaMargin": 12.3,
+    "highlights": [
+     "Powertrain-agnostic portfolio strategy",
+     "Export growth",
+     "Trading operations consolidation"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 9509.1,
+    "ebitda": 1153.8,
+    "pat": 502.0,
+    "ebitdaMargin": 12.1,
+    "highlights": [
+     "Strategic diversification into PV and CV segments",
+     "Significant manufacturing automation",
+     "Operational efficiency improvements"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Tier-1 automotive component supplier",
+    "to": "Tier-0.5 system supplier",
+    "why": "To capture higher value-add in safety-critical systems and chassis assemblies"
+   },
+   {
+    "from": "Pure-play automotive manufacturer",
+    "to": "Diversified industrial player (Aerospace, Defense, Electronics)",
+    "why": "To reduce reliance on cyclical automotive demand and leverage technical capabilities"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Electronics manufacturing",
+    "detail": "CNC fixtures for a large American smartphone company"
+   },
+   {
+    "fy": "FY27",
+    "item": "Aerospace components",
+    "detail": "Track beams via UK subsidiary Chester Hall"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Two-wheeler and Three-wheeler segment",
+    "why": "Consistent core revenue driver contributing ~80% of manufacturing revenue"
+   },
+   {
+    "item": "Powertrain-agnostic product strategy",
+    "why": "Ensures relevance regardless of EV vs ICE transition"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Passenger Vehicle segment",
+    "why": "Lower contribution relative to 2W/3W despite growth efforts"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Aerospace & Defense pivot",
+    "said": "Expanding footprint through international acquisitions and new order wins",
+    "status": "new"
+   },
+   {
+    "theme": "Tier-0.5 transition",
+    "said": "Moving up the value chain to provide integrated system solutions",
+    "status": "recurring"
+   },
+   {
+    "theme": "Disciplined capital allocation",
+    "said": "Focus on improving ROCE to high teens and reducing capex intensity",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Mid-teens",
+    "delivery": "pending"
+   },
+   {
+    "item": "4W/CV segment growth",
+    "target": "40-45% in FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "ROCE",
+    "target": "High teens",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Focus on reduction as a percentage of revenue; brownfield expansion in Bangalore and Sambhajinagar",
+   "balanceSheet": "Active debt reduction post-IPO",
+   "dividends": null,
+   "mna": "Acquisition of Chester Hall (UK) for aerospace expansion"
+  },
+  "watch": [
+   {
+    "metric": "ROCE",
+    "why": "Management target of high teens is critical for valuation re-rating"
+   },
+   {
+    "metric": "Aerospace revenue share",
+    "why": "Targeting >10% of manufacturing revenue in medium term"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical uncertainty affecting aerospace/defense supply chains",
+    "sev": "high"
+   },
+   {
+    "risk": "Input cost volatility (steel and polymer)",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful transition to Tier-0.5 supplier and rapid scaling of high-margin aerospace/electronics segments could lead to significant margin expansion and valuation multiple rerating.",
+  "bear": "High dependence on the cyclical 2W/3W automotive sector and potential execution risks in new, non-automotive segments could pressure margins and ROCE.",
+  "basis": "Built by an AI model from 7 filings (transcripts, presentations, annual reports, press releases).",
+  "confidence": "high"
+ }
+}

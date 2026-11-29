@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106745314",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/BELRISE_14082026191146_BELRISE_Investor_Presentation_June_2026_.pdf",
+ "note": {
+  "summary": "Belrise Industries Limited is an automotive component manufacturer transitioning from a Tier-1 to a Tier-0.5 system supplier. The company reported Q1 FY27 revenue of ₹2,546 Cr, reflecting a 12.6% year-on-year growth, with a focus on expanding its 4W and commercial vehicle segments and entering the defense and aerospace sectors.",
+  "business": "Automotive component manufacturing including chassis systems, exhaust systems, BIW parts, polymer components, suspensions, and steering columns.",
+  "plants": "27 manufacturing facilities across 13 cities in 10 states and 3 countries.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,546 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹293 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹122 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Manufacturing Revenue",
+    "value": "₹2,546 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "2W + 3W",
+    "comment": "Revenue of ₹1,789 Cr, representing 81.4% of manufacturing revenue."
+   },
+   {
+    "name": "4W Passenger",
+    "comment": "Revenue of ₹101 Cr, representing 4.6% of manufacturing revenue."
+   },
+   {
+    "name": "4W Commercial",
+    "comment": "Revenue of ₹188 Cr, representing 8.5% of manufacturing revenue."
+   },
+   {
+    "name": "Others",
+    "comment": "Revenue of ₹121 Cr, representing 5.5% of manufacturing revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "4W/CV segment revenue growth",
+    "target": "40-45% in FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in 2W and 3W segments; growth potential in 4W and commercial vehicle segments.",
+  "margins": "EBITDA margin of 11.5% and PAT margin of 4.8% for Q1 FY27.",
+  "customers": [
+   "Large 2W & 3W OEM",
+   "Leading Consumer Durables OEM",
+   "Japanese 2W & 4W Manufacturer",
+   "World’s largest Aircraft & Space OEM",
+   "Leading Combat Aircraft OEM",
+   "Leading French Aircraft Engine OEM",
+   "Premium British OEM"
+  ],
+  "competitors": [
+   "Hyva India Private Limited (acquired business)"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Plasan Sasa"
+  ],
+  "risks": [],
+  "themes": [
+   "Tier-0.5 supplier transition",
+   "Defense and Aerospace pivot",
+   "Premiumisation in 2W segment",
+   "Corporate structure simplification"
+  ]
+ }
+}

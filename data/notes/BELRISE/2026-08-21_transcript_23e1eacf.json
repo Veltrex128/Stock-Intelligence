@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106752800",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-21",
+ "url": "https://nsearchives.nseindia.in/corporate/BELRISE_21082026182356_BELRISE_Intimation_of_Transcript_of_earnings_call_21082026.pdf",
+ "note": {
+  "summary": "Belrise reported a resilient Q1 FY27 with 13% YoY revenue growth to ₹2,546.5 Cr, supported by strong performance in its two-wheeler, three-wheeler, and commercial vehicle segments. The company is actively expanding into aerospace, defense, and renewable energy sectors through strategic acquisitions and new order wins while maintaining stable EBITDA margins.",
+  "business": "Automobile and auto components manufacturer specializing in chassis systems, with expanding interests in aerospace, defense, and renewable energy.",
+  "plants": "Brownfield facility in Bangalore; Sambhajinagar facility.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹2,546.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Manufacturing Revenue",
+    "value": "₹2,197.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹293.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹121.7 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Two-wheeler and Three-wheeler",
+    "comment": "Contributed 81.4% of manufacturing revenue."
+   },
+   {
+    "name": "Passenger Vehicle",
+    "comment": "Contributed 4.6% of manufacturing revenue."
+   },
+   {
+    "name": "Commercial Vehicle",
+    "comment": "Contributed 8.5% of manufacturing revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Mid-teens"
+   },
+   {
+    "item": "EBITDA Margins",
+    "target": "Stable compared to FY26"
+   },
+   {
+    "item": "Aerospace and Defense Revenue",
+    "target": "10% of manufacturing revenue in medium term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Expanding current facility for North American solar tracker manufacturer order.",
+  "orderBook": "Secured chassis system order (annual revenue >₹65 Cr, peak >₹150 Cr) and two-wheeler chassis order (annual revenue ~₹50 Cr).",
+  "demand": "Strong volume recovery in two and three-wheeler industry; 18% YoY growth in four-wheeler and commercial vehicle segments.",
+  "margins": "11.5% EBITDA margin in Q1 FY27; expected to remain stable for the fiscal year.",
+  "customers": [
+   "Marquee two and three-wheeler OEMs",
+   "North American solar tracker manufacturer",
+   "Japanese four-wheeler OEM"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainty",
+   "Input cost volatility (steel and polymer)",
+   "Logistics disruptions",
+   "Minimum wage hike"
+  ],
+  "themes": [
+   "Aerospace and defense expansion",
+   "Renewable energy sector entry",
+   "Horizontal portfolio replication",
+   "Back-to-back pricing model"
+  ]
+ }
+}

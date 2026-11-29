@@ -2330,6 +2330,43 @@
   "file": "ASHOKA"
  },
  {
+  "symbol": "ASIANPAINT",
+  "industry": "Consumer Durables",
+  "name": "Asian Paints Limited",
+  "oneLiner": "Leading Indian multinational manufacturer of decorative and industrial paints, coatings, and integrated home décor solutions.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Surface to space",
+    "kind": "pos"
+   },
+   {
+    "t": "Home Décor Ecosystem",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Rural resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Competitive intensity",
+    "kind": "neg"
+   },
+   {
+    "t": "Innovation-led growth",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795991867074,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASIANPAINT"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

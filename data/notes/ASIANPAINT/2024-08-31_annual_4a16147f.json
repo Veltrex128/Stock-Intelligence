@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24066_ASIANPAINT_2023_2024_3105202418521.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24066_ASIANPAINT_2023_2024_3105202418521.pdf",
+ "note": {
+  "summary": "Asian Paints is a leading manufacturer of decorative and industrial paints, coatings, and home décor products. Despite a challenging environment, the company achieved near double-digit volume growth in FY24 and maintained strong profitability through operational efficiencies and favorable material prices.",
+  "business": "The company operates in the decorative and industrial paint segments, as well as the home décor business, providing a wide range of coatings, paints, and interior solutions.",
+  "plants": "The company operates multiple manufacturing facilities for decorative paints; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹35,495 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹34,489 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,273 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,646 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,558 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,195 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative & home décor business",
+    "comment": "Primary revenue driver for the group."
+   },
+   {
+    "name": "International business",
+    "comment": "Includes operations in regions like Bahrain, Qatar, and South Pacific."
+   },
+   {
+    "name": "Industrial business",
+    "comment": "Includes specialized coatings such as those for offshore projects."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "24 new products launched in FY24"
+  ],
+  "exits": [],
+  "capex": "Not explicitly stated as a single figure, but the company focuses on increasing renewable energy and energy efficiency in operations.",
+  "orderBook": "",
+  "demand": "Volume growth of 9% in FY24; revenue growth moderated to low single digits.",
+  "margins": "Operating profit margin increased to 23.3% in FY24 from 19.3% in FY23.",
+  "customers": [
+   "Saudi Aramco (via project contractors like L&T Hydrocarbon)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "L&T Hydrocarbon"
+  ],
+  "risks": [
+   "Investment risk",
+   "Interest rate risk",
+   "Longevity risk",
+   "Salary risk",
+   "Market dynamics impacting investment returns"
+  ],
+  "themes": [
+   "Sustainability",
+   "ESG framework",
+   "Renewable energy",
+   "Home décor expansion"
+  ]
+ }
+}

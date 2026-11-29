@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "seq:106842474",
+ "kind": "transcript",
+ "q": "Q2 FY26",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf",
+ "note": {
+  "summary": "Asian Paints reported strong volume growth of 6.4% and value growth of 14.5% in Q2 FY26 despite a high inflationary environment. The company continues to see strong industrial momentum and rural market leadership, while maintaining a focus on innovation with new products contributing 18% to revenues.",
+  "business": "Consumer Durables (Paints and Coatings)",
+  "plants": "Capacity of 3,250 Cr; management expects to ramp up to full capacity within a year.",
+  "numbers": [
+   {
+    "metric": "Standalone Net Sales Growth",
+    "value": "14.8%",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Standalone Volume Growth",
+    "value": "6.4%",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated Net Sales Growth",
+    "value": "17%",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated PBDIT Margin",
+    "value": "15.6%",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 Consolidated PBDIT Margin",
+    "value": "18.2%",
+    "period": "H1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "Strong volume growth with rural markets leading over urban; services business remains a key differentiator."
+   },
+   {
+    "name": "Industrial (PPGAP)",
+    "comment": "Auto OE Refinishes segment grew by 34%; PBT up 10% but margins fell to 14.2%."
+   },
+   {
+    "name": "JV2 (General Industrial)",
+    "comment": "Includes protective and powder coatings; revenue grew 28% in Q2."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume Growth",
+    "target": "8% to 9%"
+   },
+   {
+    "item": "Gross Margin Band",
+    "target": "41% to 43%"
+   }
+  ],
+  "launches": [
+   "GenNext emulsion"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Rural markets leading over urban; strong traction expected in Q3 due to Diwali and wedding season.",
+  "margins": "Gross margins impacted by raw material inflation despite price hikes of 7% in Q1 and 5% in Q2; PBT margins expected to improve in Q3/Q4.",
+  "customers": [
+   "Auto OE"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "PPGAP",
+   "JV2"
+  ],
+  "risks": [
+   "Raw material inflation",
+   "Market volatility",
+   "Monsoon deficit impacting rural demand",
+   "China pricing volatility"
+  ],
+  "themes": [
+   "Innovation",
+   "Industrial momentum",
+   "Rural resilience",
+   "Inflationary pressure"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26496_ASIANPAINT_2024_2025_A_03062025224818.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26496_ASIANPAINT_2024_2025_A_03062025224818.pdf",
+ "note": {
+  "summary": "Asian Paints is a leading Indian multinational paint company engaged in the decorative and home décor business. The company reported a decline in financial performance for FY25, impacted by lower production volumes and strategic investments.",
+  "business": "The company operates in the decorative and home décor business, international business, and industrial business, providing a wide range of paints, coatings, and home improvement products.",
+  "plants": "The company operates multiple paint manufacturing factories across India, with 57.6% of electricity consumption sourced from renewables.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹33,905.6 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹35,494.7 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,578.8 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,272.9 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,667.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,460.2 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative & home décor business",
+    "comment": "Primary business segment"
+   },
+   {
+    "name": "International business",
+    "comment": "Geographically diversified operations"
+   },
+   {
+    "name": "Industrial business",
+    "comment": "B2B coatings and industrial applications"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Nilaya Anthology"
+  ],
+  "exits": [],
+  "capex": "The company continues to invest in backward integration projects and capacity expansion.",
+  "orderBook": "",
+  "demand": "Lower-than-expected production volumes impacted intensity-based metrics.",
+  "margins": "Operating profit margin (standalone) declined to 18.8% in FY25 from 22.6% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Lower-than-expected production volumes",
+   "Impact of backward integration projects on margins"
+  ],
+  "themes": [
+   "Sustainability",
+   "Renewable energy",
+   "Water replenishment",
+   "ESG compliance"
+  ]
+ }
+}

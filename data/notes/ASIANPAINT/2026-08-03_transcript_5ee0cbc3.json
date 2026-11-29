@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106721853",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03082026144133_Regulation_30_Intimation_-_Transcript_for_Investor_Conference_Signed.pdf",
+ "note": {
+  "summary": "Asian Paints reported strong volume growth in Q1 FY27, driven by robust rural demand and a successful premiumization strategy across luxury and premium segments. The company maintained healthy consolidated margins despite competitive pressures in the industrial business and rising raw material costs.",
+  "business": "Manufacturer and seller of paints, coatings, and home decor products.",
+  "plants": "Putty manufacturing capacity targeted to reach 150,000 MT over 2-2.5 years.",
+  "numbers": [
+   {
+    "metric": "Standalone PBDIT margin",
+    "value": "22%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Industrial business (PPGAP) PBT margin",
+    "value": "6.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone gross margin",
+    "value": "45.6%",
+    "period": "Q4 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "Strong volume growth with rural markets outperforming urban; focus on premiumization."
+   },
+   {
+    "name": "Industrial (PPGAP)",
+    "comment": "13% top-line growth; PBT margins impacted by competitive pricing and deferred price increases."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PBDIT margin",
+    "target": "18-20%"
+   }
+  ],
+  "launches": [
+   "Acrycoat Novi (Egypt)",
+   "Nilaya brand (UAE, Bahrain, Oman)"
+  ],
+  "exits": [],
+  "capex": "Investment in putty manufacturing capacity expansion.",
+  "orderBook": "",
+  "demand": "Good volume growth overall, with rural markets significantly outperforming urban markets; B2B business remains driven by urban growth.",
+  "margins": "Standalone PBDIT margin at 22%; gross margins supported by premiumization and low-cost inventory.",
+  "customers": [
+   "B2B industrial clients",
+   "Automotive OE manufacturers"
+  ],
+  "competitors": [
+   "Industry players in the economy and premium segments"
+  ],
+  "suppliers": [],
+  "partners": [
+   "PPGAP (Automotive OE joint venture)"
+  ],
+  "risks": [
+   "Raw material price volatility (TiO2, monomers, polymers)",
+   "Competitive intensity in the economy segment",
+   "Deferred price increase realization in industrial segments"
+  ],
+  "themes": [
+   "Premiumization",
+   "Rural growth",
+   "Margin management",
+   "Global expansion"
+  ]
+ }
+}

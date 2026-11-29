@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106646920",
+ "kind": "press",
+ "q": "Q4 FY26",
+ "filed": "2026-05-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29052026141925_SEIntimationoutcomeFY26.pdf",
+ "note": {
+  "summary": "Asian Paints reported a strong Q4 FY26 with consolidated net sales growth of 10.8% and a significant PBDIT margin expansion of 210 bps to 19.4%. The company achieved double-digit volume and value growth in its domestic decorative business and saw improved profitability across its international and industrial segments.",
+  "business": "Asian Paints is a leading manufacturer of paints, coatings, and home décor products, including decorative paints, industrial coatings, bath fittings, kitchen solutions, lighting (White Teak), and fenestration (Weatherseal).",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Consolidated Net Sales",
+    "value": "₹9,228.5 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Consolidated PBDIT",
+    "value": "₹1,786.6 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Consolidated Net Profit after minority interest",
+    "value": "₹1,172.1 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone Net Sales",
+    "value": "₹7,894.1 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone PBDIT",
+    "value": "₹1,670 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone Net Profit",
+    "value": "₹1,160.7 Cr",
+    "period": "Q4 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative Business (India)",
+    "comment": "Delivered 12.4% volume growth and 10.2% value growth."
+   },
+   {
+    "name": "International Business",
+    "comment": "Net sales increased 11.0% to ₹888.1 Cr, led by units in Sri Lanka, Egypt, and UAE."
+   },
+   {
+    "name": "Industrial Business",
+    "comment": "Strong double-digit growth driven by Automotive, General Industrial, and Protective Coatings segments."
+   },
+   {
+    "name": "Home Décor",
+    "comment": "Includes Bath Fittings, Kitchen, White Teak, and Weatherseal businesses showing varied growth and profitability improvements."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Domestic decorative business witnessed improvement with double-digit volume and value growth.",
+  "margins": "Consolidated PBDIT margin at 19.4% (+210 bps); Standalone PBDIT margin at 21.2% (+260 bps).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "APPPG",
+   "PPGAP"
+  ],
+  "risks": [
+   "Volatility in select international markets"
+  ],
+  "themes": [
+   "Margin expansion",
+   "Volume-led growth",
+   "Home Décor expansion"
+  ]
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "symbol": "ASIANPAINT",
+ "industry": "Consumer Durables",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991867074,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-26",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_26112026201352_Investor_Presentation_Japan_filingsigned.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY26",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03082026144133_Regulation_30_Intimation_-_Transcript_for_Investor_Conference_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29072026165710_Intimation_Investor_Presentation_Q1FY26-27finsigned.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q4 FY26",
+   "filed": "2026-05-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29052026141925_SEIntimationoutcomeFY26.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26496_ASIANPAINT_2024_2025_A_03062025224818.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24066_ASIANPAINT_2023_2024_3105202418521.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASIANPAINT",
+  "name": "Asian Paints Limited",
+  "sector": "Consumer Durables · Paints & Coatings",
+  "oneLiner": "Leading Indian multinational manufacturer of decorative and industrial paints, coatings, and integrated home décor solutions.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Net Sales",
+    "value": "₹9,954 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PBDIT",
+    "value": "₹1,557 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹1,085 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Decorative Volume Growth",
+    "value": "6.4%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Gross Margin",
+    "value": "39.6%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Asian Paints is a dominant leader in the Indian decorative coatings market, currently transitioning into an integrated home décor ecosystem. The company leverages a massive distribution network and strong brand equity to drive volume growth, while utilizing joint ventures with PPG Inc. to capture industrial and automotive coating segments. Profitability is managed through a mix of premiumization, cost optimization, and strategic pricing interventions.",
+   "howMoney": "Revenue is generated through the sale of decorative paints, industrial coatings, and home décor products (kitchens, baths, lighting, furnishings) across domestic and international markets.",
+   "customers": "Educational campuses, institutional landmarks, sports campuses, government infrastructure, residential buildings, residential villas, and automotive OEM manufacturers.",
+   "moat": "Unmatched distribution network, strong brand recall, leadership in rural markets, and a diversified portfolio spanning from basic paints to high-end home décor."
+  },
+  "segments": [
+   {
+    "name": "Decorative Coatings",
+    "offerings": "Interior and exterior paints, textures, and waterproofing solutions",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Primary revenue driver; supported by strong rural demand and premiumization."
+   },
+   {
+    "name": "Home Décor",
+    "offerings": "Kitchens, baths, lighting (White Teak), furnishings, and fenestration (Weatherseal)",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Strategic growth segment; PBT turned positive in Q2 FY27."
+   },
+   {
+    "name": "Industrial Coatings",
+    "offerings": "Automotive OEM coatings, general industrial, and protective coatings (via PPGAP and APPPG)",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Strong double-digit growth driven by automotive and general industrial sectors."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "TiO2, monomers, polymers",
+    "role": "partner",
+    "players": "PPG Inc. (USA)"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Paint, putty, and coatings production",
+    "role": "in-house",
+    "players": "74 Beautiful Homes Stores, 15 international plants, Taloja plant"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Supply chain and distribution",
+    "role": "in-house",
+    "players": "Internal distribution network"
+   },
+   {
+    "stage": "Marketing & Branding",
+    "what": "Innovation-led product launches",
+    "role": "in-house",
+    "players": "Asian Paints"
+   },
+   {
+    "stage": "Retail/Sales",
+    "what": "Direct to consumer and institutional sales",
+    "role": "in-house",
+    "players": "Beautiful Homes Stores, dealer network"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Residential and industrial application",
+    "role": "not present",
+    "players": "Homeowners, Auto OEMs, Government"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "PPG Inc. (USA)"
+   ],
+   "customers": [
+    "Educational campuses",
+    "Automotive OEMs",
+    "Government infrastructure"
+   ],
+   "competitors": [
+    {
+     "name": "Industry players",
+     "note": "Competition in economy and premium segments"
+    }
+   ],
+   "partners": [
+    "PPG Inc.",
+    "Sabyasachi",
+    "Jaipur Rugs",
+    "Sarita Handa",
+    "L&T Hydrocarbon"
+   ],
+   "regulators": [
+    "Government of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Surface to space",
+    "kind": "pos"
+   },
+   {
+    "t": "Home Décor Ecosystem",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Rural resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Competitive intensity",
+    "kind": "neg"
+   },
+   {
+    "t": "Innovation-led growth",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 35494.7,
+    "ebitda": 8272.9,
+    "pat": 5460.2,
+    "ebitdaMargin": 23.3,
+    "highlights": [
+     "Achieved 9% volume growth",
+     "Strong profitability through operational efficiencies",
+     "Focus on renewable energy and ESG"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 33905.6,
+    "ebitda": 6578.8,
+    "pat": 3709.7,
+    "ebitdaMargin": 19.4,
+    "highlights": [
+     "Decline in financial performance",
+     "Lower production volumes",
+     "Strategic investments in backward integration"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 35583.5,
+    "ebitda": 7419.7,
+    "pat": 4394.7,
+    "ebitdaMargin": 20.9,
+    "highlights": [
+     "Market share gains",
+     "Premium segment growth",
+     "Automotive sector recovery in H2"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Core Decorative Paints",
+    "to": "Integrated Home Décor Ecosystem",
+    "why": "Diversification into kitchens, baths, lighting, and furnishings to capture larger share of home wallet."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "SmartCare Damp Proof Xtreme",
+    "detail": "Advanced waterproofing solution"
+   },
+   {
+    "fy": "FY27",
+    "item": "Royale Stellar",
+    "detail": "Premium emulsion launched in UAE, Bahrain, Oman"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Rural Markets",
+    "why": "Consistently outperforming urban markets in volume growth."
+   },
+   {
+    "item": "Industrial Coatings (PPGAP/APPPG)",
+    "why": "Strong double-digit growth driven by automotive and general industrial segments."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Home Décor Profitability",
+    "why": "Historically low margins, though recently turned PBT positive in Q2 FY27."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Home Décor Ecosystem",
+    "said": "Expanding footprint with 74 Beautiful Homes Stores.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Raw Material Inflation",
+    "said": "Margin pressure from TiO2 and monomer volatility.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Premiumization",
+    "said": "Driving growth through luxury and premium product mix.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "18-20%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Volume Growth",
+    "target": "8-9%",
+    "delivery": "missed"
+   }
+  ],
+  "capital": {
+   "capex": "Investment in putty manufacturing capacity and Taloja plant upgrade.",
+   "balanceSheet": "Focus on working capital discipline and backward integration.",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Rural vs Urban volume growth",
+    "why": "Rural has been the primary driver of volume resilience."
+   },
+   {
+    "metric": "Gross Margin",
+    "why": "Critical to monitor given raw material inflation and competitive pricing."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material price volatility (TiO2, monomers)",
+    "sev": "high"
+   },
+   {
+    "risk": "Elevated competitive intensity",
+    "sev": "high"
+   }
+  ],
+  "bull": "Market leader with strong brand equity, successful premiumization strategy, and a growing home décor ecosystem that captures a larger share of consumer spending.",
+  "bear": "Margin compression due to persistent raw material inflation and aggressive competitive pricing in the economy segment, coupled with slower-than-expected urban demand.",
+  "basis": "Built by an AI model from 8 filings including annual reports, quarterly presentations, and transcripts.",
+  "confidence": "high"
+ }
+}

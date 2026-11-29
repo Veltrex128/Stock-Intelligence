@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "seq:106872067",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-26",
+ "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_26112026201352_Investor_Presentation_Japan_filingsigned.pdf",
+ "note": {
+  "summary": "Asian Paints reported resilient growth in Q2 FY27 with consolidated net sales rising 16.9% to ₹9,954 Cr, despite margin pressure from raw material inflation. The company continues to expand its home décor ecosystem and industrial coatings footprint while maintaining a strong focus on innovation and brand building.",
+  "business": "Asian Paints is an integrated home décor player and leader in decorative coatings, operating across industrial coatings, international markets, and home décor segments including kitchens, baths, lighting, and furnishings.",
+  "plants": "74 Beautiful Homes Stores; 15 in-house paint plants outside India; Phase 1 of VAE plant commissioned in Q2 FY27.",
+  "numbers": [
+   {
+    "metric": "Consolidated Net Sales Q2 FY27",
+    "value": "₹9,954 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Net Sales Q2 FY27",
+    "value": "₹8,424 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PBDIT Q2 FY27",
+    "value": "₹1,557 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT before minority interest Q2 FY27",
+    "value": "₹1,085 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "International Business Revenue Q2 FY27",
+    "value": "₹1,096 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative Coatings",
+    "comment": "Revenue up 14.5% in Q2 FY27, driven by 6.4% volume growth and pricing actions."
+   },
+   {
+    "name": "Home Décor",
+    "comment": "Revenue up 19% in Q2 FY27; PBT turned positive at ₹9 Cr."
+   },
+   {
+    "name": "Industrial Coatings (PPGAP)",
+    "comment": "Revenue up 33.7% to ₹795 Cr in Q2 FY27."
+   },
+   {
+    "name": "Industrial Coatings (APPPG)",
+    "comment": "Revenue up 28.0% to ₹375 Cr in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "18-20% band"
+   }
+  ],
+  "launches": [
+   "Innovation-led propositions (contributing ~18% of overall revenues)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Broad-based demand across geographies; rural sustained its lead over urban; strong performance in T1/T2 cities.",
+  "margins": "Consolidated Gross Margin at 39.6% (down 349 bps yoy); PBDIT margin at 15.6% (down 202 bps yoy).",
+  "customers": [
+   "Educational campuses",
+   "Institutional landmarks",
+   "Sports campuses",
+   "Government infrastructure",
+   "Residential buildings",
+   "Residential villas"
+  ],
+  "competitors": [
+   "Not explicitly named"
+  ],
+  "suppliers": [
+   "PPG Inc. (USA)"
+  ],
+  "partners": [
+   "PPG Inc. (USA) for 50:50 Industrial JVs"
+  ],
+  "risks": [
+   "Raw material inflation",
+   "Supply chain volatility",
+   "Elevated competitive intensity"
+  ],
+  "themes": [
+   "Surface to space transition",
+   "Home Décor Ecosystem",
+   "Sustainability and ESG",
+   "Innovation-led growth"
+  ]
+ }
+}

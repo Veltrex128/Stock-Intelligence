@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106715507",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29072026165710_Intimation_Investor_Presentation_Q1FY26-27finsigned.pdf",
+ "note": {
+  "summary": "Asian Paints reported strong Q1 FY27 performance with consolidated net sales growth of 17.9% and PAT growth of 39.6%. The company continues to expand its integrated home décor portfolio while navigating raw material cost volatility through cost optimization and pricing interventions.",
+  "business": "Asian Paints is an integrated home décor player involved in paints, wallcoverings, textures, fabrics, furnishings, decorative lighting, kitchen, and bath solutions.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Consolidated Net Sales",
+    "value": "₹10,521 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹1,559 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Net Sales",
+    "value": "₹9,156 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Kitchen Revenue",
+    "value": "₹108 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bath Revenue",
+    "value": "₹85 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Décor",
+    "comment": "Includes Kitchen, Bath, Weatherseal, and White Teak businesses."
+   },
+   {
+    "name": "Industrial Business",
+    "comment": "Includes PPGAP and APPPG joint ventures."
+   },
+   {
+    "name": "International Business",
+    "comment": "Operations across Asia, Middle East, Africa, and South Pacific."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Q2 FY27 Outlook",
+    "target": "Sustain growth momentum and protect margins through cost efficiencies and innovation."
+   }
+  ],
+  "launches": [
+   "Royale Stellar (UAE, Bahrain, Oman)",
+   "Acrycoat Novi (Egypt)",
+   "SmartCare Damp Proof Xtreme",
+   "Apcolite Premium Emulsion Advanced",
+   "Royale Luxury Emulsion Matt",
+   "Nilaya Arc Pearlescent"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong growth momentum across all businesses despite raw material cost volatility.",
+  "margins": "Consolidated Gross Margin at 43.5%; Standalone Gross Margin at 43.8%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sabyasachi",
+   "Jaipur Rugs",
+   "Sarita Handa",
+   "PPG"
+  ],
+  "risks": [
+   "Renewed conflict causing raw material cost volatility",
+   "Supply chain logistics uncertainty"
+  ],
+  "themes": [
+   "Integrated Home Décor",
+   "Cost Optimization",
+   "Innovation and Brand-building"
+  ]
+ }
+}

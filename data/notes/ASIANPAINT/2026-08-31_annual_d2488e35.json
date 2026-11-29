@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29385_ASIANPAINT_2025_2026_A_26278926_12062026160918.pdf",
+ "note": {
+  "summary": "Asian Paints is a leading consumer durables company primarily engaged in the decorative and industrial paint business, along with home décor. The company delivered resilient performance in FY26, driven by market share gains, premium segment growth, and disciplined cost management.",
+  "business": "The company operates in decorative and industrial coatings, and home décor. It provides products for residential and commercial painting, automotive OEM coatings, and protective coatings.",
+  "plants": "The company operates multiple manufacturing units, including a recently upgraded plant at Taloja.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹35,583.54 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹33,905.62 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹7,419.72 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,578.82 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,394.69 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,709.71 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative & home décor business",
+    "comment": "Revenue of ₹30,830.4 Cr in FY26."
+   },
+   {
+    "name": "International business",
+    "comment": "Revenue of ₹3,353.6 Cr in FY26, growth of 9.4%."
+   },
+   {
+    "name": "Industrial business",
+    "comment": "Revenue of ₹1,332.4 Cr in FY26."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company continues to invest in capacity and supply responsiveness, including the Taloja plant upgrade.",
+  "orderBook": "",
+  "demand": "Demand in the automotive sector showed a sharp recovery in the second half of FY26 following GST rate rationalisation.",
+  "margins": "Operating profit margin was 18.8% in FY26 compared to 17.7% in FY25.",
+  "customers": [
+   "Automotive OEMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Shifting consumer preferences",
+   "Competition risk",
+   "Climate risk",
+   "Reputation risk",
+   "Geopolitical risk",
+   "Evolving regulatory landscape",
+   "Process and product technology",
+   "Safety risk",
+   "Fraud risk",
+   "Large capex execution and management",
+   "Counterfeit products",
+   "Information/Cyber Security risk"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Waterproofing",
+   "Cost optimisation",
+   "Working capital discipline"
+  ]
+ }
+}

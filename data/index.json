@@ -3296,6 +3296,43 @@
   "file": "BALKRISIND"
  },
  {
+  "symbol": "BALRAMCHIN",
+  "industry": "Fast Moving Consumer Goods",
+  "name": "Balrampur Chini Mills Limited",
+  "oneLiner": "Integrated sugar manufacturer diversifying into bioplastics (PLA) and ethanol production from sugarcane and grains.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Integrated Manufacturing",
+    "kind": "pos"
+   },
+   {
+    "t": "PLA Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Ethanol Margin Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Volatility",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795994841971,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BALRAMCHIN"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

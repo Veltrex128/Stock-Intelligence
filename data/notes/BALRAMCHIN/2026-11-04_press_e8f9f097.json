@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "seq:106845260",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_04112026183706_BCML_Pressrelease_041126.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills reported a strong Q2 FY27 performance with a 12.3% increase in revenue and 42.4% growth in EBITDA, driven by improved sugar volumes and realizations. The company is currently constructing India's first 80,000 TPA PLA plant, which is expected to commence commercial operations in Q4 FY27.",
+  "business": "Integrated sugar manufacturing company with operations in sugar, distillery, and power co-generation.",
+  "plants": "Ten sugar factories in Uttar Pradesh with 80,000 TCD aggregate crushing capacity, 1050 KLPD distillery capacity, 175.7 MW saleable co-generation capacity, and an 80,000 TPA PLA plant under construction.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,876.28 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹171.40 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Comprehensive Income",
+    "value": "₹104.06 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Sugar segment PBIT",
+    "value": "₹140.75 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Strong performance with 166% PBIT growth due to higher volumes and realizations."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Margins compressed due to non-revision of ethanol procurement prices despite higher sugarcane costs."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PLA plant commercial operations",
+    "target": "Q4 FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "80,000 TPA PLA plant",
+  "orderBook": "",
+  "demand": "Expected to remain tight due to declining production in Maharashtra and Karnataka, though partially offset by imports.",
+  "margins": "Distillery margins are under pressure; sugar segment margins improved.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia crisis cost pressures",
+   "Deficient monsoons and drought in Maharashtra and Karnataka",
+   "Non-revision of ethanol procurement prices",
+   "Government regulatory measures on sugar prices"
+  ],
+  "themes": [
+   "Integrated business model",
+   "Sustainability",
+   "Value maximization from sugarcane"
+  ]
+ }
+}

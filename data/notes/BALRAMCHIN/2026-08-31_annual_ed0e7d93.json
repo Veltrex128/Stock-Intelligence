@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30510_BALRAMCHIN_2025_2026_A_16608253_21082026201120.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30510_BALRAMCHIN_2025_2026_A_16608253_21082026201120.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills is one of India's largest private sugar producers, operating in the sugar and distillery segments. The company is currently executing a major capital expenditure project for Polylactic Acid (PLA) production to diversify its revenue streams.",
+  "business": "The company is primarily engaged in the manufacturing of sugar and industrial alcohol/ethanol, with a focus on integrated operations and capacity expansion.",
+  "plants": "The company has an installed cane crushing capacity of 80,000 tonnes per day as of 31st March, 2026.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,271.15 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,415.38 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹741.28 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹704.24 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹349.04 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹345.87 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Core business segment contributing 75.79% to total revenue in FY26."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Segment producing industrial alcohol and ethanol, contributing 23.69% to total revenue in FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Ethanol contribution to overall revenues",
+    "target": "35%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹948.69 Cr incurred in FY26, primarily for the ongoing PLA Project.",
+  "orderBook": "",
+  "demand": "Driven by domestic consumption and government-mandated ethanol blending targets.",
+  "margins": "EBITDA margin was 11.82% in FY26 compared to 13.00% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Cyclical nature of the sugar industry",
+   "Regulatory changes in sugarcane pricing",
+   "Customer relations and quality compliance",
+   "Commodity price volatility"
+  ],
+  "themes": [
+   "Energy transition",
+   "Ethanol blending",
+   "PLA Project",
+   "Operational efficiency"
+  ]
+ }
+}

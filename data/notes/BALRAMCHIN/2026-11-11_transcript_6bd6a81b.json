@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106855379",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-11",
+ "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_11112026172241_BCML_EarningsConferenceCall_Transcript.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills reported a strong Q2 FY27 performance driven by higher sugar realizations despite a seasonally weak quarter. The company is nearing the commissioning of its 80,000-tonne PLA project in November 2026 and continues to navigate ethanol margin pressures due to stagnant procurement prices.",
+  "business": "Integrated sugar manufacturing company with operations in sugar, ethanol (distillery), and upcoming PLA (polylactic acid) production.",
+  "plants": "Maizapur distillery (100% ethanol plant), PLA project (80,000 tonnes capacity).",
+  "numbers": [
+   {
+    "metric": "Sugar segment PBIT",
+    "value": "₹140 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PLA project capex spent",
+    "value": "₹2,400 Cr",
+    "period": "as of 15 Oct 2026"
+   },
+   {
+    "metric": "Cane crushed",
+    "value": "10.4 Cr quintals",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Strong volume and improved realizations; PBIT up 166% YoY."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Margins compressed due to non-revision of ethanol procurement prices over the last three years."
+   },
+   {
+    "name": "PLA",
+    "comment": "Project on track for November 2026 commencement; first institutional order secured from the government."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cane availability",
+    "target": "Expected to be 2% lower than previous year"
+   },
+   {
+    "item": "Ethanol production",
+    "target": "18 Cr - 20 Cr litres"
+   }
+  ],
+  "launches": [
+   "PLA-based products"
+  ],
+  "exits": [],
+  "capex": "₹2,400 Cr spent on PLA project as of mid-October 2026.",
+  "orderBook": "",
+  "demand": "Tighter sugar demand-supply balance expected to keep domestic prices firm.",
+  "margins": "Sugar margins improved; distillery margins compressed due to high cane costs (FRP) and stagnant ethanol prices.",
+  "customers": [
+   "Government (for PLA-based products)",
+   "Pan masala makers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "El Niño conditions affecting cane production in Maharashtra and Karnataka",
+   "West Asia crisis impacting costs",
+   "Non-revision of ethanol procurement prices",
+   "Rising sugarcane FRP"
+  ],
+  "themes": [
+   "Sustainability",
+   "Diversification",
+   "Integrated manufacturing"
+  ]
+ }
+}

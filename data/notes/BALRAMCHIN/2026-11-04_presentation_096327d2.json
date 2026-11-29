@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106844629",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_04112026164634_BCML_ResultPresentation_04112026.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills Limited is a sugar and distillery company currently expanding into the bioplastics sector with a new PLA plant. The company reported a 12.3% revenue increase in Q2 FY27 driven by higher sugar volumes and realizations, despite seasonal industry fluctuations.",
+  "business": "The company operates in the sugar, distillery (ethanol/ENA), and emerging bioplastics (PLA) segments.",
+  "plants": "PLA plant capacity is 80,000 TPA, expected to commence commercial operations in Q4 FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,876.28 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹171.40 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹151.56 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Basic EPS",
+    "value": "₹4.84",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Revenue of ₹1,578.06 Cr in Q2 FY27; benefited from ~8.3% volume increase and ~14.5% realization increase."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Revenue of ₹324.59 Cr in Q2 FY27; impacted by lower distillery operations and reduced maize consumption."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PLA Plant Revenue",
+    "target": "₹2,000 Cr at full capacity"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,080 Cr (Gross) for PLA project",
+  "orderBook": "",
+  "demand": "Domestic market development for PLA is ongoing via imports.",
+  "margins": "Q2 FY27 PBT margin 8.1%; Distillery PBIT margin 12.1%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Auxilo Finserve Pvt. Ltd. (Associate)",
+   "Invest UP (Government of Uttar Pradesh)"
+  ],
+  "risks": [
+   "Seasonal nature of sugar industry",
+   "Regulatory changes in ethanol blending and sugar diversion policies"
+  ],
+  "themes": [
+   "PLA expansion",
+   "Ethanol blending",
+   "Treasury management",
+   "Government incentives"
+  ]
+ }
+}

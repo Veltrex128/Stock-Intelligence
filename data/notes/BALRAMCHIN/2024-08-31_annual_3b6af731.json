@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24399_BALRAMCHIN_2023_2024_100720240331.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24399_BALRAMCHIN_2023_2024_100720240331.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills Limited is a prominent Indian sugar manufacturer that also operates in the distillery and power co-generation sectors. The company has demonstrated strong financial growth in FY24, driven by increased volumes and realizations in its core sugar and distillery segments.",
+  "business": "The company is primarily engaged in the manufacturing of sugar, production of industrial alcohol (ethanol, ENA) through its distillery segment, and power generation through co-generation plants.",
+  "plants": "The company operates sugar plants, including a facility at Kumbhi, and maintains co-generation power plants across all manufacturing facilities with a cumulative saleable capacity of 175.7 megawatts.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,593.74 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,665.86 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹786.17 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹512.32 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹441.34 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹269.31 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Principal business segment accounting for 73.28% of revenue in FY24."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Produces ethanol and ENA, accounting for 26.35% of revenue in FY24."
+   },
+   {
+    "name": "Power Co-generation",
+    "comment": "Utilizes bagasse to generate power for internal use and export to the grid."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cane varietal replacement",
+    "target": "Increase Co-118 to 43%, Co-15023 to 10-23%, and CoLK-14201 to 4-8% by end of 2024-25 season."
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹268.77 Cr incurred in FY24 for capacity expansion at Kumbhi plant and plant modernization.",
+  "orderBook": "",
+  "demand": "Driven by mandatory ethanol blending program and domestic sugar consumption.",
+  "margins": "EBITDA margin improved in FY24; net profit ratio increased to 0.08 from 0.06 in FY23.",
+  "customers": [
+   "One major distillery segment customer (13.33% of total revenue in FY24)",
+   "One major sugar segment customer (11.35% of total revenue in FY23)"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Sugarcane farmers"
+  ],
+  "partners": [],
+  "risks": [
+   "Climate change affecting crop yields",
+   "Monsoon dependency",
+   "Regulatory risk regarding cane prices and power tariffs",
+   "Commodity price risk",
+   "Interest rate risk"
+  ],
+  "themes": [
+   "Ethanol blending",
+   "Capacity expansion",
+   "Cane development",
+   "Operational efficiency"
+  ]
+ }
+}

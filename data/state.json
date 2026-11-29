@@ -1201,5 +1201,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:24:33+00:00"
+ },
+ "BALRAMCHIN": {
+  "seen": {
+   "seq:106855379": "2026-11-11_transcript_6bd6a81b.json",
+   "seq:106845260": "2026-11-04_press_e8f9f097.json",
+   "seq:106844629": "2026-11-04_presentation_096327d2.json",
+   "seq:106748682": "2026-08-18_transcript_2ad399cd.json",
+   "seq:106737231": "2026-08-11_presentation_246c8299.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30510_BALRAMCHIN_2025_2026_A_16608253_21082026201120.pdf": "2026-08-31_annual_ed0e7d93.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27315_BALRAMCHIN_2024_2025_A_06082025204209.pdf": "2025-08-31_annual_1a6a7c97.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24399_BALRAMCHIN_2023_2024_100720240331.pdf": "2024-08-31_annual_3b6af731.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:27:14+00:00"
  }
 }

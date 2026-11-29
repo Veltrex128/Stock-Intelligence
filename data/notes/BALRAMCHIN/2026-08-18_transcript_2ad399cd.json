@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106748682",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_18082026183403_BCML_EarningsConferenceCall_Transcript.pdf",
+ "note": {
+  "summary": "Balrampur Chini commenced FY27 with stable performance and revenue growth in its sugar and distillery segments. The company is focusing on the commissioning of its 80,000-tonnes PLA plant, targeting an average capacity utilization of 40% between January and March.",
+  "business": "Integrated business model focusing on sugar, distillery, and Polylactic Acid (PLA) production.",
+  "plants": "80,000-tonnes PLA plant; Maizapur plant (equipped for approximately 10 crore litres from grain)",
+  "numbers": [
+   {
+    "metric": "Sugar inventory (as of June 30)",
+    "value": "45.67 lakh quintals",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average sugar carrying cost",
+    "value": "₹37.19 per kg",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PLA project spend (by end of July)",
+    "value": "₹2,180 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total capex",
+    "value": "₹3,000-₹3,200 Cr",
+    "period": "null"
+   },
+   {
+    "metric": "C-heavy distillery target volume",
+    "value": "10 crore litre",
+    "period": "next season"
+   },
+   {
+    "metric": "Grain distillery target volume",
+    "value": "9-10 crore litre",
+    "period": "next season"
+   },
+   {
+    "metric": "Maizapur plant grain capacity",
+    "value": "10 crore litre",
+    "period": "null"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Revenues improving supported by higher realizations and increased cane availability."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Revenues improving; margins resilient due to reliance on B-heavy and maize-based ethanol over juice-based ethanol."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PLA capacity utilization (January to March)",
+    "target": "around 40% on average"
+   },
+   {
+    "item": "PLA capacity utilization (Mid to long term)",
+    "target": "100%"
+   }
+  ],
+  "launches": [
+   "PLA products including garbage packages, bags, lunch boxes, straws, and flexible packaging for pan masala and gutka categories"
+  ],
+  "exits": [],
+  "capex": "₹3,000-₹3,200 Cr",
+  "orderBook": "",
+  "demand": "Tighter demand-supply balance in 2025-26 due to lower production and ethanol diversion, leading to firming domestic sugar prices.",
+  "margins": "Distillery margins were resilient in the quarter due to the use of B-heavy and maize-based ethanol.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Monsoon progress",
+   "crop development",
+   "yields across key producing states"
+  ],
+  "themes": [
+   "Diversification into PLA",
+   "Ethanol diversion",
+   "Integrated business model"
+  ]
+ }
+}

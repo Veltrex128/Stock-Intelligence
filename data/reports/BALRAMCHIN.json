@@ -1,0 +1,342 @@
+{
+ "symbol": "BALRAMCHIN",
+ "industry": "Fast Moving Consumer Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994841971,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_11112026172241_BCML_EarningsConferenceCall_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_04112026164634_BCML_ResultPresentation_04112026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_04112026183706_BCML_Pressrelease_041126.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30510_BALRAMCHIN_2025_2026_A_16608253_21082026201120.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_18082026183403_BCML_EarningsConferenceCall_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-11",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_11082026180929_BCML_ResultPresentation_11082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27315_BALRAMCHIN_2024_2025_A_06082025204209.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24399_BALRAMCHIN_2023_2024_100720240331.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BALRAMCHIN",
+  "name": "Balrampur Chini Mills Limited",
+  "sector": "Fast Moving Consumer Goods · Sugar & Bio-energy",
+  "oneLiner": "Integrated sugar manufacturer diversifying into bioplastics (PLA) and ethanol production from sugarcane and grains.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹1,876 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹171 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Sugar Segment PBIT",
+    "value": "₹140 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PLA Project Capex Spent",
+    "value": "₹2,400 Cr",
+    "sub": "As of 15 Oct 2026"
+   },
+   {
+    "label": "Cane Crushed",
+    "value": "10.4 Cr quintals",
+    "sub": "FY26"
+   }
+  ],
+  "model": {
+   "summary": "Balrampur Chini is an integrated manufacturer operating across sugar, distillery, and power co-generation segments. The company is currently executing a major strategic pivot into bioplastics with an 80,000 TPA Polylactic Acid (PLA) plant. Revenue is driven by domestic sugar demand and government-mandated ethanol blending programs.",
+   "howMoney": "Revenue is generated through the sale of sugar, ethanol (via B-heavy molasses, syrup, and grain routes), power co-generation, and upcoming sales of PLA-based bioplastics.",
+   "customers": "Oil Marketing Companies (OMCs), government agencies for PLA products, and industrial clients including pan masala manufacturers.",
+   "moat": "Large-scale integrated operations with 80,000 TCD crushing capacity, significant distillery footprint, and early-mover advantage in India's PLA bioplastics market."
+  },
+  "segments": [
+   {
+    "name": "Sugar",
+    "offerings": "Sugar production and sales",
+    "sharePct": 75.79,
+    "trend": "up",
+    "note": "Core segment benefiting from higher volumes and realizations."
+   },
+   {
+    "name": "Distillery",
+    "offerings": "Ethanol, ENA, and industrial alcohol",
+    "sharePct": 23.69,
+    "trend": "flat",
+    "note": "Margins currently compressed due to stagnant ethanol procurement prices."
+   },
+   {
+    "name": "PLA",
+    "offerings": "Bioplastics (garbage packages, bags, lunch boxes, straws, flexible packaging)",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Under construction; commercial operations expected in Q4 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Sugarcane and grains",
+    "role": "partner",
+    "players": "Sugarcane farmers, FCI"
+   },
+   {
+    "stage": "Crushing",
+    "what": "Sugar extraction",
+    "role": "in-house",
+    "players": "Balrampur Chini Mills"
+   },
+   {
+    "stage": "Distillation",
+    "what": "Ethanol and ENA production",
+    "role": "in-house",
+    "players": "Balrampur Chini Mills"
+   },
+   {
+    "stage": "Co-generation",
+    "what": "Power generation from bagasse",
+    "role": "in-house",
+    "players": "Balrampur Chini Mills"
+   },
+   {
+    "stage": "PLA Manufacturing",
+    "what": "Bioplastic production",
+    "role": "in-house",
+    "players": "Balrampur Chini Mills"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Sales to OMCs and industrial clients",
+    "role": "partner",
+    "players": "OMCs, Government, Pan masala makers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Sugarcane farmers",
+    "Food Corporation of India (FCI)"
+   ],
+   "customers": [
+    "Oil Marketing Companies (OMCs)",
+    "Government of India",
+    "Pan masala makers"
+   ],
+   "competitors": [
+    {
+     "name": "Other sugar manufacturers",
+     "note": "Industry-wide exposure to regulatory and commodity price risks."
+    }
+   ],
+   "partners": [
+    "Auxilo Finserve Pvt. Ltd.",
+    "Invest UP"
+   ],
+   "regulators": [
+    "Government of India",
+    "State Government of Uttar Pradesh"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Integrated Manufacturing",
+    "kind": "pos"
+   },
+   {
+    "t": "PLA Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Ethanol Margin Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Volatility",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 5593.7,
+    "ebitda": 786.2,
+    "pat": 534.5,
+    "ebitdaMargin": 14.1,
+    "highlights": [
+     "Strong growth in sugar and distillery segments",
+     "Capacity expansion at Kumbhi plant",
+     "Focus on cane varietal replacement"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 5415.4,
+    "ebitda": 704.2,
+    "pat": 345.9,
+    "ebitdaMargin": 13.0,
+    "highlights": [
+     "Lower crushing volumes",
+     "Government restrictions on sugar diversion for ethanol",
+     "Initiated PLA project implementation"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 6271.1,
+    "ebitda": 741.3,
+    "pat": 349.0,
+    "ebitdaMargin": 11.8,
+    "highlights": [
+     "Revenue growth despite margin pressure",
+     "Significant capex for PLA project",
+     "Continued focus on integrated operations"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure sugar and ethanol producer",
+    "to": "Integrated bio-energy and bioplastics (PLA) manufacturer",
+    "why": "Diversification to mitigate cyclical sugar risks and capture value-added bioplastic market"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "PLA-based products",
+    "detail": "Garbage packages, bags, lunch boxes, straws, and flexible packaging for pan masala and gutka"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Sugar segment",
+    "why": "Strong volume growth and improved realizations in FY27"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Distillery segment",
+    "why": "Margin compression due to stagnant ethanol procurement prices and high cane costs"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "PLA expansion",
+    "said": "Project on track for Q4 FY27 commissioning with ₹2,400 Cr spent as of Oct 2026",
+    "status": "new"
+   },
+   {
+    "theme": "Ethanol blending",
+    "said": "Margins impacted by non-revision of procurement prices",
+    "status": "recurring"
+   },
+   {
+    "theme": "Integrated business model",
+    "said": "Leveraging sugar, distillery, and power for value maximization",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PLA plant commercial operations",
+    "target": "Q4 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "PLA revenue at full capacity",
+    "target": "₹2,000 Cr",
+    "delivery": "n/a"
+   }
+  ],
+  "capital": {
+   "capex": "₹3,080 Cr gross for PLA project",
+   "balanceSheet": "Significant debt-funded capex for PLA",
+   "dividends": "Not explicitly stated",
+   "mna": "None"
+  },
+  "watch": [
+   {
+    "metric": "PLA capacity utilization",
+    "why": "Critical for revenue realization of the new ₹3,000+ Cr investment"
+   },
+   {
+    "metric": "Ethanol procurement prices",
+    "why": "Key determinant of distillery segment profitability"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Non-revision of ethanol procurement prices",
+    "sev": "high"
+   },
+   {
+    "risk": "El Niño/Monsoon impact on cane yields",
+    "sev": "high"
+   },
+   {
+    "risk": "Regulatory changes in sugar diversion",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful commissioning of India's first PLA plant creates a high-margin, non-cyclical revenue stream, while sugar prices remain firm due to supply constraints.",
+  "bear": "Prolonged stagnation in ethanol prices combined with high capital expenditure on PLA leads to balance sheet stress and margin erosion if bioplastic demand fails to materialize.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

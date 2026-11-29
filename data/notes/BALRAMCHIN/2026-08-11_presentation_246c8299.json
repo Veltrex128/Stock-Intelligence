@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "seq:106737231",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-11",
+ "url": "https://nsearchives.nseindia.in/corporate/SUNILBCML_11082026180929_BCML_ResultPresentation_11082026.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills Limited is an integrated sugar producer currently expanding into the bioplastics sector with India's first Poly Lactic Acid (PLA) plant. The company reported a stable start to FY27 with revenue growth driven by higher distillery volumes and sugar realizations.",
+  "business": "Integrated sugar manufacturing, distillery operations (ethanol, ENA), and development of Poly Lactic Acid (PLA) bioplastics.",
+  "plants": "PLA plant: 80,000 TPA capacity, commissioning expected in H2FY27.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹1,636.79 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹113.92 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹38.38 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "TCI",
+    "value": "₹52.04 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Revenue of ₹1,225.27 Cr in Q1 FY27; PBIT of ₹38.76 Cr."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Includes ethanol production from B-heavy molasses, syrup, maize, and rice routes; ENA and other products."
+   },
+   {
+    "name": "PLA",
+    "comment": "Under construction; segment PBIT loss of ₹9.84 Cr in Q1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "PLA Plant Revenue",
+    "target": "₹2,000 Cr at full capacity"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,080 Cr (total project cost for PLA plant)",
+  "orderBook": "",
+  "demand": "Strong demand for ethanol under the EBP programme; government roadmap for 'Beyond E-20' blending.",
+  "margins": "Q1 FY27 EBITDA margin 6.96%, PBT margin 2.34%.",
+  "customers": [
+   "OMCs (Oil Marketing Companies)"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "FCI (Food Corporation of India)"
+  ],
+  "partners": [
+   "AFPL (Associate)"
+  ],
+  "risks": [
+   "Fair value loss on forward contracts",
+   "Fair value loss on interest rate swaps",
+   "Seasonal nature of sugar industry"
+  ],
+  "themes": [
+   "Sustainability",
+   "Bioplastics",
+   "Ethanol Blending",
+   "Capacity Expansion"
+  ]
+ }
+}

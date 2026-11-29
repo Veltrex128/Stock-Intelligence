@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27315_BALRAMCHIN_2024_2025_A_06082025204209.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27315_BALRAMCHIN_2024_2025_A_06082025204209.pdf",
+ "note": {
+  "summary": "Balrampur Chini Mills Limited is a prominent Indian sugar manufacturer that has evolved into a bio-energy enterprise. The company reported a decline in financial performance for FY25 due to lower crushing volumes and restricted government policies on sugar diversion for ethanol production.",
+  "business": "The company is engaged in the manufacturing of sugar, ethanol (distillery), and power (cogeneration). It is currently implementing a poly lactic acid (PLA) project.",
+  "plants": "The company operates 10 sugar units, 10 distillery units with a capacity of 1,050 KLPD, and 10 cogeneration units with 175.7 MW saleable capacity. It also has one poly lactic acid unit under implementation with a 250 TPD capacity.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,415.38 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,593.74 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹704.24 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹786.17 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹436.92 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹534.47 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sugar",
+    "comment": "Core business segment; revenue improved by 4.26% in FY25."
+   },
+   {
+    "name": "Distillery",
+    "comment": "Bio-energy segment; revenue declined by 15.33% due to lower feedstock availability."
+   },
+   {
+    "name": "Cogeneration",
+    "comment": "Power generation segment utilizing bagasse."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Capex is primarily focused on the ongoing Poly Lactic Acid (PLA) project.",
+  "orderBook": "",
+  "demand": "Sugar consumption is expected to remain steady at 28 million tonnes.",
+  "margins": "EBITDA margin decreased from 14.05% in FY24 to 13.00% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Lower sugarcane crushing volumes",
+   "Restricted government policy on sugar diversion for ethanol",
+   "Feedstock availability fluctuations"
+  ],
+  "themes": [
+   "Bio-energy transition",
+   "Sugar diversion to ethanol",
+   "PLA project implementation"
+  ]
+ }
+}

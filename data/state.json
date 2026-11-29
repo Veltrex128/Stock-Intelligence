@@ -1263,5 +1263,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:34:28+00:00"
+ },
+ "BANKINDIA": {
+  "seen": {
+   "seq:106836497": "2026-10-30_transcript_ee488f11.json",
+   "seq:106826619": "2026-10-23_presentation_f14a7365.json",
+   "seq:106774873": "2026-09-08_presentation_6d087da5.json",
+   "seq:106717685": "2026-07-30_transcript_a386197b.json",
+   "seq:106709919": "2026-07-24_press_dbedd0c1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29271_BANKINDIA_2025_2026_A_5930339_22052026115827.pdf": "2026-08-31_annual_9e73aa7b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26505_BANKINDIA_2024_2025_U_05062025111141.pdf": "2025-08-31_annual_49620ac0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24075_BANKINDIA_2023_2024_03062024193124.pdf": "2024-08-31_annual_80f7411c.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:36:49+00:00"
  }
 }

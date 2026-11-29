@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24075_BANKINDIA_2023_2024_03062024193124.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24075_BANKINDIA_2023_2024_03062024193124.pdf",
+ "note": {
+  "summary": "Bank of India is a public sector bank that provides a wide range of financial services including retail, MSME, and corporate banking. In FY24, the bank achieved significant growth in net profit and improved its asset quality by reducing gross and net NPA ratios.",
+  "business": "The bank provides banking and financial services including deposits, credit (retail, MSME, agriculture, corporate), treasury operations, and forex services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,318 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,023 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Includes home loans, vehicle loans, and personal loans (Star Suvidha Express)."
+   },
+   {
+    "name": "MSME",
+    "comment": "Includes Mudra loans, TReDS, and general MSME advances."
+   },
+   {
+    "name": "Treasury",
+    "comment": "Involved in currency futures and investment portfolio management."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Gross NPA ratio",
+    "target": "below 3.5% for FY25"
+   }
+  ],
+  "launches": [
+   "BOI Star Family Savings Account",
+   "BOI Star Export Credit Scheme"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong domestic demand, rural demand pickup, and robust investment.",
+  "margins": "",
+  "customers": [
+   "Salaried customers",
+   "Pensioners",
+   "Export units",
+   "MSME",
+   "Agriculture sector"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit Risk",
+   "Market Risk",
+   "Operational Risk",
+   "Liquidity Risk",
+   "Interest Rate Risk"
+  ],
+  "themes": [
+   "Digitalization",
+   "Asset Quality Improvement",
+   "Financial Inclusion",
+   "CASA growth"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "seq:106709919",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_24072026170444_pressrelease30062026.pdf",
+ "note": {
+  "summary": "Bank of India reported a strong performance for Q1 FY27, with net profit rising 36.23% YoY to ₹3,068 Cr and operating profit growing 25.99% YoY to ₹5,051 Cr. The bank saw significant improvements in asset quality, with the Gross NPA ratio declining to 1.81% and global business expanding to ₹17,55,699 Cr.",
+  "business": "Public sector bank providing retail, MSME, agricultural, and corporate banking services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Net Profit",
+    "value": "₹3,068 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹5,051 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹6,833 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Non-Interest Income",
+    "value": "₹2,579 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Global Business",
+    "value": "₹17,55,699 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Global Deposits",
+    "value": "₹9,57,924 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Global Advances",
+    "value": "₹7,97,775 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail, Agriculture, and MSME (RAM)",
+    "comment": "RAM advances grew 19.75% YoY, accounting for 58.30% of total advances."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Net Interest Margin (Global) stood at 2.52%; Cost to Income Ratio improved to 46.33%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital Banking",
+   "Financial Inclusion",
+   "Asset Quality Improvement"
+  ]
+ }
+}

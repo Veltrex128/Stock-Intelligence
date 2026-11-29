@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "seq:106717685",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_30072026181621_Transcriptjune2026.pdf",
+ "note": {
+  "summary": "Bank of India reported strong Q1 FY27 performance with a 36.23% YoY increase in net profit to ₹3,068 Cr and improved asset quality metrics. The bank is focusing on digital transformation, including a new centralized sales vertical and video customer identification, while maintaining a cautious outlook due to geopolitical risks.",
+  "business": "Public sector bank providing retail, corporate, and international banking services.",
+  "plants": "Centralized Video Customer Identification Process Centre in Mumbai.",
+  "numbers": [
+   {
+    "metric": "Global Business",
+    "value": "₹17,55,000 Cr",
+    "period": "Jun-26"
+   },
+   {
+    "metric": "Global Deposits",
+    "value": "₹9,58,000 Cr",
+    "period": "Jun-26"
+   },
+   {
+    "metric": "Global Gross Advances",
+    "value": "₹7,98,000 Cr",
+    "period": "Jun-26"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹3,068 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹5,051 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NII",
+    "value": "₹6,833 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gold Loan Portfolio",
+    "value": "₹57,000 Cr",
+    "period": "Jun-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RAM Advances",
+    "comment": "Increased 19.75% YoY to ₹3,93,000 Cr, constituting 58.30% of total advances."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Global Advances Growth",
+    "target": "15-16%"
+   },
+   {
+    "item": "Global Deposits Growth",
+    "target": "13-14%"
+   },
+   {
+    "item": "ROA",
+    "target": "1% and above"
+   },
+   {
+    "item": "Global NIM",
+    "target": "2.55% - 2.60%"
+   },
+   {
+    "item": "Cost to Income Ratio",
+    "target": "48% - 49%"
+   }
+  ],
+  "launches": [
+   "BOI Star Choice Current Account"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy credit demand across sectors.",
+  "margins": "Global NIM stood at 2.52% in Jun-26; management notes pressure due to interest rate scenarios and West Asia crisis.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical developments",
+   "Evolving financial market conditions",
+   "West Asia crisis impacting MSME working capital cycles"
+  ],
+  "themes": [
+   "Digital Banking",
+   "Asset Quality Improvement",
+   "Cost Optimization",
+   "Centralized Sales Vertical"
+  ]
+ }
+}

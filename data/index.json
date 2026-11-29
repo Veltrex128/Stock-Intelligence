@@ -3481,6 +3481,43 @@
   "file": "BANKBARODA"
  },
  {
+  "symbol": "BANKINDIA",
+  "industry": "Financial Services",
+  "name": "Bank of India",
+  "oneLiner": "A public sector bank providing retail, corporate, agricultural, and international banking services with a focus on digital transformation.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset quality improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "RAM portfolio focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Global headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Financial inclusion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795995417798,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BANKINDIA"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106826619",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-23",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_23102026171023_presentationQ2FY27.pdf",
+ "note": {
+  "summary": "Bank of India reported strong growth in Q2 FY27 with a 21.13% YoY increase in global business and a 18.68% rise in net profit. The bank maintains a robust capital position with a CRAR of 17.78% and continues to focus on the RAM (Retail, Agriculture, MSME) portfolio.",
+  "business": "Bank of India is a public sector bank providing a wide range of financial services including retail, corporate, and agricultural banking, as well as international operations.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Global Business Mix",
+    "value": "₹18,92,601 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Global Deposits",
+    "value": "₹10,37,530 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Global Advances",
+    "value": "₹8,55,071 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹18.68% (YoY growth)",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CRAR",
+    "value": "17.78%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Includes home, vehicle, education, mortgage, and personal loans."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Focus on agri-sector loan products."
+   },
+   {
+    "name": "MSME",
+    "comment": "Includes micro enterprises."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Includes infrastructure, metal, textiles, and real estate."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capital Raising (AT1 & Tier II Bonds)",
+    "target": "₹7,500 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong traction in green deposits and RAM portfolio growth.",
+  "margins": "",
+  "customers": [
+   "Retail customers",
+   "MSMEs",
+   "Corporate entities",
+   "Agricultural sector"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Green Finance",
+   "Digital Banking",
+   "Sustainable Development",
+   "Financial Inclusion"
+  ]
+ }
+}

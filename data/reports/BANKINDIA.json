@@ -1,0 +1,388 @@
+{
+ "symbol": "BANKINDIA",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995417798,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA5_30102026155810_TranscriptQ2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-23",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_23102026171023_presentationQ2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-08",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_08092026171721_investorpresentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29271_BANKINDIA_2025_2026_A_5930339_22052026115827.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_30072026181621_Transcriptjune2026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_24072026170444_pressrelease30062026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26505_BANKINDIA_2024_2025_U_05062025111141.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24075_BANKINDIA_2023_2024_03062024193124.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BANKINDIA",
+  "name": "Bank of India",
+  "sector": "Financial Services · Banking",
+  "oneLiner": "A public sector bank providing retail, corporate, agricultural, and international banking services with a focus on digital transformation.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Net Profit",
+    "value": "₹3,202 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Global Business",
+    "value": "₹18,92,000 Cr",
+    "sub": "Sept 2026"
+   },
+   {
+    "label": "Global Deposits",
+    "value": "₹10,37,000 Cr",
+    "sub": "Sept 2026"
+   },
+   {
+    "label": "Global Gross Advances",
+    "value": "₹8,55,000 Cr",
+    "sub": "Sept 2026"
+   },
+   {
+    "label": "CRAR",
+    "value": "17.78%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Global NIM",
+    "value": "2.47%",
+    "sub": "Sept 2026"
+   }
+  ],
+  "model": {
+   "summary": "Bank of India is a major public sector lender operating through a vast network of domestic and international branches. It generates revenue primarily through net interest income from a diversified loan book and non-interest income from treasury and fee-based services. The bank is currently prioritizing the growth of its RAM (Retail, Agriculture, MSME) portfolio while leveraging digital initiatives to improve operational efficiency.",
+   "howMoney": "Interest income from loans (Retail, Corporate, Agri, MSME), investment portfolio returns, and fee-based income from digital services, forex, and banking operations.",
+   "customers": "Retail individuals (salaried, pensioners), MSME entities, agricultural farmers, and large corporate clients in sectors like power, road, oil & gas, and manufacturing.",
+   "moat": "Extensive physical branch network, strong government backing as a public sector entity, and a large, stable low-cost CASA deposit base."
+  },
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "offerings": "Home loans, vehicle loans, personal loans (Star Suvidha Express), mortgage, education loans, and savings accounts.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Core component of the RAM portfolio."
+   },
+   {
+    "name": "Agriculture",
+    "offerings": "Priority sector lending, crop loans, and various agri-sector loan products.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Focus on small and marginal farmers."
+   },
+   {
+    "name": "MSME",
+    "offerings": "Mudra loans, TReDS, Doctor Plus, THALA, and general working capital finance.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Includes supply chain finance."
+   },
+   {
+    "name": "Corporate Banking",
+    "offerings": "Infrastructure, metal, textiles, real estate, and large-scale project financing.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Includes a strong pipeline in power, road, and oil & gas."
+   },
+   {
+    "name": "Treasury & Forex",
+    "offerings": "Investment portfolio management, currency futures, and forex operations.",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Centralized operations at GIFT City."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Resource Mobilization",
+    "what": "Deposit collection (CASA, Term Deposits)",
+    "role": "in-house",
+    "players": "Retail and Corporate depositors"
+   },
+   {
+    "stage": "Credit Assessment",
+    "what": "Risk appraisal and loan underwriting",
+    "role": "in-house",
+    "players": "Internal credit committees"
+   },
+   {
+    "stage": "Product Distribution",
+    "what": "Branch network and digital channels",
+    "role": "in-house",
+    "players": "Branches, Mobile App, Internet Banking"
+   },
+   {
+    "stage": "Treasury Management",
+    "what": "Investment and Forex operations",
+    "role": "in-house",
+    "players": "GIFT City FEBO"
+   },
+   {
+    "stage": "Loan Servicing",
+    "what": "Collection and recovery",
+    "role": "in-house",
+    "players": "Internal recovery teams"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Financial services delivery",
+    "role": "not present",
+    "players": "Retail, Agri, MSME, Corporate"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Retail depositors",
+    "Institutional depositors",
+    "RBI (Liquidity)"
+   ],
+   "customers": [
+    "Retail individuals",
+    "MSMEs",
+    "Corporate entities",
+    "Agricultural sector"
+   ],
+   "competitors": [
+    {
+     "name": "State Bank of India",
+     "note": "Public sector peer"
+    },
+    {
+     "name": "PNB",
+     "note": "Public sector peer"
+    },
+    {
+     "name": "Bank of Baroda",
+     "note": "Public sector peer"
+    }
+   ],
+   "partners": [
+    "RXIL",
+    "Invoicemart",
+    "C2Trades",
+    "M1 Exchange",
+    "National Commodities Management Services Ltd."
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "SEBI",
+    "Ministry of Finance"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset quality improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "RAM portfolio focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Global headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Financial inclusion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 67306.0,
+    "ebitda": 14068.0,
+    "pat": 6564.0,
+    "ebitdaMargin": 20.9,
+    "highlights": [
+     "Significant growth in net profit",
+     "Improved asset quality with reduced NPA ratios"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 80412.0,
+    "ebitda": 16412.0,
+    "pat": 9548.0,
+    "ebitdaMargin": 20.4,
+    "highlights": [
+     "Strong growth in advances and profitability",
+     "Project StarLIGHT implementation"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": null,
+    "ebitda": 17049.0,
+    "pat": 10527.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "14.57% increase in global business mix",
+     "Focus on RAM portfolio expansion"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional banking focus",
+    "to": "Digital-first and RAM-centric model",
+    "why": "Strategic pivot to improve margins and asset quality through retail, agriculture, and MSME segments."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "BOI Star Family Savings Account",
+    "detail": "New retail deposit product"
+   },
+   {
+    "fy": "FY24",
+    "item": "BOI Star Export Credit Scheme",
+    "detail": "Targeted credit product for exporters"
+   },
+   {
+    "fy": "FY26",
+    "item": "Bharat Connect Biller Operating Services",
+    "detail": "Digital payment and utility service integration"
+   },
+   {
+    "fy": "FY27",
+    "item": "BOI Star Choice Current Account",
+    "detail": "New current account product"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "RAM Advances",
+    "why": "Consistent growth (18-20% YoY) and now accounts for 58.30% of gross advances."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Global NIM",
+    "why": "Compressed from 2.82% in FY25 to 2.47% in Q2 FY27 due to interest rate scenarios."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital transformation",
+    "said": "Focus on AI-led capex and centralized sales verticals.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset quality improvement",
+    "said": "Gross NPA ratio declined to 1.81% in Q1 FY27.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Green Finance",
+    "said": "Growing exposure to green deposits and sustainable development.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Global Advances Growth",
+    "target": "15-16%",
+    "delivery": "pending"
+   },
+   {
+    "item": "ROA",
+    "target": "Above 1%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Gross NPA ratio FY25",
+    "target": "Below 3.5%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "AI-led and GPU-led infrastructure investments",
+   "balanceSheet": "CRAR of 17.78% as of Q2 FY27",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Global NIM",
+    "why": "Pressure from interest rate environment and geopolitical risks."
+   },
+   {
+    "metric": "RAM Portfolio growth",
+    "why": "Key driver of the bank's current business strategy."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical developments (West Asia crisis)",
+    "sev": "high"
+   },
+   {
+    "risk": "Global trade disruption and protectionism",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong RAM portfolio growth and digital transformation initiatives driving operational efficiency and asset quality.",
+  "bear": "Margin compression due to interest rate volatility and potential credit risks from geopolitical instability.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

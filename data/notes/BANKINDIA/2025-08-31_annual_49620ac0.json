@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26505_BANKINDIA_2024_2025_U_05062025111141.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26505_BANKINDIA_2024_2025_U_05062025111141.pdf",
+ "note": {
+  "summary": "Bank of India is a public sector bank providing a wide range of financial services including retail, wholesale, and treasury operations. In FY25, the bank demonstrated strong growth in advances and profitability, supported by a robust capital adequacy ratio and improved asset quality.",
+  "business": "The bank provides banking services including retail banking, wholesale banking, treasury operations, and digital banking services.",
+  "plants": "The bank operates through a network of domestic and international branches; specific plant capacity is not applicable to banking services.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹80,412 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹67,306 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹16,412 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹14,068 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹9,548 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,564 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Treasury Operations",
+    "comment": "Includes investment portfolio and forex operations."
+   },
+   {
+    "name": "Wholesale Banking Operations",
+    "comment": "Corporate banking and large scale lending."
+   },
+   {
+    "name": "Retail Banking Operations",
+    "comment": "Includes RAM (Retail, Agriculture, MSME) advances and personal banking."
+   },
+   {
+    "name": "Digital Banking",
+    "comment": "Digital financial services and channels."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Credit growth is outpacing deposit growth, though a natural correction is underway in overall bank credit.",
+  "margins": "Global Net Interest Margin (NIM) stands at 2.82% for FY25.",
+  "customers": [
+   "Retail customers",
+   "MSME entities",
+   "Corporate clients",
+   "HNI Savings Customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "National Commodities Management Services Ltd."
+  ],
+  "risks": [
+   "Credit Risk",
+   "Market Risk",
+   "Operational Risk",
+   "Liquidity Risk",
+   "Interest Rate Risk"
+  ],
+  "themes": [
+   "Project StarLIGHT",
+   "Digital Transformation",
+   "Asset Quality Improvement",
+   "Basel III Compliance"
+  ]
+ }
+}

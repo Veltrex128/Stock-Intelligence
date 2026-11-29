@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29271_BANKINDIA_2025_2026_A_5930339_22052026115827.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29271_BANKINDIA_2025_2026_A_5930339_22052026115827.pdf",
+ "note": {
+  "summary": "Bank of India demonstrated strong growth in FY26, with a 14.57% increase in global business mix and a 14% rise in net profits. The bank focused on expanding its retail, agriculture, and MSME portfolios while enhancing digital capabilities through initiatives like Bharat Connect.",
+  "business": "Bank of India is a public sector financial services institution providing banking products including deposits, retail, agriculture, MSME, and corporate loans, along with digital payment and forex services.",
+  "plants": "The bank operates through a network of rural and semi-urban branches and has centralized its forex operations at a Foreign Exchange Back Office (FEBO) in GIFT City, Gandhinagar.",
+  "numbers": [
+   {
+    "metric": "Operating Profit",
+    "value": "₹17,049 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹10,527 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Includes home loans, vehicle loans, and LAP; grew 21.19% YoY."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Focuses on priority sector lending; grew 17.60% YoY."
+   },
+   {
+    "name": "MSME",
+    "comment": "Includes various schemes like Doctor Plus and THALA; grew 17.68% YoY."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "TReDS business outstanding",
+    "target": "₹11,000 Cr"
+   },
+   {
+    "item": "Co-lending business",
+    "target": "₹1,500 Cr by 31.03.2027"
+   },
+   {
+    "item": "Supply Chain Finance outstanding",
+    "target": "₹1,000 Cr"
+   }
+  ],
+  "launches": [
+   "Bharat Connect Biller Operating Services"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Credit growth witnessed a marked revival in FY2026 with non-food credit expanding 15.9% YoY.",
+  "margins": "Global Net Interest Margin (NIM) stands at 2.52%.",
+  "customers": [
+   "Corporate clients",
+   "Retail customers",
+   "Small and Marginal Farmers",
+   "MSMEs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "RXIL",
+   "Invoicemart",
+   "C2Trades",
+   "M1 Exchange",
+   "Various NBFCs"
+  ],
+  "risks": [
+   "Global trade disruption",
+   "Geopolitical shifts",
+   "Rising protectionism",
+   "Credit risk",
+   "Market risk",
+   "Operational risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Priority sector lending",
+   "Export credit growth"
+  ]
+ }
+}

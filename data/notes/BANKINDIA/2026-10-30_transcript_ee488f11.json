@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106836497",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA5_30102026155810_TranscriptQ2FY27.pdf",
+ "note": {
+  "summary": "Bank of India reported strong Q2 FY27 performance with a 25.32% YoY increase in net profit to ₹3,202 Cr and robust growth across global deposits and advances. The bank maintains a strong capital position with a CRAR of 17.78% and expects to sustain an ROA above 1% for the remainder of the fiscal year.",
+  "business": "Public sector bank providing retail, corporate, and international banking services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Global Business",
+    "value": "₹18,92,000 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Global Deposits",
+    "value": "₹10,37,000 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Global Gross Advances",
+    "value": "₹8,55,000 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹3,202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹5,089 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹7,007 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RAM Advances",
+    "comment": "Retail, Agriculture, and MSME advances grew 18.68% YoY to ₹4,13,000 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Global Advances Growth",
+    "target": "15-16%"
+   },
+   {
+    "item": "Global Deposits Growth",
+    "target": "16-17%"
+   },
+   {
+    "item": "ROA",
+    "target": "Above 1%"
+   },
+   {
+    "item": "Annual Net Profit",
+    "target": "₹12,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "AI-led and GPU-led capex",
+  "orderBook": "₹86,000 Cr credit pipeline",
+  "demand": "Strong pipeline in corporate loans (Power, Road, Oil & Gas, Cement, Manufacturing) and RAM advances.",
+  "margins": "Global NIM stood at 2.47% in Sept 2026.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global headwinds",
+   "Uncertainty in consumption growth",
+   "Regulatory environment changes"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Asset quality improvement",
+   "AI integration"
+  ]
+ }
+}

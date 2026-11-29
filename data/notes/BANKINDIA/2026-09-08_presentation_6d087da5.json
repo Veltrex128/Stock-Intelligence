@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106774873",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-09-08",
+ "url": "https://nsearchives.nseindia.in/corporate/BANKINDIA6_08092026171721_investorpresentation.pdf",
+ "note": {
+  "summary": "Bank of India reported strong growth in Q1 FY27, with global business crossing ₹17.55 lakh crore, representing a 16.57% YoY increase. The bank demonstrated robust asset quality improvements and continued to strengthen its RAM (Retail, Agriculture, MSME) portfolio, which now accounts for 58.30% of gross domestic advances.",
+  "business": "Bank of India is a public sector financial services provider offering banking, retail, agriculture, MSME, and corporate lending services, along with overseas operations and investment management.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Global Business",
+    "value": "₹17,55,699 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Global Deposits",
+    "value": "₹9,57,924 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Global Advances",
+    "value": "₹7,97,775 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Green Finance Exposure",
+    "value": "₹14,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cumulative Green Deposits",
+    "value": "₹1,880 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Advances grew 20.60% YoY to ₹1,66,170 Cr."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Advances grew 18.92% YoY to ₹1,10,881 Cr."
+   },
+   {
+    "name": "MSME",
+    "comment": "Advances grew 19.34% YoY to ₹1,15,782 Cr."
+   },
+   {
+    "name": "Corporate & Others",
+    "comment": "Advances grew 18.44% YoY to ₹2,81,000 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Sustained momentum in consumption demand supported by GST rate cuts and healthy balance sheets of financial institutions and corporates.",
+  "margins": "null",
+  "customers": [
+   "Retail customers",
+   "Agriculture sector",
+   "MSMEs",
+   "Corporate entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Green Finance",
+   "Digital Banking",
+   "ESG",
+   "RAM Portfolio Focus"
+  ]
+ }
+}

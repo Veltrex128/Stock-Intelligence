@@ -1,0 +1,66 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26416_ABB_2024_2024_A_09042025195714.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26416_ABB_2024_2024_A_09042025195714.pdf",
+ "note": {
+  "summary": "ABB India achieved record financial performance in FY24, driven by strong growth in revenue, orders, and profitability. The company maintained a robust balance sheet with no external debt and improved its return metrics significantly.",
+  "business": "Provides power and automation technologies, robotics, and electrification products, serving utilities, industry, transport, and infrastructure sectors.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,188 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,447 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA / Operating profit",
+    "value": "₹2,513 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,875 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,248 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹9,380 Cr",
+  "demand": "Strong demand in renewables, data centers, infrastructure, automotive, oil and gas, healthcare and pharma, chemicals, and T&D.",
+  "margins": "Operating Profit Margin: 20.76% for 2024, Net Profit Margin: 15.36% for 2024",
+  "customers": [
+   "Auto OEM",
+   "Electronics Customer"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Cyber threat",
+   "Natural disasters",
+   "Non-adherence to supplier code of conduct leading to non-compliance, reputational risk, and availability of components and raw materials"
+  ],
+  "themes": [
+   "Renewables",
+   "Data Centers",
+   "Automation",
+   "Electric Vehicles"
+  ]
+ }
+}

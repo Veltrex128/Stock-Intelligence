@@ -1,0 +1,352 @@
+{
+ "symbol": "ABB",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795979680458,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ABB_20112026180315_ABBTranscriptofAnalystcallQ32026signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-14",
+   "url": "https://nsearchives.nseindia.in/corporate/ABB_14112026183836_Investor_presentationQ32026.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ABB_07082026105828_TranscriptofAnalystcallQ22026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ABB_31072026181440_AnalystpptQ22026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26416_ABB_2024_2024_A_09042025195714.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY23",
+   "filed": "2023-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24003_ABB_2023_2023_05042024204204_05252024152626.zip"
+  }
+ ],
+ "a": {
+  "symbol": "ABB",
+  "name": "ABB India Limited",
+  "sector": "Capital Goods · Electrical Equipment & Industrial Automation",
+  "oneLiner": "Provider of electrification, motion, and industrial automation solutions serving core industries, infrastructure, transport, and emerging markets.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Orders",
+    "value": "₹4,733 Cr",
+    "sub": "Q3 CY2026 / Q2 FY27"
+   },
+   {
+    "label": "Revenue",
+    "value": "₹3,738 Cr",
+    "sub": "Q3 CY2026 / Q2 FY27"
+   },
+   {
+    "label": "Order Backlog",
+    "value": "₹12,927 Cr",
+    "sub": "As of Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹440 Cr",
+    "sub": "Q3 CY2026 / Q2 FY27"
+   },
+   {
+    "label": "Cash Balance",
+    "value": "₹5,299 Cr",
+    "sub": "As of Q2 FY27"
+   },
+   {
+    "label": "Operational EBITDA Margin",
+    "value": "14.8%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "ABB India delivers power and automation technologies, electrification products, motion solutions, and industrial automation. The company operates through multiple manufacturing plants and sales networks across India, addressing robust demand from core industries and emerging sectors like data centers and renewables. It maintains a debt-free balance sheet supported by substantial cash reserves and steady order inflows.",
+   "howMoney": "Revenues are generated from the design, manufacture, sale, and servicing of electrification products, variable-speed drives, motors, power distribution systems, and process automation solutions.",
+   "customers": "Utilities, industries (metals, cement, mining, oil & gas, chemicals), infrastructure developers, transport sectors including railways, automotive OEMs, and data center operators.",
+   "moat": "Strong brand heritage with 75 years of manufacturing in India, extensive channel partner network, proprietary advanced technologies (such as IE5 ultra-premium efficiency motors and Infinitus), and a robust localized manufacturing footprint with strong order backlogs."
+  },
+  "segments": [
+   {
+    "name": "Electrification",
+    "offerings": "Smart power, distribution solutions, high voltage products, transformers, and electrical systems",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Driven by data centers and energy & chemicals; 18% profitability margins with an order backlog of ₹5,800 Cr."
+   },
+   {
+    "name": "Motion",
+    "offerings": "Energy-efficient motors, variable-speed drives, and high power/railway motion applications",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Steady order intake with 13% profitability margins; capacity expanded via automated lines at Peenya."
+   },
+   {
+    "name": "Automation",
+    "offerings": "Process automation, industrial automation solutions, and control systems for metals, cement, and automotive sectors",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Project-related orders from customers with consistent demand from metals, cement, and automotive sectors."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Procurement",
+    "what": "Metals, copper, silver, and electronic components sourced for manufacturing electrical and automation equipment.",
+    "role": "outsourced",
+    "players": "Global and domestic commodity and component suppliers"
+   },
+   {
+    "stage": "Manufacturing & Assembly",
+    "what": "Production of motors, drives, transformers, and switchgear across 6 manufacturing locations and 25+ plants (e.g., Peenya plant).",
+    "role": "in-house",
+    "players": "ABB India manufacturing facilities"
+   },
+   {
+    "stage": "Sales & Distribution",
+    "what": "Reaching markets through 28 sales offices and over 750 channel partners, distributors, and retailers.",
+    "role": "in-house",
+    "players": "ABB sales network and channel partners"
+   },
+   {
+    "stage": "Engineering & Integration",
+    "what": "EPC contracting, system integration, and deployment of power and automation technologies.",
+    "role": "partner",
+    "players": "Engineering Procurement and Construction Contractors"
+   },
+   {
+    "stage": "End Customer Deployment",
+    "what": "Installation and operation in data centers, infrastructure, renewable energy projects, railways, and core industries.",
+    "role": "not present",
+    "players": "Auto OEMs, Data Center Operators, Infrastructure Developers, Utilities"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global and domestic commodity and raw material suppliers",
+    "Component and electronic parts manufacturers"
+   ],
+   "customers": [
+    "Auto OEMs",
+    "Data Center Operators",
+    "Metals and Mining Companies",
+    "Cement Manufacturers",
+    "Railways and Transport Operators",
+    "EPC Contractors"
+   ],
+   "competitors": [
+    {
+     "name": "Industry Competitors",
+     "note": "Faced with intensifying market competition due to inflationary pressures and expanded industry capacity."
+    }
+   ],
+   "partners": [
+    "ABB Limited, Zurich, Switzerland",
+    "ABB Asea Brown Boveri Limited, Zurich, Switzerland",
+    "750+ Channel Partners and Distributors"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs, India",
+    "Securities and Exchange Board of India (SEBI)",
+    "Stock Exchanges (NSE, BSE)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Data Centers",
+    "kind": "pos"
+   },
+   {
+    "t": "Renewables & Sustainability",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong Order Backlog",
+    "kind": "pos"
+   },
+   {
+    "t": "Material Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Forex & Rupee Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Intensifying Competition",
+    "kind": "neu"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY23",
+    "revenue": 10447.0,
+    "ebitda": 1779.0,
+    "pat": 1248.0,
+    "ebitdaMargin": 17.0,
+    "highlights": [
+     "Record high orders of ₹12,319 Cr and revenue of ₹10,447 Cr",
+     "Profit after tax increased significantly supported by operating leverage and higher margin orders",
+     "Maintained robust cash position with no debt"
+    ]
+   },
+   {
+    "fy": "FY24",
+    "revenue": 12188.3,
+    "ebitda": 2655.0,
+    "pat": 1871.6,
+    "ebitdaMargin": 21.8,
+    "highlights": [
+     "Record financial performance driven by strong growth in revenue, orders, and profitability",
+     "Maintained robust balance sheet with no external debt",
+     "Improved return metrics significantly"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 13202.7,
+    "ebitda": 2394.0,
+    "pat": 1668.3,
+    "ebitdaMargin": 18.1,
+    "highlights": [
+     "Highest-ever orders at ₹14,115 Cr and revenues at ₹13,203 Cr",
+     "Celebrated 75 years of manufacturing in India by expanding capacity",
+     "Commissioned a new automated line for variable-speed drives at Peenya"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Broad-based industrial focus",
+    "to": "Emerging high-growth segments like data centers, renewables, and advanced manufacturing",
+    "why": "Strong structural demand shifts towards energy transition, digitalization, and data protection infrastructure."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "IE5 ultra-premium efficiency, rare-earth-free motors",
+    "detail": "Launched as part of sustainable product offerings."
+   },
+   {
+    "fy": "FY27",
+    "item": "Infinitus",
+    "detail": "New product offering announced in recent transcript updates."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Electrification segment",
+    "why": "Robust order growth reaching up to 117% YoY supported by high demand from data centers, energy, and chemicals."
+   },
+   {
+    "item": "Data centers and Renewables end-markets",
+    "why": "Benefiting from accelerated domestic and global green energy and digital infrastructure investments."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Motion segment margins",
+    "why": "Impacted by higher material costs, revenue mix, and West Asia export challenges."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Sustainability & Energy Efficiency",
+    "said": "Continuous emphasis on green energy, recyclability, and water recyclability across industrial solutions.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Data Centers & AI",
+    "said": "Surging demand for power distribution and electrification equipment to support expanding data center requirements.",
+    "status": "new"
+   },
+   {
+    "theme": "Material Cost Inflation & Forex",
+    "said": "Hardening metal prices (copper, silver) and currency fluctuations creating temporary pressure on margins.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA range",
+    "target": "13% to 15%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "Baseline capex of ₹300 Cr annually, plus an additional USD 60 million to USD 75 million capex plan spread across Motion and Electrification segments for capacity expansion.",
+   "balanceSheet": "Robust cash balance around ₹5,300 Cr to ₹7,200 Cr with zero external debt.",
+   "dividends": "Interim dividend of ₹90 per share declared in Q2 2026 including proceeds from robotics divestment and 50% payout ratio from normal EPS.",
+   "mna": "Divestment of robotics business noted, contributing to special dividend payouts."
+  },
+  "watch": [
+   {
+    "metric": "Order Backlog & Inflow Momentum",
+    "why": "Key indicator of forward revenue visibility, currently sitting around ₹13,000 Cr."
+   },
+   {
+    "metric": "Commodity Prices & Material Costs",
+    "why": "Copper, silver, and other metal price fluctuations directly impact operational EBITA/EBITDA margins."
+   },
+   {
+    "metric": "Capacity Utilization",
+    "why": "Hovering between 80% to 85% (max 90%), requiring continuous monitoring of ongoing capex projects."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Material cost inflation and commodity price volatility (copper, silver)",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical tensions and forex volatility",
+    "sev": "med"
+   },
+   {
+    "risk": "Intensifying market competition and pricing pressures",
+    "sev": "med"
+   }
+  ],
+  "bull": "ABB India is well-positioned to capture robust structural demand from high-growth emerging sectors such as data centers, renewables, and advanced infrastructure. With a massive order backlog (~₹13,000 Cr), a pristine debt-free balance sheet with multi-thousand crore cash reserves, and heavy investments in capacity expansion, the company enjoys strong earnings visibility and pricing power.",
+  "bear": "Margins remain vulnerable to sharp spikes in global commodity and metal prices (copper, silver) as well as rupee depreciation and forex headwinds. Intensifying competition from expanded industry capacities could put pressure on realization rates, while export challenges in regions like West Asia could constrain specific segment growth.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

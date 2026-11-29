@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf",
+ "note": {
+  "summary": "ABB India reported its highest-ever orders at ₹14,115 Cr and revenues at ₹13,203 Cr for FY25, alongside an order backlog of ₹10,471 Cr. The company celebrated 75 years of manufacturing in India by expanding capacity, including a new automated line for variable-speed drives at Peenya.",
+  "business": "ABB operates in the capital goods sector, providing electrification, motion, automation, and related technology solutions, including grid integration, transmission, distribution, high voltage products, transformers, and energy-efficient motors and drives.",
+  "plants": "Peenya plant (commissioned a new automated line for energy-efficient variable-speed drives, lifting local capacity by ~25 percent)",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹13,202.73 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,188.31 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,394 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,655 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,668.26 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,871.64 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Total segments",
+    "comment": "Includes primary operating segments of the company."
+   },
+   {
+    "name": "Power Grids",
+    "comment": "Considered as discontinued operation and held for sale."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "IE5 ultra-premium efficiency, rare-earth-free motors"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹10,471 Cr",
+  "demand": "Supported by ongoing investments in infrastructure development, energy transition, urbanization, digitalization, and advanced manufacturing.",
+  "margins": "PBT stood at ₹2,230 Cr (16.9%) and PAT at ₹1,669 Cr (12.6%) for FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic risks: Market dynamics, competition, portfolio alignment and business model evolution",
+   "Technology risks: Rapid technological change, digitalization and cybersecurity",
+   "Financial risks: Currency fluctuations, commodity price volatility and liquidity management",
+   "Operational risks: Supply chain disruptions, manufacturing continuity and project execution",
+   "Legal and regulatory risks: Compliance with evolving regulatory requirements and standards",
+   "Human Capital risks: Talent availability, retention and workforce capability"
+  ],
+  "themes": [
+   "Energy transition",
+   "Decarbonization",
+   "Sustainability"
+  ]
+ }
+}

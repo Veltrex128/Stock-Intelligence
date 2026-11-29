@@ -49,7 +49,7 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf": "2024-08-31_annual_03044921.json"
   },
   "fails": {},
-  "checked": "2026-11-29T19:02:06+00:00"
+  "checked": "2026-11-29T18:48:29+00:00"
  },
  "AZAD": {
   "seen": {
@@ -76,5 +76,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:13:24+00:00"
+ },
+ "ABB": {
+  "seen": {
+   "seq:106867637": "2026-11-20_transcript_79023266.json",
+   "seq:106861044": "2026-11-14_presentation_0fa2a9d9.json",
+   "seq:106730432": "2026-08-07_transcript_426edc64.json",
+   "seq:106719695": "2026-07-31_presentation_43ba73d1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29243_ABB_2025_2025_A_14842087_09042026183132.pdf": "2025-08-31_annual_88136fff.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26416_ABB_2024_2024_A_09042025195714.pdf": "2024-08-31_annual_f666e078.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24003_ABB_2023_2023_05042024204204_05252024152626.zip": "2023-08-31_annual_d9d663f5.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:14:32+00:00"
  }
 }

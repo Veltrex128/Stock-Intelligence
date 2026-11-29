@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24003_ABB_2023_2023_05042024204204_05252024152626.zip",
+ "kind": "annual",
+ "q": "FY23",
+ "filed": "2023-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24003_ABB_2023_2023_05042024204204_05252024152626.zip",
+ "note": {
+  "summary": "ABB India reported record high orders of ₹12,319 Cr and revenue of ₹10,447 Cr for FY23, driven by growth across diverse market segments. Profit after tax increased significantly, supported by operating leverage and higher margin orders, while maintaining a robust cash position and no debt.",
+  "business": "Provides electrification, process automation, motion, and robotics & discrete automation solutions, including grid integration, transmission, distribution, automation solutions, high voltage products, and transformers.",
+  "plants": "Manufacturing expansions planned outside Bengaluru in progressive states.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,447 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,568 Cr",
+    "period": "FY22"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,779 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,128 Cr",
+    "period": "FY22"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,248 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,026 Cr",
+    "period": "FY22"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electrification",
+    "comment": "Orders of ₹4,514 Cr in 2023, revenue of ₹4,177 Cr."
+   },
+   {
+    "name": "Process Automation",
+    "comment": "Orders of ₹2,471 Cr in 2023, revenue of ₹2,236 Cr."
+   },
+   {
+    "name": "Motion",
+    "comment": "Orders and revenue contributing to total performance."
+   },
+   {
+    "name": "Robotics and Discrete Automation",
+    "comment": "Operational segment contributing to portfolio."
+   },
+   {
+    "name": "Power Grids",
+    "comment": "Considered as discontinued operation and held for sale."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹12,319 Cr (Orders for 2023); Order backlog up by 30 percent",
+  "demand": "Driven by emerging segments like green hydrogen, semiconductors, battery manufacturing, energy storage, and established segments like renewables, data centers, metals, cement, oil and gas, and food & beverages, along with infrastructure push.",
+  "margins": "Operating profit margin at 16.00 percent in 2023 compared to 12.10 percent in 2022; Net profit margin at 11.89 percent in 2023.",
+  "customers": [
+   "End users",
+   "Original Equipment Manufacturers",
+   "Engineering Procurement and Construction Contractors",
+   "Channel Partners",
+   "Distributors",
+   "Retailers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "ABB Limited, Zurich, Switzerland",
+   "ABB Asea Brown Boveri Limited, Zurich, Switzerland"
+  ],
+  "risks": [
+   "Investment concentration",
+   "Matching pace with investment from competitor",
+   "Risk of gaps in IT security (Vulnerability Management and End Point Protection)",
+   "Higher demand than forecasted causing under-capacity"
+  ],
+  "themes": [
+   "Digitalization",
+   "Green hydrogen",
+   "Data centers",
+   "Infrastructure push"
+  ]
+ }
+}

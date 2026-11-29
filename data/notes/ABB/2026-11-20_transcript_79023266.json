@@ -1,0 +1,139 @@
+{
+ "v": 3,
+ "key": "seq:106867637",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ABB_20112026180315_ABBTranscriptofAnalystcallQ32026signed.pdf",
+ "note": {
+  "summary": "ABB India reported a strong quarter with order growth of 56% year-on-year to approximately ₹4,700 Cr and a solid backlog of roughly ₹13,000 Cr. Revenues grew by 19%, operational EBITDA improved by 15%, and PAT improved by 10%, supported by strong momentum in data centers and electrification segments.",
+  "business": "Capital goods and automation company providing electrification, motion, and automation solutions across infrastructure, transport, core industries, and emerging markets.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Orders",
+    "value": "₹4,700 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Backlog",
+    "value": "₹13,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue Growth",
+    "value": "19%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operational EBITDA Growth",
+    "value": "15%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT Growth",
+    "value": "10%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Order Growth",
+    "value": "56%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Base Orders Growth",
+    "value": "43%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "14.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash Balance",
+    "value": "₹5,300 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "9-Month Orders",
+    "value": "₹14,000 Cr",
+    "period": "9M FY27"
+   },
+   {
+    "metric": "Electrification Order Growth",
+    "value": "117%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Electrification Order Backlog",
+    "value": "₹5,800 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Electrification Profitability Margin",
+    "value": "18%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Motion Orders",
+    "value": "₹1,500 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Motion Order Backlog",
+    "value": "₹5,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Motion Profitability Margin",
+    "value": "13%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Baseline Capex",
+    "value": "₹300 Cr",
+    "period": "Annual"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electrification",
+    "comment": "Solid growth in orders of 117% YoY driven by data centers and energy and chemicals; order backlog of approximately ₹5,800 crores; profitability margins at 18%."
+   },
+   {
+    "name": "Motion",
+    "comment": "Steady order intake of ₹1,500 crores; backlog of ₹5,000 crores; profitability at 13% impacted by higher material cost and revenue mix."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA range",
+    "target": "13% to 15%"
+   }
+  ],
+  "launches": [
+   "Infinitus"
+  ],
+  "exits": [],
+  "capex": "Baseline capex of ₹300 crores year-on-year, plus a USD 60 million to USD 75 million capex plan spread between Motion and Electrification segments.",
+  "orderBook": "₹13,000 Cr",
+  "demand": "Strong demand driven by data centers, infrastructure, transport, and core industries.",
+  "margins": "EBITDA margin at 14.8% with a target range of 13% to 15%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical profits and forex volatility",
+   "Material cost and commodity price fluctuations",
+   "Pricing challenges in the competition"
+  ],
+  "themes": [
+   "Power generation distribution",
+   "Water recyclability",
+   "Waste diversification from landfill",
+   "Sustainability"
+  ]
+ }
+}

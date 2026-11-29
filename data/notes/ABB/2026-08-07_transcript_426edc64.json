@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "seq:106730432",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ABB_07082026105828_TranscriptofAnalystcallQ22026.pdf",
+ "note": {
+  "summary": "ABB India reported strong performance for Q2 2026 with a 50% year-on-year growth in orders, a 21% increase in revenue, and operational EBITA up by 23%. The company declared an interim dividend of ₹90 per share, which includes proceeds from the robotics divestment and a 50% payout ratio from normal earnings per share.",
+  "business": "Capital goods, electrification, motion, and process automation solutions.",
+  "plants": "Capacity utilization hovers between 80% to 85% with a maximum of 90%; investing heavily in increasing capacity to maintain headroom for future demand.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹6,743 Cr",
+    "period": "Half Year"
+   },
+   {
+    "metric": "Order Backlog",
+    "value": "₹11,900 Cr",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Interim Dividend",
+    "value": "₹90 per share",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Order Growth",
+    "value": "50%",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Revenue Growth",
+    "value": "21%",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "PAT Growth",
+    "value": "8%",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Operational EBITA Growth",
+    "value": "23%",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Cash Position",
+    "value": "₹7,200 Cr",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Profit After Tax (PAT) margin",
+    "value": "11.6%",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Electrification Segment Backlog",
+    "value": "₹4,800 Cr - ₹4,900 Cr",
+    "period": "Q2 2026"
+   },
+   {
+    "metric": "Motion Segment Revenue",
+    "value": "₹524 Cr",
+    "period": "Q2 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electrification",
+    "comment": "Strongest growing segment with 77% up on orders; impacted by material cost due to hardening metal prices and forex volatility."
+   },
+   {
+    "name": "Motion",
+    "comment": "Stable growth with 26% sequential growth; revenue at ₹524 Cr (7% up), with 30% from services; impacted by West Asia export challenges."
+   },
+   {
+    "name": "Automation",
+    "comment": "Project-related orders from customers."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Investing heavily in capacity expansion to ensure at least 15% headroom for future demand, specifically for data center products.",
+  "orderBook": "₹11,900 Cr",
+  "demand": "Driven by renewables, building and infrastructure, data centers, process automation, food & beverages, metals and mining, and oil and gas. Emerging industries growing faster than core industries.",
+  "margins": "Operational EBITA margin at 12.6% (compared to 13.6% in the previous quarter), impacted by material costs (approx 3% loss) offset by scale benefits (2.1%).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High inflationary environment",
+   "Material cost impact due to hardening metal prices",
+   "Forex volatility",
+   "Geopolitics"
+  ],
+  "themes": [
+   "Green energy",
+   "AI and data protection",
+   "Government infrastructure capex"
+  ]
+ }
+}

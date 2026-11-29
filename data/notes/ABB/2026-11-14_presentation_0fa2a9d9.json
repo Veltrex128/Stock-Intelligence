@@ -1,0 +1,107 @@
+{
+ "v": 3,
+ "key": "seq:106861044",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/ABB_14112026183836_Investor_presentationQ32026.pdf",
+ "note": {
+  "summary": "ABB India reported strong operational performance in Q3 CY2026 with a 56% YoY surge in total orders to ₹4,733 Cr and revenue growth of 19% YoY to ₹3,738 Cr. Profit after tax (PAT) grew by 10% YoY to ₹440 Cr, supported by solid demand across core and emerging segments.",
+  "business": "Provides power and automation technologies, electrification, motion, and industrial automation solutions serving various market segments such as core industries, infrastructure, and transport.",
+  "plants": "6 Manufacturing locations with 25+ plants, supported by 28 sales offices and 750+ channel partners.",
+  "numbers": [
+   {
+    "metric": "Total Orders Received",
+    "value": "₹4,733 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹3,738 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹440 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Operational EBITA",
+    "value": "₹484 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Cash balance",
+    "value": "₹5,299 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Electrification Orders",
+    "value": "₹2,780 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Electrification Revenue",
+    "value": "₹1,927 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Motion Orders",
+    "value": "₹1,477 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Motion Revenue",
+    "value": "₹1,336 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Automation Orders",
+    "value": "₹499 Cr",
+    "period": "Q3 CY2026"
+   },
+   {
+    "metric": "Automation Revenue",
+    "value": "₹505 Cr",
+    "period": "Q3 CY2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electrification",
+    "comment": "Broad-based demand with an uptick in smart power and distribution solutions; PBIT Rs. 349 Cr, PBIT Margin 18%."
+   },
+   {
+    "name": "Motion",
+    "comment": "Steady demand with growth observed in high power and railways; PBIT Rs. 174 Cr, PBIT Margin 13%."
+   },
+   {
+    "name": "Automation",
+    "comment": "Demand from Metals and Cement sectors with increase in export orders; PBIT Rs. 72 Cr, PBIT Margin 14%."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹12,927 Cr",
+  "demand": "Expanding demand across segments with healthy momentum in core and emerging sectors",
+  "margins": "Operational EBITA margin at 12.9%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Material cost inflation",
+   "Rupee depreciation",
+   "Commodity and logistics cost pressures"
+  ],
+  "themes": [
+   "Energy Efficiency",
+   "Automation",
+   "Sustainability",
+   "Data Centers",
+   "Renewables"
+  ]
+ }
+}

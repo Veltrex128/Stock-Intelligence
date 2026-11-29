@@ -1,0 +1,113 @@
+{
+ "v": 3,
+ "key": "seq:106719695",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ABB_31072026181440_AnalystpptQ22026.pdf",
+ "note": {
+  "summary": "ABB reported robust broad-based growth in orders and revenues for Q2 CY2026, driven by strong demand across core and emerging segments like data centers and renewables. Profitability faced some headwinds due to commodity price increases, rupee depreciation, and mark-to-market movements. The company maintained a strong cash position of ₹7,243 Cr and an order backlog of ₹11,898 Cr.",
+  "business": "Capital goods, electrification, motion, and automation solutions provider.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 CY2026 Total Orders Received",
+    "value": "₹4,363 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Q2 CY2026 Revenue",
+    "value": "₹3,559 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Q2 CY2026 Order Backlog",
+    "value": "₹11,898 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Q2 CY2026 Operational EBITA",
+    "value": "₹461 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Q2 CY2026 Profit After Tax (PAT)",
+    "value": "₹370 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Cash balance",
+    "value": "₹7,243 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Electrification Orders",
+    "value": "₹2,424 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Electrification Revenue",
+    "value": "₹1,804 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Motion Orders",
+    "value": "₹1,387 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Motion Revenue",
+    "value": "₹1,269 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Automation Orders",
+    "value": "₹583 Cr",
+    "period": "Q2 CY2026"
+   },
+   {
+    "metric": "Automation Revenue",
+    "value": "₹524 Cr",
+    "period": "Q2 CY2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electrification",
+    "comment": "Broad-based growth in demand; order growth in Data Center, Metals & Mining, Building and Infra, and Cement sectors."
+   },
+   {
+    "name": "Motion",
+    "comment": "Steady demand with robust growth observed in Metals & Mining, Cement, Food & Beverage sectors; increase in export orders."
+   },
+   {
+    "name": "Automation",
+    "comment": "Positive momentum in orders from all divisions, major increase in demand from Automotive and Cement sectors."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹11,898 Cr",
+  "demand": "Strong demand from metals & mining, cement, renewables, buildings & infrastructure, data centers, and food & beverages.",
+  "margins": "Q2 CY2026 Operational EBITA margin 13.0%, PBT margin 14.0%, PAT margin 10.4%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Material cost impact due to copper and silver price increase",
+   "Rupee depreciation",
+   "Forex volatility",
+   "Intensifying market competition due to inflationary pressures and expanded industry capacity"
+  ],
+  "themes": [
+   "Sustainability",
+   "Energy Efficiency",
+   "Data Centers",
+   "Renewables",
+   "Exports"
+  ]
+ }
+}

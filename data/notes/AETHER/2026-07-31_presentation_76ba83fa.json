@@ -1,0 +1,145 @@
+{
+ "v": 3,
+ "key": "seq:106718754",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/AETHER_31072026122343_23A.pdf",
+ "note": {
+  "summary": "Aether Industries reported strong Q1 FY27 sales growth of 27% year-on-year, driven by performance across Contract and Exclusive Manufacturing (CEM) and Contract Research and Manufacturing Services (CRAMS) verticals. Gross and EBITDA margins expanded to 49.83% and 31.47% respectively, supported by favorable product mix and raw material pass-throughs.",
+  "business": "Aether Industries Limited is a specialty chemicals manufacturer operating in three business verticals: Contract Research and Manufacturing Services (CRAMS), Contract and Exclusive Manufacturing (CEM), and Large Scale Manufacturing (LSM).",
+  "plants": "Manufacturing sites have been renamed: Site Catalyst (CRAMS), Genesis (LSM / CEM), Ascend (CEM), Strata (Site 4, dedicated to Baker Hughes, reached 58% utilization), and Magnum (Site 5 / 5+, Capex of ₹83.3 Cr in Q1 FY27). A new R&D centre (Site 1+) at Genesis/adjacent is under construction to house 120 fume hoods and 8 technical labs by Q2 FY2028 with ~₹100 Cr capex.",
+  "numbers": [
+   {
+    "metric": "Sales growth year on year",
+    "value": "27%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Sales growth quarter on quarter",
+    "value": "7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CEM growth year on year",
+    "value": "75%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CRAMS growth year on year",
+    "value": "20%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pharmaceutical sector share of revenue",
+    "value": "32.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Agrochemical sector share of revenue",
+    "value": "9.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Oil and gas sector share of revenue",
+    "value": "31.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Material science sector share of revenue",
+    "value": "16.6%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "49.83%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "47.93%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "31.47%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "30.61%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Working capital loans",
+    "value": "₹421.5 Cr",
+    "period": "As at 30 June 2026"
+   },
+   {
+    "metric": "Term loans",
+    "value": "₹100 Cr",
+    "period": "As at 30 June 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRAMS",
+    "comment": "Grew ~20% YoY; over 65 live projects with 70% in non-pharma and non-agro sectors; completed 18 additional fume hoods and an NMR machine installation."
+   },
+   {
+    "name": "CEM",
+    "comment": "Grew ~75% YoY; includes revenue from Baker Hughes (!70 million / ₹70 Cr), Ascend plant for Milliken, and Converge Polyol with Saudi Aramco."
+   },
+   {
+    "name": "LSM",
+    "comment": "Pricing up 22.5% YoY and 1% QoQ; volume up 11.7% QoQ and down 22% YoY due to production line reallocations to CEM."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "CRAMS and CEM revenue contribution",
+    "target": "70% over the next couple of years"
+   },
+   {
+    "item": "Converge Polyol sales",
+    "target": "₹65–75 Cr in the current financial year"
+   },
+   {
+    "item": "Total capital expenditure for the current financial year",
+    "target": "₹300 Cr – ₹350 Cr"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "Approximately 30% for FY2027"
+   }
+  ],
+  "launches": [
+   "Magnum LSM products",
+   "Commercialisation of Converge Polyol",
+   "Commercialisation of smaller CEM programme for a European major at Ascend"
+  ],
+  "exits": [],
+  "capex": "₹300 Cr – ₹350 Cr expected for FY27, including ~₹100 Cr for Site 1+ R&D centre, ~₹83.3 Cr at Magnum (Site 5) in Q1 FY27, and ~₹60 Cr at Site Catalyst with the remainder at Site Magnum.",
+  "orderBook": "",
+  "demand": "No decline in demand for LSM products; strong traction in oil and gas and material science sectors.",
+  "margins": "Gross margins improved to 49.83% due to raw material price pass-throughs; EBITDA margins steady at 31.47% driven by higher CRAMS and CEM contribution.",
+  "customers": [
+   "Baker Hughes",
+   "Milliken Chemical and Textile (India) Company (Milliken & Company, USA)",
+   "Saudi Aramco"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle Eastern crisis impact on raw material prices",
+   "General forward-looking uncertainties and risks"
+  ],
+  "themes": [
+   "Contract Manufacturing",
+   "R&D Expansion",
+   "Capacity Scaling",
+   "Vertical Diversification"
+  ]
+ }
+}

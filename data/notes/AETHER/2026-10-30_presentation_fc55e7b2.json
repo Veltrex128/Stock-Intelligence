@@ -1,0 +1,121 @@
+{
+ "v": 3,
+ "key": "seq:106836005",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AETHER_30102026120512_41A.pdf",
+ "note": {
+  "summary": "Aether Industries reported strong Q2 FY27 performance driven by growth in Contract Exclusive Manufacturing (CEM) and Contract Research and Manufacturing Services (CRAMS). EBITDA margin for 1H FY27 expanded to 31.64%, and debtor days declined to 107 days as high-value verticals gained share.",
+  "business": "Chemical manufacturer operating in Contract Exclusive Manufacturing (CEM), Contract Research and Manufacturing Services (CRAMS), and Large Scale Manufacturing (LSM), serving sectors like Oil and Gas, Pharmaceuticals, Agrochemicals, Material Science, and Semiconductors.",
+  "plants": "Genesis (77% utilization in Q2 FY27), Ascend (70% utilization in Q2 FY27), Strata (61% utilization in Q2 FY27), Magnum (Site 5), Site 1+ (New R&D centre under construction with 120 fume hoods and 8 technical labs).",
+  "numbers": [
+   {
+    "metric": "Baker Hughes contract revenue at Strata site",
+    "value": "₹72 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Commercial sale of new products from pilot plant at Strata site",
+    "value": "₹15 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total capital expenditure for new R&D centre",
+    "value": "₹100 Cr",
+    "period": "Q2 FY28"
+   },
+   {
+    "metric": "Total capital expenditure for Magnum site",
+    "value": "₹83.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total capital expenditure expected for current financial year",
+    "value": "₹300 Cr - ₹350 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "31.64%",
+    "period": "1H FY27"
+   },
+   {
+    "metric": "Working capital loans",
+    "value": "₹415.2 Cr",
+    "period": "As at 30 September 2026"
+   },
+   {
+    "metric": "Term loans",
+    "value": "₹208.5 Cr",
+    "period": "As at 30 September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Contract Exclusive Manufacturing (CEM)",
+    "comment": "Grew approximately 50.03% year-on-year"
+   },
+   {
+    "name": "Contract Research and Manufacturing Services (CRAMS)",
+    "comment": "Expanded by approximately 23.91% year-on-year"
+   },
+   {
+    "name": "Large Scale Manufacturing (LSM)",
+    "comment": "Contributed 33.35% to sales with modest growth as lines were re-purposed to CEM"
+   },
+   {
+    "name": "Oil and Gas sector",
+    "comment": "Largest contributor, accounting for 33.42% of sales"
+   },
+   {
+    "name": "Pharmaceutical sector",
+    "comment": "Contributed 26.58% of sales"
+   },
+   {
+    "name": "Agrochemical sector",
+    "comment": "Contributed 7.86% of sales"
+   },
+   {
+    "name": "Material Science sector",
+    "comment": "Contributed approximately 17.93% of sales and grew 16.05% year-on-year"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue-mix target for high-value verticals (CEM and CRAMS)",
+    "target": "70%"
+   }
+  ],
+  "launches": [
+   "Silicon project with Dow Chemicals",
+   "Pharmaceutical product at Magnum site",
+   "Semiconductor products and new chemical entity for agrochemical major at Magnum site",
+   "Additional products for Baker Hughes from Q3 FY27 onwards"
+  ],
+  "exits": [],
+  "capex": "₹300 Cr - ₹350 Cr expected for the current financial year",
+  "orderBook": "Healthy order book for the next six months in the Oil and Gas sector",
+  "demand": "Robust pipeline of opportunities across multiple end-use sectors",
+  "margins": "EBITDA margin expanded to 31.64% in 1H FY27",
+  "customers": [
+   "Dow Chemicals",
+   "Baker Hughes",
+   "Milliken",
+   "Milliken Chemical and Textile (India) Company"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Challenging and volatile macroeconomic environment",
+   "Elevated raw material prices",
+   "Volatile geopolitical environment and increase in shipping costs"
+  ],
+  "themes": [
+   "Silicon project",
+   "Semiconductor expansion",
+   "Capacity utilization improvement"
+  ]
+ }
+}

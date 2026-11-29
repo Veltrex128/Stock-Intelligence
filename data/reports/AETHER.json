@@ -1,0 +1,363 @@
+{
+ "symbol": "AETHER",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982915474,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AETHER_04112026181752_46.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AETHER_30102026120512_41A.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30433_AETHER_2025_2026_A_12885546_19082026181335.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/AETHER_07082026102314_26.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/AETHER_31072026122343_23A.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27627_AETHER_2024_2025_U_15115545_25082025144454.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24971_AETHER_2023_2024_16082024174222.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AETHER",
+  "name": "Aether Industries Limited",
+  "sector": "Chemicals · Specialty Chemicals",
+  "oneLiner": "Specialty chemical manufacturer focusing on CRAMS, CEM, and Large Scale Manufacturing for global industries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "1H FY27 EBITDA Margin",
+    "value": "31.64%",
+    "sub": "Expanded from previous periods"
+   },
+   {
+    "label": "Q1 FY27 Revenue",
+    "value": "₹326.6 Cr",
+    "sub": "Up 27% YoY"
+   },
+   {
+    "label": "Q1 FY27 EBITDA",
+    "value": "₹102.8 Cr",
+    "sub": "Up 31% YoY"
+   },
+   {
+    "label": "FY26 Revenue",
+    "value": "₹1,160.14 Cr",
+    "sub": "Up 38% YoY"
+   },
+   {
+    "label": "FY27 Expected Capex",
+    "value": "₹300 Cr to ₹350 Cr",
+    "sub": "Directed toward Site 5 and R&D"
+   }
+  ],
+  "model": {
+   "summary": "Aether Industries operates as a technology-driven specialty chemical manufacturer focusing on advanced intermediates and fine chemicals. The company derives its growth from moving up the value chain through Contract Research and Manufacturing Services (CRAMS) and Contract Exclusive Manufacturing (CEM). Robust ongoing capital expenditures in sites like Magnum (Site 5) and advanced R&D infrastructure support its scaling operations across diverse end-use markets.",
+   "howMoney": "Aether generates revenue through three primary business verticals: Contract Research and Manufacturing Services (CRAMS), Contract and Exclusive Manufacturing (CEM), and Large Scale Manufacturing (LSM), supplying customized chemical products and intermediates to global industry majors.",
+   "customers": "Major global corporate customers include Baker Hughes, Milliken, Dow Chemical (and Dow Chemicals), and Saudi Aramco.",
+   "moat": "Proprietary technology platforms, extensive R&D capabilities housed in advanced facilities with over 120 fume hoods, and specialized manufacturing blocks tailored for complex, long-term multinational customer contracts."
+  },
+  "segments": [
+   {
+    "name": "Contract and Exclusive Manufacturing (CEM)",
+    "offerings": "Exclusive custom-manufactured specialty chemicals and intermediates for global clients like Baker Hughes and Milliken.",
+    "sharePct": 46.3,
+    "trend": "up",
+    "note": "Grew approximately 50% to 75% YoY across various quarters as a core strategic focus."
+   },
+   {
+    "name": "Large Scale Manufacturing (LSM)",
+    "offerings": "Proprietary specialty chemicals and advanced intermediates for pharmaceuticals, agrochemicals, and material sciences.",
+    "sharePct": 43.2,
+    "trend": "down",
+    "note": "Volumes moderated as certain production lines were re-purposed for CEM projects."
+   },
+   {
+    "name": "Contract Research and Manufacturing Services (CRAMS)",
+    "offerings": "Early to advanced-stage research, development, and pilot manufacturing services.",
+    "sharePct": 9.2,
+    "trend": "up",
+    "note": "Features over 65 live projects with a strong non-pharma and non-agro focus."
+   },
+   {
+    "name": "Others",
+    "offerings": "Miscellaneous specialized chemical offerings and secondary product lines.",
+    "sharePct": 1.3,
+    "trend": "flat",
+    "note": "Small contribution to overall top-line."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Procurement",
+    "what": "Sourcing basic chemical raw materials and intermediates globally.",
+    "role": "in-house",
+    "players": "Global and domestic chemical suppliers"
+   },
+   {
+    "stage": "R&D and Process Chemistry",
+    "what": "Laboratory-scale discovery, scale-up studies, and technical development in dedicated R&D labs.",
+    "role": "in-house",
+    "players": "Aether R&D center (Site 1+)"
+   },
+   {
+    "stage": "Pilot Plant Testing",
+    "what": "Validating process parameters and initial sample production.",
+    "role": "in-house",
+    "players": "Aether pilot plant facilities"
+   },
+   {
+    "stage": "Contract Manufacturing & Scale-Up",
+    "what": "Large-scale commercial production via CEM, CRAMS, and LSM verticals across dedicated plant sites.",
+    "role": "in-house",
+    "players": "Aether facilities (Genesis, Ascend, Strata, Magnum/Site 5)"
+   },
+   {
+    "stage": "Commercial Distribution",
+    "what": "Supplying finished specialty chemicals, silicones, and semiconductor shipments to end customers.",
+    "role": "in-house",
+    "players": "Aether logistics and global customer supply chains"
+   },
+   {
+    "stage": "End-Use Application",
+    "what": "Utilization in oil and gas extraction, electronics/semiconductors, material sciences, and pharmaceuticals.",
+    "role": "outsourced",
+    "players": "Baker Hughes, Milliken, Dow Chemical, Saudi Aramco"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global chemical feedstock providers"
+   ],
+   "customers": [
+    "Baker Hughes",
+    "Milliken",
+    "Dow Chemical",
+    "Saudi Aramco",
+    "Seqens"
+   ],
+   "competitors": [
+    {
+     "name": "China-based competitors",
+     "note": "Provide pricing pressure on niche and large-scale manufacturing molecules."
+    }
+   ],
+   "partners": [
+    "Dow Chemical"
+   ],
+   "regulators": [
+    "Statutory and environmental regulatory bodies in India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Semiconductor entry",
+    "kind": "pos"
+   },
+   {
+    "t": "CEM and CRAMS growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Chinese pricing pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical shipping risks",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 595.7,
+    "ebitda": 117.7,
+    "pat": 88.1,
+    "ebitdaMargin": 19.8,
+    "highlights": [
+     "Navigated global market pressures and intensified Chinese competition.",
+     "Foundation laid for continuing capacity expansions across manufacturing facilities."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 840.5,
+    "ebitda": 231.2,
+    "pat": 158.4,
+    "ebitdaMargin": 27.5,
+    "highlights": [
+     "Consolidated revenue grew by 40.2% YoY.",
+     "PAT nearly doubled despite a temporary fire disruption at Manufacturing Facility 2 and agrochemicals slowdown."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1160.1,
+    "ebitda": 354.7,
+    "pat": 219.5,
+    "ebitdaMargin": 30.6,
+    "highlights": [
+     "Consolidated revenue from operations grew 38% YoY.",
+     "Commenced commercial operations at Manufacturing Facility 3++ (Feb 22, 2026).",
+     "Strategic shift toward higher-margin contract and exclusive manufacturing."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Heavy reliance on Large Scale Manufacturing (LSM)",
+    "to": "Balanced growth toward Contract Exclusive Manufacturing (CEM) and Contract Research and Manufacturing Services (CRAMS)",
+    "why": "Higher margin profile and sticky customer relationships in CEM and CRAMS."
+   },
+   {
+    "from": "Traditional pharmaceutical and agrochemical concentration",
+    "to": "Diversification into high-end verticals like Oil & Gas and Semiconductors",
+    "why": "Oil & Gas expanded to approximately 33% of sales, driving robust growth and insulation from pharma/agro cycles."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Manufacturing Facility 3++ operations",
+    "detail": "Commercial operations commenced for Milliken & Co. (USA)."
+   },
+   {
+    "fy": "FY27",
+    "item": "Semiconductor commercial shipments",
+    "detail": "Started commercial shipments and new production block at Magnum site."
+   },
+   {
+    "fy": "FY27",
+    "item": "Silicon project with Dow Chemicals",
+    "detail": "Dedicated collaborative research program for silicones."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Contract Exclusive Manufacturing (CEM)",
+    "why": "Grew strongly with major contracts like Baker Hughes and Milliken, driving high-margin revenue expansion."
+   },
+   {
+    "item": "Oil and Gas sector",
+    "why": "Grew rapidly from near zero to account for 33% of total sales."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Large Scale Manufacturing (LSM)",
+    "why": "Volumes declined as production lines were repurposed to higher-priority CEM projects."
+   },
+   {
+    "item": "Agrochemicals segment",
+    "why": "Suffered general industry slowdown and lower revenue share contribution."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity expansion",
+    "said": "Expanding capacities aggressively at Magnum, Site 5, and Site 1+ R&D center.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Semiconductor entry",
+    "said": "Commercial shipments have started and path volume targets are established for upcoming quarters.",
+    "status": "new"
+   },
+   {
+    "theme": "CEM and CRAMS model growth",
+    "said": "Targeting 70%+ revenue contribution from high-value CEM and CRAMS verticals.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin",
+    "target": "30%",
+    "delivery": "met"
+   },
+   {
+    "item": "CEM and CRAMS revenue contribution",
+    "target": "70% over the next couple of years",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹300 Cr to ₹350 Cr planned for FY27, targeting Site 5 and the new R&D center.",
+   "balanceSheet": "Working capital loans at ₹415.2 Cr and term loans at ₹208.5 Cr as of September 30, 2026; debtor days reduced to 107 days.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "CEM and CRAMS revenue share",
+    "why": "Measures progress toward the 70% high-value vertical target."
+   },
+   {
+    "metric": "Working capital and debtor days",
+    "why": "Crucial for monitoring cash conversion efficiency amidst aggressive capacity scaling."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Pricing pressure from Chinese competition on niche molecules",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical tensions, war situations, and shipping cost volatility",
+    "sev": "med"
+   },
+   {
+    "risk": "Raw material price fluctuations",
+    "sev": "med"
+   }
+  ],
+  "bull": "Rapid scaling of high-margin CEM and CRAMS contracts with global leaders like Baker Hughes, Milliken, and Dow Chemical, combined with successful diversification into high-tech sectors such as semiconductors and oil & gas, positions Aether for superior earnings compounding and margin expansion.",
+  "bear": "Intensified pricing pressures from Chinese competitors on standard molecules, potential execution delays in massive Phase 1 capex projects, and exposure to volatile geopolitical environments and raw material costs could exert downward pressure on margins and cash flows.",
+  "basis": "This report was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24971_AETHER_2023_2024_16082024174222.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24971_AETHER_2023_2024_16082024174222.pdf",
+ "note": {
+  "summary": "Aether Industries is a specialty chemical manufacturer that faced headwinds in FY24 due to lower agrochemical demand, Chinese dumping, and a fire incident at Manufacturing Facility 2. Despite these challenges, the company maintained financial stability, focused on working capital optimization, and progressed with capacity and R&D expansions.",
+  "business": "Large-Scale Manufacturing of Specialty Chemicals, Contract Manufacturing, and Contract Research and Manufacturing Services (CRAMS).",
+  "plants": "Solvent recovery plant (SRP Plant) with a capacity of 13,140 MT distributed across three buildings hosting 16 production streams and one SRP Plant stream.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹595.67 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹651.07 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹117.68 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹186.25 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹88.10 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹130.42 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharmaceuticals",
+    "comment": "₹303.85 Cr in FY24, ₹274.41 Cr in FY23"
+   },
+   {
+    "name": "Agrochemicals",
+    "comment": "₹162.95 Cr in FY24, ₹226.17 Cr in FY23"
+   },
+   {
+    "name": "High Performance Photo",
+    "comment": "₹22.29 Cr in FY24, ₹37.19 Cr in FY23"
+   },
+   {
+    "name": "Material Science",
+    "comment": "₹47.30 Cr in FY24, ₹31.93 Cr in FY23"
+   },
+   {
+    "name": "Coatings",
+    "comment": "₹28.82 Cr in FY24, ₹21.84 Cr in FY23"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "₹6.80 Cr in FY24, ₹2.43 Cr in FY23"
+   },
+   {
+    "name": "Food Additives",
+    "comment": "₹2.83 Cr in FY24, ₹0.36 Cr in FY23"
+   },
+   {
+    "name": "Textiles",
+    "comment": "₹5.32 Cr in FY24, ₹0.00 Cr in FY23"
+   },
+   {
+    "name": "Other / Multiple Use",
+    "comment": "₹15.49 Cr in FY24, ₹56.76 Cr in FY23"
+   },
+   {
+    "name": "Large Scale Manufacturing",
+    "comment": "₹353.95 Cr in FY24, ₹335.69 Cr in FY23"
+   },
+   {
+    "name": "Contract Manufacturing",
+    "comment": "₹153.45 Cr in FY23, ₹223.38 Cr in FY23"
+   },
+   {
+    "name": "CRAMS",
+    "comment": "₹82.66 Cr in FY24, ₹81.66 Cr in FY23"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Downturn in demand from the agrochemicals industry",
+  "margins": "",
+  "customers": [
+   "Largest customer contributed approximately 10.71% of revenue",
+   "Top 10 customers accounted for about 50.51% of revenue",
+   "Top 20 customers contributed 64.63%"
+  ],
+  "competitors": [
+   "Chinese competitors (aggressive dumping and pricing)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Aggressive dumping from China leading to a reduction in average selling prices",
+   "Fire accident at Manufacturing Facility 2 in November 2023 leading to site closure for a few months",
+   "Foreign exchange fluctuations affecting export revenues in U.S. Dollars"
+  ],
+  "themes": [
+   "Fire incident impact",
+   "Chinese dumping",
+   "Working capital optimization"
+  ]
+ }
+}

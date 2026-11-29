@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30433_AETHER_2025_2026_A_12885546_19082026181335.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30433_AETHER_2025_2026_A_12885546_19082026181335.pdf",
+ "note": {
+  "summary": "Aether Industries delivered a strong financial performance in FY26, driven by scaling capacities, new commercial operations, and a strategic shift towards higher-margin contract and exclusive manufacturing. Consolidated revenue from operations grew 38% year-on-year, accompanied by significant margin expansion and robust profitability growth.",
+  "business": "Specialty chemicals manufacturer engaged in Contract Research & Manufacturing Services (CRAMS), Contract Manufacturing, Exclusive Manufacturing, and Large Scale Manufacturing (LSM), serving industries such as pharmaceuticals, agrochemicals, material sciences, coatings, and oil & gas.",
+  "plants": "Manufacturing Facility 3++ (commercial operations commenced Feb 22, 2026), Manufacturing Facility 4 (dedicated to Baker Hughes), Manufacturing Facility 5 (Site 5 expansion at Panoli), and Manufacturing Facility 1 (expansion of new R&D plant). Capacity details are unquantified in numerical terms.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,160.14 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹840.55 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹354.7 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹231.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹219.46 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹158.42 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Contract / Exclusive Manufacturing (CEM)",
+    "comment": "Contributed 46.3% of FY26 revenue."
+   },
+   {
+    "name": "Large Scale Manufacturing (LSM)",
+    "comment": "Contributed 43.2% of FY26 revenue."
+   },
+   {
+    "name": "Contract Research & Manufacturing Services (CRAMS)",
+    "comment": "Contributed 9.2% of FY26 revenue."
+   },
+   {
+    "name": "Others",
+    "comment": "Contributed 1.3% of FY26 revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin",
+    "target": "29-30% for FY2026-27"
+   },
+   {
+    "item": "PAT margin",
+    "target": "19-20% for FY2026-27"
+   },
+   {
+    "item": "Long-term revenue growth outlook",
+    "target": "Approximately 25%"
+   }
+  ],
+  "launches": [
+   "Commercial operation at Manufacturing Site 3++ for Milliken & Co. (USA)"
+  ],
+  "exits": [],
+  "capex": "₹5,413.20 million invested during the year; capital work-in-progress grew to ₹5,061.08 million, funding Site 5 expansion, Site 3++, Site 4, and the new R&D plant at Site 1.",
+  "orderBook": "",
+  "demand": "Strong demand driven by new capacities, expanding client base, and international business development.",
+  "margins": "EBITDA margin expanded to 31% (up from 28% in FY25); PAT margin improved to 19% (up from 18% in FY25).",
+  "customers": [
+   "Milliken & Co. (USA)",
+   "Baker Hughes"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Strategic supply partners in Japan, South Korea, Taiwan, and China"
+  ],
+  "risks": [
+   "Episodic operational and market risks",
+   "Competitive pricing pressure in the large-scale manufacturing (LSM) segment",
+   "Geopolitical tensions and macroeconomic headwinds"
+  ],
+  "themes": [
+   "Specialty Chemicals",
+   "CRAMS",
+   "Contract Manufacturing",
+   "R&D-Centric Approach",
+   "Capacity Expansion"
+  ]
+ }
+}

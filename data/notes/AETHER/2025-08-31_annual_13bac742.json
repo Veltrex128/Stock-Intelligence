@@ -1,0 +1,114 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27627_AETHER_2024_2025_U_15115545_25082025144454.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27627_AETHER_2024_2025_U_15115545_25082025144454.pdf",
+ "note": {
+  "summary": "Aether Industries Limited navigated global market pressures, intensified Chinese competition, agrochemicals slowdown, and a temporary fire disruption at Manufacturing Facility 2 in FY25 to deliver a strong operational recovery. Consolidated revenue from operations grew by 40.2% to ₹838.69 Cr, while consolidated PAT nearly doubled to ₹158.42 Cr, driven by robust performance across large-scale manufacturing, contract manufacturing, and CRAMS.",
+  "business": "Specialty chemical manufacturer focused on advanced intermediates and fine chemicals across Large-Scale Manufacturing, Contract/Exclusive Manufacturing, and Contract Research and Manufacturing Services (CRAMS), serving diverse industries including pharmaceuticals, agrochemicals, material science, and oil & gas.",
+  "plants": "Manufacturing facilities include Manufacturing Facility 1 (expanding new R&D unit with tripled fume hoods), Manufacturing Facility 2 (faced temporary disruption from fire accident), Manufacturing Facility 3++, Manufacturing Facility 4, and Manufacturing Facility 5.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹838.69 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹598.17 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹229.29 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹118.49 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹158.42 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹82.49 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharmaceuticals",
+    "comment": "Contributed ₹382.45 Cr (45.60% of revenue in FY25)"
+   },
+   {
+    "name": "Agrochemicals",
+    "comment": "Contributed ₹177.53 Cr (21.17% of revenue in FY25)"
+   },
+   {
+    "name": "Material Sciences",
+    "comment": "Contributed ₹95.95 Cr (11.44% of revenue in FY25)"
+   },
+   {
+    "name": "Multiple",
+    "comment": "Contributed ₹54.61 Cr (6.51% of revenue in FY25)"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "Contributed ₹50.12 Cr (5.98% of revenue in FY25)"
+   },
+   {
+    "name": "Coatings",
+    "comment": "Contributed ₹31.33 Cr (3.74% of revenue in FY25)"
+   },
+   {
+    "name": "High Performance Photography",
+    "comment": "Contributed ₹27.97 Cr (3.33% of revenue in FY25)"
+   },
+   {
+    "name": "Food Additives",
+    "comment": "Contributed ₹9.89 Cr (1.18% of revenue in FY25)"
+   },
+   {
+    "name": "Sustainability & Renewables",
+    "comment": "Contributed ₹8.83 Cr (1.05% of revenue in FY25)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Ongoing capital expenditure expansions at Manufacturing Facility 3++, Manufacturing Facility 4, Manufacturing Facility 1 (R&D unit expansion), and Manufacturing Facility 5.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated EBITDA margin stood at 27.34% and PAT margin at 18.00% for FY25.",
+  "customers": [
+   "Multinational and domestic companies; largest customer contributed ~10.00% of revenue from operations in FY25"
+  ],
+  "competitors": [
+   "Chinese players"
+  ],
+  "suppliers": [],
+  "partners": [
+   "National Chemical Laboratory (NCL, Pune)",
+   "Institute of Chemical Technology (ICT, Mumbai)",
+   "Uka Tarsadia University (UTU, Bardoli)",
+   "Sardar Vallabhbhai National Institute of Technology (SVNIT, Surat)"
+  ],
+  "risks": [
+   "Intensified competition from Chinese players",
+   "Slowdown in the agrochemicals sector",
+   "Temporary disruption from the fire at Manufacturing Facility 2"
+  ],
+  "themes": [
+   "Large Scale Manufacturing",
+   "Contract / Exclusive Manufacturing",
+   "CRAMS",
+   "R&D Expansion"
+  ]
+ }
+}

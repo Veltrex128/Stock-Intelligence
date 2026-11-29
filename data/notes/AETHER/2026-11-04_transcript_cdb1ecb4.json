@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "seq:106845171",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AETHER_04112026181752_46.pdf",
+ "note": {
+  "summary": "Aether Industries reported strong developments in Q2 FY27, including commercial semiconductor shipments and expanding capacities at its Magnum and Site 5 locations. Oil and gas accounts for 33% of sales, and total potential revenue from Baker Hughes increased to ₹750 Cr to ₹800 Cr. Management remains conservative with a 30% EBITDA margin guidance while anticipating gross margin improvements from higher-complexity work.",
+  "business": "Chemical manufacturer focusing on CRAMS, CEM (Contract Exclusive Manufacturing), LSM, advanced intermediates, and specialty chemicals for oil and gas, semiconductors, material sciences, pharmaceuticals, and agrochemicals.",
+  "plants": "Magnum site (new production block for semiconductors, capacity expansion), Site 5 (approximately ₹400 Cr expected to be capitalized by the end of FY27, new plants for LSM, agrochemicals, and material sciences), R&D center, and pilot plant.",
+  "numbers": [
+   {
+    "metric": "Oil and gas sales share",
+    "value": "33%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Semiconductor production target",
+    "value": "200 to 250 tons per year",
+    "period": "Q4 FY27"
+   },
+   {
+    "metric": "Semiconductor projected path volume",
+    "value": "600 tons per year",
+    "period": null
+   },
+   {
+    "metric": "New customers added",
+    "value": "16",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Customer and certification audits completed",
+    "value": "20+",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Baker Hughes total opportunity size",
+    "value": "₹750 Cr to ₹800 Cr",
+    "period": null
+   },
+   {
+    "metric": "Site 5 capitalization expected",
+    "value": "₹400 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Sales volume target for various launched molecules",
+    "value": "300 to 400 tons",
+    "period": "FY29"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Oil and Gas",
+    "comment": "Accounts for 33% of sales; viewed as a key growth driver with expanding plant dedications."
+   },
+   {
+    "name": "Semiconductor",
+    "comment": "Started commercial shipments; new production block at Magnum site on track for Q4 FY27."
+   },
+   {
+    "name": "Pharmaceuticals and Agrochemicals",
+    "comment": "Comprise LSM products; share has been declining due to plant reequipping for CEM projects and focus on material sciences and oil and gas, but new molecules are being introduced."
+   },
+   {
+    "name": "Material Sciences",
+    "comment": "Growing sector with dedicated plant discussions and collaborations."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin",
+    "target": "30% (conservative guidance, with potential for higher margins via operating leverage and complexity mix)"
+   }
+  ],
+  "launches": [
+   "Commercial shipments to semiconductor customers",
+   "New production block for semiconductor segment at Magnum site",
+   "Agrochemical innovator contract (Plant number 4)"
+  ],
+  "exits": [],
+  "capex": "₹300 Cr to ₹350 Cr for FY27, with ₹400 Cr expected to be capitalized at Site 5 by the end of FY27",
+  "orderBook": "",
+  "demand": "Growing month-on-month across new segments, especially oil and gas and semiconductors",
+  "margins": "Gross margins expected to improve due to higher complexity work; EBITDA margins guided conservatively around 30%",
+  "customers": [
+   "Baker Hughes",
+   "Milliken"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "War situations",
+   "Pricing effects",
+   "Raw material price fluctuations"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Semiconductor entry",
+   "CEM and CRAMS model growth"
+  ]
+ }
+}

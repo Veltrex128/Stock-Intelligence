@@ -1257,6 +1257,43 @@
   "file": "AEROFLEX"
  },
  {
+  "symbol": "AETHER",
+  "industry": "Chemicals",
+  "name": "Aether Industries Limited",
+  "oneLiner": "Specialty chemical manufacturer focusing on CRAMS, CEM, and Large Scale Manufacturing for global industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Semiconductor entry",
+    "kind": "pos"
+   },
+   {
+    "t": "CEM and CRAMS growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Chinese pricing pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical shipping risks",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795982915474,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AETHER"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

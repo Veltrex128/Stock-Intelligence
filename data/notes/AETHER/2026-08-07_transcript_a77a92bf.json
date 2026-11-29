@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106730377",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/AETHER_07082026102314_26.pdf",
+ "note": {
+  "summary": "Aether Industries reported robust Q1 FY27 results with consolidated revenue up 27% YoY to ₹326.6 Cr and EBITDA growing 31% YoY to ₹102.8 Cr, driven by strong growth in Contract and Exclusive Manufacturing (CEM) and CRAMS. The company has launched a dedicated collaborative research program with Dow Chemical for silicones and is expanding its Site 5 capacity, with total Phase 1 investment expected between ₹2,200 Cr and ₹2,300 Cr. Management remains focused on working capital discipline and expanding its high-margin CEM and CRAMS segments.",
+  "business": "Specialty chemical manufacturer focusing on advanced intermediates, specialty chemicals, CRAMS (Contract Research and Manufacturing Services), and CEM (Contract and Exclusive Manufacturing) with applications in pharmaceuticals, agrochemicals, material science, oil and gas, and electronics.",
+  "plants": "Site 2 (74% capacity utilization), Site 3 (69% capacity utilization), Site 4 (59% capacity utilization, producing close to ₹70 Cr for Baker Hughes), Site 5 (Phase 1 online, asset turn expected at 1.5 to 1.75 when fully operational).",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Consolidated Revenue",
+    "value": "₹326.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Consolidated Revenue",
+    "value": "₹256.6 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹102.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 EBITDA",
+    "value": "₹78.5 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 PAT",
+    "value": "₹62.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 PAT",
+    "value": "₹47.0 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Total Capex",
+    "value": "₹94.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Expected Capex",
+    "value": "₹300 Cr to ₹350 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Total investment for Phase 1",
+    "value": "₹2,200 Cr to ₹2,300 Cr",
+    "period": "Ongoing"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CEM and CRAMS",
+    "comment": "Delivering 25% to 30% compounding growth, carrying materially higher margins, and targeted to contribute 70%+ of revenue in the next couple of years."
+   },
+   {
+    "name": "LSM (Large-Scale Manufacturing)",
+    "comment": "Important segment, expected to contribute around 35% of total top line in the future; volume declined by 22.5% due to reallocation of production lines to CEM, offset by pricing improvements."
+   },
+   {
+    "name": "Oil and Gas",
+    "comment": "Grown from zero to approximately 20% of the business over the last two years."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "CEM and CRAMS revenue contribution",
+    "target": "70%+ of revenue in the next couple of years"
+   },
+   {
+    "item": "Consolidated EBITDA margins for CEM business",
+    "target": "28% to 30%"
+   },
+   {
+    "item": "Asset turn for Phase 1",
+    "target": "1.5 to 1.75 when fully operational"
+   }
+  ],
+  "launches": [
+   "Dedicated collaborative research program with Dow Chemical for silicones"
+  ],
+  "exits": [],
+  "capex": "Total capex for Q1 FY27 was ₹94.3 Cr; expected capex for FY27 is ₹300 Cr to ₹350 Cr primarily directed toward Site 5 and the new R&D site.",
+  "orderBook": "",
+  "demand": "Strongest demand signal ever seen from order visibility, rising urgencies from customers in the West, and deepening CRAMS to CEM conversion pipelines.",
+  "margins": "EBITDA margins stood at 31% in Q1 FY27 compared to 30% in Q1 FY26. CEM runs at EBITDA margins north of 28% to 30%. PAT margin stood at 19% in Q1 FY27 compared to 18% in Q1 FY26.",
+  "customers": [
+   "Baker Hughes",
+   "Seqens",
+   "Saudi Aramco",
+   "Milliken",
+   "Dow Chemical"
+  ],
+  "competitors": [
+   "China-based competitors"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Dow Chemical"
+  ],
+  "risks": [
+   "Pricing impacts from competition from China on niche molecules",
+   "Elevated inventory levels reflecting strategic raw material positioning and semi-finished materials"
+  ],
+  "themes": [
+   "CEM and CRAMS expansion",
+   "Import substitution",
+   "AI and 5G semiconductor supply chain positioning",
+   "Working capital discipline"
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "v": 3,
+ "key": "seq:106838109",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ABLBL_31102026152840_SEIntimationPressReleaseQ2FY27.pdf",
+ "note": {
+  "summary": "Aditya Birla Lifestyle Brands Limited reported its Q2 FY27 financial results, posting an 11% YoY growth in revenue to ₹2,266 Cr and a 126% YoY surge in PAT to ₹53 Cr. The company achieved its 4th consecutive quarter of double-digit growth and 5th consecutive quarter of EBITDA growth outpacing revenue.",
+  "business": "Leading branded apparel company operating a comprehensive portfolio of lifestyle brands (Louis Philippe, Van Heusen, Allen Solly, Peter England, Simon Carter) and emerging businesses (American Eagle, Reebok, Van Heusen innerwear).",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹2,266 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Revenue",
+    "value": "₹2,038 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹390 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹338 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBIT",
+    "value": "₹167 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBIT",
+    "value": "₹129 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PBT",
+    "value": "₹70 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 PBT",
+    "value": "₹31 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹53 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 PAT",
+    "value": "₹23 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹4,311 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Revenue",
+    "value": "₹3,878 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹717 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBITDA",
+    "value": "₹623 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 EBIT",
+    "value": "₹289 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBIT",
+    "value": "₹242 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 PBT",
+    "value": "₹110 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 PBT",
+    "value": "₹59 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹82 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 PAT",
+    "value": "₹48 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹966 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle brands",
+    "comment": "Revenue up 9% YoY to ₹1,906 Cr; EBITDA grew 10% to ₹371 Cr with margin at 19.5%."
+   },
+   {
+    "name": "Emerging Business",
+    "comment": "Revenue grew 27% YoY; annualised revenue run-rate crossed ₹1,400 Cr; EBITDA margin expanded 530 bps YoY to 6.8%."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Retail sustained strong momentum, delivering its 8th consecutive quarter of healthy LTL growth; small-town network delivered its 6th consecutive quarter of double-digit LTL growth.",
+  "margins": "EBITDA margin stood at 17.2%, an expansion of 60 bps vs LY.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Simon Carter",
+   "American Eagle",
+   "Reebok"
+  ],
+  "risks": [],
+  "themes": []
+ }
+}

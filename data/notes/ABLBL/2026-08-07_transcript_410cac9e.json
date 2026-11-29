@@ -1,0 +1,136 @@
+{
+ "v": 3,
+ "key": "seq:106732129",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ABLBL_07082026190427_SEIntimationTranscriptQ1FY27.pdf",
+ "note": {
+  "summary": "ABLBL reported its third consecutive quarter of double-digit growth in Q1 FY27, with revenue growing 11% Y-o-Y to ₹2,046 Cr, driven by healthy brand and channel performance. Consolidated EBITDA increased by 14% Y-o-Y to ₹327 Cr, with EBITDA margins expanding by 50 bps to 16%, while PAT grew 21% Y-o-Y to ₹29 Cr.",
+  "business": "Consumer services operating lifestyle and emerging apparel/footwear brands across retail, e-commerce, and wholesale channels.",
+  "plants": "almost 3,000 stores network",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,046 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands Revenue",
+    "value": "₹1,725 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Brands Revenue",
+    "value": "₹332 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Retail growth",
+    "value": "10%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Retail like-to-like growth",
+    "value": "8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "E-commerce growth",
+    "value": "23%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wholesale growth",
+    "value": "5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹327 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA margin",
+    "value": "16%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹29 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands EBITDA",
+    "value": "₹319 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands EBITDA margin",
+    "value": "18.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands retail like-to-like growth",
+    "value": "7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Business growth",
+    "value": "19%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Business retail like-to-like growth",
+    "value": "11%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Business e-commerce growth",
+    "value": "over 30%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Business EBITDA margin",
+    "value": "4.3%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "comment": "Grew 10% Y-o-Y to ₹1,725 crores with an EBITDA of ₹319 crores and margin of 18.5%."
+   },
+   {
+    "name": "Emerging Brands",
+    "comment": "Grew 19% Y-o-Y to ₹332 crores, comprising Reebok, Van Heusen Innerwear, and American Eagle."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Store expansion",
+    "target": "More than 300 stores during fiscal year"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Small-town/Tier 3 and Tier 4 markets growing in excess of 15%; metros in Tier 1 growing closer to 10%.",
+  "margins": "EBITDA margin expanded by 50 bps to 16% consolidated; expected 3% to 4% cost increase in H2 due to raw material, logistics, and labor.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material price increases",
+   "Higher logistics costs",
+   "Minimum wage impact on labor costs"
+  ],
+  "themes": [
+   "Omni-channel growth",
+   "Margin expansion",
+   "Controlled discounting"
+  ]
+ }
+}

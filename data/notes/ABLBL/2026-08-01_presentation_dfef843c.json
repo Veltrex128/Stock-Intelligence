@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106721103",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-01",
+ "url": "https://nsearchives.nseindia.in/corporate/ABLBL_01082026194529_SEIntimationInvestorPresentationQ1FY27.pdf",
+ "note": {
+  "summary": "Aditya Birla Lifestyle Brands Limited reported an 11% YoY revenue growth in Q1 FY27 to reach ₹2,046 Cr, driven by strong performance in both lifestyle brands and emerging businesses. EBITDA grew 14% YoY to ₹327 Cr with an improved margin of 16.0%, while PAT increased 21% to ₹29 Cr.",
+  "business": "Consumer services, apparel, and lifestyle brands retail and manufacturing",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue",
+    "value": "₹2,046 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Revenue",
+    "value": "₹1,841 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹327 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 EBITDA",
+    "value": "₹286 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 PAT",
+    "value": "₹29 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 PAT",
+    "value": "₹24 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Lifestyle Brands Q1 FY27 Revenue",
+    "value": "₹1,725 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Emerging Business Q1 FY27 Revenue",
+    "value": "₹332 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "comment": "Consistent growth with healthy profitability, revenue grew 10% YoY, EBITDA margin at 18.5%"
+   },
+   {
+    "name": "Emerging Business",
+    "comment": "Strong growth with margin expansion, revenue grew 19% YoY, EBITDA margin expanded to 4.3%"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Reebok Multi-Court",
+   "Float Premier",
+   "Sidewinder",
+   "Comfilux for Women",
+   "Crafted Knits",
+   "Soft Formal",
+   "SoftSense"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Demand trend in line with previous quarters; occasion wear consumption softer vs LY due to inauspicious period affecting peak wedding period; premiumization trend remains intact",
+  "margins": "EBITDA margin at 16.0% for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Input costs witness inflationary pressure in raw material, logistics and wages",
+   "Inflation's impact on sentiments"
+  ],
+  "themes": [
+   "Organic Growth",
+   "E-commerce momentum",
+   "Retail LTL growth",
+   "Quick-com expansion in fashion"
+  ]
+ }
+}

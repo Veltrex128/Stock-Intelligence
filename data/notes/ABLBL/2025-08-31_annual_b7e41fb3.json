@@ -1,0 +1,56 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27887_ABLBL_2024_2025_A_10625951_29082025172151.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27887_ABLBL_2024_2025_A_10625951_29082025172151.pdf",
+ "note": {
+  "summary": "Aditya Birla Lifestyle Brands Limited (ABLBL) operates in the apparel and retail industry, focusing on branded garments and accessories. For the period ended March 31, 2025 (its first financial year since incorporation on April 9, 2024), the company reported standalone revenue from operations of ₹7,830 Cr and a net profit after tax of ₹69 Cr (or ₹59.60 Cr consolidated PAT).",
+  "business": "Branded Apparels (Garments and Accessories)",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,830 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹69 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Branded Apparels (Garments and Accessories)",
+    "comment": "Single operating business segment of the company"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Retail stores operated through collaborations with brands such as Reebok, Simon Carter, American Eagle"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Reebok",
+   "Simon Carter",
+   "American Eagle"
+  ],
+  "risks": [
+   "Exceptional loss on account of restructuring of operations of a business unit"
+  ],
+  "themes": [
+   "strengthening and growing core businesses",
+   "scaling high-growth businesses to form future growth engines",
+   "enabling emerging businesses to become self-reliant"
+  ]
+ }
+}

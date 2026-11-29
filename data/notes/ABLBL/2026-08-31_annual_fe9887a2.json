@@ -1,0 +1,116 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29991_ABLBL_2025_2026_A_17699003_24072026192216.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29991_ABLBL_2025_2026_A_17699003_24072026192216.pdf",
+ "note": {
+  "summary": "Aditya Birla Lifestyle Brands Limited reported consolidated revenue of ₹8,396 Cr for FY26, representing a 7% year-on-year growth supported by healthy like-to-like growth and network expansion. Consolidated EBITDA reached ₹1,429 Cr with margins expanding by 80 basis points to 17.0%, driven by operational efficiencies, cost management, and gross margin improvements.",
+  "business": "Consumer services / apparel and lifestyle brands retailing, operating lifestyle brands, fast fashion, and sportswear (including brands like Peter England, Reebok, and Forever 21).",
+  "plants": "No manufacturing plants mentioned; retail footprint stands at 3,348 retail stores and 4.9 million square feet of total retail space.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹8,395.81 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹7,829.96 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,429.06 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,269.47 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated Profit after tax (PAT)",
+    "value": "₹171.05 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Profit after tax (PAT)",
+    "value": "₹59.60 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Standalone Revenue from operations",
+    "value": "₹8,373.14 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone Revenue from operations",
+    "value": "₹7,829.73 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹1,372.46 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹1,268.12 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Standalone Profit after tax (PAT)",
+    "value": "₹134.60 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone Profit after tax (PAT)",
+    "value": "₹69.00 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle brands",
+    "comment": "Generated revenue of ₹7,154 crore, growing by 8% YoY, with EBITDA of ₹1,401 crore and a margin of 19.6%."
+   },
+   {
+    "name": "Retail",
+    "comment": "Grew by 8% YoY to ₹4,627 Cr, aided by healthy like-to-like growth of 8% and network expansion."
+   },
+   {
+    "name": "Wholesale",
+    "comment": "Registered revenues of ₹1,466 Cr, growing by 9% over the previous year."
+   },
+   {
+    "name": "E-commerce",
+    "comment": "Generated revenues of ₹733 Cr, growing modestly by 2% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Expanded network with more than 230 gross store additions during the year"
+  ],
+  "exits": [],
+  "capex": "₹285.12 Cr (Purchase of property, plant and equipment and intangible assets)",
+  "orderBook": "",
+  "demand": "Business momentum strengthened significantly in the second half of the year with double-digit growth; retail like-to-like growth stood at 9%.",
+  "margins": "EBITDA margin expanded by 80 basis points YoY to 17.0% on a consolidated basis (Lifestyle brands EBITDA margin at 19.6%).",
+  "customers": [
+   "Younger consumers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Macroeconomic risks including volatility in global markets, inflationary pressures, and rising domestic household debt dampening consumer sentiment and spending trends."
+  ],
+  "themes": [
+   "Network expansion in tier 2 and tier 3 markets",
+   "Digital-first marketing and enhanced digital interfaces",
+   "Product-refreshes and superior go-to-market execution"
+  ]
+ }
+}

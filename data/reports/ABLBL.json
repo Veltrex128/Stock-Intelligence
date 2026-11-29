@@ -1,0 +1,355 @@
+{
+ "symbol": "ABLBL",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982001829,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ABLBL_06112026172228_SE_Intimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ABLBL_31102026152447_SEIntimationInvestorPresentationQ2FY27_Signed.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ABLBL_31102026152840_SEIntimationPressReleaseQ2FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29991_ABLBL_2025_2026_A_17699003_24072026192216.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ABLBL_07082026190427_SEIntimationTranscriptQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-01",
+   "url": "https://nsearchives.nseindia.in/corporate/ABLBL_01082026194529_SEIntimationInvestorPresentationQ1FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27887_ABLBL_2024_2025_A_10625951_29082025172151.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ABLBL",
+  "name": "Aditya Birla Lifestyle Brands Limited",
+  "sector": "Consumer Services · Apparels & Retail",
+  "oneLiner": "Leading branded apparel and retail company operating a comprehensive portfolio of lifestyle brands, sportswear, and emerging retail brands across India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹2,266 Cr",
+    "sub": "Up 11% YoY"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹390 Cr",
+    "sub": "Margin at 17.2%"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹53 Cr",
+    "sub": "Up from ₹23 Cr YoY"
+   },
+   {
+    "label": "Retail Footprint",
+    "value": "3,434 Stores",
+    "sub": "Across over 800 cities and towns (5.1 Mn sq. ft.)"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹956 Cr",
+    "sub": "Reduced as of Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Birla Lifestyle Brands Limited operates a robust portfolio of branded apparel, footwear, and accessories, monetizing through multi-channel retail, wholesale, and e-commerce. The company drives consistent top-line expansion and operational leverage through aggressive store rollouts in tier-2, tier-3, and tier-4 markets alongside margin improvements in emerging brands.",
+   "howMoney": "Generates revenue through the sale of apparel, innerwear, footwear, and accessories across lifestyle brands and emerging brands via physical retail stores, wholesale channels, and e-commerce platforms.",
+   "customers": "Men, women, and children spanning younger consumers, families, and value-conscious to premium shoppers across metropolitan and small-town markets in India.",
+   "moat": "Strong brand equity across powerhouse labels like Louis Philippe, Van Heusen, Allen Solly, and Peter England, backed by a massive pan-India retail distribution network spanning over 3,434 stores and strong small-town market penetration."
+  },
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "offerings": "Apparels and accessories under brands like Louis Philippe, Van Heusen, Allen Solly, Peter England, and Simon Carter",
+    "sharePct": 83.7,
+    "trend": "up",
+    "note": "Grew 9% YoY to ₹1,906 Cr in Q2 FY27 with EBITDA at ₹371 Cr (19.5% margin)."
+   },
+   {
+    "name": "Emerging Brands",
+    "offerings": "Brands including Reebok, Van Heusen Innerwear, American Eagle, and Forever 21",
+    "sharePct": 16.3,
+    "trend": "up",
+    "note": "Grew 27% YoY to ₹371 Cr in Q2 FY27 with EBITDA margin expanding 530 bps to 6.8%."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procurement of fabrics, denims, and raw materials (e.g., Kaihara Denims)",
+    "role": "partner",
+    "players": "Kaihara Denims, Tamurakoma, and other textile suppliers"
+   },
+   {
+    "stage": "Design and Product Innovation",
+    "what": "Conceptualization of apparel lines, suits, innerwear, and footwear collections",
+    "role": "in-house",
+    "players": "ABLBL Design and Product Teams"
+   },
+   {
+    "stage": "Manufacturing and Production",
+    "what": "Stitching and assembly of branded garments and footwear",
+    "role": "outsourced",
+    "players": "Third-party manufacturers and vendors"
+   },
+   {
+    "stage": "Warehousing and Logistics",
+    "what": "Inventory management and transport of goods across regions",
+    "role": "outsourced",
+    "players": "Third-party logistics providers"
+   },
+   {
+    "stage": "Multi-Channel Distribution",
+    "what": "Wholesale distribution and operation of 3,434 retail stores across over 800 cities",
+    "role": "in-house",
+    "players": "ABLBL Retail Network and Wholesale partners"
+   },
+   {
+    "stage": "Digital and E-commerce Retail",
+    "what": "Online sales through digital interfaces and quick-commerce fashion channels",
+    "role": "in-house",
+    "players": "ABLBL e-commerce platforms and quick-com partners"
+   },
+   {
+    "stage": "End Customer Sales",
+    "what": "Retail purchase by consumers across metros, tier-1, and small-town markets",
+    "role": "not present",
+    "players": "Retail consumers and younger demographics"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Kaihara Denims",
+    "Tamurakoma",
+    "Third-party fabric and raw material vendors"
+   ],
+   "customers": [
+    "Younger consumers",
+    "Families",
+    "Retail shoppers across tier-1, tier-2, tier-3, and tier-4 Indian towns"
+   ],
+   "competitors": [
+    {
+     "name": "Other branded apparel retailers",
+     "note": "Competing in the Indian branded garment and lifestyle retail space"
+    }
+   ],
+   "partners": [
+    "Simon Carter",
+    "American Eagle",
+    "Reebok"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs (MCA)",
+    "Securities and Exchange Board of India (SEBI)",
+    "National Stock Exchange (NSE)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Retail Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Small Town Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Emerging Brands Momentum",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Inflation Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Festive Calendar Shifts",
+    "kind": "neu"
+   },
+   {
+    "t": "Omni-channel Execution",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 7830.0,
+    "ebitda": 1269.5,
+    "pat": 59.6,
+    "ebitdaMargin": 16.2,
+    "highlights": [
+     "First financial year since incorporation on April 9, 2024",
+     "Reported consolidated revenue of ₹7,830 Cr",
+     "Consolidated PAT stood at ₹59.60 Cr (Standalone PAT ₹69 Cr)"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 8395.8,
+    "ebitda": 1429.1,
+    "pat": 171.1,
+    "ebitdaMargin": 17.0,
+    "highlights": [
+     "Consolidated revenue grew 7% year-on-year to ₹8,396 Cr",
+     "EBITDA margin expanded 80 basis points to 17.0%",
+     "Gross store additions exceeded 230 stores during the year, reaching 3,348 stores"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Initial incorporation and baseline operational setup in FY25",
+    "to": "Aggressive network expansion and robust double-digit growth momentum across lifestyle and emerging brands in FY26 and FY27",
+    "why": "Driven by strong multi-channel execution, successful scaling of emerging brands like Reebok and American Eagle, and aggressive store additions in tier 2 and tier 3 markets."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Expanded retail network",
+    "detail": "Added more than 230 gross retail stores during the year."
+   },
+   {
+    "fy": "FY27",
+    "item": "Vibe / Vybe in Peter England",
+    "detail": "New product line launched under Peter England."
+   },
+   {
+    "fy": "FY27",
+    "item": "Motorsport line in Louis Philippe",
+    "detail": "New apparel line introduced for Louis Philippe."
+   },
+   {
+    "fy": "FY27",
+    "item": "Unicorn / Fables of Unicorn line from Van Heusen",
+    "detail": "Sport and innerwear extensions under Van Heusen."
+   },
+   {
+    "fy": "FY27",
+    "item": "Reebok Multi-Court, Float Premier, Sidewinder, and Phantom",
+    "detail": "New footwear lines launched under the Reebok brand."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Small-town and Tier 3/4 retail network",
+    "why": "Consistently outperformed metro markets, delivering multiple consecutive quarters of double-digit like-to-like growth."
+   },
+   {
+    "item": "Emerging Brands segment (Reebok, Van Heusen Innerwear, American Eagle)",
+    "why": "Demonstrated rapid revenue growth up to 27% YoY with fast-expanding EBITDA margins (reaching 6.8% in Q2 FY27)."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "E-commerce channel in FY26",
+    "why": "Registered a modest growth of only 2% YoY during FY26 before picking up momentum in FY27."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Retail expansion",
+    "said": "Aggressive store rollouts across smaller cities and towns to capture tier 2 and tier 3 demand.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Controlled discounting",
+    "said": "Focus on margin expansion through reduced discounting and improved realization.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Festive calendar shifts",
+    "said": "Deferred festivities impacting seasonal comparisons and shifting occasion-led purchases.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Store expansion",
+    "target": "More than 300 stores during fiscal year",
+    "delivery": "pending"
+   },
+   {
+    "item": "Revenue growth",
+    "target": "11% to 12%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Net debt target by Q4",
+    "target": "Close to ₹600 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹285.12 Cr in FY26; ₹300 Cr guided for FY27",
+   "balanceSheet": "Net debt reduced to ₹956 Cr as of Q2 FY27, with a target to bring it down close to ₹600 Cr by Q4",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Like-to-like (LTL) retail growth",
+    "why": "Key indicator of underlying same-store sales health across both lifestyle and emerging portfolios."
+   },
+   {
+    "metric": "Emerging Brands margin expansion",
+    "why": "Crucial to monitor profitability scaling as brands like Reebok and American Eagle mature."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Input cost inflation including rising raw material prices, logistics, and minimum wage hikes impacting operating expenses",
+    "sev": "med"
+   },
+   {
+    "risk": "Global macroeconomic uncertainties and domestic household debt potentially dampening consumer sentiment",
+    "sev": "med"
+   }
+  ],
+  "bull": "ABLBL commands a strong portfolio of market-leading lifestyle brands (Louis Philippe, Van Heusen, Allen Solly, Peter England) and high-growth emerging franchises (Reebok, American Eagle). With expanding EBITDA margins, disciplined cost control, and superior execution in high-growth tier 2/3 markets, the company is well-positioned for sustained double-digit earnings growth and aggressive debt reduction.",
+  "bear": "Vulnerability to cost pressures from raw material inflation, minimum wage increases, and logistics expenses could constrain margin expansion. Additionally, volatile consumer sentiment, domestic household debt, and festive calendar timing shifts pose execution risks to quarterly revenue targets.",
+  "basis": "It was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

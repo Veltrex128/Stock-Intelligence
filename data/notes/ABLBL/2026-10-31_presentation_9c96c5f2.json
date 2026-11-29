@@ -1,0 +1,133 @@
+{
+ "v": 3,
+ "key": "seq:106838102",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ABLBL_31102026152447_SEIntimationInvestorPresentationQ2FY27_Signed.pdf",
+ "note": {
+  "summary": "Aditya Birla Lifestyle Brands Limited reported an 11% YoY increase in consolidated revenue to ₹2,266 Cr for Q2 FY27, driven by strong multi-channel execution and aggressive store expansion. EBITDA grew 15% YoY to ₹390 Cr with margins expanding to 17.2%, while PAT more than doubled to ₹53 Cr.",
+  "business": "Consumer services focusing on apparel, lifestyle brands, and emerging retail brands spanning men's, women's, and children's segments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹2,266 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹2,038 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹390 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹338 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹53 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹23 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Lifestyle Brands Revenue",
+    "value": "₹1,906 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands EBITDA",
+    "value": "₹371 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Emerging Business Revenue",
+    "value": "₹371 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Emerging Business EBITDA",
+    "value": "₹25 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue H1",
+    "value": "₹4,311 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA H1",
+    "value": "₹717 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT H1",
+    "value": "₹82 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "comment": "Revenue grew 9% YoY to ₹1,906 Cr with EBITDA at ₹371 Cr and margin at 19.5%."
+   },
+   {
+    "name": "Emerging Business",
+    "comment": "Revenue grew 27% YoY to ₹371 Cr with EBITDA margin expanding by 530 bps YoY to 6.8%."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Vybe by Peter England",
+   "Tamurakoma",
+   "The Grand Slam",
+   "The Infinity Suit",
+   "Starboy",
+   "Echoes of Indus",
+   "Leisure",
+   "Kaihara Denims",
+   "The Greek Odyssey",
+   "Superpress",
+   "Peter England x Karan Johar",
+   "Pashmina Love",
+   "Fables of Unicorn",
+   "Black orchid",
+   "Soft Sense",
+   "Reebok Phantom",
+   "Reebok Yoga",
+   "Reebok Float Premier",
+   "Comfilux for women",
+   "Bonded Underwear",
+   "American Eagle with Ananya Pandey"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Consumption steady despite a volatile operating environment; growth momentum stronger in lower tier markets; festive shift impacts YoY performance with deferred festivities shifting occasion-led purchases to Q3.",
+  "margins": "Consolidated EBITDA margin at 17.2%; Lifestyle brands margin at 19.5%; Emerging business margin at 6.8%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Rising input prices and operating expenses driving cost inflation",
+   "Higher minimum wages, logistics, and sourcing expenses"
+  ],
+  "themes": [
+   "Retail expansion",
+   "Digital engagement",
+   "Product innovation",
+   "Multi-channel execution"
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "seq:106850946",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ABLBL_06112026172228_SE_Intimation.pdf",
+ "note": {
+  "summary": "ABLBL reported steady Q2 FY27 performance with revenue growing 11% year-on-year to ₹2,266 Cr, marking the 4th consecutive quarter of double-digit revenue growth. EBITDA increased 15% to ₹390 Cr with margins expanding by 60 bps to 17.2%, driven by operating leverage, while net debt reduced to ₹956 Cr.",
+  "business": "Consumer services and lifestyle/emerging brands retail operations",
+  "plants": "Stores network spans 3,434 stores across more than 800 cities and towns covering nearly 5.1 million square feet of retail space",
+  "numbers": [
+   {
+    "metric": "Q2 Revenue",
+    "value": "₹2,266 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Lifestyle Brands Revenue",
+    "value": "₹1,906 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Emerging Brands Revenue",
+    "value": "₹371 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 EBITDA",
+    "value": "₹390 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹4,311 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 EBITDA",
+    "value": "₹717 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹82 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹956 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "comment": "Grew 9% Y-o-Y to ₹1,906 Cr with EBITDA increasing 10% to ₹371 Cr (margin at 19.5%)"
+   },
+   {
+    "name": "Emerging Brands",
+    "comment": "Comprises Reebok, Van Heusen Innerwear, and American Eagle; grew 27% Y-o-Y to ₹371 Cr with EBITDA margin expanding 530 bps to 6.8%"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "11% to 12%"
+   },
+   {
+    "item": "Net debt target by Q4",
+    "target": "Close to ₹600 Cr"
+   },
+   {
+    "item": "Capex guidance",
+    "target": "₹300 Cr"
+   }
+  ],
+  "launches": [
+   "Vibe in Peter England",
+   "Motorsport as a line in Louis Philippe",
+   "Unicorn line of sport from Van Heusen"
+  ],
+  "exits": [],
+  "capex": "₹300 Cr",
+  "orderBook": "",
+  "demand": "Broader consumption landscape remained steady amid ongoing global macroeconomic uncertainties; small town network continued to outperform",
+  "margins": "EBITDA margin expanded 60 bps to 17.2% in Q2 FY27; Emerging brands EBITDA margin expanded 530 bps to 6.8%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global macroeconomic uncertainties"
+  ],
+  "themes": [
+   "Festive calendar shifts",
+   "Retail expansion",
+   "Digital and omni-channel growth"
+  ]
+ }
+}

@@ -879,6 +879,47 @@
   "file": "ABFRL"
  },
  {
+  "symbol": "ABLBL",
+  "industry": "Consumer Services",
+  "name": "Aditya Birla Lifestyle Brands Limited",
+  "oneLiner": "Leading branded apparel and retail company operating a comprehensive portfolio of lifestyle brands, sportswear, and emerging retail brands across India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Retail Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Small Town Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Emerging Brands Momentum",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Inflation Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Festive Calendar Shifts",
+    "kind": "neu"
+   },
+   {
+    "t": "Omni-channel Execution",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795982001829,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ABLBL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

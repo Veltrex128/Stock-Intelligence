@@ -1126,5 +1126,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:13:30+00:00"
+ },
+ "BAJFINANCE": {
+  "seen": {
+   "seq:106826278": "2026-10-23_transcript_685dee07.json",
+   "seq:106822137": "2026-10-19_presentation_55e574be.json",
+   "seq:106724652": "2026-08-04_transcript_bfd2e9b0.json",
+   "seq:106717190": "2026-07-30_presentation_5dd29a53.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf": "2026-08-31_annual_55c4b88b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf": "2024-08-31_annual_384b038d.json"
+  },
+  "fails": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_26674_BAJFINANCE_2024_2025_A_02072025000055.pdf": 1
+  },
+  "checked": "2026-11-29T23:15:00+00:00"
  }
 }

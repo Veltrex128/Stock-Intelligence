@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf",
+ "note": {
+  "summary": "Bajaj Finance is a leading non-banking financial company (NBFC) in India that provides a diverse range of lending and financial services. In FY2024, the company achieved significant growth, with assets under management (AUM) reaching ₹3,30,615 Cr and a consolidated profit after tax of ₹14,451 Cr.",
+  "business": "Bajaj Finance Limited is a deposit-taking NBFC engaged in lending and allied financial activities, including consumer lending, SME lending, commercial lending, mortgages, and wealth management services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹54,969 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹41,410 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Pre-impairment operating profit",
+    "value": "₹23,933 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Pre-impairment operating profit",
+    "value": "₹18,716 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹14,451 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹11,508 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Lending",
+    "comment": "Includes two and three-wheeler finance, urban sales finance, and B2C loans."
+   },
+   {
+    "name": "SME and Commercial Lending",
+    "comment": "Includes SME lending and commercial lending products."
+   },
+   {
+    "name": "Mortgages",
+    "comment": "Operated primarily through subsidiary Bajaj Housing Finance Ltd."
+   },
+   {
+    "name": "Others",
+    "comment": "Includes gold loans, car loans, and loans against securities."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "83.64 million customer franchise"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Operational risk",
+   "Market risk",
+   "Interest rate risk",
+   "Regulatory restrictions on specific product lines"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Customer franchise growth",
+   "Regulatory compliance"
+  ]
+ }
+}

@@ -3074,6 +3074,43 @@
   "file": "BAJAJCON"
  },
  {
+  "symbol": "BAJFINANCE",
+  "industry": "Financial Services",
+  "name": "Bajaj Finance Limited",
+  "oneLiner": "A diversified NBFC providing consumer, rural, SME, and commercial lending, along with wealth management and deposit services.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital Transformation AI",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong AUM Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Competitive Intensity",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neu"
+   },
+   {
+    "t": "Capital Adequacy",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795994107304,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJFINANCE"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

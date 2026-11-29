@@ -1,0 +1,334 @@
+{
+ "symbol": "BAJFINANCE",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994107304,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-23",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_23102026145254_BFL_Investor_Call_outcome_Transcript_for_filing.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-19",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026172612_SEIntimation_InvestorPPT_19102026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_04082026181739_BFL_Investor_Call_outcome_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30072026153210_InvestorPPTIntimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24208_BAJFINANCE_2023_2024_27062024194955.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BAJFINANCE",
+  "name": "Bajaj Finance Limited",
+  "sector": "Financial Services · Non-Banking Financial Company (NBFC)",
+  "oneLiner": "A diversified NBFC providing consumer, rural, SME, and commercial lending, along with wealth management and deposit services.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "AUM",
+    "value": "₹5,84,624 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "PAT",
+    "value": "₹6,367 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "Customer Franchise",
+    "value": "129 million",
+    "sub": "Total"
+   },
+   {
+    "label": "ROE",
+    "value": "20.6%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "ROA",
+    "value": "4.6%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bajaj Finance is a leading Indian NBFC leveraging a massive customer franchise and digital-first strategy to drive multi-product cross-selling. The company maintains a diversified portfolio across consumer, rural, and SME segments, supported by robust analytics-driven risk management. It is currently scaling its digital ecosystem, including AI-driven underwriting and agentic applications, to sustain long-term growth.",
+   "howMoney": "Primarily through net interest income generated from a diverse lending portfolio (consumer, mortgage, SME, commercial) and fee-based income from payments, broking, and wealth management services.",
+   "customers": "A massive retail franchise of 129 million customers, including urban and rural consumers, MSMEs, and commercial entities.",
+   "moat": "Unmatched customer data and analytics capabilities, a vast physical and digital distribution network, and a highly diversified, low-risk lending portfolio."
+  },
+  "segments": [
+   {
+    "name": "Consumer Lending",
+    "offerings": "Consumer durable loans, digital product loans, personal loans, 2W/3W finance",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Urban and rural consumer finance showing strong secular growth."
+   },
+   {
+    "name": "Mortgages",
+    "offerings": "Home loans, loan against property, lease rental discounting, developer finance",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Operated primarily through subsidiary Bajaj Housing Finance."
+   },
+   {
+    "name": "SME and Commercial",
+    "offerings": "MSME loans, commercial lending, loan against securities",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Growth moderated due to risk-based portfolio pruning."
+   },
+   {
+    "name": "Others",
+    "offerings": "Gold loans, MFI, payments (UPI/PPI/BBPS), broking services",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Gold loans showing significant growth; broking services expanding."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Equity and debt funding",
+    "role": "in-house",
+    "players": "QIP, preferential warrants, deposits"
+   },
+   {
+    "stage": "Customer Acquisition",
+    "what": "Digital and physical sourcing",
+    "role": "in-house",
+    "players": "2,700-3,000 branches, digital platforms"
+   },
+   {
+    "stage": "Underwriting",
+    "what": "Risk assessment and credit scoring",
+    "role": "in-house",
+    "players": "AI-driven risk models"
+   },
+   {
+    "stage": "Loan Disbursement",
+    "what": "Credit delivery to end-users",
+    "role": "in-house",
+    "players": "Direct to customer"
+   },
+   {
+    "stage": "Collections",
+    "what": "Repayment management",
+    "role": "in-house",
+    "players": "Internal teams and digital systems"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Banks",
+    "Debt markets",
+    "Retail depositors"
+   ],
+   "customers": [
+    "Retail consumers",
+    "MSMEs",
+    "Commercial entities"
+   ],
+   "competitors": [
+    {
+     "name": "Other NBFCs",
+     "note": "Intense competitive activity in pricing and product offerings"
+    },
+    {
+     "name": "Banks",
+     "note": "Competing for retail and SME credit market share"
+    }
+   ],
+   "partners": [
+    "Bajaj Finserv",
+    "460+ Independent Business Advisors",
+    "1,700+ network of partners and affiliates"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation AI",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong AUM Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Competitive Intensity",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neu"
+   },
+   {
+    "t": "Capital Adequacy",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 54969.0,
+    "ebitda": 23933.0,
+    "pat": 14451.0,
+    "ebitdaMargin": 43.5,
+    "highlights": [
+     "AUM reached ₹3,30,615 Cr",
+     "Strong growth in consumer and mortgage lending",
+     "Focus on digital transformation and customer franchise growth"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 58524.0,
+    "ebitda": null,
+    "pat": 16779.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated PAT growth",
+     "Continued portfolio diversification"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 69851.0,
+    "ebitda": null,
+    "pat": 19332.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Significant expansion in AUM",
+     "Robust net interest income growth"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional branch-led lending",
+    "to": "AI-integrated digital platform lending",
+    "why": "To improve underwriting efficiency and customer service"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "AI agents",
+    "detail": "27 AI bots and 17 agentic applications deployed"
+   },
+   {
+    "fy": "FY27",
+    "item": "Commodity derivatives",
+    "detail": "New product launched in securities segment"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Gold Loans",
+    "why": "Grew by 112% in Q1 FY27"
+   },
+   {
+    "item": "Rural Consumer Finance",
+    "why": "Grew by 63% in Q2 FY27"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "MSME",
+    "why": "Growth slowed to 2-3% due to risk-based portfolio pruning"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital transformation with AI",
+    "said": "Aggressive integration of AI agents to improve efficiency",
+    "status": "new"
+   },
+   {
+    "theme": "Risk management",
+    "said": "Focus on macroeconomic provisioning and low-risk lending",
+    "status": "recurring"
+   },
+   {
+    "theme": "Regulatory compliance",
+    "said": "Managing RBI guidelines on gold loans and product lines",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM growth",
+    "target": "26% to 27% (FY27)",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "N/A",
+   "balanceSheet": "Capital raise of ₹11,700 Cr via QIP and ₹5,800 Cr via preferential warrants",
+   "dividends": null,
+   "mna": null
+  },
+  "watch": [
+   {
+    "metric": "3PL delinquency",
+    "why": "Key risk area for personal loan portfolio"
+   },
+   {
+    "metric": "NIMs",
+    "why": "Expected margin moderation in FY27"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Competitive intensity in pricing",
+    "sev": "high"
+   },
+   {
+    "risk": "Macroeconomic volatility",
+    "sev": "med"
+   }
+  ],
+  "bull": "Secular growth in consumer debt-to-GDP and successful AI-driven operational efficiency gains.",
+  "bear": "Rising delinquency in personal loans and margin compression due to intense competitive pricing.",
+  "basis": "Built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

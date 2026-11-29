@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106717190",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30072026153210_InvestorPPTIntimation.pdf",
+ "note": {
+  "summary": "Bajaj Finance reported strong growth in Q1 FY27 with AUM reaching ₹546,944 crore, a 24% increase year-on-year. The company maintained a robust financial position with a PAT of ₹6,081 crore and a net NPA of 0.39%.",
+  "business": "Financial services company providing consumer, MSME, commercial, and rural lending, along with deposits, payments, and partnership services.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹546,944 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT (Pre-minority interest)",
+    "value": "₹6,081 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹8,149 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net NPA",
+    "value": "0.39%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Customer franchise",
+    "value": "1.49 MM",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer",
+    "comment": "Includes Consumer Durable Loans"
+   },
+   {
+    "name": "MSME",
+    "comment": ""
+   },
+   {
+    "name": "Commercial",
+    "comment": ""
+   },
+   {
+    "name": "Rural",
+    "comment": ""
+   },
+   {
+    "name": "Deposits",
+    "comment": ""
+   },
+   {
+    "name": "Payments",
+    "comment": "Includes PPI, UPI, and BBPS"
+   },
+   {
+    "name": "Partnership & Services",
+    "comment": ""
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital transformation",
+   "Customer franchise expansion",
+   "Asset quality management"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29642_BAJFINANCE_2025_2026_A_23098027_07072026220255.pdf",
+ "note": {
+  "summary": "Bajaj Finance is a leading non-banking financial company (NBFC) in India providing a diverse range of lending and deposit products. The company reported strong growth in FY26, driven by a significant expansion in its assets under management and robust net interest income.",
+  "business": "Bajaj Finance is a diversified financial services company engaged in lending (consumer, rural, SME, commercial, and mortgages) and deposit-taking activities.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹69,851 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹58,524 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹17,804 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹16,662 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹19,332 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹16,779 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Lending",
+    "comment": "Includes Urban and Rural Consumer Finance, Personal Loans, and Car Loans."
+   },
+   {
+    "name": "SME and Commercial Lending",
+    "comment": "Includes MSME Lending, Commercial Lending, and Loan Against Securities."
+   },
+   {
+    "name": "Mortgages",
+    "comment": "Home loans and property-backed financing."
+   },
+   {
+    "name": "Other",
+    "comment": "Includes Gold Loans, MFI Business, and 2W/3W Finance."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Operational risk",
+   "Market risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Portfolio diversification",
+   "Risk management"
+  ]
+ }
+}

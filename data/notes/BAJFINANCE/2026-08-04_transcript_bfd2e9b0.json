@@ -1,0 +1,104 @@
+{
+ "v": 3,
+ "key": "seq:106724652",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_04082026181739_BFL_Investor_Call_outcome_Transcript.pdf",
+ "note": {
+  "summary": "Bajaj Finance reported strong Q1 FY27 results with 28% profit growth and AUM expansion of ₹37,000 Cr. The company is aggressively integrating AI across its digital platforms to improve underwriting efficiency and customer service while maintaining a focus on low-risk lending.",
+  "business": "Financial services company providing consumer, rural, and MSME finance, gold loans, and deposit products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "AUM growth",
+    "value": "₹37,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit growth",
+    "value": "28%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "20.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "4.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Deposit book",
+    "value": "₹68,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "0.96%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NNPA",
+    "value": "0.39%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Gold Loan",
+    "comment": "Grew by 112%, now 4% of AUM; 25% of business originates via digital platform."
+   },
+   {
+    "name": "Rural/Urban Consumer Finance",
+    "comment": "Grew by 49% and 38% respectively, driven by organic volume and SKU price increases."
+   },
+   {
+    "name": "MSME",
+    "comment": "Grew by 2% due to risk-based pruning of the portfolio."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Branch network",
+    "target": "2,700 to 3,000 branches by year-end"
+   },
+   {
+    "item": "AUM growth",
+    "target": "22% to 24% corridor"
+   },
+   {
+    "item": "Customer acquisition",
+    "target": "18 to 20 million new customers"
+   }
+  ],
+  "launches": [
+   "27 AI bots live",
+   "17 agentic applications deployed"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand in consumer durables and smartphones; SKU prices increasing by 20% contributing to growth.",
+  "margins": "NIMs remained steady in Q1; management expects margin moderation in FY27.",
+  "customers": [
+   "86 million total customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Intense competitive activity",
+   "Potential for further SKU price increases",
+   "Attrition in certain business segments"
+  ],
+  "themes": [
+   "AI and digital transformation",
+   "Low-risk lending framework",
+   "Customer centricity",
+   "Operational efficiency"
+  ]
+ }
+}

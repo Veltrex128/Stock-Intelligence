@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "seq:106822137",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-19",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026172612_SEIntimation_InvestorPPT_19102026.pdf",
+ "note": {
+  "summary": "Bajaj Finance reported a strong Q2 FY27 with consolidated AUM growing 26% YoY to ₹5,84,624 Cr and PAT reaching ₹6,367 Cr. The company continues to leverage technology and analytics to drive multi-product cross-selling while maintaining a focus on risk management and customer experience.",
+  "business": "A diversified financial services company offering consumer durable loans, digital product loans, MSME loans, commercial lending, retail-urban and rural lending, deposits, payments, and broking services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated AUM",
+    "value": "₹5,84,624 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹6,367 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj Housing Finance AUM",
+    "value": "₹1,58,205 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bajaj Financial Securities AUM",
+    "value": "₹12,058 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Lending",
+    "comment": "Includes consumer durable and digital product loans."
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "Includes home loans, loan against property, lease rental discounting, and developer finance."
+   },
+   {
+    "name": "Securities/Broking",
+    "comment": "Includes branch and retail broking with MTF and ESOP financing."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Commodity derivatives product"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "1.61 MM total customer franchise"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "460+ Independent Business Advisors (IBAs)",
+   "1,700+ network of partners and affiliates"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital transformation",
+   "Analytics-driven risk management",
+   "Multi-product cross-sell"
+  ]
+ }
+}

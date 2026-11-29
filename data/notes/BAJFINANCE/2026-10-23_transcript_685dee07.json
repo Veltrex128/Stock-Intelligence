@@ -1,0 +1,126 @@
+{
+ "v": 3,
+ "key": "seq:106826278",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-23",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_23102026145254_BFL_Investor_Call_outcome_Transcript_for_filing.pdf",
+ "note": {
+  "summary": "Bajaj Finance reported a strong Q2 FY27 with 26.5% AUM growth and 29% PAT growth, supported by secular performance across business lines. The company is focusing on long-term sustainable growth, digital transformation via AI, and proactive risk management through macroeconomic provisioning.",
+  "business": "Financial services company providing consumer finance, rural lending, SME lending, commercial lending, and wealth management services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹5,84,624 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹6,367 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹8,537 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "New Customer Addition",
+    "value": "4.5 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Customer Franchise",
+    "value": "129 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "20.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "4.6%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Urban Consumer Finance",
+    "comment": "Grew by 43%."
+   },
+   {
+    "name": "Rural Consumer Finance",
+    "comment": "Grew by 63%."
+   },
+   {
+    "name": "MFI",
+    "comment": "Grew by 54%."
+   },
+   {
+    "name": "CV and Tractor",
+    "comment": "Grew by 89%."
+   },
+   {
+    "name": "LAS",
+    "comment": "Grew by 42%."
+   },
+   {
+    "name": "MSME",
+    "comment": "Grew by 3%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year AUM growth",
+    "target": "26% to 27%"
+   },
+   {
+    "item": "Medium-term AUM growth",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "Non-interest income growth",
+    "target": "16% to 18%"
+   },
+   {
+    "item": "Long-term profit growth",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "Long-term ROE",
+    "target": "19% to 21%"
+   }
+  ],
+  "launches": [
+   "First customer risk model"
+  ],
+  "exits": [],
+  "capex": "The company announced a capital raise of ₹11,700 Cr via QIP and ₹5,800 Cr via preferential warrants to support growth.",
+  "orderBook": "",
+  "demand": "Secular growth observed across all lines of business; consumer debt to GDP continues to grow.",
+  "margins": "The company aims to maintain margins despite competitive intensity by focusing on sustainable product tenures rather than short-term LTV-driven schemes.",
+  "customers": [
+   "129 million total franchise"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bajaj Finserv"
+  ],
+  "risks": [
+   "Macroeconomic volatility",
+   "3PL (3-month personal loan) delinquency",
+   "Competitive intensity in pricing",
+   "Regulatory changes (RBI guidelines on gold loans)"
+  ],
+  "themes": [
+   "Digital transformation with AI agents",
+   "Risk management and provisioning",
+   "Capital adequacy for growth",
+   "Customer-centric product design"
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29866_ATUL_2025_2026_U_14177964_17072026184203.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29866_ATUL_2025_2026_U_14177964_17072026184203.pdf",
+ "note": {
+  "summary": "Atul is a diversified chemical company operating in Life Science Chemicals and Performance and Other Chemicals. The company reported a 10% increase in standalone revenue for FY26, driven by volume growth and improved price realisations, despite facing risks such as geopolitical instability and supply chain challenges.",
+  "business": "Atul manufactures a wide range of chemicals including crop protection products, pharmaceuticals, intermediates, aromatics, and epoxy resins, serving industries like agriculture, healthcare, and construction.",
+  "plants": "The company operates various manufacturing facilities with a focus on debottlenecking and improving capacity utilisation for key products.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,564 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,075 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹980 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹843 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹595 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹456 Cr",
+    "period": "FY25 Standalone"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Life Science Chemicals",
+    "comment": "Includes Crop Protection (Bulk Actives and Retail), Pharmaceuticals, Intermediates, and Aromatics."
+   },
+   {
+    "name": "Performance and Other Chemicals",
+    "comment": "Includes epoxy resins and curing agents."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Four new products in the Crop Protection segment"
+  ],
+  "exits": [],
+  "capex": "Focus on debottlenecking capacities for key products in existing plants.",
+  "orderBook": null,
+  "demand": "Strong demand in the Indian crop protection market; global epoxy resin market growing at 5.58% CAGR.",
+  "margins": "Operating profit margin at 17.61% (standalone) and 19.66% (consolidated).",
+  "customers": [],
+  "competitors": [
+   "Chinese pesticide manufacturers (oversupply risk)"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Amal",
+   "Rudolf Atul Chemicals",
+   "Anaven"
+  ],
+  "risks": [
+   "Digitalisation risk",
+   "Geopolitical risk",
+   "Business performance risk",
+   "Cyber risk",
+   "Supply chain risk",
+   "Talent risk",
+   "Compliance risk",
+   "Adverse regulatory risk",
+   "Sustainability risk",
+   "Safety risk"
+  ],
+  "themes": [
+   "Circular economy",
+   "Sustainability",
+   "Capacity expansion",
+   "Regulatory approval footprint"
+  ]
+ }
+}

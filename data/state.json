@@ -956,5 +956,15 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:44:14+00:00"
+ },
+ "ATUL": {
+  "seen": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_29866_ATUL_2025_2026_U_14177964_17072026184203.pdf": "2026-08-31_annual_af0e7a87.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24280_ATUL_2023_2024_03072024151516.pdf": "2024-08-31_annual_8367e47c.json"
+  },
+  "fails": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_26671_ATUL_2024_2025_A_01072025202516.pdf": 1
+  },
+  "checked": "2026-11-29T22:45:07+00:00"
  }
 }

@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24280_ATUL_2023_2024_03072024151516.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24280_ATUL_2023_2024_03072024151516.pdf",
+ "note": {
+  "summary": "Atul Ltd is a diversified chemical company operating across various segments including life science chemicals and performance chemicals. The company faced a challenging FY24 with reduced profitability due to lower sales prices and market contractions, though it achieved volume growth through debottlenecking and plant reconstruction.",
+  "business": "Atul Ltd is a diversified chemical company engaged in the manufacturing and marketing of a wide range of chemicals, including life science chemicals, performance chemicals, and other specialized products. The group operates through numerous subsidiaries across sectors like chemicals, polymers, agri-products, and healthcare.",
+  "plants": "The company operates various manufacturing facilities, including the PHIN-II plant which was reconstructed following a fire accident in April 2022. Debottlenecking initiatives were undertaken to increase production capacity.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,358 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,062 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹385 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹552 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Life Science Chemicals",
+    "comment": "Includes products for crop protection and other life science applications."
+   },
+   {
+    "name": "Performance Chemicals",
+    "comment": "Includes polymers and other specialized chemical products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company completed one project and undertook one project for implementation during the year.",
+  "orderBook": null,
+  "demand": "Global crop protection chemicals market contracted in 2023. Domestic sales in some segments showed growth, while export markets faced headwinds.",
+  "margins": "Operating profit margin was 16.18% in FY24 compared to 17.89% in FY23. Net profit margin was 8.95% in FY24 compared to 11.04% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market contraction in chemical segments",
+   "Volatility in sales prices",
+   "Operational risks such as fire accidents",
+   "Foreign exchange fluctuations"
+  ],
+  "themes": [
+   "Debottlenecking",
+   "Plant reconstruction",
+   "Volume growth",
+   "Price pressure"
+  ]
+ }
+}

@@ -2548,6 +2548,43 @@
   "file": "ATLANTAELE"
  },
  {
+  "symbol": "ATUL",
+  "industry": "Chemicals",
+  "name": "Atul Ltd",
+  "oneLiner": "A diversified chemical company manufacturing life science chemicals, crop protection products, pharmaceuticals, and performance chemicals like epoxy resins.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Sustainability focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical instability",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory compliance",
+    "kind": "neu"
+   },
+   {
+    "t": "Volume growth",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795992314613,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ATUL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

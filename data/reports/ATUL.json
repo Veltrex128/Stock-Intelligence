@@ -1,0 +1,280 @@
+{
+ "symbol": "ATUL",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992314613,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29866_ATUL_2025_2026_U_14177964_17072026184203.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24280_ATUL_2023_2024_03072024151516.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ATUL",
+  "name": "Atul Ltd",
+  "sector": "Chemicals · Specialty Chemicals",
+  "oneLiner": "A diversified chemical company manufacturing life science chemicals, crop protection products, pharmaceuticals, and performance chemicals like epoxy resins.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Revenue from operations",
+    "value": "₹5,564 Cr",
+    "sub": "FY26 Standalone"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹980 Cr",
+    "sub": "FY26 Standalone"
+   },
+   {
+    "label": "Profit after tax",
+    "value": "₹595 Cr",
+    "sub": "FY26 Standalone"
+   },
+   {
+    "label": "Operating Profit Margin",
+    "value": "17.61%",
+    "sub": "FY26 Standalone"
+   }
+  ],
+  "model": {
+   "summary": "Atul is a diversified chemical manufacturer operating through Life Science and Performance Chemicals segments. The company leverages debottlenecking and capacity utilization to drive volume growth across domestic and global markets. It maintains a broad portfolio serving critical sectors like agriculture, healthcare, and construction.",
+   "howMoney": "Revenue is generated through the sale of crop protection products, pharmaceuticals, intermediates, aromatics, and epoxy resins.",
+   "customers": "Industries including agriculture, healthcare, and construction.",
+   "moat": "Extensive manufacturing footprint, focus on debottlenecking, and a diversified product portfolio across life science and performance chemicals."
+  },
+  "segments": [
+   {
+    "name": "Life Science Chemicals",
+    "offerings": "Crop protection (bulk actives and retail), pharmaceuticals, intermediates, and aromatics.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Driven by strong demand in the Indian crop protection market."
+   },
+   {
+    "name": "Performance and Other Chemicals",
+    "offerings": "Epoxy resins and curing agents.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Supported by global epoxy resin market growth."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Basic chemical feedstocks",
+    "role": "in-house",
+    "players": "Various chemical suppliers"
+   },
+   {
+    "stage": "Intermediates Manufacturing",
+    "what": "Chemical intermediates",
+    "role": "in-house",
+    "players": "Atul"
+   },
+   {
+    "stage": "Active Ingredient Production",
+    "what": "Bulk actives for crop protection and pharma",
+    "role": "in-house",
+    "players": "Atul"
+   },
+   {
+    "stage": "Specialty Formulation",
+    "what": "Epoxy resins, curing agents, and retail crop protection",
+    "role": "in-house",
+    "players": "Atul"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Supply to end-user industries",
+    "role": "partner",
+    "players": "Distributors and retail networks"
+   },
+   {
+    "stage": "End-User Application",
+    "what": "Agriculture, Healthcare, Construction",
+    "role": "not present",
+    "players": "Farmers, Pharma companies, Construction firms"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Chemical raw material providers"
+   ],
+   "customers": [
+    "Agriculture sector",
+    "Healthcare sector",
+    "Construction sector"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese pesticide manufacturers",
+     "note": "Presents oversupply risk"
+    }
+   ],
+   "partners": [
+    "Amal",
+    "Rudolf Atul Chemicals",
+    "Anaven"
+   ],
+   "regulators": [
+    "Government regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Sustainability focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical instability",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory compliance",
+    "kind": "neu"
+   },
+   {
+    "t": "Volume growth",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4358.0,
+    "ebitda": null,
+    "pat": 385.0,
+    "ebitdaMargin": 16.18,
+    "highlights": [
+     "Challenging year with reduced profitability due to lower sales prices",
+     "PHIN-II plant reconstruction completed",
+     "Volume growth achieved through debottlenecking"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 5075.0,
+    "ebitda": 843.0,
+    "pat": 456.0,
+    "ebitdaMargin": 16.6,
+    "highlights": [
+     "Recovery in revenue compared to FY24",
+     "Improved operational performance"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 5564.0,
+    "ebitda": 980.0,
+    "pat": 595.0,
+    "ebitdaMargin": 17.6,
+    "highlights": [
+     "10% revenue growth driven by volume and price realisations",
+     "Strong demand in Indian crop protection market"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "FY24",
+    "to": "FY26",
+    "why": "Transitioned from a period of plant reconstruction and market contraction to volume-led growth and improved price realisations."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Crop Protection products",
+    "detail": "Four new products launched in the Crop Protection segment."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Crop Protection segment",
+    "why": "Strong demand in the Indian market and successful launch of new products."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Export markets",
+    "why": "Faced headwinds and global market contraction in previous periods."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Sustainability",
+    "said": "Focus on circular economy and sustainability practices.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity expansion",
+    "said": "Focus on debottlenecking and improving capacity utilisation.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Regulatory approval footprint",
+    "said": "Emphasis on expanding regulatory approvals.",
+    "status": "new"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "Focus on debottlenecking capacities for key products in existing plants.",
+   "balanceSheet": "Not stated",
+   "dividends": "Not stated",
+   "mna": "Not stated"
+  },
+  "watch": [
+   {
+    "metric": "Capacity utilisation",
+    "why": "Key driver for growth given the focus on debottlenecking."
+   },
+   {
+    "metric": "Chinese pesticide supply",
+    "why": "Oversupply risk from Chinese manufacturers impacts pricing."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical instability",
+    "sev": "high"
+   },
+   {
+    "risk": "Supply chain challenges",
+    "sev": "high"
+   },
+   {
+    "risk": "Oversupply from Chinese competitors",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong domestic demand in crop protection and successful debottlenecking of existing plants driving volume growth.",
+  "bear": "Exposure to geopolitical risks, supply chain disruptions, and pricing pressure from Chinese pesticide manufacturers.",
+  "basis": "Built by an AI model from 2 filings (FY24 and FY26 annual reports).",
+  "confidence": "high"
+ }
+}

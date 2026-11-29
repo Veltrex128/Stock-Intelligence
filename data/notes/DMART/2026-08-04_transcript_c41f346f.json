@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106723582",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf",
+ "note": {
+  "summary": "DMart reported a steady performance with 16% sales growth and maintained gross margins in the 14-15% range. The company continues to focus on its 20-20-20 value proposition while managing expansion through a mix of internal cash and debt, despite increased competition from quick commerce.",
+  "business": "Retail chain operating brick-and-mortar stores under the DMart brand, along with subsidiaries for online grocery (Avenue E-commerce), grocery packing (Align Retail), and ready-to-eat food (Avenue Food Plaza).",
+  "plants": "Operates DMart stores; capacity is managed through ongoing store expansion and throughput optimization.",
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,224 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Cash from operations",
+    "value": "₹4,168 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net borrowing",
+    "value": "₹965 Cr",
+    "period": "March 2026"
+   },
+   {
+    "metric": "Like-for-like store growth",
+    "value": "8.1%",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "7.8%",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Avenue E-commerce",
+    "comment": "Online grocery business; sales grew 17%, EBITDA declined 43%, net loss of ₹307 Cr."
+   },
+   {
+    "name": "Align Retail",
+    "comment": "Grocery packing business; sales grew 16.5%, PAT grew 24%."
+   },
+   {
+    "name": "Avenue Food Plaza",
+    "comment": "Fast and ready food business; sales grew 35.5%, PAT margin of 9%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Gross margin",
+    "target": "14% to 15%"
+   },
+   {
+    "item": "Net margin",
+    "target": "Around 5%"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Certain cities where capacity utilization, throughput, and order density were not ideal."
+  ],
+  "capex": "Upwards of ₹4,000 Cr in FY26; future capex will be supported by NCDs and internal accruals.",
+  "orderBook": "",
+  "demand": "Management expects LFL growth for older stores to remain in the 7.5% to 8% range.",
+  "margins": "Gross margins maintained at 14-15%; net margins targeted at approximately 5%.",
+  "customers": [],
+  "competitors": [
+   "Blinkit"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Intense competition from quick commerce",
+   "Interest rate risk on debt",
+   "Inflationary/deflationary pricing impacts"
+  ],
+  "themes": [
+   "20-20-20 value proposition",
+   "Store expansion",
+   "Cost optimization",
+   "Debt management"
+  ]
+ }
+}

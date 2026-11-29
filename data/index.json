@@ -2770,6 +2770,43 @@
   "file": "AVANTIFEED"
  },
  {
+  "symbol": "DMART",
+  "industry": "Consumer Services",
+  "name": "Avenue Supermarts Limited",
+  "oneLiner": "Operates a chain of value-retail stores in India focusing on an Everyday Low Cost/Everyday Low Price (EDLC/EDLP) strategy.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Cluster Based Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "EDLC/EDLP Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Quick Commerce Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Sustainability Initiatives",
+    "kind": "pos"
+   },
+   {
+    "t": "Real Estate Availability",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992929742,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "DMART"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

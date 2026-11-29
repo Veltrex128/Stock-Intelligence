@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf",
+ "note": {
+  "summary": "Avenue Supermarts Limited (DMart) operates a chain of retail stores focused on value retailing through an Every Day Low Cost / Every Day Low Price (EDLC/EDLP) strategy. The company offers a wide range of products across food, non-food, and general merchandise categories, maintaining steady growth in revenue and store footprint.",
+  "business": "Retail chain operator focusing on food, non-food (FMCG), and general merchandise & apparel through DMart stores.",
+  "plants": "The company operates 415 stores as of FY25. It has commissioned 254 solar plants with a total capacity of 41.2 MW.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹59,358 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹50,789 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,543 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,099 Cr",
+    "period": "FY24 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,707 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,536 Cr",
+    "period": "FY24 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Foods",
+    "comment": "Includes groceries, staples, processed foods, dairy, frozen products, beverages, confectionery, and fruits & vegetables (57.73% revenue contribution)."
+   },
+   {
+    "name": "Non-foods (FMCG)",
+    "comment": "Includes home care, personal care, toiletries, and other OTC products (20.01% revenue contribution)."
+   },
+   {
+    "name": "General Merchandise & Apparel",
+    "comment": "Includes bed & bath, toys, games, crockery, plastic goods, garments, footwear, utensils, and home appliances (22.26% revenue contribution)."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not explicitly stated as a total figure, but involves ongoing investment in new store openings and solar energy infrastructure.",
+  "orderBook": null,
+  "demand": "Organised retail is estimated to have grown at 18% to ₹13 trillion, with food and grocery accounting for 29% of the organised retail industry.",
+  "margins": "Operating Profit Margin was 6.82% in FY25 (vs 7.38% in FY24); Net Profit Margin was 5.07% in FY25 (vs 5.44% in FY24).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Talent management (attraction and retention)",
+   "Competitive intensity in the retail sector",
+   "Operational risks related to EDLC/EDLP strategy execution"
+  ],
+  "themes": [
+   "Every Day Low Cost / Every Day Low Price (EDLC/EDLP)",
+   "Energy efficiency through solar power",
+   "Sustainability initiatives including recycled packaging and compostable bags"
+  ]
+ }
+}

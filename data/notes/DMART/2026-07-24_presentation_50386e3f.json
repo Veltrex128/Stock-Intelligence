@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "seq:106710354",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/DMART_24072026191836_PresentationforAnalystInvestorMeet2026.pdf",
+ "note": {
+  "summary": "Avenue Supermarts (DMart) operates a chain of retail stores across India, focusing on a cluster-based expansion strategy. The company reported standalone revenue of ₹66,968 Cr for FY26, driven by a network of 500 stores.",
+  "business": "Retail chain operator offering a wide range of products including foods, non-foods (FMCG), and general merchandise and apparel.",
+  "plants": "500 stores across states including Maharashtra (128), Karnataka (50), Telangana (48), Andhra Pradesh (47), Gujarat (75), Tamil Nadu (35), Madhya Pradesh (29), Rajasthan (28), Punjab (24), NCR (20), Chhattisgarh (8), and Daman (1).",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹66,968 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹5,255 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹3,224 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Debt",
+    "value": "₹2,267 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Foods",
+    "comment": "Includes staples, groceries, processed foods, beverages, confectionery, snacks, dairy, fruits, and vegetables."
+   },
+   {
+    "name": "Non-Foods (FMCG)",
+    "comment": "Includes home care, personal care, toiletries, and other over-the-counter products."
+   },
+   {
+    "name": "General Merchandise & Apparel",
+    "comment": "Includes plastic goods, bed & bath, crockery, toys & games, garments, home appliances, and footwear."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Standalone EBITDA margin of 7.85% and PAT margin of 4.81% for FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Economic conditions",
+   "Regulatory changes",
+   "Market conditions",
+   "Forward-looking statement uncertainties"
+  ],
+  "themes": [
+   "Cluster-based expansion",
+   "DMart Ready expansion",
+   "Retail business area growth"
+  ]
+ }
+}

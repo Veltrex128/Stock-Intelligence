@@ -1,0 +1,337 @@
+{
+ "symbol": "DMART",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992929742,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-10",
+   "url": "https://nsearchives.nseindia.in/corporate/DMART_10102026153516_ASLInvestorPresentation10102026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/DMART_04082026124725_ASLTranscriptIntimation04082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/DMART_24072026191836_PresentationforAnalystInvestorMeet2026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24661_DMART_2023_2024_25072024183143.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "DMART",
+  "name": "Avenue Supermarts Limited",
+  "sector": "Consumer Services · Retail",
+  "oneLiner": "Operates a chain of value-retail stores in India focusing on an Everyday Low Cost/Everyday Low Price (EDLC/EDLP) strategy.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹37,550 Cr",
+    "sub": "From operations"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹2,930 Cr",
+    "sub": "7.8% margin"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹1,739 Cr",
+    "sub": "4.6% margin"
+   },
+   {
+    "label": "Store Count",
+    "value": "518",
+    "sub": "As of H1 FY27"
+   },
+   {
+    "label": "Retail Area",
+    "value": "21.4 million sq ft",
+    "sub": "As of H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Avenue Supermarts operates the DMart retail chain, utilizing a cluster-based expansion model to maintain operational efficiency. The company adheres to an EDLC/EDLP strategy, focusing on high-volume sales of essential goods to drive profitability. Growth is supported by a mix of internal accruals and debt, with expansion into online grocery via DMart Ready.",
+   "howMoney": "Revenue is generated through the sale of food, FMCG, and general merchandise products across brick-and-mortar stores and online channels.",
+   "customers": "Retail consumers across India.",
+   "moat": "Strong brand equity, efficient supply chain management, and a disciplined EDLC/EDLP pricing model that creates high barriers to entry."
+  },
+  "segments": [
+   {
+    "name": "Foods",
+    "offerings": "Staples, groceries, processed foods, dairy, frozen products, beverages, confectionery, fruits & vegetables",
+    "sharePct": 57.9,
+    "trend": "up",
+    "note": "Largest revenue contributor."
+   },
+   {
+    "name": "Non-Foods (FMCG)",
+    "offerings": "Home care, personal care, toiletries, over-the-counter products",
+    "sharePct": 19.8,
+    "trend": "flat",
+    "note": "Steady demand for essential personal and home care items."
+   },
+   {
+    "name": "General Merchandise & Apparel",
+    "offerings": "Plastic goods, bed & bath, crockery, toys & games, garments, footwear, home appliances",
+    "sharePct": 22.3,
+    "trend": "flat",
+    "note": "Higher margin discretionary category."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Sourcing",
+    "what": "Procurement of FMCG and grocery goods",
+    "role": "in-house",
+    "players": "Various FMCG manufacturers and distributors"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Warehousing and distribution to stores",
+    "role": "in-house",
+    "players": "Internal logistics network"
+   },
+   {
+    "stage": "Inventory Management",
+    "what": "Stocking and store-level inventory control",
+    "role": "in-house",
+    "players": "DMart store operations"
+   },
+   {
+    "stage": "Retail Operations",
+    "what": "Brick-and-mortar store management",
+    "role": "in-house",
+    "players": "DMart"
+   },
+   {
+    "stage": "Online Fulfillment",
+    "what": "DMart Ready online grocery delivery",
+    "role": "in-house",
+    "players": "Avenue E-commerce"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Final sale to retail consumers",
+    "role": "not present",
+    "players": "Retail consumers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "FMCG manufacturers",
+    "Grocery distributors"
+   ],
+   "customers": [
+    "Retail consumers"
+   ],
+   "competitors": [
+    {
+     "name": "Blinkit",
+     "note": "Competes in the quick commerce segment."
+    }
+   ],
+   "partners": [
+    "Solar energy providers"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Cluster Based Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "EDLC/EDLP Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Quick Commerce Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Sustainability Initiatives",
+    "kind": "pos"
+   },
+   {
+    "t": "Real Estate Availability",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 50789.0,
+    "ebitda": 4099.0,
+    "pat": 2536.0,
+    "ebitdaMargin": 8.1,
+    "highlights": [
+     "Network of 365 stores",
+     "Organised retail growth of 16%",
+     "Focus on EDLC/EDLP strategy"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 59358.0,
+    "ebitda": 4543.0,
+    "pat": 2707.0,
+    "ebitdaMargin": 7.7,
+    "highlights": [
+     "Network of 415 stores",
+     "Sustainability initiatives including recycled packaging",
+     "Solar capacity expansion to 41.2 MW"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 68821.0,
+    "ebitda": 5255.0,
+    "pat": 2970.0,
+    "ebitdaMargin": 6.64,
+    "highlights": [
+     "Network of 500 stores",
+     "Solar capacity reached 54.5 MW",
+     "Avenue E-commerce sales grew 17%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Physical store-only model",
+    "to": "Omnichannel with DMart Ready",
+    "why": "To capture online grocery demand and improve convenience"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Recycled products",
+    "detail": "Articles made from recycled plastic, fabric, and yarn"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "Underperforming locations",
+    "detail": "Certain cities where capacity utilization, throughput, and order density were not ideal"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Foods segment",
+    "why": "Consistently contributes over 57% of total revenue"
+   },
+   {
+    "item": "Avenue Food Plaza",
+    "why": "Strong growth of 35.5% in sales"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Avenue E-commerce",
+    "why": "EBITDA declined 43% with a net loss of ₹307 Cr"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Quick Commerce Competition",
+    "said": "Management addressing competitive intensity from players like Blinkit",
+    "status": "new"
+   },
+   {
+    "theme": "20-20-20 Value Proposition",
+    "said": "Core strategy for pricing and growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Cluster-based expansion",
+    "said": "Primary method for store network growth",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Gross margin",
+    "target": "14% to 15%",
+    "delivery": "met"
+   },
+   {
+    "item": "Net margin",
+    "target": "Around 5%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Upwards of ₹4,000 Cr in FY26",
+   "balanceSheet": "Net borrowing of ₹965 Cr as of March 2026",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Like-for-like (LFL) growth",
+    "why": "Indicator of store maturity and consumer demand"
+   },
+   {
+    "metric": "General Merchandise & Apparel contribution",
+    "why": "Higher margin category compared to food"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Intense competition from quick commerce",
+    "sev": "high"
+   },
+   {
+    "risk": "Availability of commercially viable real estate",
+    "sev": "med"
+   },
+   {
+    "risk": "Interest rate risk on debt",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong execution of EDLC/EDLP model combined with aggressive cluster-based store expansion and steady growth in the food segment.",
+  "bear": "Rising competitive pressure from quick commerce platforms and potential margin compression due to inflationary pressures and high operational costs.",
+  "basis": "Built by an AI model from 6 filings including annual reports and quarterly presentations.",
+  "confidence": "high"
+ }
+}

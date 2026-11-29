@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf",
+ "note": {
+  "summary": "Avenue Supermarts Limited (DMart) operates a chain of retail stores in India, focusing on an Everyday Low Cost/Everyday Low Price (EDLC/EDLP) strategy. The company offers a wide range of products across food, non-food, and general merchandise categories through its extensive store network.",
+  "business": "Retail chain operator offering groceries, staples, processed foods, dairy, frozen products, beverages, confectionery, fruits & vegetables, home care, personal care, toiletries, bed & bath, toys, games, crockery, plastic goods, garments, footwear, utensils, and home appliances.",
+  "plants": "The company operates 500 stores as of FY26 (PY: 415 stores). It also manages 308 solar plants with a cumulative capacity of 54.5 MW.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹68,821 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹59,358 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,970 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,707 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Foods",
+    "comment": "57.90% revenue contribution in FY26"
+   },
+   {
+    "name": "Non-Foods (FMCG)",
+    "comment": "19.82% revenue contribution in FY26"
+   },
+   {
+    "name": "General Merchandise & Apparel",
+    "comment": "22.28% revenue contribution in FY26"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "null",
+  "demand": "null",
+  "margins": "Operating Profit Margin was 6.64% in FY26 (PY: 6.82%)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Inability to maintain EDLC/EDLP pricing strategy",
+   "Availability of commercially viable real estate",
+   "Ability to attract and retain skilled employees",
+   "Inventory management",
+   "Changing consumer needs",
+   "Cyber security breaches",
+   "Pandemic outbreaks",
+   "Climate change impacts"
+  ],
+  "themes": [
+   "Sustainability",
+   "Energy Efficiency",
+   "Organised Retail Growth",
+   "Digital Transformation"
+  ]
+ }
+}

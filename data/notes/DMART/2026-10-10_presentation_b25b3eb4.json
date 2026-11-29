@@ -1,0 +1,66 @@
+{
+ "v": 3,
+ "key": "seq:106813566",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-10",
+ "url": "https://nsearchives.nseindia.in/corporate/DMART_10102026153516_ASLInvestorPresentation10102026.pdf",
+ "note": {
+  "summary": "Avenue Supermarts Limited (DMart) operates a retail chain focusing on a cluster-based expansion strategy across India. For H1 FY27, the company reported revenue from operations of ₹37,550 Cr and continued to expand its store network and DMart Ready presence.",
+  "business": "Retail chain operator focusing on food, non-foods (FMCG), and general merchandise & apparel.",
+  "plants": "518 stores as of H1 FY27, with a retail business area of 21.4 million sq ft.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹37,550 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,930 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,739 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total Debt",
+    "value": "₹4,079 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Foods",
+    "comment": "Includes dairy, fruits & vegetables, staples, frozen products, groceries, processed foods, beverages, and confectionery."
+   },
+   {
+    "name": "Non-Foods (FMCG)",
+    "comment": "Includes home care, personal care, toiletries, and other over-the-counter products."
+   },
+   {
+    "name": "General Merchandise & Apparel",
+    "comment": "Includes plastic goods, bed & bath, crockery, toys & games, garments, home appliances, and footwear."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "EBITDA margin 7.8%, PAT margin 4.6% for H1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Cluster Based Expansion",
+   "DMart Ready",
+   "Retail Business Area Growth"
+  ]
+ }
+}

@@ -1029,5 +1029,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:52:02+00:00"
+ },
+ "DMART": {
+  "seen": {
+   "seq:106813566": "2026-10-10_presentation_b25b3eb4.json",
+   "seq:106723582": "2026-08-04_transcript_c41f346f.json",
+   "seq:106710354": "2026-07-24_presentation_50386e3f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29968_DMART_2025_2026_A_17070931_23072026180257.pdf": "2026-08-31_annual_6fe0cfbf.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27036_DMART_2024_2025_A_19072025202320.pdf": "2025-08-31_annual_d5f2b668.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24661_DMART_2023_2024_25072024183143.pdf": "2024-08-31_annual_30077dda.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:55:21+00:00"
  }
 }

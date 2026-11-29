@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29734_CPPLUS_2025_2026_A_23248253_10072026233423.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29734_CPPLUS_2025_2026_A_23248253_10072026233423.pdf",
+ "note": {
+  "summary": "CP PLUS (Capital Goods sector) reported strong financial growth for FY2025-26, driven by regulatory tailwinds and operational agility. The company successfully completed an IPO raising ₹1,300 crore in August 2025, which helped deleverage the balance sheet and reduce finance costs.",
+  "business": "Trading and manufacturing of security and surveillance equipment and components (such as CCTV systems, AIoT integrations, LAN and CCTV cables).",
+  "plants": "Kadapa facility (new lens assembly line with an initial capacity of 5 lakh lenses per month, scalable to 1 million lenses monthly). Rajasthan facility (dedicated 1 lakh sq. ft. JV facility with Orient Cables, commercial production expected Q2-Q3 FY2027). Future land bank evaluations in Northern India. External EMS partners for mature HD analog job work adding flexible capacity of 0.5 million units per month.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "period": "FY25",
+    "value": "₹3,112 Cr"
+   },
+   {
+    "metric": "Revenue from operations",
+    "period": "FY26",
+    "value": "₹4,221 Cr"
+   },
+   {
+    "metric": "EBITDA",
+    "period": "FY25",
+    "value": "₹258 Cr"
+   },
+   {
+    "metric": "EBITDA",
+    "period": "FY26",
+    "value": "₹579 Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY25",
+    "value": "₹138 Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY26",
+    "value": "₹368 Cr"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Security and surveillance equipment and components",
+    "comment": "The Board of Directors considers trading and manufacturing of security and surveillance equipment and related activities as the main and single reportable segment."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New lens assembly line at Kadapa facility",
+   "High-grade LAN and CCTV cables via Orient Cables JV"
+  ],
+  "exits": [
+   "Gradual exit of Chinese brands from the Indian CCTV market"
+  ],
+  "capex": "Land acquisitions under active evaluation in Northern India; establishment of a 1 lakh sq. ft. cable manufacturing facility in Rajasthan.",
+  "orderBook": "",
+  "demand": "Strong domestic demand supported by budget allocations, tax relief, GST rationalisation, and shift toward compliant domestic brands following stricter STQC compliance protocols.",
+  "margins": "EBITDA margin improved to 13.7% in FY26 (up 543 bps YoY). Net profit ratio improved to 8.69%.",
+  "customers": [],
+  "competitors": [
+   "Chinese surveillance brands"
+  ],
+  "suppliers": [
+   "Orient Cables"
+  ],
+  "partners": [
+   "Orient Cables (JV partner)"
+  ],
+  "risks": [
+   "Intense competition leading to pricing pressures, reduced market share, and margin compression",
+   "Cybersecurity vulnerabilities in critical components"
+  ],
+  "themes": [
+   "Regulatory Transformation and Consolidation",
+   "STQC Compliance",
+   "IPO Deleveraging",
+   "AIoT Integration"
+  ]
+ }
+}

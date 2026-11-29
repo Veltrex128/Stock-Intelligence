@@ -416,5 +416,16 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:57:27+00:00"
+ },
+ "CPPLUS": {
+  "seen": {
+   "seq:106858403": "2026-11-13_transcript_53c069ba.json",
+   "seq:106848257": "2026-11-05_presentation_d3698e19.json",
+   "seq:106748441": "2026-08-18_transcript_46375127.json",
+   "seq:106739773": "2026-08-12_presentation_ed6f503d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29734_CPPLUS_2025_2026_A_23248253_10072026233423.pdf": "2026-08-31_annual_8826d9c8.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:58:37+00:00"
  }
 }

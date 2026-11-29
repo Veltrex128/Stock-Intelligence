@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "key": "seq:106748441",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_18082026165625_signedtranscript.pdf",
+ "note": {
+  "summary": "CPPLUS reported a strong start to FY2027 with Q1 revenue reaching ₹1,402 Cr, up 89.5% year-on-year, driven by the CP PLUS brand and IP products. EBITDA stood at ₹208 Cr with a margin of 14.8%, while adjusted PAT was ₹142.2 Cr. The company is advancing its manufacturing, localization, and R&D capabilities, including new facilities and joint ventures.",
+  "business": "Manufacture and sale of video surveillance and security products, notably under the flagship brand CP PLUS (Aditya Infotech Limited), including IP products, AI surveillance solutions, housing and enclosures, and network cables.",
+  "plants": "Kadapa facility (capacity of ~2.5 million units per month; greenfield expansion in progress); Greater Noida manufacturing cluster (land bank identified and applied for allocation); Rajasthan cable facility under Corelink Cable Technology Private Limited (~1 lakh sq ft); R&D centers in Noida, Ahmedabad, Taiwan, and a new one opening in Bengaluru.",
+  "numbers": [
+   {
+    "metric": "Q1 FY2027 revenue",
+    "value": "₹1,402 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Q1 FY2027 EBITDA",
+    "value": "₹208 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Q1 FY2027 Adjusted PAT",
+    "value": "₹142.2 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "30.8%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "14.8%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Market share in Indian video surveillance industry",
+    "value": "43.3%",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Cash conversion cycle",
+    "value": "64 days",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Debt to equity ratio",
+    "value": "0.07",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Manufacturing capacity",
+    "value": "2.5 million units per month",
+    "period": "Current"
+   },
+   {
+    "metric": "Capacity utilization",
+    "value": "85% to 90%",
+    "period": "Current"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CP PLUS Portfolio",
+    "comment": "Contributed approximately 87% of overall Q1 revenue; IP products accounted for 79% of the portfolio."
+   },
+   {
+    "name": "Cables Business",
+    "comment": "Represents about 5% of business revenue, being localized via Corelink Cable Technology Private Limited joint venture."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full year EBITDA margin",
+    "target": "14% to 15%"
+   },
+   {
+    "item": "Full year revenue",
+    "target": "₹60 billion to ₹65 billion"
+   }
+  ],
+  "launches": [
+   "Housing and enclosure expansion (operational by Q3 FY2027)",
+   "New corporate office and R&D center in Noida (inaugurated August 2, 2026)",
+   "New R&D center in Bengaluru",
+   "Corelink Cable Technology Private Limited facility in Rajasthan (commercial production by end of FY2027)"
+  ],
+  "exits": [],
+  "capex": "Ongoing investments in Kadapa greenfield expansion, Greater Noida manufacturing cluster, housing and enclosure expansion, and the Rajasthan cable manufacturing facility.",
+  "orderBook": "",
+  "demand": "Strong demand driven by traction in CP PLUS brand, higher-value and intelligent AI surveillance solutions across government, enterprise, small and medium-sized business, and strategic market segments.",
+  "margins": "Gross margin stood at 30.8% (up 810 bps YoY); EBITDA margin improved by 604 bps YoY to 14.8%, supported by favorable product/brand mix and operational efficiencies.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Orient Cables (Joint Venture partner for Corelink Cable Technology Private Limited)"
+  ],
+  "risks": [
+   "Supply chain fluctuations and inventory costs",
+   "Foreign exchange volatility"
+  ],
+  "themes": [
+   "Localization and Backward Integration",
+   "Artificial Intelligence and Smart Surveillance",
+   "Top-down Demand Generation Model"
+  ]
+ }
+}

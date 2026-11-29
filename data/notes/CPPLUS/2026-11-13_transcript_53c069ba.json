@@ -1,0 +1,128 @@
+{
+ "v": 3,
+ "key": "seq:106858403",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_13112026124021_signedtranscript.pdf",
+ "note": {
+  "summary": "CPPLUS reported its strongest half-year in history for H1 FY27, with revenue growing 89.7% to ₹3,148 Cr and EBITDA at ₹515 Cr. Management raised FY27 revenue guidance to ₹6,500 Cr - ₹6,800 Cr and PAT margin guidance to 9%-10%, while maintaining EBITDA margin guidance at 14%-15% to buffer against input cost volatility.",
+  "business": "The company manufactures and provides security and surveillance products, including IP products, lenses, housing and enclosures, and cables under the CP PLUS brand, operating in the capital goods sector.",
+  "plants": [
+   {
+    "name": "Kadapa plant",
+    "capacity": "Housing and enclosures plant begins trials in Q2, commercial production in Q3"
+   },
+   {
+    "name": "Greater Noida lens plant",
+    "capacity": "2 million lenses per month"
+   },
+   {
+    "name": "Cable plant",
+    "capacity": "Going live in Q4 of FY27"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹1,746 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹307 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA Margin",
+    "value": "17.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT before exceptional item",
+    "value": "₹220 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹3,148 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹515 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA Margin",
+    "value": "16.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT before exceptional item",
+    "value": "₹362 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Reported PAT",
+    "value": "₹185.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash and cash equivalents",
+    "value": "₹1,434 Cr",
+    "period": "As of 30th September 2026"
+   },
+   {
+    "metric": "Borrowings",
+    "value": "₹363 Cr",
+    "period": "As of 30th September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CP PLUS",
+    "comment": "Contributed about 88% of revenue in Q2; IP products constitute about 79% of the portfolio."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY2027 Market Share",
+    "target": "43% to 45%"
+   },
+   {
+    "item": "Full-Year FY2027 EBITDA Margin",
+    "target": "14% - 15%"
+   },
+   {
+    "item": "Full-Year FY2027 Revenue",
+    "target": "₹6,500 Cr - ₹6,800 Cr"
+   },
+   {
+    "item": "Full-Year FY2027 PAT Margin",
+    "target": "9% to 10%"
+   }
+  ],
+  "launches": [
+   "CP PLUS PRO professional cameras"
+  ],
+  "exits": [],
+  "capex": "₹650 Cr overall capex spend allocated over the next two years for capacity expansion across Kadapa (Phase 3 on newly acquired 22 acres) and Greater Noida facilities.",
+  "orderBook": "",
+  "demand": "Strong demand driven by intelligent security awareness, enterprise, and government segments, though growth is normalizing from the hyper-growth H1 base.",
+  "margins": "Gross margin for H1 was 30.4%; Q2 gross margin was 30%. Second-half margins are expected to be lower than Q2 due to absorbing input cost increases in SOC and memory and moderating price increases for market share gains.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Volatile input cost environment regarding SOC and memory"
+  ],
+  "themes": [
+   "Localization",
+   "Capacity expansion",
+   "Market share growth",
+   "Backward integration"
+  ]
+ }
+}

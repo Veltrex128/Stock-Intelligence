@@ -1,0 +1,355 @@
+{
+ "symbol": "CPPLUS",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982325530,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_13112026124021_signedtranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_05112026182937_seintimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29734_CPPLUS_2025_2026_A_23248253_10072026233423.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_18082026165625_signedtranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-12",
+   "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_12082026182847_sepresentation.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "CPPLUS",
+  "name": "Aditya Infotech Limited",
+  "sector": "Capital Goods · Electronic Security & Surveillance",
+  "oneLiner": "Manufactures and provides video surveillance, IP products, security cameras, AIoT solutions, and related components under the CP PLUS brand.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹3,148 Cr",
+    "sub": "Up 89.7% YoY"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹307 Cr",
+    "sub": "17.6% Margin"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹362 Cr",
+    "sub": "Before exceptional item"
+   },
+   {
+    "label": "Net Cash",
+    "value": "₹1,071.2 Cr",
+    "sub": "As of 30 Sep 2026"
+   }
+  ],
+  "model": {
+   "summary": "CPPLUS manufactures and distributes comprehensive electronic security and video-surveillance solutions, anchored by its flagship CP PLUS brand. The company operates robust manufacturing facilities in Kadapa and Greater Noida, alongside joint ventures for specialized components like cables and lenses. Backed by regulatory tailwinds, strict compliance mandates, and expanding market shares, it serves both mass-market and enterprise segments.",
+   "howMoney": "Generates revenue through the sale of video-surveillance systems, IP products, lenses, housing, enclosures, IoT devices, drones, and network cables across various price tiers from entry-level to high-end enterprise.",
+   "customers": "Government institutions, enterprise clients, commercial entities, small and medium-sized businesses (SMBs), and consumer households.",
+   "moat": "Dominant domestic market leadership with ~42% to 45% market share, stringent STQC compliance frameworks, extensive nationwide distribution, backward integration, and proprietary R&D centers."
+  },
+  "segments": [
+   {
+    "name": "CP PLUS Portfolio / Mainstream",
+    "offerings": "IP products, AI surveillance solutions, cameras, housing, enclosures, and cables",
+    "sharePct": 88,
+    "trend": "up",
+    "note": "Flagship segment contributing the vast majority of revenue; IP products represent about 79% of the portfolio."
+   },
+   {
+    "name": "Premium / Top of the Pyramid",
+    "offerings": "PTZ, thermal, and 4K cameras for high-margin enterprise segments",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Targeted enterprise rollout planned for Q4 FY27."
+   },
+   {
+    "name": "Value / Entry / Bottom of the Pyramid",
+    "offerings": "Certified entry-level cameras via NEXIVIEW and EYRA brands",
+    "sharePct": 2,
+    "trend": "up",
+    "note": "Aims to convert unorganised and grey-market demand."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials & Components",
+    "what": "Procurement of semiconductor SOCs, memory chips, DDR, and flash components",
+    "role": "outsourced",
+    "players": "Global electronic component suppliers"
+   },
+   {
+    "stage": "Backward Integration & Sub-components",
+    "what": "Manufacturing of lenses, housing, enclosures, and network/CCTV cables",
+    "role": "in-house",
+    "players": "Kadapa plant, Greater Noida lens plant, Corelink Cable Technology JV with Orient"
+   },
+   {
+    "stage": "Assembly & Manufacturing",
+    "what": "Production of security cameras, IoT devices, and electronic surveillance equipment",
+    "role": "in-house",
+    "players": "Kadapa plant, Greater Noida cluster, AIL Dixon"
+   },
+   {
+    "stage": "Research & Development",
+    "what": "Design and development of AI surveillance solutions, cameras, and smart devices",
+    "role": "in-house",
+    "players": "Noida, Ahmedabad, Taiwan, and Bengaluru R&D centers"
+   },
+   {
+    "stage": "Distribution & Sales",
+    "what": "Nationwide supply of multi-brand security portfolios to diverse market segments",
+    "role": "in-house",
+    "players": "Aditya Infotech Limited distribution networks"
+   },
+   {
+    "stage": "End Customers",
+    "what": "Deployment in government, enterprise, commercial, and residential spaces",
+    "role": "not present",
+    "players": "Government bodies, enterprises, consumers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Orient Cables",
+    "Global SoC and memory semiconductor providers"
+   ],
+   "customers": [
+    "Government institutions",
+    "Enterprise clients",
+    "Small and medium-sized businesses",
+    "Retail consumers"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese surveillance brands",
+     "note": "Gradual exit from the Indian market due to compliance shifts"
+    }
+   ],
+   "partners": [
+    "Orient (Cable JV via Corelink Cable Technology)",
+    "Dixon (AIL Dixon manufacturing partner)"
+   ],
+   "regulators": [
+    "Standardisation Testing and Quality Certification (STQC)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Manufacturing Localization",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Compliance Tailwinds",
+    "kind": "pos"
+   },
+   {
+    "t": "Market Share Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Backward Integration",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 3112.0,
+    "ebitda": 258.0,
+    "pat": 138.0,
+    "ebitdaMargin": 8.3,
+    "highlights": [
+     "Strong base revenue established across core security and surveillance segments."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4221.0,
+    "ebitda": 579.0,
+    "pat": 368.0,
+    "ebitdaMargin": 13.7,
+    "highlights": [
+     "Completed IPO raising ₹1,300 crore in August 2025 to deleverage balance sheet and reduce finance costs.",
+     "Market share in Indian video surveillance industry reached 43.3%.",
+     "EBITDA margin improved by 543 bps YoY."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Trading and basic assembly model",
+    "to": "Integrated manufacturing with local backward integration",
+    "why": "Driven by regulatory requirements, STQC compliance protocols, and strategic localization initiatives."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "New lens assembly line at Kadapa facility",
+    "detail": "Initial capacity of 5 lakh lenses per month, scalable to 1 million lenses monthly."
+   },
+   {
+    "fy": "FY26",
+    "item": "High-grade LAN and CCTV cables via Orient Cables JV",
+    "detail": "Dedicated 1 lakh sq. ft. JV facility in Rajasthan."
+   },
+   {
+    "fy": "FY27",
+    "item": "CP PLUS PRO professional cameras",
+    "detail": "Professional grade surveillance camera line."
+   },
+   {
+    "fy": "FY27",
+    "item": "Global Shutter and Explosion Proof cameras",
+    "detail": "Advanced technical surveillance hardware offerings."
+   },
+   {
+    "fy": "FY27",
+    "item": "Home IoT (VDP, MVDP, Door Locks, Door Bells)",
+    "detail": "Consumer-focused smart home security hardware."
+   },
+   {
+    "fy": "FY27",
+    "item": "Drones and Machine Vision Cameras",
+    "detail": "Expansion into advanced autonomous and optical industrial hardware."
+   },
+   {
+    "fy": "FY27",
+    "item": "Industrial AMR",
+    "detail": "Autonomous mobile robots for industrial warehousing solutions."
+   },
+   {
+    "fy": "FY27",
+    "item": "PTZ, thermal and 4K cameras for enterprise segment",
+    "detail": "Rollout targeted for Q4 FY27 to capture top of the pyramid enterprise customers."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "Chinese brands from the Indian CCTV market",
+    "detail": "Gradual exit of uncompliant foreign brands due to regulatory standardization and STQC compliance enforcement."
+   }
+  ],
+  "winners": [
+   {
+    "item": "CP PLUS flagship brand",
+    "why": "Drives about 87-88% of overall revenue supported by IP products making up ~79% of the portfolio."
+   },
+   {
+    "item": "IP and AI surveillance solutions",
+    "why": "High-demand technological segment capturing government, enterprise, and smart city budgets."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Cables Business",
+    "why": "Represents a smaller share (~5%) of business revenue, currently being scaled up through the Corelink Cable Technology JV."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Localization and Backward Integration",
+    "said": "Deepening local manufacturing across Kadapa, Greater Noida, and cable ventures to improve margins and secure supply chains.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Market Share Growth and Standardization",
+    "said": "Strict enforcement of April 2024 security rules and STQC compliance is consolidating the market toward certified domestic players.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Input Cost Volatility",
+    "said": "Managing cost pressures regarding SOC, DDR, and memory inflation while strategically moderating price increases to capture market share.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-Year FY2027 Revenue",
+    "target": "₹6,500 Cr - ₹6,800 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full-Year FY2027 EBITDA Margin",
+    "target": "14% - 15%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full-Year FY2027 PAT Margin",
+    "target": "9% - 10%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹650 Cr overall capex allocated over two years from QIP and IPO proceeds for capacity expansion across Kadapa Phase III and Greater Noida facilities.",
+   "balanceSheet": "Debt-free, cash-positive balance sheet with ₹1,071.2 Cr net cash and total cash/equivalents of ₹1,434 Cr against borrowings of ₹363 Cr as of 30 Sep 2026, supplemented by a ₹1,500 Cr QIP and a ₹1,300 Cr IPO in FY26.",
+   "dividends": "Not specified in notes",
+   "mna": "Establishment of Corelink Cable Technology Private Limited joint venture with Orient Cables."
+  },
+  "watch": [
+   {
+    "metric": "Capacity utilization at Kadapa and Greater Noida",
+    "why": "Tracks execution speed on scaling manufacturing from the baseline 2.5 million units per month."
+   },
+   {
+    "metric": "SOC, DDR, and memory component prices",
+    "why": "Determines gross margin resilience and input cost inflation impact."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Volatile input cost environment regarding SOC, DDR, and flash memory",
+    "sev": "high"
+   },
+   {
+    "risk": "Intense competition leading to pricing pressures and potential margin compression",
+    "sev": "med"
+   },
+   {
+    "risk": "Cybersecurity vulnerabilities in critical electronic security components",
+    "sev": "med"
+   }
+  ],
+  "bull": "Regulatory tailwinds such as strict STQC compliance and April 2024 security rules favor compliant domestic brands like CP PLUS, driving high market share gains (~43-45%), strong cash generation backed by a debt-free balance sheet, and massive scalability through ongoing localized manufacturing expansions in Kadapa and Greater Noida.",
+  "bear": "Heavy reliance on imported underlying electronics components such as SOCs and memory exposes the company to severe input cost inflation and supply chain bottlenecks, while moderating price increases to defend market share could pressure margins.",
+  "basis": "It was built by an AI model from 5 filings.",
+  "confidence": "high"
+ }
+}

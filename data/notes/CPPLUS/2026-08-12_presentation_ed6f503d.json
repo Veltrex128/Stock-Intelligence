@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106739773",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_12082026182847_sepresentation.pdf",
+ "note": {
+  "summary": "CPPLUS reported a strong Q1 FY27 financial performance with revenue from operations reaching ₹1,402.4 Cr, representing an 89.5% YoY growth, and an EBITDA of ₹207.8 Cr. The company is expanding its manufacturing footprint, launching new products including drones, machine vision cameras, and home IoT devices, and targets full-year FY27 revenue between ₹6,000 Cr and ₹6,500 Cr.",
+  "business": "Manufacture and sale of electronic security and surveillance products, including cameras, home IoT, enterprise storage, and related technology solutions under the CPPLUS brand.",
+  "plants": "Kadapa Plant with a current capacity of 2.5 million units per month; Greater Noida Greenfield second manufacturing cluster; Housing & Enclosure operations on track to be operational from end of Q3FY26.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,402.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹740.0 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹207.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹64.9 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹142.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹32.9 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "30.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "14.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT Margin",
+    "value": "10.1%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹6,000-6,500 Cr for FY27"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "14-15% for FY27"
+   },
+   {
+    "item": "Adjusted PAT Margin",
+    "target": "8.5-9.5% for FY27"
+   }
+  ],
+  "launches": [
+   "CP PLUS PRO",
+   "Global Shutter",
+   "Explosion Proof cameras",
+   "Home IoT (VDP, MVDP, Door Locks, Door Bells)",
+   "Drones",
+   "Machine Vision Cameras",
+   "Industrial AMR"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Gross margin at 30.8%, EBITDA margin at 14.8%, Adjusted PAT margin at 10.1% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Orient Cable (Corelink Cable Technology Private Limited)"
+  ],
+  "risks": [
+   "Input Cost Inflation"
+  ],
+  "themes": [
+   "Localization",
+   "Product Diversification",
+   "Enterprise & Government GTM"
+  ]
+ }
+}

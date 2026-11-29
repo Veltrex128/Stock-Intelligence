@@ -1,0 +1,136 @@
+{
+ "v": 3,
+ "key": "seq:106848257",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/CPPLUS_05112026182937_seintimation.pdf",
+ "note": {
+  "summary": "CPPLUS (Aditya Infotech Limited) reported strong Q2 and H1 FY27 results, driven by industry standardization, expanding market share to ~42%, and robust revenue growth of 89.9% YoY in Q2 to reach ₹1,746 Cr. The company raised its FY27 revenue guidance to ₹6,500–6,800 Cr and maintains a debt-free, cash-positive balance sheet with ₹1,071.2 Cr net cash following a ₹1,500 Cr QIP.",
+  "business": "Video-surveillance and security solutions provider manufacturing cameras, lenses, and IoT modules under a multi-brand portfolio (CP PLUS, PRO, NEXIVIEW, EYRA) across price points.",
+  "plants": "Current capacity at 2.5 Mn units a month in Kadapa (Andhra Pradesh) at ~80% utilization. Planned capacity more than double via Kadapa Phase III and Greater Noida plants, plus a cable JV in Rajasthan.",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹3,148 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹1,746 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT before exceptional item",
+    "value": "₹362.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT before exceptional item",
+    "value": "₹219.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net cash",
+    "value": "₹1,071.2 Cr",
+    "period": "As of 30 Sep 2026"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹307.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹515.2 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA margin",
+    "value": "17.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA margin",
+    "value": "16.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 ROCE, annualised",
+    "value": "34.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 ROE, annualised",
+    "value": "26.9%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "QIP proceeds raised",
+    "value": "₹1,500 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "PREMIUM / TOP OF THE PYRAMID",
+    "comment": "PTZ, thermal and 4K for the ~10% high-margin enterprise segment; rollout Q4 FY27"
+   },
+   {
+    "name": "MID to MAINSTREAM",
+    "comment": "Scale, consumer trust and nationwide distribution"
+   },
+   {
+    "name": "ENTRY to MID-MARKET",
+    "comment": "Priced below CP PLUS for commercial and mid-market buyers"
+   },
+   {
+    "name": "VALUE / ENTRY / BOTTOM OF THE PYRAMID",
+    "comment": "Certified entry-level cameras converting unorganised and grey-market demand using NEXIVIEW & EYRA"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹6,500–6,800 Cr"
+   },
+   {
+    "item": "Revenue growth",
+    "target": "+54–61%"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "14–15%"
+   },
+   {
+    "item": "PAT margin",
+    "target": "9–10%"
+   }
+  ],
+  "launches": [
+   "PTZ, thermal and 4K cameras for enterprise segment (Rollout Q4 FY27)"
+  ],
+  "exits": [],
+  "capex": "₹650 Cr via AIL Dixon allocated for Kadapa Phase III and Knowledge Park plant from QIP proceeds",
+  "orderBook": "",
+  "demand": "Driven by security rules notified in April 2024 and enforcement where OEMs sell only certified cameras, expanding the Indian video-surveillance market to ₹15,000 Cr in FY27.",
+  "margins": "Q2 FY27 EBITDA margin at 17.6% (+550 bps YoY); H1 FY27 EBITDA margin at 16.3%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Orient (Cable JV in Rajasthan)",
+   "Dixon (AIL Dixon manufacturing partner)"
+  ],
+  "risks": [
+   "SoC, DDR and flash cost inflation",
+   "Fire loss at AIL Dixon (impacted exceptional items by ₹34.4 Cr)"
+  ],
+  "themes": [
+   "Domestic Leadership",
+   "Manufacturing Localization",
+   "Technology Expansion",
+   "Market Standardization"
+  ]
+ }
+}

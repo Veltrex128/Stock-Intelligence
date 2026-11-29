@@ -129,5 +129,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:19:13+00:00"
+ },
+ "APLAPOLLO": {
+  "seen": {
+   "seq:106835298": "2026-10-29_transcript_176b0953.json",
+   "seq:106828226": "2026-10-26_presentation_64ab9f52.json",
+   "seq:106828227": "2026-10-26_press_93285129.json",
+   "seq:106726289": "2026-08-05_transcript_9d35e0d9.json",
+   "seq:106720762": "2026-08-01_presentation_959078ad.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30495_APLAPOLLO_2025_2026_A_19011967_21082026171056.pdf": "2026-08-31_annual_21198c07.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27576_APLAPOLLO_2024_2025_A_22082025161914.pdf": "2025-08-31_annual_7c2df5d7.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25358_APLAPOLLO_2023_2024_31082024111529.pdf": "2024-08-31_annual_2adc8b90.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:21:03+00:00"
  }
 }

@@ -1,0 +1,113 @@
+{
+ "v": 3,
+ "key": "seq:106720762",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-01",
+ "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_01082026150810_Press_Release.pdf",
+ "note": {
+  "summary": "APL Apollo Tubes reported its Q1 FY27 financial performance with a sales volume of 745k tons and revenue of ₹5,607 Cr. EBITDA grew 11% YoY to ₹411 Cr, supported by a healthy EBITDA per ton of ₹5,522.",
+  "business": "India's leading structural steel tube manufacturer, producing structural steel tubes and building material products with over 5,000 SKUs.",
+  "plants": "Existing capacity: 5 Mn Ton across 11 manufacturing facilities (Hyderabad, 3 plants at Sikandarabad, Bangalore, Hosur, 2 plants in Raipur, Malur, Murbad, and Umm AI Quwain in UAE). Expansion plan by FY28 to reach 8 Mn Ton (5 Mn Ton structural steel existing, 2 Mn Ton via greenfield and brownfield in East like Gorakhpur and Siliguri, South like Malur, and Western coastal area; 1 Mn Ton via debottlenecking and plant modernization).",
+  "numbers": [
+   {
+    "metric": "Q1FY27 Sales Volume",
+    "value": "745k Ton",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 Revenue",
+    "value": "₹5,607 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 EBITDA",
+    "value": "₹411 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 EBITDA per ton",
+    "value": "₹5,522",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 Net Profit",
+    "value": "₹263 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 Net Cash",
+    "value": "₹1,410 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 ROE",
+    "value": "19.4%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY27 ROCE",
+    "value": "32.0%",
+    "period": "Q1FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "APL Apollo Brand",
+    "comment": "Sales volume of 568,691 tons in Q1FY27"
+   },
+   {
+    "name": "SG Premium Brand",
+    "comment": "Sales volume of 58,686 tons in Q1FY27"
+   },
+   {
+    "name": "UAE Operations",
+    "comment": "Sales volume of 25,929 tons in Q1FY27"
+   },
+   {
+    "name": "Roofing Products",
+    "comment": "Sales volume of 91,516 tons in Q1FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Readymade Doorframe",
+   "Fence",
+   "Plank",
+   "Hand rails",
+   "Narrow and thicker color coated galvanized sheets"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Expect demand conditions to improve in the coming quarters on the back of improved government budget allocation for the infrastructure sector.",
+  "margins": "EBITDA per ton of ₹5,522 in Q1FY27",
+  "customers": [
+   "200,000+ Fabricators",
+   "50,000+ Retailers"
+  ],
+  "competitors": [
+   "Smaller & regional players",
+   "Sponge iron pipe manufacturers"
+  ],
+  "suppliers": [
+   "Steel Coils"
+  ],
+  "partners": [],
+  "risks": [
+   "Ability to successfully implement strategy",
+   "Growth and expansion plans",
+   "Obtaining regulatory approvals",
+   "Provisioning policies",
+   "Technological changes",
+   "Investment and business income",
+   "Cash flow projections",
+   "Exposure to market risks"
+  ],
+  "themes": [
+   "Steel for Green",
+   "ESG",
+   "Decarbonization"
+  ]
+ }
+}

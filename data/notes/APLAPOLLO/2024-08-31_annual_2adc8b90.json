@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25358_APLAPOLLO_2023_2024_31082024111529.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25358_APLAPOLLO_2023_2024_31082024111529.pdf",
+ "note": {
+  "summary": "APL Apollo Tubes Limited reported a consolidated revenue from operations of ₹18,118.80 Cr for FY24, driven by a 15% increase in sales volumes. EBITDA and Net Profit grew steadily over the previous year, supported by strategic export expansions and robust domestic demand.",
+  "business": "Manufacture and sale of structural steel tubes and tubular construction products.",
+  "plants": "Raipur plant, Dubai plant (expanding by 0.2 Mn Ton to nearly half a Mn Ton capacity), and various facilities across India.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹18,118.80 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹16,165.95 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹1,267.04 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹1,068.73 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹732.44 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹641.86 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Structural Steel Tubes",
+    "comment": "Core operations involving value-added steel tubular products."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Export market presence",
+    "target": "Enhance export market presence over the next one or two years"
+   }
+  ],
+  "launches": [
+   "Establishing warehouses in Liverpool, Houston, and Melbourne"
+  ],
+  "exits": [],
+  "capex": "₹3.6 billion",
+  "orderBook": "",
+  "demand": "Robust domestic and international demand, contributing to a 15% increase in sales volumes",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Sub-optimal EBITDA generation at the Raipur plant"
+  ],
+  "themes": [
+   "Export growth",
+   "Capacity expansion",
+   "Value-added sales"
+  ]
+ }
+}

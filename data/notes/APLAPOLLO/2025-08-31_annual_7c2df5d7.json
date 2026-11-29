@@ -1,0 +1,70 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27576_APLAPOLLO_2024_2025_A_22082025161914.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27576_APLAPOLLO_2024_2025_A_22082025161914.pdf",
+ "note": {
+  "summary": "APLAPOLLO is a capital goods company primarily engaged in manufacturing structural steel tubes and value-added steel products. During FY25, the company navigated a challenging economic environment marked by moderated manufacturing growth and global trade tensions. Key subsidiaries include Apollo Metalex Limited, Blue Ocean Projects Private Limited, APL Apollo Building Products Limited, APL Apollo Mart Limited, and A P L Apollo Tubes Company LLC.",
+  "business": "Manufacturing of structural steel tubes, pipes, and value-added steel products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,430 Cr",
+    "period": "Q3/FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹350 Cr",
+    "period": "Q3/FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹220 Cr",
+    "period": "Q3/FY25"
+   },
+   {
+    "metric": "Consolidated Profit after tax",
+    "value": "₹757.06 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Value-added products",
+    "comment": "Accounted for 56% of sales mix in Q3/FY25, targeted to reach 70% by FY28."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Proportion of value-added products in sales volume",
+    "target": "70% by FY28"
+   },
+   {
+    "item": "Blended EBITDA per Ton",
+    "target": "₹5,000 to ₹7,000 by FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Domestic demand subject to potential pressure from US tariff hikes and global trade tensions.",
+  "margins": "Blended EBITDA per Ton at ₹4,173 in Q3/FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Increases in trade tariffs imposed by the United States restraining India's exports",
+   "Depressed domestic demand and reduced net external demand",
+   "Global deceleration exacerbated by trade tensions"
+  ],
+  "themes": [
+   "Value-added product expansion",
+   "Capacity and EBITDA growth"
+  ]
+ }
+}

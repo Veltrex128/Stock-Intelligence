@@ -193,6 +193,47 @@
   "file": "AIAENG"
  },
  {
+  "symbol": "APLAPOLLO",
+  "industry": "Capital Goods",
+  "name": "APL Apollo Tubes Limited",
+  "oneLiner": "India's leading branded structural steel tube manufacturer producing structural steel tubes, hollow sections, roofing, and value-added steel products.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong Cash Position",
+    "kind": "pos"
+   },
+   {
+    "t": "Value-Added Products",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Middle East Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Domestic Steel Shortage",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795980071497,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "APLAPOLLO"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

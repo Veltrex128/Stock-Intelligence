@@ -1,0 +1,397 @@
+{
+ "symbol": "APLAPOLLO",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980071497,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_29102026202018_Covering_Letter.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_26102026125000_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_26102026125230_Press_Release.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30495_APLAPOLLO_2025_2026_A_19011967_21082026171056.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_05082026151121_Covering_Letter.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-01",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_01082026150810_Press_Release.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27576_APLAPOLLO_2024_2025_A_22082025161914.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25358_APLAPOLLO_2023_2024_31082024111529.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APLAPOLLO",
+  "name": "APL Apollo Tubes Limited",
+  "sector": "Capital Goods · Industrial Products",
+  "oneLiner": "India's leading branded structural steel tube manufacturer producing structural steel tubes, hollow sections, roofing, and value-added steel products.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Sales Volume",
+    "value": "963k Ton",
+    "sub": "Up 13% YoY"
+   },
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹7,002 Cr",
+    "sub": "Strong quarterly top-line"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹578 Cr",
+    "sub": "EBITDA per ton at ₹5,999"
+   },
+   {
+    "label": "Q2 FY27 Net Profit",
+    "value": "₹382 Cr",
+    "sub": "Up 27% YoY"
+   },
+   {
+    "label": "Cash on Books",
+    "value": "₹1,600 Cr",
+    "sub": "As of September 2026"
+   }
+  ],
+  "model": {
+   "summary": "APL Apollo Tubes is the world's largest structural steel tube maker, leveraging a robust distribution network of over 50,000 retailers and 200,000 fabricators. The company generates revenue by manufacturing and selling high-margin branded structural steel tubes, roofing materials, and value-added products like doorframes and fences. Backed by a strong cash position and expanding manufacturing capacities across India and the UAE, the company operates an asset-light, capital-disciplined growth model.",
+   "howMoney": "The company monetizes its dominant market share (60-65%) through volume-driven sales of structural steel tubes and value-added products, sustaining healthy EBITDA per ton spreads.",
+   "customers": "200,000+ Fabricators, 50,000+ Retailers, infrastructure projects, housing, and commercial sectors.",
+   "moat": "Unmatched brand equity (APL Apollo and SG Premium brands), massive pan-India distribution footprint, scale advantages, and continuous shift toward high-margin value-added products."
+  },
+  "segments": [
+   {
+    "name": "APL Apollo Brand",
+    "offerings": "Standard structural steel tubes and hollow sections",
+    "sharePct": 80,
+    "trend": "up",
+    "note": "Core volume driver, recorded 774,751 tons in Q2 FY27"
+   },
+   {
+    "name": "Roofing Products",
+    "offerings": "Roofing sheets and allied building products",
+    "sharePct": 14,
+    "trend": "up",
+    "note": "Contributed 135,255 tons in Q2 FY27"
+   },
+   {
+    "name": "SG Premium Brand",
+    "offerings": "Premium structural steel and specialized tubes",
+    "sharePct": 3,
+    "trend": "up",
+    "note": "Contributed 26,910 tons in Q2 FY27"
+   },
+   {
+    "name": "UAE Operations",
+    "offerings": "Structural tubes and steel products manufactured overseas",
+    "sharePct": 3,
+    "trend": "down",
+    "note": "Contributed 26,227 tons in Q2 FY27; impacted by regional disruptions"
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procuring steel coils and raw steel",
+    "role": "partner",
+    "players": "Steel Coils suppliers, domestic primary and secondary steel mills"
+   },
+   {
+    "stage": "Manufacturing & Processing",
+    "what": "Forming structural steel tubes, hollow sections, roofing products, and value-added items (doorframes, fences, planks, handrails)",
+    "role": "in-house",
+    "players": "APL Apollo (11 manufacturing facilities including Gorakhpur, Siliguri, New Raipur, Malur, and Dubai)"
+   },
+   {
+    "stage": "Quality Control & Branding",
+    "what": "Ensuring SKU standards across 5,000+ products under APL Apollo and SG Premium brands",
+    "role": "in-house",
+    "players": "APL Apollo internal QA teams"
+   },
+   {
+    "stage": "Distribution & Warehousing",
+    "what": "Logistics and warehousing for domestic and international markets",
+    "role": "in-house",
+    "players": "APL Apollo Mart Limited, international warehouses in Liverpool, Houston, and Melbourne"
+   },
+   {
+    "stage": "Retail & Fabrication",
+    "what": "Final distribution and fabrication for construction and industrial usage",
+    "role": "partner",
+    "players": "50,000+ Retailers and 200,000+ Fabricators"
+   },
+   {
+    "stage": "End Consumer",
+    "what": "Utilization in housing (50%), commercial/industrial (25%), and infrastructure applications",
+    "role": "not present",
+    "players": "Retail homeowners, infrastructure developers, commercial builders"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel Coils manufacturers",
+    "Primary and secondary steel mills"
+   ],
+   "customers": [
+    "200,000+ Fabricators",
+    "50,000+ Retailers",
+    "Infrastructure and housing developers"
+   ],
+   "competitors": [
+    {
+     "name": "Smaller & regional players",
+     "note": "Fragmented local steel tube manufacturers"
+    },
+    {
+     "name": "Sponge iron pipe manufacturers",
+     "note": "Unorganized sector competitors"
+    },
+    {
+     "name": "Lloyd Steel, AM/NS, JSW, Tata, JSPL, JSL",
+     "note": "Large integrated steel players"
+    }
+   ],
+   "partners": [
+    "Apollo Metalex Limited",
+    "Blue Ocean Projects Private Limited",
+    "APL Apollo Building Products Limited",
+    "APL Apollo Mart Limited",
+    "A P L Apollo Tubes Company LLC"
+   ],
+   "regulators": [
+    "Ministry of Steel",
+    "SEBI",
+    "National Stock Exchange (NSE)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong Cash Position",
+    "kind": "pos"
+   },
+   {
+    "t": "Value-Added Products",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Middle East Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Domestic Steel Shortage",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 18118.8,
+    "ebitda": 1267.0,
+    "pat": 732.4,
+    "ebitdaMargin": 7.0,
+    "highlights": [
+     "15% increase in sales volumes driven by robust domestic and international demand",
+     "Export expansion with new warehouses established in Liverpool, Houston, and Melbourne",
+     "Capacity expansion continued across Raipur and Dubai plants"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 20600.0,
+    "ebitda": 1200.0,
+    "pat": 757.1,
+    "ebitdaMargin": 5.8,
+    "highlights": [
+     "Navigated challenging economic environment marked by moderated manufacturing growth and global trade tensions",
+     "Value-added products accounted for 56% of sales mix in Q3 FY25",
+     "Guided for 70% value-added products and blended EBITDA per ton of ₹5,000 to ₹7,000 by FY28"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 23080.0,
+    "ebitda": 1800.0,
+    "pat": 1200.0,
+    "ebitdaMargin": 7.8,
+    "highlights": [
+     "Achieved record sales volume of 3.5 Mn Ton",
+     "Market share expanded to 55%-65%",
+     "ROCE improved to 37.3% with zero net working capital days and growing net cash"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Focus on general structural steel tubes and export expansion via overseas warehouses",
+    "to": "De-commoditization and aggressive scale-up of value-added products and roofing sheets",
+    "why": "To sustain margins, cushion against plain structural steel softness, and achieve a 75%-80% value-added product share"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Overseas Warehouses",
+    "detail": "Established warehouses in Liverpool, Houston, and Melbourne to enhance export presence"
+   },
+   {
+    "fy": "FY27",
+    "item": "Readymade Doorframe, Fence, Plank, Hand rails",
+    "detail": "Value-added products launched under the Steel for Green Concept"
+   },
+   {
+    "fy": "FY27",
+    "item": "Narrow and thicker color coated galvanized sheets",
+    "detail": "Specialized roofing and coated sheets"
+   },
+   {
+    "fy": "FY27",
+    "item": "1000 by 1000 structural tubes",
+    "detail": "Heavy structural tubes for large infrastructure projects"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "APL Apollo Brand and Roofing Products",
+    "why": "Contribute almost 92%-93% to total volume, driving superior volume growth and high margins"
+   },
+   {
+    "item": "Value-Added Products Mix",
+    "why": "Cushions demand softness in plain structural tubes and drives EBITDA per ton stability"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "UAE / Middle East Operations",
+    "why": "Impacted by ongoing geopolitical disruptions and regional conflict"
+   },
+   {
+    "item": "Plain Structural Tubes",
+    "why": "Faced periodic demand softness and vulnerability to commodity price swings"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Volume Growth",
+    "said": "Targeting 15% to 20% y-o-y volume growth backed by strong housing and infrastructure demand",
+    "status": "recurring"
+   },
+   {
+    "theme": "Margin Expansion",
+    "said": "Sustaining EBITDA per ton around ₹6,000 via cessation of non-profitable business and operational efficiencies",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity Expansion",
+    "said": "Expanding total capacity to 8 Mn tons by FY28 across greenfield, brownfield (Gorakhpur, Siliguri, Malur), and debottlenecking",
+    "status": "recurring"
+   },
+   {
+    "theme": "Steel for Green / ESG",
+    "said": "Promoting decarbonization, net zero targets, and sustainable structural steel applications",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Absolute EBITDA growth for FY27",
+    "target": "20% growth by March 2027 fiscal",
+    "delivery": "pending"
+   },
+   {
+    "item": "Volume growth for Apollo brand and roofing products",
+    "target": "15%-20% y-o-y growth",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹200 Cr to ₹300 Cr planned for FY27 capacity expansions, fully funded from internal accruals",
+   "balanceSheet": "Robust net cash position with cash on books increasing to ₹1,600 Cr by September 2026 and zero net working capital days",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "EBITDA per ton",
+    "why": "Indicator of pricing power and product mix shift towards value-added SKUs (targeted around ₹5,000-₹6,000)"
+   },
+   {
+    "metric": "Share of value-added products",
+    "why": "Aimed to reach 75%-80% by December 2027 to insulate against commodity volatility"
+   },
+   {
+    "metric": "Capacity expansion execution",
+    "why": "Tracking progress towards the 8 Mn Ton target by FY28 via Gorakhpur, Siliguri, and Malur plants"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical disruptions in the UAE and Middle East affecting regional operations and exports",
+    "sev": "high"
+   },
+   {
+    "risk": "High swings in raw material prices and domestic steel shortages",
+    "sev": "med"
+   },
+   {
+    "risk": "Disruptions in container trade impacting international shipments",
+    "sev": "med"
+   }
+  ],
+  "bull": "World-class market leadership with 55-65% market share, strong balance sheet with ₹1,600 Cr cash, robust ROCE (~39.7%), and a clear roadmap to 8 Mn tons capacity by FY28 driven by high-margin value-added products and government infrastructure spending.",
+  "bear": "Vulnerability to raw material price volatility, geopolitical instability in the Middle East disrupting overseas units, and potential risks from primary-secondary steel pricing gaps and container trade logjams.",
+  "basis": "This report was built by an AI model from 8 filings comprising annual reports, earnings presentations, press releases, and conference call transcripts.",
+  "confidence": "high"
+ }
+}

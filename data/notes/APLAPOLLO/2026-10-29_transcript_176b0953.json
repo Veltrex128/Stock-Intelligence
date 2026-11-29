@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106835298",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_29102026202018_Covering_Letter.pdf",
+ "note": {
+  "summary": "APL Apollo delivered its best quarter in Q2 FY27 in terms of sales volume (960,000 tons), EBITDA, and net profit, despite disruptions in UAE/Middle East operations, raw material price swings, domestic steel shortages, and container trade issues. The company focused on high-margin core strengths like the brand APL Apollo and roofing products, achieving a sustainable EBITDA per ton of ₹6,000. Cash on books increased to ₹1,600 Cr by September 2026, and the company remains on track for its 20% absolute EBITDA growth guidance for FY27.",
+  "business": "Manufacturer of structural steel tubes, structural steel products, and roofing products.",
+  "plants": "Targeting 7 million ton of greenfield plus brownfield capacity, plus 1 million ton of de-bottlenecking capacity in the next two years.",
+  "numbers": [
+   {
+    "metric": "Sales Volume",
+    "value": "960,000 tons",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA per ton",
+    "value": "₹6,000",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash on books",
+    "value": "₹1,600 Cr",
+    "period": "September 2026"
+   },
+   {
+    "metric": "Cash on books",
+    "value": "₹1,400 Cr",
+    "period": "June quarter"
+   },
+   {
+    "metric": "Free cash flow generation target",
+    "value": "Surpass ₹1,300 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing",
+    "comment": "Accounts for 50% of application"
+   },
+   {
+    "name": "Commercial and Industrial",
+    "comment": "Accounts for 25% of application"
+   },
+   {
+    "name": "Other Industrial Applications",
+    "comment": "Accounts for 25% of application"
+   },
+   {
+    "name": "Apollo Brand and Roofing Products",
+    "comment": "Contribute almost 92%-93% to total volume; driving superior volume growth and margins"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Absolute EBITDA growth",
+    "target": "20% growth by March 2027 fiscal"
+   },
+   {
+    "item": "Volume growth for Apollo brand and roofing products",
+    "target": "15%-20% y-o-y growth"
+   },
+   {
+    "item": "Capacity expansion",
+    "target": "7 million ton greenfield plus brownfield capacity plus 1 million ton de-bottlenecking in the next two years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹200 Cr to ₹300 Cr",
+  "orderBook": "",
+  "demand": "Demand remains intact in housing and core categories; domestic steel shortage and Middle East/UAE disruptions impacted low-margin and export volumes.",
+  "margins": "EBITDA per ton sustained at ₹6,000 due to cessation of non-profitable business, additional capacity for roofing products, and operational efficiencies/innovation.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "UAE operations disrupted due to ongoing Middle East disruption",
+   "High swings in raw material prices",
+   "Shortage of steel in domestic markets",
+   "Disruption in container trade for export sales"
+  ],
+  "themes": [
+   "Volume Growth",
+   "Margin Expansion",
+   "Capacity Expansion",
+   "Cash Generation"
+  ]
+ }
+}

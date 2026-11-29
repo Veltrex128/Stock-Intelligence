@@ -1,0 +1,113 @@
+{
+ "v": 3,
+ "key": "seq:106828227",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_26102026125230_Press_Release.pdf",
+ "note": {
+  "summary": "APL Apollo Tubes reported its strongest-ever quarterly performance in Q2 FY27, with sales volumes, EBITDA, and PAT growing 13%, 29%, and 27% YoY, respectively. The company maintains a strong net cash position and robust return ratios, expecting an even better performance in the second half of the fiscal year driven by infrastructure demand.",
+  "business": "India’s leading branded structural steel tube company, manufacturing structural steel tubes, roofing products, and value-added steel products.",
+  "plants": "11 manufacturing facilities including units at Gorakhpur, Siliguri, New Raipur, Malur, and Dubai; total capacity of 5 Mn Ton expanding to 8 Mn Ton by FY28.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Sales Volume",
+    "value": "963k Ton",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹7,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹580 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA/ton",
+    "value": "₹5,999",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Net Profit",
+    "value": "₹382 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹12,610 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹990 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Net Profit",
+    "value": "₹650 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 ROCE",
+    "value": "39.7%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 ROE",
+    "value": "27.7%",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "APL Apollo Brand",
+    "comment": "774,751 tons in Q2 FY27"
+   },
+   {
+    "name": "SG Premium Brand",
+    "comment": "26,910 tons in Q2 FY27"
+   },
+   {
+    "name": "UAE Operations",
+    "comment": "26,227 tons in Q2 FY27"
+   },
+   {
+    "name": "Roofing Products",
+    "comment": "135,255 tons in Q2 FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "2HFY27 Performance",
+    "target": "Expected to perform better than 1HFY27"
+   },
+   {
+    "item": "Capacity Expansion",
+    "target": "8 Mn Ton total capacity by FY28 (Greenfield & Brownfield in East (Gorakhpur, Siliguri), South (Malur), Western coastal area, plus debottlenecking)"
+   }
+  ],
+  "launches": [
+   "Readymade Doorframe, Fence, Plank and Hand rails as Steel for Green Concept",
+   "Narrow and thicker color coated galvanized sheets"
+  ],
+  "exits": [],
+  "capex": "Capacity expansion plan on track to reach 8 Mn Ton by FY28 through greenfield, brownfield, debottlenecking, and plant modernization.",
+  "orderBook": "",
+  "demand": "Expected to improve over coming quarters, supported by higher government budget allocations for the infrastructure sector.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Steel for Green",
+   "Decarbonization",
+   "ESG Goals",
+   "Net Zero"
+  ]
+ }
+}

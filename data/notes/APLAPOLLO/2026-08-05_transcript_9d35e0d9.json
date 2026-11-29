@@ -1,0 +1,95 @@
+{
+ "v": 3,
+ "key": "seq:106726289",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_05082026151121_Covering_Letter.pdf",
+ "note": {
+  "summary": "APLAPOLLO reported a mixed Q1 FY27 with volumes below expectations at 745,000 tons due to UAE geopolitical issues, but profitability remained better than expected. Management guided for 15% to 20% volume growth and over 20% absolute EBITDA growth for FY27, with EBITDA spreads expected to stay in the range of ₹5,000 to ₹5,500 per ton. The company plans to expand capacity by 2 million tons over the next two and a half years plus 1 million tons via debottlenecking, targeting 75% to 80% share of value-added products.",
+  "business": "Manufacturer of structural steel tubes and value-added steel products.",
+  "plants": "Gorakhpur (200,000-ton plant), Siliguri (300,000-ton plant), New Malur (1-million-ton plant), and a planned 0.5-million-ton plant in Maharashtra or North Karnataka.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 volume",
+    "value": "745,000 tons",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA spreads",
+    "value": "₹5,000 to ₹5,500 per ton",
+    "period": "FY27"
+   },
+   {
+    "metric": "Full year absolute EBITDA growth",
+    "value": "20%",
+    "period": "FY27"
+   },
+   {
+    "metric": "Volume growth guidance",
+    "value": "15% to 20%",
+    "period": "FY27"
+   },
+   {
+    "metric": "July volume growth",
+    "value": "20% month-on-month",
+    "period": "July"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Value-added products",
+    "comment": "Currently at 65% share, targeted to increase to 75%-80% by December 2027 with new capacities like the Malur plant."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume growth",
+    "target": "15% to 20% for FY27"
+   },
+   {
+    "item": "Absolute EBITDA growth",
+    "target": "20% and above for FY27"
+   },
+   {
+    "item": "EBITDA spreads",
+    "target": "₹5,000 to ₹5,500 per ton for FY27"
+   },
+   {
+    "item": "Market share",
+    "target": "Maintain 60% to 65% market share"
+   }
+  ],
+  "launches": [
+   "1000 by 1000 structural tubes"
+  ],
+  "exits": [],
+  "capex": "2-million-ton plant capacity over the next two and a half years plus 1 million ton through debottlenecking (total 3 million tons new capacity)",
+  "orderBook": "",
+  "demand": "Local demand is strong, though impacted temporarily by dealer destocking and restocking cycles.",
+  "margins": "EBITDA spreads expected between ₹5,000 and ₹5,500 per ton for FY27.",
+  "customers": [],
+  "competitors": [
+   "Lloyd Steel",
+   "AM/NS",
+   "JSW",
+   "Tata",
+   "JSPL",
+   "JSL"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situations in UAE affecting operations",
+   "Steel price volatility",
+   "Gap between primary and secondary steel pricing",
+   "High container prices affecting exports from India"
+  ],
+  "themes": [
+   "De-commoditization",
+   "Capacity Expansion",
+   "Value-added Products Growth",
+   "Volume Recovery"
+  ]
+ }
+}

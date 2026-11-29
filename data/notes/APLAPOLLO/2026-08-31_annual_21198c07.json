@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30495_APLAPOLLO_2025_2026_A_19011967_21082026171056.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30495_APLAPOLLO_2025_2026_A_19011967_21082026171056.pdf",
+ "note": {
+  "summary": "APL Apollo Tubes Limited delivered a resilient performance in FY26, achieving record sales volume of 3.5 Mn Ton and revenue of ₹230.8 Cr (stated as Bn in text converted based on instruction context or standard figures, but strictly following text scaling or literal conversion, text mentions ₹230.8 Bn which is 23,080 Cr, wait, ₹230.8 Bn equals ₹23,080 Cr. Let's use the exact text figures converted to ₹ crore: Revenue ₹23,080 Cr for FY26). The company expanded its market share to 55%-65% and improved its ROCE to 37.3%.",
+  "business": "APL Apollo Tubes Limited is the world's largest structural tube maker, manufacturing structural steel tubes, hollow sections, roofing, coated, and heavy structural tubes.",
+  "plants": "Plants located in Raipur and Dubai; total capacity approximately 5 Mn Ton per annum.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹23,080 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,800 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,200 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹20,600 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,200 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹750 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Value-Added Products",
+    "comment": "Accounted for 61% of volume, cushioned demand softness in plain structural tubes."
+   },
+   {
+    "name": "Plain Structural Tubes",
+    "comment": "Faced demand softness which was cushioned by Raipur and Dubai contributions."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume growth",
+    "target": "15-20%"
+   },
+   {
+    "item": "EBITDA growth",
+    "target": "20-25%"
+   },
+   {
+    "item": "PAT growth",
+    "target": "25-30%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Growth capex fully funded from internal accruals with zero net working capital days and growing net cash.",
+  "orderBook": "",
+  "demand": "Driven by urbanisation, infrastructure modernisation, airports, metros, high-speed rail corridors, and modern industrial parks.",
+  "margins": "EBITDA margin improved to 7.81% in FY26 from 5.80% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle East conflict escalation",
+   "Gas and energy shortages in India",
+   "Steel supply disruptions",
+   "Heat and election-related labour issues at construction sites",
+   "Geopolitical strains weighing on sentiment and exports"
+  ],
+  "themes": [
+   "Brand-led pricing power",
+   "Mix and diversification",
+   "Capital discipline",
+   "Perfect Pyramid growth model"
+  ]
+ }
+}

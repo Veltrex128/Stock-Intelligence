@@ -419,6 +419,43 @@
   "file": "AARTIIND"
  },
  {
+  "symbol": "AARTIPHARM",
+  "industry": "Healthcare",
+  "name": "Aarti Pharmalabs Limited",
+  "oneLiner": "Aarti Pharmalabs manufactures xanthine derivatives, APIs, intermediates, HPAPIs, and provides small molecule CDMO/CMO services for global healthcare and pharmaceutical sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "CDMO Scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt Increase",
+    "kind": "neu"
+   },
+   {
+    "t": "Working Capital Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical Tensions",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795980761691,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AARTIPHARM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

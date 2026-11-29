@@ -212,5 +212,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:31:20+00:00"
+ },
+ "AARTIPHARM": {
+  "seen": {
+   "seq:106844532": "2026-11-04_transcript_68db6a44.json",
+   "seq:106834043": "2026-10-29_presentation_46353751.json",
+   "seq:106734204": "2026-08-10_presentation_8a63c2f6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf": "2026-08-31_annual_b842df84.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27860_AARTIPHARM_2024_2025_A_7545495_29082025122621.pdf": "2025-08-31_annual_0c11506f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24507_AARTIPHARM_2023_2024_15072024201833.pdf": "2024-08-31_annual_cf645783.json"
+  },
+  "fails": {
+   "seq:106746975": 1
+  },
+  "checked": "2026-11-29T19:32:33+00:00"
  }
 }

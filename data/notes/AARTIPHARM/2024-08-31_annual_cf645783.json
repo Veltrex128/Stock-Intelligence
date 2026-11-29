@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24507_AARTIPHARM_2023_2024_15072024201833.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24507_AARTIPHARM_2023_2024_15072024201833.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs reported a consolidated revenue from operations of ₹1,853 Cr for FY23-24, compared to ₹1,948 Cr for FY22-23. EBITDA reached ₹386 Cr in FY23-24 against ₹344 Cr in FY22-23, while PAT was ₹217 Cr compared to ₹194 Cr in the previous year.",
+  "business": "Manufacture and sale of Active Pharmaceutical Ingredients (APIs), Intermediates, Xanthine Derivatives, and allied products, alongside providing CDMO/CMO services.",
+  "plants": "Atali (greenfield multipurpose plant under construction, expected commissioning end of FY 2024-25); Xanthine derivative units total production capacity planned to increase to 9,000 MT per annum.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,853 Cr",
+    "period": "FY23-24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,948 Cr",
+    "period": "FY22-23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹386 Cr",
+    "period": "FY23-24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹344 Cr",
+    "period": "FY22-23"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹217 Cr",
+    "period": "FY23-24"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹194 Cr",
+    "period": "FY22-23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "API & Intermediates",
+    "comment": "Accounted for 36.1% of revenue mix segment-wise"
+   },
+   {
+    "name": "Xanthine Derivatives & Allied Products",
+    "comment": "Accounted for 52.6% of revenue mix segment-wise"
+   },
+   {
+    "name": "CDMO/CMO",
+    "comment": "Accounted for 11.3% of revenue mix segment-wise"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA growth",
+    "target": "approximately 10-12% in FY 2024-25 and 15%+ over next 2-3 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹199 Cr for FY 2023-24 (compared to ₹119 Cr in FY 2022-23)",
+  "orderBook": "",
+  "demand": "Impressive prospects for API, Intermediates, and Xanthine segments; strong growth expected in CDMO/CMO segment",
+  "margins": "EBITDA margin 20.8% in FY 2023-24 compared to 17.6% in FY 2022-23",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw Material Risk: Unavailability or limited availability of raw materials and/or price volatility"
+  ],
+  "themes": [
+   "CDMO/CMO growth",
+   "Capacity expansion in Xanthine",
+   "Greenfield project at Atali"
+  ]
+ }
+}

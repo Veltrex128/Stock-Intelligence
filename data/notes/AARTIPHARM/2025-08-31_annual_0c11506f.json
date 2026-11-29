@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27860_AARTIPHARM_2024_2025_A_7545495_29082025122621.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27860_AARTIPHARM_2024_2025_A_7545495_29082025122621.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs Limited reported a consolidated revenue from operations of ₹2,115.07 Cr for FY25, representing a 14.2% YoY growth compared to ₹1,852.61 Cr in FY24. EBITDA reached ₹464.40 Cr with a profit after tax of ₹272.40 Cr, driven by lower raw material prices and effective cost-saving initiatives.",
+  "business": "The company operates in the healthcare sector, focusing on Active Pharmaceutical Ingredients (APIs), intermediates, Xanthine derivatives, and allied products, alongside providing Contract Development and Manufacturing Organisation (CDMO/CMO) services.",
+  "plants": "World-scale capacity in Xanthine Derivatives.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,115.07 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,852.61 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹464.40 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹386.00 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹272.40 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹216.90 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Xanthine Derivatives & Allied Products",
+    "comment": "Contributed 43.5% of FY24-25 revenue; reinforced market-leading position despite pricing pressure."
+   },
+   {
+    "name": "API & Intermediates",
+    "comment": "Recorded highest ever sales with ~30% growth, contributing 43.6% of FY24-25 revenue."
+   },
+   {
+    "name": "CDMO/CMO",
+    "comment": "Contributed 12.9% of FY24-25 revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA growth",
+    "target": "~12% to 15% in FY 2025-26"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹391 Cr",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin of 21.96% and PAT margin of 12.88% for FY24-25",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supplier Environmental Assessment Risk: Suppliers operating without adequate environmental controls pose reputational and regulatory risks."
+  ],
+  "themes": []
+ }
+}

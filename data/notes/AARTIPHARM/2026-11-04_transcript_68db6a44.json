@@ -1,0 +1,109 @@
+{
+ "v": 3,
+ "key": "seq:106844532",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIPHARMA_04112026162451_AARTIPHARM_0411signed.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs reported its highest-ever quarterly revenue of ₹613 Cr for Q2 FY27, up 47% Y-o-Y, driven by strong performances in xanthine derivatives, APIs, and the CDMO/CMO segment. EBITDA rose 84% Y-o-Y to ₹136 Cr with margins at 22.2%, while the company maintains its guidance for 40% to 50% revenue growth in the CDMO segment and targets a total capex of ₹350 Cr to ₹400 Cr for the year.",
+  "business": "The company manufactures xanthine derivatives, APIs, intermediates, and provides CDMO/CMO services for healthcare and pharmaceutical sectors.",
+  "plants": "Atali plant, steroid block of API plant",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹613 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Revenue",
+    "value": "₹417 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹136 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹74 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Profit After Tax (PAT)",
+    "value": "₹66 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Profit After Tax (PAT)",
+    "value": "₹24 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA Margin",
+    "value": "22.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA Margin",
+    "value": "17.7%",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Short-term borrowings",
+    "value": "₹650 Cr - ₹660 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Xanthine derivatives and allied products",
+    "comment": "Contributed 50% of turnover; volume split was 62% beverages and 38% others; export sales 59% and local sales 41%."
+   },
+   {
+    "name": "API and intermediate business",
+    "comment": "Contributed 30% of turnover; sub-segment breakup: 57% regulated market, 33% ROW market, 10% non-regulated market."
+   },
+   {
+    "name": "CDMO/CMO",
+    "comment": "Contributed 13% of revenue; working with 23 customers and 59 active projects (39 commercial, 20 development)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "CDMO revenue growth over last year",
+    "target": "40% to 50%"
+   },
+   {
+    "item": "Total capex for FY27",
+    "target": "₹350 Cr to ₹400 Cr"
+   },
+   {
+    "item": "API and intermediate business annual growth",
+    "target": "10% to 15%"
+   }
+  ],
+  "launches": [
+   "Obicetrapib"
+  ],
+  "exits": [],
+  "capex": "₹350 Cr to ₹400 Cr for the year",
+  "orderBook": "",
+  "demand": "Strong momentum with volume-driven growth in APIs and xanthine derivatives.",
+  "margins": "EBITDA margins remained healthy at 22.2% in Q2 FY27 compared to 17.7% last year.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical turmoil causing elevated raw material costs"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "CDMO scaling",
+   "Working capital management",
+   "Debt increase"
+  ]
+ }
+}

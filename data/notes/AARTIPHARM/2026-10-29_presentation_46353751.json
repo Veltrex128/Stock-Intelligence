@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106834043",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIPHARMA_29102026133148_AARTIPHARM_2910signed.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs Limited reported its Q2 FY27 and H1 FY27 financial results, highlighting steady operational revenue growth and margin performance. Groundbreaking has been completed, with management targeting a 15-18% revenue and EBITDA CAGR over the next 3-4 years.",
+  "business": "Healthcare and pharmaceutical products manufacturing.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Q2-FY27 Operational Revenue (Standalone)",
+    "value": "₹612.6 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "Q2-FY27 EBITDA (Standalone)",
+    "value": "₹135.8 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "Q2-FY27 PAT (Standalone)",
+    "value": "₹65.8 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "H1-FY27 Operational Revenue (Standalone)",
+    "value": "₹1,147.2 Cr",
+    "period": "H1-FY27"
+   },
+   {
+    "metric": "H1-FY27 EBITDA (Standalone)",
+    "value": "₹268.5 Cr",
+    "period": "H1-FY27"
+   },
+   {
+    "metric": "H1-FY27 PAT (Standalone)",
+    "value": "₹137.1 Cr",
+    "period": "H1-FY27"
+   },
+   {
+    "metric": "Q2-FY27 Operational Revenue (Consolidated)",
+    "value": "₹610.5 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "Q2-FY27 EBITDA (Consolidated)",
+    "value": "₹134.6 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "Q2-FY27 PAT (Consolidated)",
+    "value": "₹71.5 Cr",
+    "period": "Q2-FY27"
+   },
+   {
+    "metric": "H1-FY27 Operational Revenue (Consolidated)",
+    "value": "₹1,146.2 Cr",
+    "period": "H1-FY27"
+   },
+   {
+    "metric": "H1-FY27 EBITDA (Consolidated)",
+    "value": "₹267.3 Cr",
+    "period": "H1-FY27"
+   },
+   {
+    "metric": "H1-FY27 PAT (Consolidated)",
+    "value": "₹147.6 Cr",
+    "period": "H1-FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Revenue & EBITDA CAGR",
+    "target": "15-18% Over the Next 3-4 Years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Q2-FY27 Standalone EBITDA Margin 22.17%, PAT Margin 10.74%. Consolidated EBITDA Margin 22.05%, PAT Margin 11.71%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ganesh Polychem Limited"
+  ],
+  "risks": [],
+  "themes": []
+ }
+}

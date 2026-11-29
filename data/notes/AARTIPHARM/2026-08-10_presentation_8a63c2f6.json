@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106734204",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIPHARMA_10082026131826_AARTIPHARMsigned.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs reported Q1 FY27 consolidated operational revenue of ₹535.8 Cr and PAT of ₹76.1 Cr. The company is expanding capacities, including a debottlenecking shutdown at Unit 4 and planned brownfield capex at Atali Block 2, while targeting a 15-18% Revenue and EBITDA CAGR over the next 3-4 years.",
+  "business": "Specialized player in the development and manufacturing of HPAPIs, APIs, intermediates, xanthine derivatives, and small molecule CDMO/CMO services catering to oncology, corticosteroids, cytotoxic medicines, and other therapeutic segments.",
+  "plants": "1,500+ KL multipurpose reactor capacity (fungible) and 14 API finished lines; Unit 4 Steroid API Block; Unit 7, Atali, Gujarat (planned Atali Block 2 with ~405 KL capacity).",
+  "numbers": [
+   {
+    "metric": "Q1-FY27 Consolidated Operational Revenue",
+    "value": "₹535.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1-FY27 Consolidated EBITDA",
+    "value": "₹132.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1-FY27 Consolidated PAT",
+    "value": "₹76.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1-FY27 Standalone Operational Revenue",
+    "value": "₹534.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1-FY27 Standalone EBITDA",
+    "value": "₹132.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1-FY27 Standalone PAT",
+    "value": "₹71.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY26 Capex",
+    "value": "₹400 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Atali Block 2 Estimated Investment",
+    "value": "₹149 Cr",
+    "period": "H2FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Xanthine Derivatives",
+    "comment": "Accounted for 57% of revenue breakup in Q1FY27"
+   },
+   {
+    "name": "API / Intermediates",
+    "comment": "Accounted for 30% of revenue breakup in Q1FY27"
+   },
+   {
+    "name": "CDMO / CMO",
+    "comment": "Accounted for 7% of revenue breakup in Q1FY27"
+   },
+   {
+    "name": "Others",
+    "comment": "Accounted for 6% of revenue breakup in Q1FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue & EBITDA CAGR",
+    "target": "15-18% over the next 3-4 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "FY26 capex reached ~₹400 Cr; FY27 outlook expected at similar levels; Atali Block 2 estimated investment of ₹149 crores with groundbreaking planned in Q3FY27 and commercialization by H2FY28.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Q1-FY27 Consolidated EBITDA Margin was 24.75% and PAT Margin was 14.20%. Standalone EBITDA Margin was 24.82% and PAT Margin was 13.34%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ganesh Polychem Limited"
+  ],
+  "risks": [
+   "Geopolitical tension keeping raw material prices at elevated levels"
+  ],
+  "themes": [
+   "CDMO & CMO Expansion",
+   "TIDES (Peptides & Oligonucleotides) R&D Investment"
+  ]
+ }
+}

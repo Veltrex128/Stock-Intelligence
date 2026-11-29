@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30818_AARTIPHARM_2025_2026_A_26708601_29082026150758.pdf",
+ "note": {
+  "summary": "Aarti Pharmalabs Limited is a specialized player in pharmaceuticals, developing and manufacturing HPAPIs, Xanthine derivatives, and offering CDMO/CMO services. For FY26, the company reported consolidated revenue from operations of ₹1,819.44 Cr, EBITDA of ₹402.40 Cr, and Profit After Tax of ₹174.71 Cr.",
+  "business": "Development and manufacturing of HPAPIs (catering to oncology, corticosteroids, and cytotoxic medicines), Xanthine derivatives and allied products, intermediates, and provision of CDMO/CMO services.",
+  "plants": "Two dedicated plants for Xanthine derivatives at Tarapur, Maharashtra, with a combined capacity of 6,000+ MTPA (expansion underway to 9,000 MTPA); Greenfield facility at Atali, Gujarat, with capacity of ~450 KL for Block 1 focused on intermediates and CDMO/CMO.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹1,819.44 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹2,115.08 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹402.40 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹464.40 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹174.71 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹272.40 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹1,798.00 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharmaceuticals (Xanthine Derivatives and Allied Products, API and Intermediates, CDMO/CMO)",
+    "comment": "The group operates in a single reportable segment which is Pharmaceuticals."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Estimated investment of ₹400 Crores for the Atali Greenfield Project, Gujarat.",
+  "orderBook": "",
+  "demand": "End-use across cola drinks, energy drinks, pharmaceuticals, and nutraceuticals.",
+  "margins": "EBITDA margin of 22.12% and PAT margin of 9.60% for FY26.",
+  "customers": [],
+  "competitors": [
+   "Domestic and global players"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Competition Risk",
+   "Raw Material Risk",
+   "Market Risk (Interest rate, currency, and other price risk)",
+   "Geopolitical instability, trade-related tensions, and potential volatility in financial markets"
+  ],
+  "themes": [
+   "Xanthine Derivatives",
+   "CDMO/CMO",
+   "HPAPI",
+   "Capacity Expansion"
+  ]
+ }
+}

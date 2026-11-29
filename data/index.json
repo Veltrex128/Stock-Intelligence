@@ -2926,6 +2926,43 @@
   "file": "BEML"
  },
  {
+  "symbol": "BLS",
+  "industry": "Consumer Services",
+  "name": "BLS International Services Limited",
+  "oneLiner": "Global tech-enabled services partner for governments and citizens, providing visa, consular, e-governance, and digital financial inclusion services.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset-light Model",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Revenue Mix Shift",
+    "kind": "neu"
+   },
+   {
+    "t": "Inorganic Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Volatility",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795993325610,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BLS"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

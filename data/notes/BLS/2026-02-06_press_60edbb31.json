@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "seq:106523507",
+ "kind": "press",
+ "q": "Q3 FY26",
+ "filed": "2026-02-06",
+ "url": "https://nsearchives.nseindia.in/corporate/BLS_06022026144425_Press_Release.pdf",
+ "note": {
+  "summary": "BLS International reported strong Q3 FY26 performance with a 43.6% YoY revenue growth to ₹736.5 Cr and a 33.1% YoY increase in PAT to ₹170.2 Cr. The company achieved nearly its full-year FY25 financial performance within the first nine months of FY26, driven by contract wins and the consolidation of Aadifidelis Solutions.",
+  "business": "A global tech-enabled services partner for governments and citizens, providing visa, passport, consular, citizen, e-governance, attestation, biometric, and retail services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹736.5 Cr",
+    "period": "Q3 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹198 Cr",
+    "period": "Q3 FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹170.2 Cr",
+    "period": "Q3 FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,183.7 Cr",
+    "period": "9M FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "comment": "Revenue grew 19.6% YoY to ₹449.3 Cr, with EBITDA margins expanding to 40.1%."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Revenue grew 109.3% YoY to ₹287.2 Cr, driven by the consolidation of Aadifidelis Solutions."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Visa application counts increased by 17.7% YoY in Q3 FY26; Business Correspondent segment GTV exceeded ₹27,000 Cr.",
+  "margins": "Q3 FY26 EBITDA margin was 26.9%; Visa & Consular segment EBITDA margin was 40.1%.",
+  "customers": [
+   "Slovak Republic",
+   "High Commission of the Republic of Cyprus",
+   "Ministry of External Affairs (India)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "AI and advanced technology",
+   "Digital public infrastructure",
+   "Self-managed operating model",
+   "Consolidation of acquired businesses"
+  ]
+ }
+}

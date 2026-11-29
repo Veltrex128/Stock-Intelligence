@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106842493",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/BLS_03112026182746_Investor_presentation_signed.pdf",
+ "note": {
+  "summary": "BLS International reported a strong Q2 FY27 performance with consolidated revenue growing 32.0% YoY to ₹973 Cr and EBITDA reaching ₹248 Cr. The company continues to expand its global footprint in visa, consular, and digital services while maintaining a focus on profitable growth through strategic acquisitions.",
+  "business": "BLS International provides global visa, consular, and citizen services, including e-governance, digital services, loan distribution, and business correspondent services.",
+  "plants": "Operates ~2 lakh Citizen Service Centres globally.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹973 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹248 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Visa & Consular Applications",
+    "value": "10.9 Lakh",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular",
+    "comment": "Primary revenue driver, accounting for 62% of revenue in Q2 FY27."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Includes e-governance and business correspondent services, accounting for 38% of revenue in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY30 Revenue Target",
+    "target": "₹6,300 - 6,500 Cr"
+   },
+   {
+    "item": "Annual Revenue Growth",
+    "target": "20 - 25%"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "28 - 30%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong growth in visa applications and digital service adoption.",
+  "margins": "Consolidated EBITDA margin of 25.5% and PAT margin of 20.7% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Local restrictions affecting ROI",
+   "Amortisation of intangible assets",
+   "Changes in revenue mix"
+  ],
+  "themes": [
+   "Digital Transformation",
+   "Global Visa Services",
+   "ESG Integration",
+   "Inorganic Growth"
+  ]
+ }
+}

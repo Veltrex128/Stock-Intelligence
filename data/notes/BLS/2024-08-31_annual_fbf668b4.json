@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25011_BLS_2023_2024_19082024215327.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25011_BLS_2023_2024_19082024215327.pdf",
+ "note": {
+  "summary": "BLS provides visa and consular services and digital services, experiencing growth in both segments during FY24. The company expanded its market positioning through acquisitions and a successful listing on BSE and NSE.",
+  "business": "The company operates in the visa and consular business and provides digital services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,676.8 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,516.2 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹345.7 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹221.0 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹325.6 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹204.3 Cr",
+    "period": "FY23 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa and consular business",
+    "comment": "Revenue increased by 8.1% YoY to ₹1,361.8 Cr in FY24, contributing ~81% to consolidated revenue."
+   },
+   {
+    "name": "Digital services",
+    "comment": "Revenue grew by 22.9% to ₹333.6 Cr in FY24."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Acquisition of Zero Mass Pvt. Ltd.",
+   "Agreement to acquire 100% stake in iDATA, a Turkey-based visa and consular service provider",
+   "Listing on BSE and NSE in February 2024"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growth in application volumes and revenue per application in the visa and consular business",
+  "margins": "Operating EBITDA margin expanded from 14.6% in FY23 to 20.6% in FY24",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Geographic expansion",
+   "Digital business growth"
+  ]
+ }
+}

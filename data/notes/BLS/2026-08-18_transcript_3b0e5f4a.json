@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106748433",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/BLS_18082026165607_Transcript_Q1_signed.pdf",
+ "note": {
+  "summary": "BLS International reported record-breaking Q1 FY27 performance with consolidated revenue of ₹891 Cr and EBITDA of ₹252 Cr, driven by strong growth in both Visa & Consular services and Digital services. The company continues to focus on technology-led service delivery, including AI-powered virtual assistance, while maintaining a disciplined approach to acquisitions and organic growth.",
+  "business": "BLS International provides global visa, passport, consular, citizen, and e-governance services, alongside digital business correspondent and loan distribution services.",
+  "plants": "The company operates a global network of offices for visa and consular services; specific plant capacities are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹891 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹252 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹202 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Visa & Consular Revenue",
+    "value": "₹560 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Digital Service Revenue",
+    "value": "₹330 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "comment": "Contributes 63% of consolidated revenue and ~90% of consolidated EBITDA; EBITDA margin at 40.3%."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Contributes 37% of consolidated revenue; EBITDA margin improved to 8.2%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Organic Revenue Growth",
+    "target": "15% to 20% CAGR over the next 5 years"
+   },
+   {
+    "item": "Visa Segment EBITDA Margin",
+    "target": "Maintain ~40%"
+   },
+   {
+    "item": "Digital Segment EBITDA Margin",
+    "target": "Maintain ~8%"
+   }
+  ],
+  "launches": [
+   "#VisaReadywithBLSInternational awareness campaign",
+   "AI-powered bot for global missions"
+  ],
+  "exits": [],
+  "capex": "Total project investment of ₹125 Cr for a specific six-year contract, with ₹75 Cr invested so far.",
+  "orderBook": "",
+  "demand": "Application volumes in core Visa and service business remained broadly stable year-on-year, while net revenue per application grew by 11%.",
+  "margins": "Consolidated EBITDA margin is 28.3%. Visa segment margin is 40.3% and Digital segment margin is 8.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical impacts (war)",
+   "Lower margins in new business segments like Aadhaar (10-15%) compared to core visa business"
+  ],
+  "themes": [
+   "Technology-led service delivery",
+   "Operating leverage",
+   "Acquisition-led growth",
+   "Process optimization"
+  ]
+ }
+}

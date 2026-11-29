@@ -1,0 +1,330 @@
+{
+ "symbol": "BLS",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795993325610,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-10",
+   "url": "https://nsearchives.nseindia.in/corporate/BLS_10112026193605_Intimation_under_regulation_30__Transcript_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/BLS_03112026182746_Investor_presentation_signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_32031_BLS_2025_2026_U_24007853_11092026191456.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/BLS_18082026165607_Transcript_Q1_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/BLS_07082026193137_Final_Investor_Presentation_file_signed.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q3 FY26",
+   "filed": "2026-02-06",
+   "url": "https://nsearchives.nseindia.in/corporate/BLS_06022026144425_Press_Release.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29040_BLS_2024_2025_U_16407454_15092025184803.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25011_BLS_2023_2024_19082024215327.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BLS",
+  "name": "BLS International Services Limited",
+  "sector": "Consumer Services · Business Support Services",
+  "oneLiner": "Global tech-enabled services partner for governments and citizens, providing visa, consular, e-governance, and digital financial inclusion services.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 Revenue",
+    "value": "₹973 Cr",
+    "sub": "32.0% YoY growth"
+   },
+   {
+    "label": "Q2 EBITDA",
+    "value": "₹248 Cr",
+    "sub": "25.5% margin"
+   },
+   {
+    "label": "Visa Applications",
+    "value": "10.9 Lakh",
+    "sub": "Q2 FY27 volume"
+   },
+   {
+    "label": "Digital Business GTV",
+    "value": "₹41,400 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Loan Disbursements",
+    "value": "₹9,500 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "BLS International operates an asset-light model providing critical visa, consular, and digital citizen services to governments and individuals. The company leverages technology, including AI-powered bots and biometric solutions, to enhance service delivery and operational efficiency. Revenue is generated through a mix of high-margin visa processing fees and growing digital service streams like business correspondent and loan distribution activities.",
+   "howMoney": "Revenue is earned through visa processing fees, consular service charges, and commissions from digital financial services, e-governance, and loan distribution activities.",
+   "customers": "Client governments, diplomatic missions, and individual citizens/B2B clients requiring visa, passport, and digital financial services.",
+   "moat": "Strong government relationships, extensive global network of over 2 lakh citizen service centers, and proprietary technology-led service delivery platforms."
+  },
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "offerings": "Visa processing, passport services, consular support, biometric collection, and attestation services.",
+    "sharePct": 62,
+    "trend": "up",
+    "note": "Primary revenue driver with high EBITDA margins (~40-42%)."
+   },
+   {
+    "name": "Digital Services",
+    "offerings": "E-governance, business correspondent services, loan distribution, and financial inclusion services.",
+    "sharePct": 38,
+    "trend": "up",
+    "note": "Rapidly growing segment following strategic acquisitions like Aadifidelis and Zero Mass."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Technology Development",
+    "what": "AI bots, biometric scanners, blockchain data handling",
+    "role": "in-house",
+    "players": "BLS Tech Team"
+   },
+   {
+    "stage": "Service Infrastructure",
+    "what": "Global visa centers and Citizen Service Centres",
+    "role": "in-house",
+    "players": "BLS International"
+   },
+   {
+    "stage": "Document Processing",
+    "what": "Verification and submission of visa/consular applications",
+    "role": "in-house",
+    "players": "BLS Staff"
+   },
+   {
+    "stage": "Government Liaison",
+    "what": "Coordination with diplomatic missions and ministries",
+    "role": "partner",
+    "players": "Client Governments"
+   },
+   {
+    "stage": "Financial Services",
+    "what": "Loan distribution and business correspondent activities",
+    "role": "partner",
+    "players": "Banks and Financial Institutions"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Visa issuance and digital service fulfillment",
+    "role": "in-house",
+    "players": "BLS International"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology vendors",
+    "Real estate providers for centers"
+   ],
+   "customers": [
+    "Slovak Republic",
+    "High Commission of the Republic of Cyprus",
+    "Ministry of External Affairs (India)"
+   ],
+   "competitors": [
+    {
+     "name": "VFS Global",
+     "note": "Global leader in visa outsourcing services."
+    }
+   ],
+   "partners": [
+    "Banks",
+    "Financial Institutions",
+    "Client Governments"
+   ],
+   "regulators": [
+    "Ministry of External Affairs (India)",
+    "Foreign Diplomatic Missions"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset-light Model",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Revenue Mix Shift",
+    "kind": "neu"
+   },
+   {
+    "t": "Inorganic Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Volatility",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1676.8,
+    "ebitda": 345.7,
+    "pat": 325.6,
+    "ebitdaMargin": 20.6,
+    "highlights": [
+     "Listing on BSE and NSE",
+     "Acquisition of Zero Mass Pvt. Ltd.",
+     "Agreement to acquire iDATA"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2193.0,
+    "ebitda": 629.0,
+    "pat": 540.0,
+    "ebitdaMargin": 28.7,
+    "highlights": [
+     "Strategic acquisitions of iDATA, Citizenship Invest, and Aadifidelis Solutions",
+     "Record financial performance"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2998.0,
+    "ebitda": 819.0,
+    "pat": 724.0,
+    "ebitdaMargin": 27.3,
+    "highlights": [
+     "Strong growth in visa volumes",
+     "Expansion of digital service footprint"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Visa & Consular dominance",
+    "to": "Diversified Digital Services mix",
+    "why": "Strategic focus on digital transformation and acquisition of digital-first entities like Aadifidelis"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "AI-driven document verification",
+    "detail": "Automated tools for document handling and verification"
+   },
+   {
+    "fy": "FY27",
+    "item": "AI-powered VoiceBot",
+    "detail": "Virtual assistance for global missions"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Visa & Consular Services",
+    "why": "High EBITDA margins (~40%) and strong operating leverage"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Digital Services",
+    "why": "Lower EBITDA margins (~7-8%) compared to core visa business"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital transformation",
+    "said": "Focus on AI-powered bots and digital service delivery",
+    "status": "recurring"
+   },
+   {
+    "theme": "Geopolitical impact",
+    "said": "Middle East situation impacting visa application volumes",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Revenue Growth",
+    "target": "20% - 25%",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "28% - 30%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹125 Cr project investment for specific six-year contract",
+   "balanceSheet": "Strong, with negative working capital model",
+   "dividends": "null",
+   "mna": "Aggressive acquisition strategy (iDATA, Aadifidelis, Zero Mass)"
+  },
+  "watch": [
+   {
+    "metric": "Revenue Mix",
+    "why": "Shift toward lower-margin digital services impacts consolidated EBITDA margins"
+   },
+   {
+    "metric": "Visa Application Volumes",
+    "why": "Core revenue driver sensitive to geopolitical stability"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical tensions impacting travel",
+    "sev": "high"
+   },
+   {
+    "risk": "Revenue mix shift diluting margins",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong moat in visa processing with high margins, coupled with rapid scaling of digital financial services in India.",
+  "bear": "High dependency on government contracts and geopolitical stability; margin dilution from the growing digital segment.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

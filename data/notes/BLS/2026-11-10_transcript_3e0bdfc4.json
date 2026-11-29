@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "seq:106854441",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-10",
+ "url": "https://nsearchives.nseindia.in/corporate/BLS_10112026193605_Intimation_under_regulation_30__Transcript_signed.pdf",
+ "note": {
+  "summary": "BLS International reported record Q2 FY27 revenue of ₹973 Cr, driven by strong growth in its Digital Services segment and steady performance in Visa & Consular services. The company is shifting its revenue mix toward digital, which currently accounts for 48% of total revenue, while maintaining a long-term growth target of 20-25% annually through FY30.",
+  "business": "BLS International provides global visa, passport, consular, and citizen services, alongside digital services including business correspondent and loan distribution activities.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Q2 Revenue",
+    "value": "₹973 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹1,863 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 EBITDA",
+    "value": "₹248 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 EBITDA",
+    "value": "₹500 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹403 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Digital Business GTV",
+    "value": "₹41,400 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Loan Disbursements",
+    "value": "₹9,500 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "comment": "Contributed 52% of Q2 revenue with an EBITDA margin of 41.9%."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Contributed 48% of Q2 revenue with an EBITDA margin of 7.4%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY30 Revenue Target",
+    "target": "₹6,300 Cr - ₹6,500 Cr"
+   },
+   {
+    "item": "Annual Revenue Growth",
+    "target": "20% - 25%"
+   },
+   {
+    "item": "EBITDA Margin Target",
+    "target": "28% - 30%"
+   },
+   {
+    "item": "Net Revenue per Application Growth",
+    "target": "5% - 6% annually"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Visa application volumes were impacted by geopolitical situations in the Middle East.",
+  "margins": "Consolidated EBITDA margin was 25.5% in Q2, influenced by the changing revenue mix toward the lower-margin Digital Services segment.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situations",
+   "Revenue mix shift affecting consolidated margins",
+   "Market volatility"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Revenue mix shift",
+   "Geopolitical impact",
+   "Strategic M&A"
+  ]
+ }
+}

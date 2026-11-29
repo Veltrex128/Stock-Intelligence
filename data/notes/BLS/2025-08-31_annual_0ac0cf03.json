@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29040_BLS_2024_2025_U_16407454_15092025184803.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29040_BLS_2024_2025_U_16407454_15092025184803.pdf",
+ "note": {
+  "summary": "BLS International Services Limited is a global provider of visa, consular, and digital services, operating an asset-light model with significant international presence. In FY25, the company achieved record financial performance, driven by strong growth in visa application volumes and strategic acquisitions including iDATA, Citizenship Invest, and Aadifidelis Solutions.",
+  "business": "The company provides visa and consular services for client governments and digital services, including financial inclusion, e-governance, and business correspondent (BC) services.",
+  "plants": "The company operates an asset-light model with over 1,42,000 customer touchpoints globally.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,193 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,677 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹629 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹345 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹540 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹326 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "comment": "Core revenue driver providing visa processing services; revenue grew 21% to ₹1,653 Cr."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Includes financial inclusion and e-governance; revenue grew 71% to ₹540 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "AI-driven document verification",
+   "Biometric scanners",
+   "Blockchain-secured data handling",
+   "Automated tools for document handling",
+   "Chatbots and digital assistants"
+  ],
+  "exits": [],
+  "capex": "Invested over ₹1,000 Cr during the year for strategic acquisitions.",
+  "orderBook": "",
+  "demand": "Rising demand for visa services and digital financial inclusion in India.",
+  "margins": "EBITDA margin expanded to 28.7% in FY25 from 20.6% in FY24.",
+  "customers": [
+   "Client governments",
+   "B2B clients",
+   "B2C clients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global macroeconomic challenges",
+   "Shifts in international trade policies",
+   "Changes in tariff structures",
+   "Global uncertainties"
+  ],
+  "themes": [
+   "Asset-light model",
+   "Financial inclusion",
+   "Digital transformation",
+   "Strategic acquisitions"
+  ]
+ }
+}

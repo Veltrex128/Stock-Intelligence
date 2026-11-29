@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106732242",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/BLS_07082026193137_Final_Investor_Presentation_file_signed.pdf",
+ "note": {
+  "summary": "BLS International is a technology-enabled global services provider specializing in visa, consular, and digital citizen services. The company reported strong Q1 FY27 performance with a 25.3% YoY revenue growth and continues to expand its footprint through strategic acquisitions and digital transformation.",
+  "business": "Global tech-enabled services provider for visa, consular, and citizen services, including e-governance, loan distribution, and business correspondent services.",
+  "plants": "Operates visa application centers globally on a lease model; ~2 lakh Citizen Service Centres in India.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹891 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹252 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹202 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Revenue per Application",
+    "value": "₹3,521",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa & Consular Services",
+    "comment": "Core business segment providing visa processing and consular services; revenue of ₹560 Cr in Q1 FY27."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Includes e-governance, business correspondent services, and loan distribution."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "AI-Powered VoiceBot in the United Kingdom",
+   "#VisaReadyWithBLSInternational awareness campaign"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong growth in Visa & Consular Services and Digital Services businesses.",
+  "margins": "EBITDA margin of 28.3% and PAT margin of 22.6% for Q1 FY27.",
+  "customers": [
+   "Governments",
+   "Missions"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth",
+   "Domestic and international competition",
+   "Economic conditions",
+   "Regulatory actions",
+   "Time and cost overruns on contracts"
+  ],
+  "themes": [
+   "Asset-light model",
+   "Negative working capital",
+   "Technology-led delivery",
+   "ESG integration",
+   "Strategic M&A"
+  ]
+ }
+}

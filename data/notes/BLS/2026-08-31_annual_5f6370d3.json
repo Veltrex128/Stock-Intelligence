@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_32031_BLS_2025_2026_U_24007853_11092026191456.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_32031_BLS_2025_2026_U_24007853_11092026191456.pdf",
+ "note": {
+  "summary": "BLS International Services Limited is a global leader in visa, consular, and citizen services, operating an asset-light model. In FY26, the company achieved strong growth in revenue and profitability, driven by increased visa application volumes and digital service expansion.",
+  "business": "The company provides visa and consular services, e-governance, and business correspondent services. It operates through two segments: Visa and other allied services, and Digital Services.",
+  "plants": "The company operates an asset-light model with global service centers; specific plant capacity is not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,998 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,193 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹819 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹629 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹724 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹540 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Visa and other allied services",
+    "comment": "Core business involving visa processing and consular services."
+   },
+   {
+    "name": "Digital Services",
+    "comment": "Includes E-Governance, Business Correspondent, and allied services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not explicitly stated as a single figure, but the company maintains a strong balance sheet for strategic acquisitions and technology investments.",
+  "orderBook": null,
+  "demand": "Driven by rising global passenger traffic, increasing outbound travel from India, and digital transformation in government services.",
+  "margins": "EBITDA margin at 27.3% and PAT margin at 24.1% for FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical tensions impacting travel",
+   "Airspace closures",
+   "Regional economic volatility"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Global expansion",
+   "Asset-light business model",
+   "Operational excellence"
+  ]
+ }
+}

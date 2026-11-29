@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106833744",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_29102026111103_Letter_to_SE_Concall_Transcript_29102026.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra reported strong Q2 FY27 performance with 25% business growth and 30% Y-o-Y growth in advances. The bank achieved significant improvements in profitability, with ROE reaching 26.98% and NIM expanding to 3.97%.",
+  "business": "Financial services, including retail, agriculture, MSME, and corporate banking.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Business growth",
+    "value": "25%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Advances growth",
+    "value": "30%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit growth",
+    "value": "41%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.25%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "26.98%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "3.97%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RAM (Retail, Agri, MSME)",
+    "comment": "All verticals grew individually by more than 20%."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Large credit grew 38% Y-o-Y, with 50% of growth attributed to the GIFT City IBU branch."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Domestic credit growth",
+    "target": "18%"
+   },
+   {
+    "item": "Write-off recovery",
+    "target": "₹1,300 Cr to ₹1,500 Cr annually"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹23,000 Cr (credit pipeline)",
+  "demand": "Robust demand across infrastructure (power, roads), renewable energy, metals, and data centers.",
+  "margins": "NIM improved by 12 basis points to 3.97%.",
+  "customers": [
+   "NHAI (HAM projects)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Slippages",
+   "ECL provisioning impact"
+  ],
+  "themes": [
+   "Viksit Bharat vision",
+   "Digital and niche segment growth",
+   "Focus on branch-level profitability"
+  ]
+ }
+}

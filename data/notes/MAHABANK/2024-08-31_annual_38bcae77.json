@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24020_MAHABANK_2023_2024_21052024191255.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24020_MAHABANK_2023_2024_21052024191255.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra is a public sector bank providing a wide range of banking and financial services across India. The bank has focused on digital transformation, including the launch of digital lending schemes and a centralized KYC hub to improve operational efficiency.",
+  "business": "The bank provides financial services including retail banking, corporate/wholesale banking, treasury operations, and other banking services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹23,509.38 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹18,181.74 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹8,022.35 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹6,102.49 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,071.78 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,605.00 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Treasury",
+    "comment": "Includes investment portfolio and money market operations."
+   },
+   {
+    "name": "Corporate/Wholesale Banking",
+    "comment": "Includes lending to corporate clients and institutional banking."
+   },
+   {
+    "name": "Retail Banking",
+    "comment": "Subdivided into Digital Banking and Other Retail Banking."
+   },
+   {
+    "name": "Other Banking Operations",
+    "comment": "Includes other miscellaneous banking services."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Lifestyle Banking Platform (SUVIDHA)",
+    "target": "Launch in FY 2024-25"
+   }
+  ],
+  "launches": [
+   "Digital Personal Loan",
+   "Lifestyle Banking Platform (SUVIDHA)",
+   "Maha-Mobile Plus (Hindi version)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Retail customers",
+   "Corporate clients",
+   "MSMEs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Fintech companies",
+   "Banking Codes and Standards Board of India (BCSBI)"
+  ],
+  "risks": [
+   "Operational risks",
+   "Credit risks",
+   "Compliance risks"
+  ],
+  "themes": [
+   "Digital Transformation",
+   "Financial Inclusion",
+   "ESG Initiatives",
+   "Customer Service Excellence"
+  ]
+ }
+}

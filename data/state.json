@@ -1277,5 +1277,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:36:49+00:00"
+ },
+ "MAHABANK": {
+  "seen": {
+   "seq:106833744": "2026-10-29_transcript_b2afd330.json",
+   "seq:106828467": "2026-10-26_presentation_22a56bf7.json",
+   "seq:106828452": "2026-10-26_press_520f6f71.json",
+   "seq:106773789": "2026-09-07_presentation_44d21c38.json",
+   "seq:106699974": "2026-07-16_transcript_72f36045.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29360_MAHABANK_2025_2026_A_16232043_06062026210604.pdf": "2026-08-31_annual_16034de2.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26677_MAHABANK_2024_2025_U_02072025125142.pdf": "2025-08-31_annual_60dc534d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24020_MAHABANK_2023_2024_21052024191255.pdf": "2024-08-31_annual_38bcae77.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:38:37+00:00"
  }
 }

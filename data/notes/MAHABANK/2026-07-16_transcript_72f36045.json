@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "seq:106699974",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-16",
+ "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_16072026130443_Letter_to_SE-_Concall_Transcript10072026.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra reported a strong Q1 FY27 with a 19% year-on-year growth in total business and a 27% increase in advances. The bank maintained healthy asset quality with a Gross NPA of 1.45% and a Net NPA of 0.13%, while achieving a net profit of ₹2,020 Cr.",
+  "business": "Financial Services (Public Sector Bank)",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Business",
+    "value": "₹1,04,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Advances",
+    "value": "₹65,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹3,117 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹2,020 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "3.85%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "1.45%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net NPA",
+    "value": "0.13%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Grew at 25% year-on-year"
+   },
+   {
+    "name": "Agri",
+    "comment": "Grew at 30% year-on-year"
+   },
+   {
+    "name": "MSME",
+    "comment": "Grew at 23% year-on-year"
+   },
+   {
+    "name": "Corporate",
+    "comment": "Grew at 30% year-on-year"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost-to-Income Ratio",
+    "target": "Below 40%"
+   },
+   {
+    "item": "Gross NPA",
+    "target": "Below 2%"
+   },
+   {
+    "item": "Net NPA",
+    "target": "Below 0.25%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong traction across all verticals including Retail, Agri, MSME, and Corporate.",
+  "margins": "NIM stands at 3.85%, which is 10 bps above the guidance of 3.75%.",
+  "customers": [],
+  "competitors": [
+   "Public Sector Banks",
+   "Private Banks"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Potential NIM compression",
+   "Interest rate fluctuations"
+  ],
+  "themes": [
+   "Profitable growth",
+   "Asset quality maintenance",
+   "Digital and branch expansion",
+   "Repo-linked loan book growth"
+  ]
+ }
+}

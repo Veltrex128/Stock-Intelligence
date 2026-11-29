@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "seq:106773789",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-09-07",
+ "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_07092026225744_LettertoSE_Investor_Presentation_07092026.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra is a public sector bank providing a wide range of financial services including retail, agriculture, MSME, and corporate banking. As of Q1 FY27, the bank reported strong growth in total business and advances, supported by a robust digital transformation strategy and a focus on low-cost deposits.",
+  "business": "Financial Services, including banking operations, retail and corporate lending, deposit mobilization, and digital banking services.",
+  "plants": "The bank operates a network of 2,816 branches and 2,731 ATMs across India, including 1 GIFT IBU branch.",
+  "numbers": [
+   {
+    "metric": "Total Business",
+    "value": "₹650,457 Cr",
+    "period": "Jun 2026"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹344,493 Cr",
+    "period": "Jun 2026"
+   },
+   {
+    "metric": "Global Advances",
+    "value": "₹305,964 Cr",
+    "period": "Jun 2026"
+   },
+   {
+    "metric": "Net Profit (PAT)",
+    "value": "₹2,020 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "1.45%",
+    "period": "Jun 2026"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹32,780 Cr",
+    "period": "Jun 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "29% share of retail loans; 63% RAM portfolio of domestic advances."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Key focus area with significant funded exposure."
+   },
+   {
+    "name": "MSME",
+    "comment": "Core business segment with focus on co-lending partnerships."
+   },
+   {
+    "name": "Corporate",
+    "comment": "Includes infrastructure and large industry lending."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Zen Lyfe mobile banking application",
+   "Vehicle Loan for NTB customers",
+   "V-KYC",
+   "White label Payment Gateway"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in infrastructure, housing, and agriculture sectors.",
+  "margins": "Net Interest Margin (NIM) at 3.79% for Jun 2026.",
+  "customers": [
+   "Central Government employees",
+   "State Government employees",
+   "PSUs",
+   "Government Institutions"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Builders",
+   "Car dealers",
+   "DSAs",
+   "Education loan counsellors",
+   "Fintech companies (for co-lending)"
+  ],
+  "risks": [
+   "Challenging economic environment",
+   "Delinquency management"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "ESG initiatives",
+   "Cluster-based lending"
+  ]
+ }
+}

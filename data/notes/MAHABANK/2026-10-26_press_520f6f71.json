@@ -1,0 +1,63 @@
+{
+ "v": 3,
+ "key": "seq:106828452",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_26102026153445_LettertoSE_Press_release_26102026.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra reported a strong performance for Q2 FY27 with a 41.42% year-on-year increase in net profit to ₹2,310 Cr. The bank saw robust growth in global business and advances, alongside significant improvements in asset quality, with gross NPA declining to 1.25%.",
+  "business": "Public sector bank providing financial services including retail, agriculture, MSME, and corporate banking.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Net Profit",
+    "value": "₹2,310 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹3,369 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹3,954 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Global Business",
+    "value": "₹7,05,766 Cr",
+    "period": "As on 30 Sep 2026"
+   },
+   {
+    "metric": "Gross Global Advances",
+    "value": "₹3,29,359 Cr",
+    "period": "As on 30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RAM (Retail, Agri. & MSME)",
+    "comment": "Grew by 24.69% on a Y-o-Y basis."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Domestic Net Interest Margin (NIM) improved to 3.97%; Global NIM stood at 3.86%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Asset Quality Improvement",
+   "Credit Growth",
+   "Profitability Expansion"
+  ]
+ }
+}

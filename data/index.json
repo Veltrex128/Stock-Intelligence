@@ -3518,6 +3518,43 @@
   "file": "BANKINDIA"
  },
  {
+  "symbol": "MAHABANK",
+  "industry": "Financial Services",
+  "name": "Bank of Maharashtra",
+  "oneLiner": "A public sector bank providing retail, agriculture, MSME, and corporate banking services with a strong focus on digital transformation and financial inclusion.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "Financial Inclusion",
+    "kind": "pos"
+   },
+   {
+    "t": "Slippage Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Profitability Expansion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795995524701,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "MAHABANK"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

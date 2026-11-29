@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106828467",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_26102026154108_LettertoSE_InvestorPresentation26102026.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra reported strong financial performance for Q2 FY27, characterized by a Return on Assets of 2.02% and a Return on Equity of 26.98%. The bank continues to expand its digital footprint and financial inclusion initiatives while maintaining a robust capital adequacy ratio of 18.51%.",
+  "business": "A public sector bank in India providing retail, MSME, corporate, and agricultural banking services, alongside digital banking and financial inclusion products.",
+  "plants": "The bank operates a network of 2,859 domestic branches as of September 2026, categorized into Metro (715), Urban (652), Semi-Urban (847), and Rural (645).",
+  "numbers": [
+   {
+    "metric": "Global Advances",
+    "value": "₹3,29,359 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "₹4,114 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹34,240 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "Market Capitalization",
+    "value": "₹61,048 Cr",
+    "period": "Sept 2026"
+   },
+   {
+    "metric": "CRAR",
+    "value": "18.51%",
+    "period": "Sept 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail",
+    "comment": "Advances of ₹94,582 Cr with 0.37% NPA."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Advances of ₹44,408 Cr with 6.00% NPA."
+   },
+   {
+    "name": "MSME",
+    "comment": "Advances of ₹58,049 Cr with 1.79% NPA."
+   },
+   {
+    "name": "Corporate & Others",
+    "comment": "Advances of ₹1,14,225 Cr with 0.05% NPA."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "PM SVANidhi STP journey for collateral-free loans up to ₹50,000",
+   "Maha e-GST scheme for MSME working capital loans up to ₹25 lakh"
+  ],
+  "exits": [
+   "Discontinuation of plastic folders"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Real GDP growth projected at 7.1% for FY 2026-27.",
+  "margins": null,
+  "customers": [
+   "Urban street vendors",
+   "MSME entities",
+   "Retail banking customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical tensions",
+   "Crude oil price volatility",
+   "Rupee depreciation",
+   "Global demand slowdown",
+   "Uneven monsoon conditions",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Digital Banking",
+   "Financial Inclusion",
+   "ESG Initiatives",
+   "Green Finance"
+  ]
+ }
+}

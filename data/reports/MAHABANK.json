@@ -1,0 +1,387 @@
+{
+ "symbol": "MAHABANK",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995524701,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_29102026111103_Letter_to_SE_Concall_Transcript_29102026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_26102026154108_LettertoSE_InvestorPresentation26102026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_26102026153445_LettertoSE_Press_release_26102026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-07",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_07092026225744_LettertoSE_Investor_Presentation_07092026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29360_MAHABANK_2025_2026_A_16232043_06062026210604.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-16",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_16072026130443_Letter_to_SE-_Concall_Transcript10072026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26677_MAHABANK_2024_2025_U_02072025125142.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24020_MAHABANK_2023_2024_21052024191255.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "MAHABANK",
+  "name": "Bank of Maharashtra",
+  "sector": "Financial Services · Banking",
+  "oneLiner": "A public sector bank providing retail, agriculture, MSME, and corporate banking services with a strong focus on digital transformation and financial inclusion.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Net Profit Growth",
+    "value": "41%",
+    "sub": "Y-o-Y"
+   },
+   {
+    "label": "Advances Growth",
+    "value": "30%",
+    "sub": "Y-o-Y"
+   },
+   {
+    "label": "ROE",
+    "value": "26.98%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "NIM",
+    "value": "3.97%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Gross NPA",
+    "value": "1.25%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "CRAR",
+    "value": "18.51%",
+    "sub": "Sept 2026"
+   }
+  ],
+  "model": {
+   "summary": "Bank of Maharashtra is a public sector bank that leverages a wide branch network and digital platforms to provide credit and deposit services. It focuses on a balanced portfolio across retail, agriculture, MSME, and corporate segments, with significant growth driven by its GIFT City IBU branch and digital initiatives. The bank maintains strong profitability and asset quality through prudent risk management and technology-led operational efficiency.",
+   "howMoney": "Primarily through Net Interest Income (NII) generated from the spread between interest earned on advances and interest paid on deposits, supplemented by fee-based income from digital banking and financial services.",
+   "customers": "Retail individuals, MSME entities, agriculturalists, corporate clients, government institutions, and street vendors.",
+   "moat": "Extensive domestic branch network (2,859 branches), strong government backing as a public sector bank, and a robust digital ecosystem including mobile banking and co-lending partnerships."
+  },
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "offerings": "Housing loans, vehicle loans, personal banking, and digital banking services.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Includes retail advances of ₹94,582 Cr."
+   },
+   {
+    "name": "Agriculture",
+    "offerings": "Priority sector lending and agricultural credit.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Advances of ₹44,408 Cr."
+   },
+   {
+    "name": "MSME",
+    "offerings": "Working capital loans, Maha e-GST scheme, and PM SVANidhi loans.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Advances of ₹58,049 Cr."
+   },
+   {
+    "name": "Corporate & Others",
+    "offerings": "Infrastructure lending, large industry credit, and institutional banking.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Advances of ₹1,14,225 Cr; includes GIFT City IBU operations."
+   },
+   {
+    "name": "Treasury",
+    "offerings": "Investment portfolio and money market operations.",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Includes investments and balances with banks."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Deposit Mobilization",
+    "what": "Sourcing low-cost funds from retail and institutional customers.",
+    "role": "in-house",
+    "players": "Branches, ATMs, Digital Platforms"
+   },
+   {
+    "stage": "Credit Assessment",
+    "what": "Evaluating borrower risk using AI-powered predictive analysis and KYC.",
+    "role": "in-house",
+    "players": "Centralized KYC Hub, Internal Credit Teams"
+   },
+   {
+    "stage": "Loan Disbursement",
+    "what": "Providing funds for retail, MSME, and corporate requirements.",
+    "role": "in-house",
+    "players": "Branches, Digital Lending Platforms"
+   },
+   {
+    "stage": "Co-Lending",
+    "what": "Partnering to extend reach in MSME and retail segments.",
+    "role": "partner",
+    "players": "Fintech companies"
+   },
+   {
+    "stage": "Collection & Recovery",
+    "what": "Managing NPA and debt recovery through technology.",
+    "role": "in-house",
+    "players": "Internal recovery teams"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Providing financial services to the final borrower.",
+    "role": "in-house",
+    "players": "Retail, Agri, MSME, Corporate clients"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology vendors for digital platforms",
+    "Fintech partners"
+   ],
+   "customers": [
+    "NHAI",
+    "Central/State Government employees",
+    "Urban street vendors",
+    "MSME entities"
+   ],
+   "competitors": [
+    {
+     "name": "Public Sector Banks",
+     "note": "Direct competition for market share in government and priority sector lending."
+    },
+    {
+     "name": "Private Banks",
+     "note": "Competition in retail banking and digital service offerings."
+    }
+   ],
+   "partners": [
+    "Builders",
+    "Car dealers",
+    "DSAs",
+    "Education loan counsellors",
+    "Fintech companies"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "Government of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "Financial Inclusion",
+    "kind": "pos"
+   },
+   {
+    "t": "Slippage Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Profitability Expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 23509.4,
+    "ebitda": 8005.0,
+    "pat": 4055.0,
+    "ebitdaMargin": 34.1,
+    "highlights": [
+     "Focus on digital transformation and centralized KYC hub",
+     "Launch of Digital Personal Loan and SUVIDHA platform"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 28423.5,
+    "ebitda": 9319.0,
+    "pat": 5520.0,
+    "ebitdaMargin": 32.8,
+    "highlights": [
+     "NIM improved to 4%",
+     "AI-powered predictive analysis for NPA recovery launched"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 32819.9,
+    "ebitda": 10826.0,
+    "pat": 7019.0,
+    "ebitdaMargin": 33.0,
+    "highlights": [
+     "Launch of Zen Lyfe mobile app and CBDC",
+     "Strong growth in RAM portfolio"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional branch-led banking",
+    "to": "Digital-first ecosystem",
+    "why": "To improve operational efficiency and reach retail/MSME customers via platforms like Zen Lyfe and DigiLEAP."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Digital Personal Loan",
+    "detail": "Automated lending product"
+   },
+   {
+    "fy": "FY25",
+    "item": "AI-powered Predictive Analysis",
+    "detail": "Tool for NPA and debt recovery"
+   },
+   {
+    "fy": "FY26",
+    "item": "Zen Lyfe",
+    "detail": "Mobile banking application"
+   },
+   {
+    "fy": "FY27",
+    "item": "Maha e-GST scheme",
+    "detail": "MSME working capital loans up to ₹25 lakh"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Plastic folders",
+    "detail": "Discontinuation of physical marketing collateral"
+   }
+  ],
+  "winners": [
+   {
+    "item": "RAM Portfolio",
+    "why": "Consistent growth across Retail, Agri, and MSME segments, contributing to 63% of domestic advances."
+   },
+   {
+    "item": "Corporate Credit",
+    "why": "Strong traction in infrastructure and GIFT City IBU branch operations."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Agriculture NPA",
+    "why": "Higher NPA levels (6.00%) compared to other segments like Retail (0.37%) and Corporate (0.05%)."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital Transformation",
+    "said": "Focus on digital service delivery and platforms like Zen Lyfe.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset Quality",
+    "said": "Significant improvement in GNPA to 1.25%.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Viksit Bharat",
+    "said": "Alignment with national development vision.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Domestic credit growth",
+    "target": "18%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Gross NPA",
+    "target": "Below 2%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "Modernization of all ATMs with latest technology",
+   "balanceSheet": "CRAR at 18.51% as of Sept 2026",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "NIM",
+    "why": "Key indicator of profitability; currently 3.97%."
+   },
+   {
+    "metric": "Slippages",
+    "why": "Critical for maintaining low GNPA levels."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Asset quality deterioration due to economic environment",
+    "sev": "high"
+   },
+   {
+    "risk": "Interest rate fluctuations impacting NIM",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong credit growth driven by infrastructure and retail, coupled with industry-leading asset quality and digital efficiency.",
+  "bear": "Potential NIM compression and vulnerability to macroeconomic shocks like crude oil volatility and monsoon-related agricultural stress.",
+  "basis": "Built by an AI model from 8 filings (Annual reports FY24-FY26, Q1-Q2 FY27 transcripts/presentations/press releases).",
+  "confidence": "high"
+ }
+}

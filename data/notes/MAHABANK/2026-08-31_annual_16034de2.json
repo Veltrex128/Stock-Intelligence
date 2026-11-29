@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29360_MAHABANK_2025_2026_A_16232043_06062026210604.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29360_MAHABANK_2025_2026_A_16232043_06062026210604.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra is a public sector bank providing a wide range of financial services including retail, corporate, and treasury banking. In FY26, the bank achieved strong growth in business, deposits, and advances, while significantly improving asset quality and digital infrastructure.",
+  "business": "Bank of Maharashtra is a financial services company offering retail banking, corporate/wholesale banking, and treasury operations. It provides services such as deposits, loans (housing, agriculture, MSME), digital banking, and merchant banking services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹32,819.94 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹28,423.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹10,826 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating profit",
+    "value": "₹9,319 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹7,019 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,520 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Treasury",
+    "comment": "Includes investments, balances with banks outside India, and interest accrued on investments."
+   },
+   {
+    "name": "Corporate/Wholesale Banking",
+    "comment": "Advances to trusts, partnership firms, companies, statutory bodies, and individuals not included in retail."
+   },
+   {
+    "name": "Retail Banking",
+    "comment": "Includes housing, education, vehicle, and other retail loans for entities with turnover less than ₹50 Cr."
+   },
+   {
+    "name": "Digital Banking",
+    "comment": "Focuses on digital service delivery and platforms."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Zen Lyfe (Mobile Banking Application)",
+   "Central Bank Digital Currency (CBDC)",
+   "DigiLEAP (Digital Liability Express Account Platform)",
+   "TRRACS (Trade Regulatory Reporting And Compliance System)",
+   "Enhanced Unified Payment Interface (UPI) offerings",
+   "Straight Through Processing (STP) Customer Journeys"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong traction in Retail, Agriculture, and MSME segments.",
+  "margins": "Net Interest Margin (NIM) at 3.90% in FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Fintech partners"
+  ],
+  "risks": [
+   "Operational risk",
+   "Asset Liability and Market risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Portfolio optimization",
+   "Asset quality improvement"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26677_MAHABANK_2024_2025_U_02072025125142.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26677_MAHABANK_2024_2025_U_02072025125142.pdf",
+ "note": {
+  "summary": "Bank of Maharashtra (MAHABANK) demonstrated strong financial growth in FY25, with significant increases in total business, deposits, and net profit. The bank focused on improving asset quality, digital transformation, and expanding its retail and priority sector loan portfolios.",
+  "business": "A public sector financial services provider offering banking products including deposits, retail loans, agriculture credit, and priority sector lending, alongside digital banking services like UPI, mobile, and internet banking.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": null,
+    "period": ""
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹9,319 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹8,005 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,520 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,055 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Focus on housing loans, vehicle loans, and personal banking services."
+   },
+   {
+    "name": "Agriculture",
+    "comment": "Credit portfolio reached ₹35,547 Cr."
+   },
+   {
+    "name": "Priority Sector",
+    "comment": "Loan book stood at ₹94,805 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "AI-powered Predictive Analysis for NPA and debt recovery",
+   "UPI Lite",
+   "Revamped Vehicle Loan scheme"
+  ],
+  "exits": [],
+  "capex": "Modernization of all ATMs with latest technology",
+  "orderBook": null,
+  "demand": "Growing demand for international trade and travel services",
+  "margins": "Net Interest Margin (NIM) improved to 4% in FY25 from 3.92% in FY24",
+  "customers": [
+   "Retail borrowers",
+   "Agriculturists",
+   "Marginalized segments",
+   "HNI customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Non-Performing Assets (NPA)",
+   "Credit risk",
+   "Operational risk",
+   "Market risk",
+   "Asset Liability risk"
+  ],
+  "themes": [
+   "Financial Inclusion",
+   "Digital Transformation",
+   "Asset Quality Improvement",
+   "Sustainable Growth"
+  ]
+ }
+}

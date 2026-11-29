@@ -563,5 +563,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:14:41+00:00"
+ },
+ "ALKEM": {
+  "seen": {
+   "seq:106864738": "2026-11-18_transcript_230b3472.json",
+   "seq:106856550": "2026-11-12_presentation_cddb179d.json",
+   "seq:106751283": "2026-08-20_transcript_21bd534a.json",
+   "seq:106744008": "2026-08-14_presentation_b7ec0a57.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30058_ALKEM_2025_2026_A_19031569_29072026203126.pdf": "2026-08-31_annual_35adf517.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27044_ALKEM_2024_2025_A_21072025152540.pdf": "2025-08-31_annual_fb86a58a.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24674_ALKEM_2023_2024_2607202416257.pdf": "2024-08-31_annual_a74c7bb6.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:16:26+00:00"
  }
 }

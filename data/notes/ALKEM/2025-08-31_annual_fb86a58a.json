@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27044_ALKEM_2024_2025_A_21072025152540.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27044_ALKEM_2024_2025_A_21072025152540.pdf",
+ "note": {
+  "summary": "Alkem Laboratories delivered resilient performance in FY2025, with consolidated revenue reaching ₹12,965 Cr and EBITDA increasing by 11.9% to ₹2,512 Cr. The company expanded into the medical devices segment via Alkem MedTech, acquiring an orthopaedic implants manufacturing facility and executing a technology transfer.",
+  "business": "Manufacture and sale of pharmaceutical formulations, bulk drugs, and entry into medical devices.",
+  "plants": "Acquired a modern manufacturing facility for orthopaedic implants for the value segment.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,964.5 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,670 Cr",
+    "period": "FY2024"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,512.2 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,245.5 Cr",
+    "period": "FY2024"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,165.5 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,795.8 Cr",
+    "period": "FY2024"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic Business",
+    "comment": "Delivered ₹8,983.7 Cr revenue (70.2% of total), growing at 6.5% YoY."
+   },
+   {
+    "name": "US Business",
+    "comment": "Delivered ₹2,481.8 Cr revenue (19.4% of total), declining 10.4% YoY."
+   },
+   {
+    "name": "Other International Markets",
+    "comment": "Delivered ₹1,339.2 Cr revenue (10.5% of total), growing at 8.7% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New launches in oral anti-diabetes therapies post-patent expiry"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Chronic therapy areas are expanding faster than acute segments, driven by lifestyle-related diseases and greater awareness.",
+  "margins": "EBITDA margin expanded from 17.7% in FY2024 to 19.4% in FY2025.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "US partner for premium segment implants technology transfer"
+  ],
+  "risks": [
+   "Competition Risk",
+   "Regulatory Risk",
+   "Quality Risk",
+   "People Risk",
+   "Information Technology Risk",
+   "Research & Development Risk",
+   "Manufacturing Facility Risk",
+   "Pricing Risk",
+   "Environmental Impact & Compliance Risk"
+  ],
+  "themes": [
+   "Medical Devices Entry",
+   "Chronic Therapy Expansion",
+   "Margin Expansion"
+  ]
+ }
+}

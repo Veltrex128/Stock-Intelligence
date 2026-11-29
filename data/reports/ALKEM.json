@@ -1,0 +1,378 @@
+{
+ "symbol": "ALKEM",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983394473,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-18",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKEM_18112026123326_AlkemEarningsCallTranscript_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKEM_12112026140001_Reg30PressReleaseandInvestorPresentation12112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30058_ALKEM_2025_2026_A_19031569_29072026203126.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKEM_20082026175929_Transcriptintimation_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKEM_14082026135344_Reg30PressReleaseandInvestorPresentation14082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27044_ALKEM_2024_2025_A_21072025152540.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24674_ALKEM_2023_2024_2607202416257.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ALKEM",
+  "name": "Alkem Laboratories Limited",
+  "sector": "Healthcare · Pharmaceuticals",
+  "oneLiner": "Alkem Laboratories develops, manufactures, and sells pharmaceutical formulations, branded generics, biologics, and medical devices globally.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue from operations",
+    "value": "₹4,520 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹1,025 Cr",
+    "sub": "22.5% margin"
+   },
+   {
+    "label": "Net Profit",
+    "value": "₹675 Cr",
+    "sub": "After non-controlling interest, Q2 FY27"
+   },
+   {
+    "label": "Net Cash",
+    "value": "₹4,900 Cr plus",
+    "sub": "As of September 30, 2026"
+   }
+  ],
+  "model": {
+   "summary": "Alkem Laboratories is a leading Indian pharmaceutical company with a robust domestic branded generics franchise and an expanding international footprint in the US and emerging markets. The company drives growth through a balanced portfolio of acute and chronic therapies, complemented by strategic ventures into biotech, CDMO (Enzene Biosciences), and MedTech (Occlutech and orthopedic implants). Despite near-term regulatory headwinds and US price erosion, Alkem maintains strong profitability and a cash-rich balance sheet.",
+   "howMoney": "Alkem generates revenue by manufacturing and selling branded generics, trade generics, active pharmaceutical ingredients (APIs), biosimilars, and medical devices across domestic and international markets, alongside providing CDMO services.",
+   "customers": "Hospitals, clinics, retail pharmacies, and over 150 repeat customers in Alkem MedTech Ortho implants, alongside patients globally.",
+   "moat": "Strong domestic market positioning and outperformance in chronic therapies, combined with proprietary platforms in biologics (Enzene) and specialized medical technology (Occlutech)."
+  },
+  "segments": [
+   {
+    "name": "India Formulations",
+    "offerings": "Branded generics, trade generics, acute and chronic therapeutic formulations, biosimilars",
+    "sharePct": 68,
+    "trend": "up",
+    "note": "Driven by strong outperformance in chronic segments growing at 22.4% YoY."
+   },
+   {
+    "name": "U.S. Business",
+    "offerings": "Formulations, complex generics, injectables, and oncology products",
+    "sharePct": 17,
+    "trend": "flat",
+    "note": "Volume growth of over 10% was offset by 16% price erosion."
+   },
+   {
+    "name": "Non-U.S. International",
+    "offerings": "Pharmaceutical formulations and medical devices",
+    "sharePct": 15,
+    "trend": "up",
+    "note": "Strong performance led by Latin America, including Colombia and Mexico."
+   },
+   {
+    "name": "Biotech (CDMO)",
+    "offerings": "Biosimilars and CDMO services via Enzene Biosciences",
+    "sharePct": 2,
+    "trend": "down",
+    "note": "Sales of ₹70 Cr reported in Q2 FY27, reflecting lumpy business nature."
+   },
+   {
+    "name": "MedTech",
+    "offerings": "Orthopedic implants, medical devices, and Occlutech portfolio",
+    "sharePct": 3,
+    "trend": "up",
+    "note": "Sales of ₹133 Cr in Q2 FY27 including newly integrated Occlutech."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials & APIs",
+    "what": "Active pharmaceutical ingredients and chemical intermediates sourcing",
+    "role": "in-house",
+    "players": "Mandva API plant and external suppliers"
+   },
+   {
+    "stage": "Formulation & R&D",
+    "what": "Drug development, clinical testing, and formulation manufacturing",
+    "role": "in-house",
+    "players": "Daman facility, Baddi facility, Pune biologic facility, Taloja plant"
+   },
+   {
+    "stage": "Biologics & MedTech Manufacturing",
+    "what": "Manufacturing of biosimilars, CDMO batches, and orthopedic/cardiac medical devices",
+    "role": "in-house",
+    "players": "Enzene Biosciences, Occlutech, Alkem MedTech"
+   },
+   {
+    "stage": "Regulatory Compliance & Quality",
+    "what": "Audits, filings, and remedial actions for international and domestic markets",
+    "role": "in-house",
+    "players": "Internal quality teams and global regulatory authorities"
+   },
+   {
+    "stage": "Distribution & Logistics",
+    "what": "Transporting finished pharmaceuticals and medical devices to markets",
+    "role": "partner",
+    "players": "Global distributors, stockists, and logistics partners"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Dispensing products to patients via hospitals, clinics, and pharmacies",
+    "role": "not present",
+    "players": "Hospitals, pharmacies, patients, and physicians"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Mandva API plant",
+    "Third-party API and raw material vendors"
+   ],
+   "customers": [
+    "Patients",
+    "Hospitals and clinics",
+    "Retail pharmacies",
+    "150-plus repeat customers in Alkem MedTech Ortho implants"
+   ],
+   "competitors": [
+    {
+     "name": "Cipla",
+     "note": "Competitor in domestic and international pharmaceutical formulations."
+    },
+    {
+     "name": "Indian Pharmaceutical Market (IPM)",
+     "note": "Broader industry benchmark for domestic performance."
+    }
+   ],
+   "partners": [
+    "Advita Ortho",
+    "US partner for premium segment implants technology transfer"
+   ],
+   "regulators": [
+    "USFDA",
+    "National regulatory authorities governing Daman and Baddi facilities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Chronic portfolio expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "US price erosion",
+    "kind": "neg"
+   },
+   {
+    "t": "Daman plant remediation",
+    "kind": "neg"
+   },
+   {
+    "t": "MedTech and Biotech growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Occlutech integration",
+    "kind": "neu"
+   },
+   {
+    "t": "Robust net cash position",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 12670.0,
+    "ebitda": 2245.5,
+    "pat": 1795.8,
+    "ebitdaMargin": 17.7,
+    "highlights": [
+     "Consolidated revenue reached ₹12,670 Cr",
+     "EBITDA margin stood at 17.7%",
+     "PAT recorded at ₹1,795.8 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 12964.5,
+    "ebitda": 2512.2,
+    "pat": 2165.5,
+    "ebitdaMargin": 19.4,
+    "highlights": [
+     "Revenue increased to ₹12,964.5 Cr",
+     "EBITDA improved by 11.9% to ₹2,512.2 Cr",
+     "Entered medical devices segment via Alkem MedTech, acquiring an orthopaedic implants manufacturing facility"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 14712.3,
+    "ebitda": 3005.2,
+    "pat": 2301.8,
+    "ebitdaMargin": 20.4,
+    "highlights": [
+     "Revenue grew strongly to ₹14,712.3 Cr",
+     "EBITDA expanded to ₹3,005.2 Cr with margin rising to 20.4%",
+     "US business grew 20.3% YoY to ₹2,984.5 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure play pharmaceuticals and branded generics focus",
+    "to": "Diversified healthcare player encompassing MedTech (Occlutech, orthopaedic implants) and Biotech/CDMO (Enzene Biosciences)",
+    "why": "Strategic portfolio expansion into high-growth, high-margin adjacencies like medical devices and biologics."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "New oral anti-diabetes therapies",
+    "detail": "Launched post-patent expiry in domestic markets"
+   },
+   {
+    "fy": "FY26",
+    "item": "Sacubitril/Valsartan",
+    "detail": "Added to chronic cardiovascular portfolio"
+   },
+   {
+    "fy": "FY27",
+    "item": "Dapagliflozin and Dapagliflozin Metformin combination, tolvaptan",
+    "detail": "Introduced during H1 FY27 alongside 26 total products"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Chronic segment portfolio in India",
+    "why": "Consistently outperformed the broader Indian Pharmaceutical Market (IPM) with strong growth rates (e.g., 22.4% in Q2 FY27)."
+   },
+   {
+    "item": "Non-US International business",
+    "why": "Delivered robust expansion, led by Latin American markets such as Colombia and Mexico."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "US business volume and pricing",
+    "why": "Faced persistent price erosion (16% in Q2 FY27) and lack of volume growth offset mostly by currency impacts."
+   },
+   {
+    "item": "Trade generics segment",
+    "why": "Flattish to very mild growth in domestic trade generics acted as a drag on overall domestic formulation growth."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Chronic portfolio expansion",
+    "said": "Chronic segment continues to outpace acute and IPM growth benchmarks.",
+    "status": "recurring"
+   },
+   {
+    "theme": "MedTech and Biotech platform development",
+    "said": "Scaling up Enzene CDMO and integrating Occlutech to drive future high-value growth.",
+    "status": "new"
+   },
+   {
+    "theme": "US site remedial measures",
+    "said": "Addressing regulatory priorities and remediation at the Daman facility following OAI receipt.",
+    "status": "new"
+   },
+   {
+    "theme": "Acquisition integration (Occlutech)",
+    "said": "Integrating Occlutech operations and aiming for breakeven within 1 year.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY 2027 EBITDA margin",
+    "target": "20% - 21%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Occlutech sales for 8.5 months",
+    "target": "~₹400 Cr with breakeven EBITDA",
+    "delivery": "pending"
+   },
+   {
+    "item": "CDMO revenue by FY28",
+    "target": "USD 30 million",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹300 Cr - ₹350 Cr over next 3 years (plus Enzene capex, bringing total to ₹600 Cr - ₹700 Cr over 3-4 years)",
+   "balanceSheet": "Strong net cash position exceeding ₹4,900 Cr as of Q2 FY27",
+   "dividends": "",
+   "mna": "Acquisition and integration of Occlutech and orthopaedic manufacturing assets"
+  },
+  "watch": [
+   {
+    "metric": "Daman facility regulatory status",
+    "why": "The plant accounts for a significant portion of US revenue and received an OAI classification."
+   },
+   {
+    "metric": "US price erosion vs volume growth",
+    "why": "Double-digit price erosion continues to pressure US realizations despite stable volume expansion."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Regulatory priorities and remediation at Daman facility (OAI status)",
+    "sev": "high"
+   },
+   {
+    "risk": "Intense price erosion in the U.S. market",
+    "sev": "high"
+   },
+   {
+    "risk": "Expansion of price-controlled medicines under DPCO affecting domestic margins",
+    "sev": "med"
+   }
+  ],
+  "bull": "Alkem has a premier domestic branded business with leadership in acute segments and accelerating traction in chronic therapies. Backed by a robust net cash balance sheet of over ₹4,900 Cr, the company is successfully diversifying into high-margin growth drivers like biologics/CDMO (Enzene) and MedTech (Occlutech and orthopaedic implants), positioning itself well above baseline Indian Pharmaceutical Market growth.",
+  "bear": "The company faces near-term headwinds from regulatory scrutiny at its key Daman manufacturing facility (OAI classification), which supplies a large share of its US portfolio. Combined with stubborn double-digit price erosion in the US market, lumpy CDMO revenue streams, and integration costs from recent acquisitions, near-term profitability could remain under pressure.",
+  "basis": "It was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

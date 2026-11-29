@@ -1442,6 +1442,43 @@
   "file": "AKUMS"
  },
  {
+  "symbol": "ALKEM",
+  "industry": "Healthcare",
+  "name": "Alkem Laboratories Limited",
+  "oneLiner": "Alkem Laboratories develops, manufactures, and sells pharmaceutical formulations, branded generics, biologics, and medical devices globally.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Chronic portfolio expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "US price erosion",
+    "kind": "neg"
+   },
+   {
+    "t": "Daman plant remediation",
+    "kind": "neg"
+   },
+   {
+    "t": "MedTech and Biotech growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Occlutech integration",
+    "kind": "neu"
+   },
+   {
+    "t": "Robust net cash position",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983394473,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ALKEM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

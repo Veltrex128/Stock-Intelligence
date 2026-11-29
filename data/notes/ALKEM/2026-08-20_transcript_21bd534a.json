@@ -1,0 +1,132 @@
+{
+ "v": 3,
+ "key": "seq:106751283",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKEM_20082026175929_Transcriptintimation_Signed.pdf",
+ "note": {
+  "summary": "Alkem Laboratories reported Q1 FY27 revenue from operations of ₹3,740 Cr, representing a year-on-year growth of nearly 11%. India sales stood at ₹2,497 Cr (10.3% YoY growth), while international sales reached ₹1,222 Cr (16% YoY growth). EBITDA margin was 20.5%, and the net profit saw a degrowth of 21.7% due to taxation reasons.",
+  "business": "Pharmaceutical company engaged in the manufacturing and selling of branded generics, trade generics, biosimilars, and active pharmaceutical ingredients (APIs), along with recent expansion into MedTech via Occlutech.",
+  "plants": "Daman unit (contributes 45% of U.S. revenue, currently facing OAI)",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,740 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "India sales",
+    "value": "₹2,497 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "International sales",
+    "value": "₹1,222 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "20.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "R&D expenses",
+    "value": "4% of total revenue",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net profit degrowth",
+    "value": "21.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Occlutech target sales",
+    "value": "~₹400 Cr",
+    "period": "FY for 8.5 months"
+   },
+   {
+    "metric": "Biosimilars annual sales",
+    "value": "~₹150 Cr",
+    "period": "Annual"
+   },
+   {
+    "metric": "CDMO revenue expectation",
+    "value": "USD 30 million",
+    "period": "FY28"
+   },
+   {
+    "metric": "Consolidated tax rate guidance",
+    "value": "30% to 32%",
+    "period": "FY27"
+   },
+   {
+    "metric": "Gross margin guidance",
+    "value": "66.5% to 67%",
+    "period": "Balance part of the year"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Branded Generics",
+    "comment": "Grew by 12% this quarter."
+   },
+   {
+    "name": "Trade Generics",
+    "comment": "Growth was flattish to very mild, dragging down the overall domestic formulation growth rate."
+   },
+   {
+    "name": "Acute Segment",
+    "comment": "Reported growth of 12.3% versus IPM growth of 10.1% (220 bps outperformance)."
+   },
+   {
+    "name": "Chronic Segment",
+    "comment": "Reported growth of 17.9% versus IPM growth of 15.4% (250 bps outperformance)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Occlutech sales for 8.5 months",
+    "target": "~₹400 Cr with breakeven EBITDA"
+   },
+   {
+    "item": "Occlutech EBITDA margin improvement",
+    "target": "7% to 8% improvement YoY, achieving guidance over 3 to 4 years"
+   },
+   {
+    "item": "Consolidated tax rate",
+    "target": "30% to 32%"
+   },
+   {
+    "item": "Gross margin",
+    "target": "66.5% to 67% for the balance part of the year"
+   },
+   {
+    "item": "CDMO revenue",
+    "target": "USD 30 million by FY28"
+   }
+  ],
+  "launches": [
+   "7 biosimilar products already launched in India"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "U.S. business lacks volume growth; India growth is impacted by flat trade generics but supported by strong outperformance in acute and chronic segments compared to IPM.",
+  "margins": "EBITDA margin at 20.5%; gross margins expected to remain at 66.5% to 67% for the balance of the year despite upcoming API price impacts.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "U.S. plant OAI at Daman unit",
+   "Challenging U.S. market with lack of volume growth and currency headwinds",
+   "Higher employee costs and diligence/integration costs for Occlutech"
+  ],
+  "themes": [
+   "Acquisition integration of Occlutech",
+   "Biosimilar portfolio scaling",
+   "U.S. regulatory scrutiny and compliance challenges"
+  ]
+ }
+}

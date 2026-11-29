@@ -1,0 +1,180 @@
+{
+ "v": 3,
+ "key": "seq:106864738",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-18",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKEM_18112026123326_AlkemEarningsCallTranscript_signed.pdf",
+ "note": {
+  "summary": "Alkem Laboratories reported a Q2 FY27 revenue from operations of ₹4,520 Cr, marking a 13.8% year-on-year growth. EBITDA reached ₹1,025 Cr with a margin of 22.5%, while net profit saw an 11.7% degrowth. Growth was supported by strong performance in the chronic portfolio in India, steady non-U.S. markets including LATAM, and the integration of Occlutech, despite headwinds from US price erosion and regulatory priorities at Daman.",
+  "business": "Pharmaceutical company engaged in formulations, India branded business, biotech/CDMO (Enzene), and MedTech (including Occlutech), operating in acute and chronic therapeutic segments as well as international markets like the U.S. and Latin America.",
+  "plants": "Daman facility (regulatory priorities and filings)",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,520 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Biotech sales",
+    "value": "₹70 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "MedTech sales",
+    "value": "₹133 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,025 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "22.5%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "R&D expenses",
+    "value": "4.3%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net profit degrowth",
+    "value": "-11.7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net cash",
+    "value": "₹4,900 Cr plus",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Chronic segment growth",
+    "value": "22.4%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Acute segment growth",
+    "value": "12.1%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "International business expansion",
+    "value": "22.3%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "US business growth",
+    "value": "2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Non-US component growth",
+    "value": "58%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "US volume expansion",
+    "value": "10%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "US price erosion",
+    "value": "16%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross intangibles addition",
+    "value": "₹1,100 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Goodwill addition",
+    "value": "₹700 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Formulations",
+    "comment": "Performed broadly in line with the market; chronic segment grew by 22.4% outperforming the industry."
+   },
+   {
+    "name": "Biotech (CDMO)",
+    "comment": "Sales of ₹70 Cr with a 35% year-on-year degrowth due to lumpy business nature."
+   },
+   {
+    "name": "MedTech",
+    "comment": "Sales of ₹133 Cr including Occlutech."
+   },
+   {
+    "name": "U.S. Business",
+    "comment": "Volume growth of over 10% offset by 16% price erosion; 2% overall growth driven by positive currency impact."
+   },
+   {
+    "name": "Non-U.S. International",
+    "comment": "Strong performance led by Latin America, with Colombia and Mexico as key drivers."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin for FY 2027",
+    "target": "20% - 21%"
+   },
+   {
+    "item": "R&D expenses",
+    "target": "4% - 4.5%"
+   },
+   {
+    "item": "Capex over next three years",
+    "target": "₹300 Cr - ₹350 Cr (plus Enzene capex, total put together ₹600 Cr - ₹700 Cr over next 3-4 years)"
+   },
+   {
+    "item": "Enzene revenue",
+    "target": "Double in size in 4 years"
+   },
+   {
+    "item": "Enzene/MedTech growth",
+    "target": "3x in 5 to 6 years"
+   },
+   {
+    "item": "Enzene EBITDA break-even",
+    "target": "1.5 to 2 years"
+   },
+   {
+    "item": "MedTech EBITDA break-even",
+    "target": "1 year"
+   }
+  ],
+  "launches": [
+   "Dapagliflozin",
+   "Dapagliflozin Metformin combination",
+   "tolvaptan",
+   "animal generic side entries"
+  ],
+  "exits": [],
+  "capex": "₹300 crore to ₹350 crore over the next three years, plus additional Enzene capex bringing total to ₹600 crore to ₹700 crore over next 3-4 years.",
+  "orderBook": "",
+  "demand": "Chronic portfolio showing continued strength in India; solid volume demand in the US.",
+  "margins": "EBITDA margin at 22.5% for Q2 FY27. Occlutech diluted margins by 80 bps this quarter. Occlutech gross margins are 80%. Full year EBITDA margin guidance maintained at 20% - 21%.",
+  "customers": [],
+  "competitors": [
+   "Cipla"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory priorities and remediation at Daman facility",
+   "US price erosion",
+   "Lumpy nature of CDMO business"
+  ],
+  "themes": [
+   "Chronic portfolio expansion",
+   "MedTech and Biotech platform development",
+   "US site remedial measures",
+   "Acquisition integration (Occlutech)"
+  ]
+ }
+}

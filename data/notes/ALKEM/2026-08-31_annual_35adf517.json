@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30058_ALKEM_2025_2026_A_19031569_29072026203126.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30058_ALKEM_2025_2026_A_19031569_29072026203126.pdf",
+ "note": {
+  "summary": "Alkem Laboratories delivered a robust performance in FY26, driven by strong growth in domestic and international markets, particularly the US. The company achieved double-digit revenue growth and maintained healthy profitability despite headwinds like labour law amendments.",
+  "business": "Alkem Laboratories Limited is a pharmaceutical company engaged in the development, manufacture, and sale of pharmaceutical and biopharmaceutical products, including branded generics, complex generics, injectables, oncology, and medical technology orthopedic implants through subsidiaries like Enzene Biosciences and Alkem MedTech Ortho.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹14,712.3 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹12,964.5 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,005.2 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,512.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,301.8 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,165.5 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic Business",
+    "comment": "Contributed ₹9,851.4 Cr (67.8% of total sales) with 9.7% Y-o-Y growth."
+   },
+   {
+    "name": "US Business",
+    "comment": "Contributed ₹2,984.5 Cr (20.5% of total sales) with 20.3% Y-o-Y growth."
+   },
+   {
+    "name": "Other International Markets",
+    "comment": "Contributed ₹1,696.4 Cr (11.7% of total sales) with 26.7% Y-o-Y growth, led by Europe, Australia, and LATAM."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Sacubitril/Valsartan",
+   "Knee and Hip implants (Technology transfer and launch scheduled for Q2 FY27 and Q4 FY27 respectively)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by continued growth traction in new launches, volume increase, telemedicine adoption, and increased usage of wearable devices.",
+  "margins": "EBITDA margin improved to 20.4% in FY26 from 19.4% in FY25. Gross margin improved due to lower API prices and better product mix.",
+  "customers": [
+   "150-plus repeat customers in Alkem MedTech Ortho implants"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Expansion of price-controlled medicines under DPCO could impact revenue and margins across parts of the domestic portfolio.",
+   "Intense competitive pressure in the US market."
+  ],
+  "themes": [
+   "Complex generics in injectables and oncology",
+   "CDMO business via Enzene Biosciences"
+  ]
+ }
+}

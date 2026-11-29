@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106744008",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKEM_14082026135344_Reg30PressReleaseandInvestorPresentation14082026.pdf",
+ "note": {
+  "summary": "Alkem Laboratories reported Q1 FY27 total revenue from operations of ₹3,740 Cr, a YoY growth of 10.9%, driven by robust performances in both domestic and international markets. EBITDA stood at ₹766 Cr with an EBITDA margin of 20.5%, while Net Profit after non-controlling interest came in at ₹520 Cr.",
+  "business": "Pharmaceutical company engaged in the development, manufacture, and sale of pharmaceutical products, biosimilars, and medtech, with a strong presence in domestic and international markets including the US.",
+  "plants": "Taloja plant, Mumbai; API manufacturing facility in the US; Biologic/biosimilar manufacturing facility in Pune.",
+  "numbers": [
+   {
+    "metric": "Total Revenue from Operations Q1 FY27",
+    "value": "₹3,740 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic Sales Q1 FY27",
+    "value": "₹2,498 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "International Sales Q1 FY27",
+    "value": "₹1,222 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Q1 FY27",
+    "value": "₹766 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "R&D Expenses Q1 FY27",
+    "value": "₹150 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (before exceptional item) Q1 FY27",
+    "value": "₹772 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit (after Non-Controlling interest) Q1 FY27",
+    "value": "₹520 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "US Sales Q1 FY27",
+    "value": "₹744 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Non-US Sales Q1 FY27",
+    "value": "₹479 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Cash as of 30th June 2026",
+    "value": "₹5,764 Cr",
+    "period": "As of 30 June 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic Business",
+    "comment": "Grew by 10.3% YoY to ₹2,498 Cr, contributing 67.1% to total sales."
+   },
+   {
+    "name": "US Business",
+    "comment": "Grew by 6.5% YoY to ₹744 Cr, contributing 20.0% to total sales."
+   },
+   {
+    "name": "Non-US International Business",
+    "comment": "Grew by 34.5% YoY to ₹479 Cr, contributing 12.9% to total sales."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Q1 FY27 Gross Profit Margin: 67.9%, EBITDA Margin: 20.5%, PAT Margin: 13.9%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Advita Ortho"
+  ],
+  "risks": [],
+  "themes": [
+   "R&D, MedTech and Biotech investments"
+  ]
+ }
+}

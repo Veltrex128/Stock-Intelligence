@@ -1,0 +1,62 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24674_ALKEM_2023_2024_2607202416257.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24674_ALKEM_2023_2024_2607202416257.pdf",
+ "note": {
+  "summary": "Alkem Laboratories Limited is an Indian healthcare company engaged in the manufacturing and sale of pharmaceutical products and biologicals. For the fiscal year ended March 31, 2024, the company reported standalone revenue from operations of ₹9,747.72 Cr and a profit after tax of ₹1,747.15 Cr.",
+  "business": "Manufacture and sale of pharmaceuticals, formulations, active pharmaceutical ingredients (APIs), and biologicals.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,747.72 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,054.55 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,747.15 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,134.47 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India",
+    "comment": "Revenue of ₹7,817.55 Cr in FY24 (₹7,410.10 Cr in FY23)"
+   },
+   {
+    "name": "United States of America",
+    "comment": "Revenue of ₹1,380.34 Cr in FY24 (₹1,230.03 Cr in FY23)"
+   },
+   {
+    "name": "Other Countries",
+    "comment": "Revenue of ₹549.83 Cr in FY24 (₹414.42 Cr in FY23)"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

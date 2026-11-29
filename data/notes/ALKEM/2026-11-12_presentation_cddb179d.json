@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106856550",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ALKEM_12112026140001_Reg30PressReleaseandInvestorPresentation12112026.pdf",
+ "note": {
+  "summary": "Alkem Laboratories reported Q2 FY27 total revenue from operations of ₹4,552 Cr, representing a 13.8% YoY growth, driven by solid performance in both domestic and international markets. EBITDA reached ₹1,025 Cr with a margin of 22.5%, while net profit after non-controlling interest stood at ₹675 Cr.",
+  "business": "Healthcare and pharmaceutical company engaged in the development, manufacture, and sale of pharmaceutical products, biologics, and medical devices across India and international markets including the US.",
+  "plants": "Baddi (India) Formulations, Daman (India) Formulations, Mandva API plant, and manufacturing footprints across India, Germany, and Turkey for medical devices and biosimilars.",
+  "numbers": [
+   {
+    "metric": "Total Revenue from Operations",
+    "value": "₹4,552 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "India Sales",
+    "value": "₹3,028 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "International Sales",
+    "value": "₹1,454 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Biotech Sales",
+    "value": "₹70.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "MedTech Sales",
+    "value": "₹133.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,025 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "R&D Expenses",
+    "value": "₹195.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (before exceptional item)",
+    "value": "₹965 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit (after Non-Controlling interest)",
+    "value": "₹675 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Cash",
+    "value": "₹4,905.4 Cr",
+    "period": "As on 30 September 2026"
+   },
+   {
+    "metric": "US Sales",
+    "value": "₹783 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Non-US Sales",
+    "value": "₹671 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Sales",
+    "comment": "Grew 9.5% YoY to ₹3,028 Cr, contributing 68% to total sales."
+   },
+   {
+    "name": "US Sales",
+    "comment": "Grew 2.4% YoY to ₹783 Cr, contributing 17% to total sales."
+   },
+   {
+    "name": "Non-US International Sales",
+    "comment": "Grew 58% YoY to ₹671 Cr, contributing 15% to total sales."
+   },
+   {
+    "name": "Biotech",
+    "comment": "Reported sales of ₹70.4 Cr with a YoY degrowth of 35%."
+   },
+   {
+    "name": "MedTech",
+    "comment": "Reported sales of ₹133.1 Cr including Occlutech, integrated from Q2 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "26 products launched in H1FY27"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin of 22.5%, Gross margin of 67.2%",
+  "customers": [],
+  "competitors": [
+   "Indian Pharmaceutical Market (IPM)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Daman formulations facility received Official Action Indicated (OAI) in August 2026"
+  ],
+  "themes": [
+   "Domestic outperformance in chronic therapies",
+   "International growth including Occlutech integration",
+   "Regulatory updates and facility inspections"
+  ]
+ }
+}

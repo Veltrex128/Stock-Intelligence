@@ -1,0 +1,197 @@
+{
+ "v": 3,
+ "key": "seq:106844792",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_04112026171958_SE_Intimation_-_Transcript-Q2FY27_SD.pdf",
+ "note": {
+  "summary": "ABD reported Q2 FY27 income from operations of ₹1,152 crore, up 15.8% year-on-year, with total volumes crossing 10 million cases for the first time. Reported EBITDA stood at ₹143 crore with a 12.4% margin, impacted by global supply chain disruptions estimated at ₹29 crore. The company is focused on top-line growth, scaling its premium and luxury portfolios, and expanding backward integration with new bottling operations in Moradabad.",
+  "business": "Fast Moving Consumer Goods, specifically manufacturing, marketing, and exporting alcoholic beverages including spirits and whiskey.",
+  "plants": [
+   {
+    "name": "Moradabad bottling facility",
+    "capacity": "6 million cases per annum"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Income from Operations",
+    "value": "₹1,152 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Volumes",
+    "value": "10 million cases",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹143 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "12.4%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹69 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Supply chain disruption impact on gross margin/EBITDA",
+    "value": "₹29 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Income from Operations",
+    "value": "₹2,135 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹263 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Reported PAT",
+    "value": "₹114 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Mass Premium and Others net sales value",
+    "value": "₹468 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Mass Premium and Others volumes",
+    "value": "5.5 million cases",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Mass Premium and Others realisation per case",
+    "value": "₹848",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Prestige & Above sales",
+    "value": "₹605 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Prestige & Above volumes",
+    "value": "4.5 million cases",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Prestige & Above realisation per case",
+    "value": "₹1,339",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Non-operating assets acquisition cost",
+    "value": "₹70 Cr",
+    "period": "January 2026"
+   },
+   {
+    "metric": "Upgradation cost for Moradabad bottling unit",
+    "value": "₹40 Cr",
+    "period": "January 2026"
+   },
+   {
+    "metric": "Franchise fee savings per case",
+    "value": "₹27",
+    "period": ""
+   },
+   {
+    "metric": "Operating cash flow generation",
+    "value": "₹269 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹1,273 Cr",
+    "period": "As of September 2026"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹981 Cr",
+    "period": "As of March 2026"
+   },
+   {
+    "metric": "Capex projects for half-year",
+    "value": "₹351 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Debt to EBITDA",
+    "value": "2.2x",
+    "period": "September 2026"
+   },
+   {
+    "metric": "Net Debt to Equity",
+    "value": "0.8x",
+    "period": "September 2026"
+   },
+   {
+    "metric": "Annual maintenance capex",
+    "value": "₹75 Cr to ₹100 Cr",
+    "period": "Annual"
+   },
+   {
+    "metric": "ABD Maestro Luxury portfolio turnover expected",
+    "value": "₹80 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mass Premium and Others",
+    "comment": "Delivered net sales value of ₹468 crore, up 15.9% year-on-year, driven by strong growth in the brandy category in Andhra Pradesh."
+   },
+   {
+    "name": "Prestige & Above",
+    "comment": "Sales grew 13.4% year-on-year to ₹605 crore, volumes at 4.5 million cases. Contributed 56.4% of sales in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Topline growth",
+    "target": "In-line with mid-teens"
+   },
+   {
+    "item": "EBITDA margins for FY27",
+    "target": "Broadly in line with FY26"
+   },
+   {
+    "item": "Margin benefit from backward integration/capex",
+    "target": "Approximately 300 basis points by FY28 and further 150 basis points in FY29"
+   }
+  ],
+  "launches": [
+   "The Indian Edit in the premium whisky segment",
+   "ABD Maestro Luxury portfolio"
+  ],
+  "exits": [],
+  "capex": "₹351 crore incurred during H1 FY27 for projects including the Moradabad bottling unit upgrade; annual maintenance capex expected between ₹75 crore to ₹100 crore.",
+  "orderBook": "",
+  "demand": "Strong growth in the brandy category in Andhra Pradesh; overall volume driven by consumer demand and geographic expansion.",
+  "margins": "Reported EBITDA margin at 12.4% in Q2 FY27, impacted by global supply chain disruptions and investments in core and luxury brands; like-to-like EBITDA margin estimated at 14.9%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global supply chain disruptions causing estimated profit impacts",
+   "West Asia war crisis affecting margin trajectory"
+  ],
+  "themes": [
+   "Volume milestone crossing 10 million cases",
+   "Backward integration and capex execution",
+   "Premiumization and luxury portfolio expansion",
+   "International footprint expansion to 42 countries"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25767_ABDL_2023_2024_0409202422593.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25767_ABDL_2023_2024_0409202422593.pdf",
+ "note": {
+  "summary": "Allied Blenders and Distillers Limited (ABDL) is a fast-moving consumer goods company operating in the alcoholic beverages sector. In FY24, the company reported consolidated revenue from operations of ₹3,334 Cr, EBITDA of ₹248 Cr, and profit after tax of ₹1.8 Cr. ABDL is focused on premiumisation, brand expansion of its millionaire brands like Officer's Choice and ICONiQ White, and growing its luxury portfolio with the launch of Zoya Gin.",
+  "business": "Manufacture and sale of alcoholic beverages, Indian-made foreign liquor (IMFL), and Extra Neutral Alcohol (ENA).",
+  "plants": "Distillery operating at near full capacity, producing highest ever volumes of 59.5 million bulk litres of Extra Neutral Alcohol (ENA).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Income from Operations)",
+    "value": "₹3,334 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Income from Operations)",
+    "value": "₹3,158 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹248 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹196 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1.8 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1.6 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mass Premium",
+    "comment": "Led by brands like Officer's Choice; revenues of ₹1,627 Cr in FY24 compared to ₹1,532 Cr in FY23."
+   },
+   {
+    "name": "Prestige & Above (P&A)",
+    "comment": "Salience improved from 36.3% in FY23 to 37.3% in FY24, led by brands like ICONiQ White and Sterling Reserve Blend 7."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Normalisation of volume growth",
+    "target": "Expected normalisation in FY25 as delayed payments from a southern state government corporation are resolved."
+   }
+  ],
+  "launches": [
+   "Zoya Special Batch Gin"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growing demand for premium products and experience-led consumption in the IMFL sector.",
+  "margins": "Gross margin was 37.0% in FY24 (₹1,230 Cr) compared to 37.3% in FY23 (₹1,173 Cr). EBITDA margin was 7.5% in FY24 compared to 6.2% in FY23. PAT margin was 0.1% in FY24 and FY23.",
+  "customers": [
+   "An external customer that individually accounted for more than 10% of total revenue, contributing ₹1,316.66 Cr in FY24 and ₹1,131.05 Cr in FY23."
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Delayed payments from a southern state government corporation affecting volume growth in H2FY24; inflationary environment."
+  ],
+  "themes": [
+   "Premiumisation",
+   "Backward integration",
+   "Operational excellence",
+   "Corporate governance"
+  ]
+ }
+}

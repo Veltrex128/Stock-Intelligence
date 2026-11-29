@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29386_ABDL_2025_2026_A_12967305_12062026224123.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29386_ABDL_2025_2026_A_12967305_12062026224123.pdf",
+ "note": {
+  "summary": "Allied Blenders and Distillers Limited (ABDL) is an Indian Fast Moving Consumer Goods company operating in the alcoholic beverages sector. In FY26, the company reported consolidated revenue from operations of ₹7,571.35 Cr and a profit after tax of ₹220.12 Cr, driven by a strategic focus on premiumisation and portfolio build-up.",
+  "business": "Manufacture and sale of alcoholic beverages, spirits, and related products, with a strong focus on prestige and above portfolios as well as mass premium categories.",
+  "plants": "Acquired an ~11 MLPA distillery in Aurangabad, Maharashtra; expanding ENA capacity with planned capacities of ~61 MLPA and ~66 MLPA; bottle capacity over 600 million bottles per annum.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,571.35 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,073.15 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹567.82 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹451.43 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹220.12 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹194.85 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Prestige and above",
+    "comment": "Strategic focus area with growing contribution and accelerating market share."
+   },
+   {
+    "name": "Mass premium & others",
+    "comment": "Traditional high-volume mass market segment."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Investments in ENA capacity expansion, distillery upgradation, and packaging facilities including ~₹115 Cr and ~₹260 Cr initiatives.",
+  "orderBook": "",
+  "demand": "Consumer demand continues to shift towards premium and luxury offerings.",
+  "margins": "Gross margin at 45.6% and EBITDA margin at 14.4% for FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Premiumisation",
+   "Backward Integration",
+   "Capacity Expansion"
+  ]
+ }
+}

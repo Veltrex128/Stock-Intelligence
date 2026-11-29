@@ -1,0 +1,203 @@
+{
+ "v": 3,
+ "key": "seq:106719164",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_31072026154234_SE_Intimation_-_Q1FY27_Earning_Call_Transcript_sd.pdf",
+ "note": {
+  "summary": "Allied Blenders & Distillers Limited reported Q1 FY27 income from operations of ₹984 Cr, a 5.8% year-on-year increase, with total volume growing 6.2% to 9 million cases. Gross margins expanded by 277 basis points to 46% (48.4% on a like-to-like basis excluding supply chain disruptions), while reported EBITDA stood at ₹120 Cr and PAT at ₹45 Cr. The company is progressing with its backward integration plans, premiumization strategy, and expanding its global footprint to 39 countries.",
+  "business": "Fast Moving Consumer Goods company, specifically a spirits and alcoholic beverages manufacturer engaged in the production and sale of whiskey, brandy, vodka, and other alcoholic drinks.",
+  "plants": "PET bottles manufacturing facility at Rangapur, Telangana; malt distillery at Rangapur (expected to become operational in H1 FY27). Strategic investments in Telangana, Maharashtra, Uttar Pradesh, and Andhra Pradesh for ENA, malt, PET, and bottling capabilities.",
+  "numbers": [
+   {
+    "metric": "Income from operations",
+    "value": "₹984 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Income from operations",
+    "value": "₹930 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Total volume",
+    "value": "9 million cases",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Prestige and Above volume growth",
+    "value": "10.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mass Premium and others volume growth",
+    "value": "2.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross margin",
+    "value": "46%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹120 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹119 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "12.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹45 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹56 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Supply chain disruption impact on profitability",
+    "value": "₹24 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Like-to-like gross margin (excl. disruptions)",
+    "value": "48.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Like-to-like EBITDA (excl. disruptions)",
+    "value": "₹144 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Like-to-like EBITDA margin",
+    "value": "14.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Like-to-like PAT (excl. disruptions)",
+    "value": "₹63 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Prestige & Above volume contribution",
+    "value": "48.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Prestige & Above value contribution",
+    "value": "59.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Prestige & Above volume contribution",
+    "value": "46.2%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Prestige & Above value contribution",
+    "value": "55.8%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Operating cash flow generation",
+    "value": "₹174 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹947 Cr",
+    "period": "As of June 2026"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹981 Cr",
+    "period": "As of March 2026"
+   },
+   {
+    "metric": "Net Debt to EBITDA",
+    "value": "1.7x",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Debt to Equity",
+    "value": "0.6x",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ICONiQ White volume growth",
+    "value": "33.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ICONiQ White targeted volume",
+    "value": "15 million cases",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Prestige and Above (P&A)",
+    "comment": "Grew 10.7% in volume, contributed 48.2% of volumes and 59.3% of value in Q1 FY27."
+   },
+   {
+    "name": "Mass Premium and others",
+    "comment": "Grew 2.3% during Q1 FY27."
+   },
+   {
+    "name": "International Business",
+    "comment": "Expanded footprint to 39 countries in Q1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Top line growth",
+    "target": "Mid-teens or higher (turnover top line of ~₹40 Cr in FY26 expected to double in FY27)"
+   },
+   {
+    "item": "EBITDA margins",
+    "target": "Broadly in line with FY26"
+   },
+   {
+    "item": "Medium-term margin benefit from backward integration",
+    "target": "Approximately 300 basis points by FY28 and a further 100 basis points by FY29"
+   }
+  ],
+  "launches": [
+   "Deluxe vodka",
+   "Indian premium Whisky",
+   "New packaging rollout in Q4 FY27 for OC Blue and other brands"
+  ],
+  "exits": [],
+  "capex": "Funded through internal accruals and debt while maintaining leverage within defined framework.",
+  "orderBook": "",
+  "demand": "Continued momentum in the Prestige and Above portfolio; international demand growing with footprint in 39 countries.",
+  "margins": "Gross margin expanded by 277 basis points to 46% (48.4% like-to-like). EBITDA margin at 12.2% (14.7% like-to-like). Expected medium-term margin benefit of ~300 bps by FY28 and ~100 bps by FY29 from backward integration.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global supply chain disruptions impacting profitability",
+   "Geopolitical situations"
+  ],
+  "themes": [
+   "Premiumization",
+   "Backward integration",
+   "Capacity expansion",
+   "Cost efficiencies",
+   "Capital allocation"
+  ]
+ }
+}

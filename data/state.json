@@ -587,5 +587,20 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:17:25+00:00"
+ },
+ "ABDL": {
+  "seen": {
+   "seq:106844792": "2026-11-04_transcript_d96becfb.json",
+   "seq:106831072": "2026-10-27_presentation_65accb77.json",
+   "seq:106719164": "2026-07-31_transcript_1d00f3eb.json",
+   "seq:106708740": "2026-07-23_presentation_d451c2ff.json",
+   "seq:106511903": "2026-01-29_press_8fb03465.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29386_ABDL_2025_2026_A_12967305_12062026224123.pdf": "2026-08-31_annual_fcf49356.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25767_ABDL_2023_2024_0409202422593.pdf": "2024-08-31_annual_ebaa8a45.json"
+  },
+  "fails": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_29044_ABDL_2024_2025_A_8964182_15092025202134.pdf": 1
+  },
+  "checked": "2026-11-29T20:19:00+00:00"
  }
 }

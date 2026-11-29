@@ -1,0 +1,340 @@
+{
+ "symbol": "ABDL",
+ "industry": "Fast Moving Consumer Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983550543,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_04112026171958_SE_Intimation_-_Transcript-Q2FY27_SD.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_27102026202812_SE_Intimation-Investor_Presentation_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29386_ABDL_2025_2026_A_12967305_12062026224123.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_31072026154234_SE_Intimation_-_Q1FY27_Earning_Call_Transcript_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-23",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_23072026204137_SE_Intimation_-_Investor_Presentation_sd.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q3 FY26",
+   "filed": "2026-01-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_29012026191407_SE_Intimation-Change_in_CFO_Press_Release_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25767_ABDL_2023_2024_0409202422593.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ABDL",
+  "name": "Allied Blenders and Distillers Limited",
+  "sector": "Fast Moving Consumer Goods · Alcoholic Beverages",
+  "oneLiner": "Manufactures, markets, and exports alcoholic beverages including whisky, brandy, rum, gin, and vodka with a strong focus on premiumisation.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Income from Operations",
+    "value": "₹1,152 Cr",
+    "sub": "Q2 FY27 (+15.8% YoY)"
+   },
+   {
+    "label": "Total Volumes",
+    "value": "10 million cases",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Reported EBITDA",
+    "value": "₹143 Cr",
+    "sub": "Q2 FY27 (12.4% margin)"
+   },
+   {
+    "label": "Reported PAT",
+    "value": "₹69 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹1,273 Cr",
+    "sub": "As of September 2026"
+   }
+  ],
+  "model": {
+   "summary": "Allied Blenders and Distillers Limited is an Indian Fast Moving Consumer Goods company engaged in the manufacture, marketing, and distribution of alcoholic beverages such as whisky, brandy, rum, gin, and vodka. The company operates state-of-the-art distillery and bottling facilities across Telangana, Maharashtra, Uttar Pradesh, and Andhra Pradesh, executing an extensive backward integration and capacity expansion program. Through a strategic shift toward premiumisation, ABDL scales its Prestige & Above and luxury portfolios while expanding its international footprint to over 40 countries.",
+   "howMoney": "Revenues are generated through the sale of alcoholic beverages across various price tiers, ranging from mass-premium and standard spirits to high-margin Prestige & Above, luxury portfolios, and international exports.",
+   "customers": "Retail consumers across Pan India, key Northern and Southern regional markets, international markets across 42 countries, and institutional channels such as the Defence forces.",
+   "moat": "A robust multi-state manufacturing and distillation footprint, growing backward integration providing structural gross margin expansion, a powerful stable of millionaire brands (such as Officer's Choice and ICONiQ White), and a fast-growing luxury portfolio."
+  },
+  "segments": [
+   {
+    "name": "Prestige & Above",
+    "offerings": "Prestige, super-premium, and luxury spirits including Sterling Reserve, ICONiQ White Whisky, Woodburns, Arthaus Blended Malt Whisky, Zoya Gin, Pumori Gin, Segredo Aldeia, and ABD Maestro Luxury portfolio.",
+    "sharePct": 56.4,
+    "trend": "up",
+    "note": "Delivered sales of ₹605 crore and volumes of 4.5 million cases in Q2 FY27, contributing 56.4% of sales."
+   },
+   {
+    "name": "Mass Premium and Others",
+    "offerings": "Standard and mass-market spirits including Officer's Choice Whisky, Officer's Choice Blue Whisky, OC Blue, range of brandies, and standard vodkas and rums.",
+    "sharePct": 43.6,
+    "trend": "up",
+    "note": "Delivered net sales value of ₹468 crore and volumes of 5.5 million cases in Q2 FY27, supported by strong brandy growth in Andhra Pradesh."
+   },
+   {
+    "name": "International Business",
+    "offerings": "Global export of company-owned alcoholic beverage brands to international markets.",
+    "sharePct": 0.0,
+    "trend": "up",
+    "note": "Expanded international footprint to 42 countries, targeting scaling of exports."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials",
+    "what": "Procurement of grain, molasses, packaging materials, and PET resin.",
+    "role": "partner",
+    "players": "Minakshi Agro Industries Limited Liability Partnership (MAILLP), agricultural suppliers"
+   },
+   {
+    "stage": "Distillation",
+    "what": "Production of Extra Neutral Alcohol (ENA) and malt spirits using molasses and grain distilleries.",
+    "role": "in-house",
+    "players": "Rangapur, Aurangabad, and Moradabad distilleries"
+   },
+   {
+    "stage": "Blending & Bottling",
+    "what": "Blending spirits and packaging into bottles, including PET bottle manufacturing and spirit bottling.",
+    "role": "in-house",
+    "players": "Moradabad, Rangapur, Aurangabad, and Vizianagaram bottling units"
+   },
+   {
+    "stage": "Marketing & Distribution",
+    "what": "Brand promotion, luxury positioning, distribution across domestic trade, exports, and Defence channels.",
+    "role": "in-house",
+    "players": "ABDL sales teams and international distributors"
+   },
+   {
+    "stage": "Retail & End Consumer",
+    "what": "Final sale of alcoholic beverages to consumers through authorized retail outlets and bars.",
+    "role": "outsourced",
+    "players": "Retail vends, state beverage corporations, and institutional buyers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Minakshi Agro Industries Limited Liability Partnership (MAILLP)",
+    "National Industrial Corporation Private Limited (NICOL)"
+   ],
+   "customers": [
+    "Defence",
+    "Retail consumers",
+    "International distributors"
+   ],
+   "competitors": [
+    {
+     "name": "Peer spirits manufacturers",
+     "note": "Indian and multinational alcoholic beverage companies operating in India."
+    }
+   ],
+   "partners": [
+    "Roust Corporation",
+    "Kion Blenders Industries Private Limited (KION)"
+   ],
+   "regulators": [
+    "State excise departments",
+    "Central and state government authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Volume Milestone 10M",
+    "kind": "pos"
+   },
+   {
+    "t": "Backward Integration Capex",
+    "kind": "pos"
+   },
+   {
+    "t": "Premiumization Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Supply Disruptions",
+    "kind": "neg"
+   },
+   {
+    "t": "International Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Enhancement",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "highlights": [],
+    "revenue": 3334.0,
+    "ebitda": 248.0,
+    "pat": 1.8,
+    "ebitdaMargin": 7.4
+   },
+   {
+    "fy": "FY25",
+    "revenue": 8073.1,
+    "ebitda": 451.4,
+    "pat": 194.8,
+    "ebitdaMargin": 5.6,
+    "highlights": [
+     "Focus on portfolio premiumization",
+     "Initial stages of backward integration"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 7571.4,
+    "ebitda": 567.8,
+    "pat": 220.1,
+    "ebitdaMargin": 7.5,
+    "highlights": [
+     "Gross margin expansion to 45.6%",
+     "Acquisition of Aurangabad distillery",
+     "Strategic leadership realignment"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Volume-led mass market focus",
+    "to": "Premiumization and luxury portfolio expansion",
+    "why": "Higher margins and shifting consumer demand"
+   },
+   {
+    "from": "Outsourced production",
+    "to": "Backward integration (distilleries and bottling)",
+    "why": "Supply chain security and margin enhancement"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "ABD Maestro",
+    "detail": "Luxury portfolio entry"
+   },
+   {
+    "fy": "FY27",
+    "item": "The Indian Edit",
+    "detail": "Premium whisky segment"
+   },
+   {
+    "fy": "FY27",
+    "item": "ICONiQ White",
+    "detail": "Whisky brand"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Prestige & Above segment",
+    "why": "Consistent volume and value growth, now contributing over 56% of sales"
+   },
+   {
+    "item": "Brandy in Andhra Pradesh",
+    "why": "Strong regional demand driving mass premium growth"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Mass Premium segment",
+    "why": "Slower growth compared to the premium portfolio"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Backward Integration",
+    "said": "Targeting 300 bps margin benefit by FY28",
+    "status": "recurring"
+   },
+   {
+    "theme": "Supply Chain Disruptions",
+    "said": "Impacted Q2 FY27 EBITDA by ₹29 Cr",
+    "status": "new"
+   },
+   {
+    "theme": "Premiumization",
+    "said": "Focus on luxury brands like ABD Maestro",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Topline growth",
+    "target": "Mid-teens",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "~18% by FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹351 Cr in H1 FY27; major projects in Telangana, UP, Maharashtra, and AP",
+   "balanceSheet": "Net debt ₹1,273 Cr as of Sep 2026; Net Debt/EBITDA 2.2x",
+   "dividends": "null",
+   "mna": "Acquisition of NICOL assets (₹70 Cr) and KION stake (₹300 Cr)"
+  },
+  "watch": [
+   {
+    "metric": "Net Debt/EBITDA",
+    "why": "Company framework targets < 2x"
+   },
+   {
+    "metric": "Gross Margin",
+    "why": "Targeting ~48% by FY28 via backward integration"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Global supply chain disruptions",
+    "sev": "high"
+   },
+   {
+    "risk": "West Asia geopolitical crisis",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful execution of backward integration and premiumization leads to 18% EBITDA margins and 25% ROCE by FY28.",
+  "bear": "Persistent supply chain disruptions and input cost inflation erode margins, while high capex increases debt burden beyond comfort levels.",
+  "basis": "Built by an AI model from 7 filings including Q2 FY27 transcript, Q2 FY27 presentation, Q1 FY27 transcript, Q1 FY27 presentation, FY26 annual report, and Q3 FY26 press release.",
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "v": 3,
+ "key": "seq:106708740",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-23",
+ "url": "https://nsearchives.nseindia.in/corporate/ABDINDIA_23072026204137_SE_Intimation_-_Investor_Presentation_sd.pdf",
+ "note": {
+  "summary": "Allied Blenders and Distillers Limited (ABDL) reported its Q1FY27 financial performance, highlighting a 5.8% Y-o-Y increase in income from operations to ₹984 Cr. Profitability was influenced by strategic brand mix focus, favorable input costs, and backward integration, offset by investments in core brands and the luxury portfolio, resulting in an EBITDA margin of 12.2%.",
+  "business": "Fast Moving Consumer Goods company primarily engaged in the manufacture, marketing, and distribution of alcoholic beverages including whisky, brandy, rum, gin, and vodka.",
+  "plants": "Rangapur (Telangana): PET bottles manufacturing unit (600 million bottles PA), Malt distillery (4.0 MLPA capacity, H1FY27), ENA distillery (60 MLPA). Aurangabad (Maharashtra): ENA distillery (11 MLPA capacity, with 50 MLPA under approval), bottling unit. Moradabad (Uttar Pradesh): Bottling and distillery facility. Vizianagaram (Andhra Pradesh): Dual-mode distillery (66 MLPA capacity planned for H1FY29 via KION).",
+  "numbers": [
+   {
+    "metric": "Income from Operations (Q1FY27)",
+    "value": "₹984 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Income from Operations (Q4FY26)",
+    "value": "₹1,020 Cr",
+    "period": "Q4FY26"
+   },
+   {
+    "metric": "Income from Operations (Q1FY26)",
+    "value": "₹930 Cr",
+    "period": "Q1FY26"
+   },
+   {
+    "metric": "Total Sales (Q1FY27)",
+    "value": "₹949 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "P&A Sales (Q1FY27)",
+    "value": "₹563 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Mass Premium & Others Sales (Q1FY27)",
+    "value": "₹386 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "EBITDA Margin (Q1FY27)",
+    "value": "12.2%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Net Revenue From Exports (FY26)",
+    "value": "₹235 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Revenue From Exports (FY25)",
+    "value": "₹206 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Prestige & Above (P&A)",
+    "comment": "Sales of ₹563 Cr in Q1FY27 with 4.4 Mn cases volume, driven by Pan India and Defence on a y-o-y basis."
+   },
+   {
+    "name": "Mass Premium & Others",
+    "comment": "Sales of ₹386 Cr in Q1FY27 with 4.7 Mn cases volume, driven by key Northern & Southern regions."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margins",
+    "target": "~300 bps enhancement by FY28; incremental ~100 bps by FY29"
+   },
+   {
+    "item": "ROCE (Pre-Tax)",
+    "target": "23% - 25% by FY28"
+   },
+   {
+    "item": "Net Debt / EBITDA",
+    "target": "< 2x"
+   },
+   {
+    "item": "Net Debt / Equity",
+    "target": "< 0.75x"
+   },
+   {
+    "item": "Africa Distribution Reach",
+    "target": "Reach ~1 Mn cases by FY28"
+   }
+  ],
+  "launches": [
+   "ICONiQ White",
+   "Arthaus Blended Malt Whisky",
+   "Zoya Gin",
+   "Woodburns Whisky",
+   "Rangeela Vodka",
+   "AODH Irish Whiskey",
+   "Yello Designer Whisky",
+   "Srishti Whisky"
+  ],
+  "exits": [],
+  "capex": "₹190 Cr for Telangana Unit (PET and Malt Distillery); ₹110 Cr for Uttar Pradesh Unit (Bottling); ₹394 Cr for Maharashtra Unit (Bottling and ENA Distillery); ₹300 Cr for Andhra Pradesh Unit (Dual-mode Distillery)",
+  "orderBook": "",
+  "demand": "Stable q-o-q volume growth basis low consumption due to seasonality; volume growth driven by Pan India, Defence, and key Northern and Southern regions on a y-o-y basis.",
+  "margins": "Gross margin expanded by 277 bps Y-o-Y; EBITDA margin at 12.2% in Q1FY27.",
+  "customers": [
+   "Defence"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Roust Corporation"
+  ],
+  "risks": [
+   "Global supply chain disruptions"
+  ],
+  "themes": [
+   "Export Footprint Expansion",
+   "Luxury Opportunity",
+   "Backward Integration",
+   "Asset Light High Profit Export Model"
+  ]
+ }
+}

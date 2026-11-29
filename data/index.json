@@ -1516,6 +1516,43 @@
   "file": "ALKYLAMINE"
  },
  {
+  "symbol": "ABDL",
+  "industry": "Fast Moving Consumer Goods",
+  "name": "Allied Blenders and Distillers Limited",
+  "oneLiner": "Manufactures, markets, and exports alcoholic beverages including whisky, brandy, rum, gin, and vodka with a strong focus on premiumisation.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Volume Milestone 10M",
+    "kind": "pos"
+   },
+   {
+    "t": "Backward Integration Capex",
+    "kind": "pos"
+   },
+   {
+    "t": "Premiumization Strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Global Supply Disruptions",
+    "kind": "neg"
+   },
+   {
+    "t": "International Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin Enhancement",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983550543,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ABDL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

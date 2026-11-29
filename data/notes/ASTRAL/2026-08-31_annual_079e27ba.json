@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30107_ASTRAL_2025_2026_A_25692481_31072026184147.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30107_ASTRAL_2025_2026_A_25692481_31072026184147.pdf",
+ "note": {
+  "summary": "Astral Limited is a diversified building materials company operating primarily in plumbing and paints/adhesives segments. In FY26, the company achieved steady growth through capacity expansion, including new facilities in Hyderabad and Kanpur, and improved operational efficiency.",
+  "business": "The company manufactures and sells plumbing and drainage systems, and operates in the paints and adhesives sector with a diversified portfolio of nine product categories.",
+  "plants": "The company operates 21 manufacturing units with a total production capacity of 5,97,089 MTPA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,568.6 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,832.4 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,109.2 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹987.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹534.7 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹518.9 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Plumbing",
+    "comment": "Contributes 71% of group revenue; includes pipes, fittings, drainage, and fire protection systems."
+   },
+   {
+    "name": "Paints and Adhesives",
+    "comment": "Contributes 29% of group revenue; includes adhesives, sealants, and paints."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Plastic pipe industry volume growth",
+    "target": "7.5%-8%"
+   },
+   {
+    "item": "Adhesives and sealants market volume growth",
+    "target": "8%-10%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Continued investments in capacity augmentation and decentralised manufacturing capabilities.",
+  "orderBook": "",
+  "demand": "Driven by housing, water infrastructure (Jal Jeevan Mission, PMKSY), and urban development.",
+  "margins": "EBITDA margin was 16.89% in FY26 compared to 16.93% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Polymer price volatility",
+   "Market competition",
+   "Operational risks in a dynamic environment"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Sustainability",
+   "Digitalisation",
+   "Capacity expansion"
+  ]
+ }
+}

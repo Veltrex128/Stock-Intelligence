@@ -1,0 +1,317 @@
+{
+ "symbol": "ASTRAL",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992103531,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_11112026143751_Transcript.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30107_ASTRAL_2025_2026_A_25692481_31072026184147.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_18082026185046_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-05-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_20052026154054_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY26",
+   "filed": "2025-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_05112025165432_Press_Release.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27248_ASTRAL_2024_2025_A_02082025142317.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24662_ASTRAL_2023_2024_25072024183811.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASTRAL",
+  "name": "Astral Limited",
+  "sector": "Capital Goods · Building Materials",
+  "oneLiner": "Leading manufacturer of plumbing, drainage, adhesive, paint, and bathware solutions for residential and infrastructure sectors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "FY26 Revenue",
+    "value": "₹6,568.6 Cr",
+    "sub": "Annual"
+   },
+   {
+    "label": "FY26 EBITDA",
+    "value": "₹1,109.2 Cr",
+    "sub": "Annual"
+   },
+   {
+    "label": "FY26 PAT",
+    "value": "₹534.7 Cr",
+    "sub": "Annual"
+   },
+   {
+    "label": "Total Capacity",
+    "value": "5,97,089 MTPA",
+    "sub": "Across 21 units"
+   }
+  ],
+  "model": {
+   "summary": "Astral operates as a diversified building materials company with a dominant presence in plumbing and a growing portfolio in adhesives, paints, and bathware. The company leverages a pan-India distribution network and decentralized manufacturing to drive volume growth and market share expansion. Strategic focus remains on premiumization, capacity augmentation, and entering new high-growth verticals like bathware.",
+   "howMoney": "Revenue is generated through the sale of plumbing systems (pipes, fittings, water tanks), adhesives, sealants, paints, and bathware products to retail consumers and construction projects.",
+   "customers": "Retail consumers, construction projects, and infrastructure developers.",
+   "moat": "Strong brand equity, extensive pan-India distribution network, and a diversified product portfolio with high-barrier manufacturing capabilities."
+  },
+  "segments": [
+   {
+    "name": "Plumbing",
+    "offerings": "Pipes, fittings, drainage systems, fire protection systems, water tanks, and bathware.",
+    "sharePct": 71,
+    "trend": "up",
+    "note": "Core segment driving volume growth; includes new bathware and sanitaryware initiatives."
+   },
+   {
+    "name": "Paints and Adhesives",
+    "offerings": "Adhesives, sealants, and paints (including BondTite brand).",
+    "sharePct": 29,
+    "trend": "up",
+    "note": "Diversified portfolio including Resinova, Seal It, and Astral Coatings."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Polymers and chemicals",
+    "role": "partner",
+    "players": "Global and domestic chemical suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Pipes, adhesives, paints, bathware",
+    "role": "in-house",
+    "players": "21 manufacturing units (e.g., Dahej, Hyderabad, Kanpur)"
+   },
+   {
+    "stage": "Warehousing",
+    "what": "Inventory management",
+    "role": "in-house",
+    "players": "52 depots"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Logistics to dealers",
+    "role": "partner",
+    "players": "Pan-India dealer network"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Installation and usage",
+    "role": "not present",
+    "players": "Retail consumers and construction projects"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global polymer and chemical manufacturers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "Construction projects"
+   ],
+   "competitors": [
+    {
+     "name": "Plastic pipe industry players",
+     "note": "Highly competitive market with focus on volume growth"
+    }
+   ],
+   "partners": [
+    "Dealer and distributor network"
+   ],
+   "regulators": [
+    "BSE",
+    "NSE"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Market share gain",
+    "kind": "pos"
+   },
+   {
+    "t": "Polymer price volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Premiumisation strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational risks",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 5641.4,
+    "ebitda": 960.3,
+    "pat": 545.6,
+    "ebitdaMargin": 17.0,
+    "highlights": [
+     "Expansion into bathware and paints",
+     "Launch of OPVC and Aluminium PEX pipes",
+     "Capital expenditure of ₹576 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 5832.4,
+    "ebitda": 987.2,
+    "pat": 518.9,
+    "ebitdaMargin": 16.9,
+    "highlights": [
+     "Resilient performance despite external pressures",
+     "Focus on operational efficiency and cost alignment",
+     "Capex of ₹702.5 Cr"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 6568.6,
+    "ebitda": 1109.2,
+    "pat": 534.7,
+    "ebitdaMargin": 16.9,
+    "highlights": [
+     "Capacity expansion in Hyderabad and Kanpur",
+     "Steady growth in plumbing and paints/adhesives",
+     "Total production capacity reached 5,97,089 MTPA"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play piping manufacturer",
+    "to": "Diversified building materials company",
+    "why": "Strategic entry into paints, adhesives, and bathware to leverage distribution network"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "OPVC pipes",
+    "detail": "New product line for plumbing segment"
+   },
+   {
+    "fy": "FY24",
+    "item": "Aluminium PEX pipes",
+    "detail": "Advanced piping solution"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY24",
+    "item": "AVPL",
+    "detail": "Ceased to be a subsidiary"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Plumbing segment",
+    "why": "Consistent volume growth and market leadership"
+   },
+   {
+    "item": "Distribution network",
+    "why": "Pan-India reach enabling cross-selling of new categories"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Bathware division",
+    "why": "Early stage of operations requiring breakeven focus"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity expansion",
+    "said": "Continuous investment in new plants like Hyderabad and Kanpur",
+    "status": "recurring"
+   },
+   {
+    "theme": "Premiumisation",
+    "said": "Focus on higher-margin products and brand building",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Plastic pipe volume growth",
+    "target": "7.5%-8%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Bathware breakeven",
+    "target": "Breakeven",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Aggressive expansion with ₹576 Cr (FY24) and ₹702.5 Cr (FY25)",
+   "balanceSheet": "Strong, supporting decentralized manufacturing",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Polymer price volatility",
+    "why": "Direct impact on raw material costs and margins"
+   },
+   {
+    "metric": "Volume growth",
+    "why": "Key indicator of market share gain in plumbing"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material price fluctuations",
+    "sev": "high"
+   },
+   {
+    "risk": "Market competition",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful scaling of new segments (paints/bathware) leveraging the dominant plumbing distribution network.",
+  "bear": "Margin compression due to intense competition and volatility in polymer prices.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

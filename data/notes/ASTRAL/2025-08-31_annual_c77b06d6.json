@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27248_ASTRAL_2024_2025_A_02082025142317.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27248_ASTRAL_2024_2025_A_02082025142317.pdf",
+ "note": {
+  "summary": "Astral Limited delivered a resilient performance in FY25 with consolidated revenue of ₹5,832.4 Cr, a 3.4% increase year-on-year. Despite external pressures and a marginal 5% decline in net profit to ₹518.9 Cr, the company maintains a strong market leadership position and is focusing on operational efficiency and cost alignment.",
+  "business": "Astral is a diversified company operating primarily in the building materials sector, with business segments in plumbing (pipes and water tanks), adhesives, sealants, and paints.",
+  "plants": "The company operates 10 manufacturing units for pipes and water tanks, 3 for paints, and 1 for adhesives and sealants, supported by 52 depots.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,832.4 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,641.4 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹987.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹960.3 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹518.9 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹545.6 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Plumbing",
+    "comment": "Includes pipes and water tanks; contributes 72% of revenue."
+   },
+   {
+    "name": "Paints & Adhesives",
+    "comment": "Includes adhesives, sealants, and paints; contributes 28% of revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bathware division",
+    "target": "Breakeven and accelerated growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹702.5 Cr",
+  "orderBook": null,
+  "demand": "Strong demand visibility across end-use segments, supported by infrastructure rollout and replacement demand in rural and semi-urban areas.",
+  "margins": "EBITDA margin 16.93%, PAT margin 8.90%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material cost fluctuations",
+   "Currency risk",
+   "Interest rate risk",
+   "Commodity risk",
+   "Credit risk",
+   "Liquidity risk"
+  ],
+  "themes": [
+   "Operational efficiency",
+   "Cost alignment",
+   "Market leadership",
+   "Strategic priorities"
+  ]
+ }
+}

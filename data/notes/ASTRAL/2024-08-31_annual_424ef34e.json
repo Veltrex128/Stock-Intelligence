@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24662_ASTRAL_2023_2024_25072024183811.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24662_ASTRAL_2023_2024_25072024183811.pdf",
+ "note": {
+  "summary": "Astral Limited is a leading Indian manufacturer of plumbing, adhesives, and paint solutions, demonstrating resilient growth despite volatile raw material prices. The company is aggressively expanding its footprint into new verticals like bathware and paints while leveraging its extensive pan-India distribution network.",
+  "business": "Astral manufactures and distributes plumbing systems, water tanks, adhesives, sealants, paints, and bathware/sanitaryware products.",
+  "plants": "9 plants for pipes and water tanks (334,040 MTPA capacity), 6 plants for adhesives and sealants (142,542 MTPA capacity), 3 plants for paints (36,000 MTPA capacity), and 1 plant for faucets and sanitaryware. Key facilities include Dahej, Guwahati, Cuttack, Santej, and Dholka.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,641 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,159 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹960 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹835 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹546 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹460 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Plumbing",
+    "comment": "Contributes 73% of revenue; includes pipes, water tanks, and fire sprinkler systems."
+   },
+   {
+    "name": "Adhesives, Sealants and Paints",
+    "comment": "Contributes 27% of revenue; includes flagship brand BondTite."
+   },
+   {
+    "name": "Bathware",
+    "comment": "New segment reporting ₹61 Cr revenue in FY24."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Paints business revenue growth",
+    "target": "15% to 20% in the next few years"
+   },
+   {
+    "item": "Bathware segment margins",
+    "target": "Break even or single-digit margins in FY25"
+   }
+  ],
+  "launches": [
+   "OPVC pipes",
+   "Aluminium PEX pipes"
+  ],
+  "exits": [
+   "AVPL (ceased to be a subsidiary)"
+  ],
+  "capex": "₹576 Cr spent in FY24; proposed new units in Hyderabad and Kanpur.",
+  "orderBook": "",
+  "demand": "Strong demand for superior plumbing solutions and modern bathroom solutions.",
+  "margins": "EBITDA margin 17.02% in FY24 vs 16.19% in FY23.",
+  "customers": [
+   "Retail consumers",
+   "Construction projects"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Volatile polymer and chemical prices",
+   "Supply chain disruptions",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Sustainability",
+   "Capacity expansion",
+   "Market share expansion"
+  ]
+ }
+}

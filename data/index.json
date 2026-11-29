@@ -2441,6 +2441,39 @@
   "file": "ASTRAMICRO"
  },
  {
+  "symbol": "ASTRAL",
+  "industry": "Capital Goods",
+  "name": "Astral Limited",
+  "oneLiner": "Leading manufacturer of plumbing, drainage, adhesive, paint, and bathware solutions for residential and infrastructure sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Market share gain",
+    "kind": "pos"
+   },
+   {
+    "t": "Polymer price volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Premiumisation strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational risks",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795992103531,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASTRAL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

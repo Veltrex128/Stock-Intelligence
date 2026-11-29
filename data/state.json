@@ -917,5 +917,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:40:29+00:00"
+ },
+ "ASTRAL": {
+  "seen": {
+   "seq:106855079": "2026-11-11_transcript_68d5c04a.json",
+   "seq:106748733": "2026-08-18_transcript_f8d9b0e2.json",
+   "seq:106631474": "2026-05-20_presentation_3374046a.json",
+   "seq:106428226": "2025-11-05_press_66fec06a.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30107_ASTRAL_2025_2026_A_25692481_31072026184147.pdf": "2026-08-31_annual_079e27ba.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27248_ASTRAL_2024_2025_A_02082025142317.pdf": "2025-08-31_annual_c77b06d6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24662_ASTRAL_2023_2024_25072024183811.pdf": "2024-08-31_annual_424ef34e.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:41:36+00:00"
  }
 }

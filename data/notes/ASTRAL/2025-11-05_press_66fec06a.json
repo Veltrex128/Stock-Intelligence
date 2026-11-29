@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "seq:106428226",
+ "kind": "press",
+ "q": "Q2 FY26",
+ "filed": "2025-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTRAL_05112025165432_Press_Release.pdf",
+ "note": {
+  "summary": "Astral Limited reported a strong Q2 FY26 performance with consolidated revenue of ₹1,577.4 Cr and a 22.5% growth in EBITDA. Despite a weak demand scenario in the polymer industry, the company achieved industry-leading volume growth of 20.6% in its plumbing business.",
+  "business": "Astral Limited is a manufacturer of CPVC pipes, fittings, water tanks, bathware, paints, and adhesives.",
+  "plants": "Plumbing production capacity increased to 3,89,301 M.T. in H1 FY26; new Kanpur plant commenced commercial production in October 2025 with a current capacity of 15,224 M.T.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,577.4 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹268.2 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹134.8 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Plumbing Revenue",
+    "value": "₹1,118.6 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Paints and Adhesives Revenue",
+    "value": "₹458.8 Cr",
+    "period": "Q2 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Plumbing",
+    "comment": "Includes pipes, fittings, water tanks, and bathware; achieved 20.6% volume growth."
+   },
+   {
+    "name": "Paints and Adhesives",
+    "comment": "Includes Resinova, Seal It, and Astral Coatings (Gem); achieved 13.6% revenue growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Overall demand in the polymer industry was weak with a 10.6% Y-O-Y drop in average PVC prices.",
+  "margins": "Consolidated EBITDA margin was 17.0% in Q2 FY26 compared to 16.0% in Q2 FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Volume growth",
+   "Capacity expansion",
+   "Market share gain"
+  ]
+ }
+}

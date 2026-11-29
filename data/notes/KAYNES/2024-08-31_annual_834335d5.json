@@ -1,13 +1,13 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_24996_KAYNES_2023_2024_1708202418229.pdf",
  "kind": "annual",
  "q": "FY24",
  "filed": "2024-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_24996_KAYNES_2023_2024_1708202418229.pdf",
  "note": {
-  "summary": "Kaynes Technology India Limited operates as an electronics manufacturing and embedded systems provider. The company manages various subsidiaries across design, manufacturing, semiconductors, and circuits, addressing global economic conditions and maintaining employee welfare policies.",
-  "business": "Electronics manufacturing and embedded systems design and manufacturing",
+  "summary": "Kaynes Technology India Limited operates as a capital goods and electronics manufacturing company with several domestic and international subsidiaries. The company adheres to regulatory requirements such as insider trading codes and environmental, social, and governance reporting standards. Market risks including interest rate risk and currency rate risk are actively managed in relation to its financial instruments.",
+  "business": "Electronics manufacturing and capital goods",
   "plants": "",
   "numbers": [],
   "segments": [],
@@ -23,17 +23,9 @@
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Waste management",
-   "Supply chain disruptions",
-   "Geopolitical tensions",
-   "Inflation control challenges",
    "Interest rate risk",
    "Currency rate risk"
   ],
-  "themes": [
-   "Sustainability",
-   "Macroeconomic stability",
-   "Employee well-being"
-  ]
+  "themes": []
  }
 }

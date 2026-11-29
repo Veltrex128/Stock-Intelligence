@@ -1,23 +1,23 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106739252",
  "kind": "transcript",
  "q": "Q1 FY27",
  "filed": "2026-08-12",
  "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_12082026164943_TranscriptoftheEarningAnnouncement.pdf",
  "note": {
-  "summary": "Kaynes reported a Q1 FY27 total revenue of INR946 crore, marking a 40% year-on-year growth driven largely by the EMS business. EBITDA reached INR147.6 crore with a margin of 15.6%, and the company maintained a robust order book of around INR9,000 crore.",
-  "business": "Electronics manufacturing services (EMS), including printed circuit boards (PCBs), OSAT, and smart metering (GridCrest).",
-  "plants": "",
+  "summary": "Kaynes reported a total revenue of ₹946 Cr in Q1 FY27, reflecting a 40% year-on-year growth driven largely by the EMS business. EBITDA reached ₹147.6 Cr with a margin of 15.6%, while the order book stood robust at around ₹9,000 Cr.",
+  "business": "Electronics manufacturing services (EMS), smart metering (GridCrest), OSAT, and PCB manufacturing.",
+  "plants": [],
   "numbers": [
    {
     "metric": "Total Revenue",
-    "value": "INR946 crore",
+    "value": "₹946 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "EBITDA",
-    "value": "INR147.6 crore",
+    "value": "₹147.6 Cr",
     "period": "Q1 FY27"
    },
    {
@@ -27,71 +27,89 @@
    },
    {
     "metric": "Order Book",
-    "value": "INR9,000 crore",
+    "value": "₹9,000 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "EMS Business Revenue (including GST)",
-    "value": "INR854 crore",
+    "value": "₹854 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "GridCrest Metering Sales",
-    "value": "INR240 crore",
+    "metric": "GridCrest Metering Business Sales",
+    "value": "₹240 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GridCrest Metering Business Collections",
+    "value": "₹88 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Standalone EMS Business Revenue",
-    "value": "INR639 crore",
+    "value": "₹639 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Overseas Entities Revenue",
-    "value": "INR102 crore",
+    "value": "₹102 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Metering Business Sales",
-    "value": "INR204 crore",
+    "metric": "GridCrest Metering Business Sales (without GST)",
+    "value": "₹204 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "FY27 Full Year Revenue Target for OSAT and PCB",
-    "value": "INR450 to INR500 crore",
-    "period": "FY27"
+    "metric": "FY26 OSAT Capex",
+    "value": "₹473 Cr",
+    "period": "FY26"
    },
    {
-    "metric": "Capex Spent",
-    "value": "INR180 crore",
+    "metric": "FY26 PCB Capex",
+    "value": "₹324 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Items in Transit",
+    "value": "₹250 Cr",
     "period": "Q1 FY27"
    }
   ],
   "segments": [
    {
     "name": "EMS Business",
-    "comment": "Grew strongly, driving overall revenue growth with standalone EMS growing 53%."
+    "comment": "Grew strongly, driving overall revenue growth with high collections."
    },
    {
     "name": "GridCrest (Metering Business)",
-    "comment": "Experienced a decline with sales down 12% to INR204 crore; production and supplies temporarily stopped to manage cash flow."
+    "comment": "Sales declined 12% YoY to ₹204 Cr (excluding GST) with lower collections, leading to a decision to stop production and supplies temporarily to improve cash flow."
+   },
+   {
+    "name": "Railways, Automotive, Aerospace, Defense",
+    "comment": "Grew segment after segment."
    }
   ],
   "guidance": [
    {
-    "item": "Revenue growth",
-    "target": "2x of market growth"
+    "item": "Revenue Growth",
+    "target": "2x of market growth (market grew at 17% in Q1)"
    },
    {
-    "item": "OSAT and PCB full year revenue",
-    "target": "INR450 to INR500 crore starting from Q3"
+    "item": "OSAT and PCB Full Year Revenue (FY27)",
+    "target": "₹450 Cr to ₹500 Cr total between both, starting revenue from Q3"
+   },
+   {
+    "item": "FY27 Capex",
+    "target": "₹300 Cr for OSAT, ₹300 Cr for PCB, and ₹250 Cr for EMS business (total around ₹850 Cr)"
    }
   ],
   "launches": [],
   "exits": [],
-  "capex": "INR300 crores for OSAT, INR300 crores for PCB, and INR250 crores for EMS business planned for the year.",
-  "orderBook": "INR9,000 crores",
-  "demand": "Market growth at 17% in the first quarter.",
-  "margins": "EBITDA margin at 15.6% for Q1 FY27.",
+  "capex": "FY27 planned capex is approximately ₹850 Cr in total (₹300 Cr for OSAT, ₹300 Cr for PCB, and ₹250 Cr for EMS). Q1 FY27 capex spent was ₹180 Cr.",
+  "orderBook": "₹9,000 Cr",
+  "demand": "Strong demand across railways, automotive, aerospace, and defense segments.",
+  "margins": "EBITDA margin stood at 15.6% in Q1 FY27, up 31% YoY. Global PCB margins have corrected due to increased input costs like CCL and other commodities.",
   "customers": [
    "Honeywell",
    "Otis",
@@ -101,13 +119,14 @@
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Working capital and inventory pressures",
-   "Increasing input costs like CCL and other commodities affecting global PCB margins"
+   "High working capital days (rolling 12-month net working capital at about 163 days)",
+   "Challenging PCB input costs and increasing prices of CCL and other commodities",
+   "Low collections in the metering business leading to a pause in production and supplies"
   ],
   "themes": [
-   "EMS Growth",
-   "Working Capital Management",
-   "OSAT and PCB Expansion"
+   "Working capital management",
+   "Acquisition integration (August Electronics)",
+   "OSAT and PCB expansion"
   ]
  }
 }

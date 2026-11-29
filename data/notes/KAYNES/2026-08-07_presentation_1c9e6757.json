@@ -1,101 +1,89 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106732428",
  "kind": "presentation",
  "q": "Q1 FY27",
  "filed": "2026-08-07",
  "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_07082026205202_IntimationEarningsPresentation.pdf",
  "note": {
-  "summary": "Kaynes Technology reported its Q1 FY27 financial performance with consolidated revenue from operations reaching ₹9,460 million and a net profit after tax of ₹564 million. The company operates multiple manufacturing and design facilities across India, providing electronics manufacturing services.",
-  "business": "Electronics Manufacturing Services (EMS), including printed circuit board assembly (PCBA), box build, ODM, product engineering, and IoT solutions.",
-  "plants": "Manufacturing units located in Himachal Pradesh, Manesar (2), NCR region, Chennai, Krishnagiri, Gujarat, Bangalore (2 units and design facility), Mysore (2 units, R&D, KIDM unit), and Chamarajanagar.",
+  "summary": "Kaynes Technology reported its Q1 FY27 financial results, highlighting a consolidated revenue of ₹946 Cr and an order book of ₹8,904 Cr. The company navigates global supply chain pressures, currency depreciation, and component lead time expansions while maintaining diversified revenue streams across key industrial verticals.",
+  "business": "Electronics Manufacturing Services (EMS) providing OEM turnkey PCBA, box build, ODM, and product engineering solutions across various verticals.",
+  "plants": "Manufacturing units located in Himachal Pradesh (Manesar - 2 units), NCR region, Chennai, Krishnagiri, Gujarat, Bangalore (2 units + Design Facility), Mysore (2 units + R&D + KIDM Unit), and Chamarajanagar.",
   "numbers": [
    {
-    "metric": "Q1 FY27 Revenue from operations",
-    "value": "₹9,460 million",
+    "metric": "Revenue from operations",
+    "value": "₹946 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Q1 FY26 Revenue from operations",
-    "value": "₹6,735 million",
+    "metric": "Revenue from operations",
+    "value": "₹674 Cr",
     "period": "Q1 FY26"
    },
    {
-    "metric": "Q1 FY27 EBITDA",
-    "value": "₹1,476 million",
+    "metric": "EBITDA",
+    "value": "₹148 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Q1 FY26 EBITDA",
-    "value": "₹1,130 million",
+    "metric": "EBITDA",
+    "value": "₹113 Cr",
     "period": "Q1 FY26"
    },
    {
-    "metric": "Q1 FY27 Net profit after tax (PAT)",
-    "value": "₹564 million",
+    "metric": "Net profit after tax",
+    "value": "₹56 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Q1 FY26 Net profit after tax (PAT)",
-    "value": "₹746 million",
+    "metric": "Net profit after tax",
+    "value": "₹75 Cr",
     "period": "Q1 FY26"
    },
    {
-    "metric": "Q1 FY27 Order Book",
-    "value": "₹89,038 million",
+    "metric": "Order Book",
+    "value": "₹8,904 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Q1 FY26 Order Book",
-    "value": "₹74,011 million",
+    "metric": "Order Book",
+    "value": "₹7,401 Cr",
     "period": "Q1 FY26"
    }
   ],
   "segments": [
    {
     "name": "Industrial (Incl. EV)",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 55%"
+    "comment": "55% of Q1 FY27 revenue"
    },
    {
     "name": "Automotive",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 26%"
+    "comment": "26% of Q1 FY27 revenue"
    },
    {
     "name": "IT, IoT, Consumer & others",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 9%"
+    "comment": "9% of Q1 FY27 revenue"
    },
    {
     "name": "Railways",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 6%"
+    "comment": "6% of Q1 FY27 revenue"
    },
    {
     "name": "Medical",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 2%"
+    "comment": "2% of Q1 FY27 revenue"
    },
    {
     "name": "Aerospace, Outer Space & Strategic Electronics",
-    "comment": "Vertical Wise Q1 FY27 revenue share: 2%"
-   },
-   {
-    "name": "OEM - Turnkey PCBA",
-    "comment": "Segment Wise Q1 FY27 share: 51%"
-   },
-   {
-    "name": "OEM - Turnkey - Boxbuild",
-    "comment": "Segment Wise Q1 FY27 share: 23%"
-   },
-   {
-    "name": "ODM, Prod. Engg. IoT Solutions",
-    "comment": "Segment Wise Q1 FY27 share: 25%"
+    "comment": "2% of Q1 FY27 revenue"
    }
   ],
   "guidance": [],
   "launches": [],
   "exits": [],
   "capex": "",
-  "orderBook": "₹89,038 million (Q1 FY27)",
-  "demand": "Strong demand in server and data-centre sector creating crowd-out effects for memory and wafer capacity.",
-  "margins": "Q1 FY27 EBITDA margin: 15.6%, Q1 FY27 Net profit margin: 6.0%",
+  "orderBook": "₹8,904 Cr",
+  "demand": "",
+  "margins": "EBITDA margin 15.6%, Net profit margin 6.0% in Q1 FY27",
   "customers": [],
   "competitors": [],
   "suppliers": [
@@ -110,18 +98,16 @@
   ],
   "partners": [],
   "risks": [
-   "Trade Policy Uncertainties",
-   "West Asia Conflict",
    "Rupee depreciation",
-   "Higher imported inflation",
-   "Component availability tightens due to supply chain disruption",
-   "AI / data-centre crowd-out"
+   "Trade policy uncertainties",
+   "West Asia conflict",
+   "Higher raw material and energy prices",
+   "Longer supplier lead times"
   ],
   "themes": [
-   "Macro Economic Conditions",
-   "Global Growth Moderation",
-   "Inflation Trends",
-   "Global EMS Market Outlook"
+   "Supply Chain Disruption",
+   "AI / Data Centre Boom",
+   "Component Availability Tightens"
   ]
  }
 }

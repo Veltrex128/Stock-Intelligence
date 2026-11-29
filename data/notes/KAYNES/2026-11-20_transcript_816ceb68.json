@@ -1,104 +1,105 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106867393",
  "kind": "transcript",
  "q": "Q2 FY27",
  "filed": "2026-11-20",
  "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_20112026152655_TranscriptoftheEarningAnnouncement.pdf",
  "note": {
-  "summary": "Kaynes reported Q2 FY27 consolidated revenue of INR9,525 million with an EBITDA of INR1,256 million (13.2% margin) and PAT of INR398 million. Management consciously moderated the smart meter business to prioritize balance sheet strength, causing a sharp decline in meter revenue while the core EMS business grew by over 34%. The company maintains a robust order book and targets revenue growth at double the market rate for FY27.",
-  "business": "Electronics manufacturing services (EMS), OSAT, and PCB manufacturing, including smart meters, aerospace, railways, and medical equipment.",
-  "plants": "Capacity operational for new OSAT and PCB businesses, with 75% to 90% of capacity allocated to Vishay and the rest for existing committed customers.",
+  "summary": "Kaynes reported consolidated revenue of ₹952.5 Cr and EBITDA of ₹125.6 Cr (13.2% margin) for Q2 FY27, with H1 FY27 revenue at ₹1,898.7 Cr and EBITDA at ₹268.1 Cr (14.1% margin). Management moderated smart meter revenue intentionally to prioritize the balance sheet, resulting in smart meter revenues dropping significantly while core EMS grew consistently by over 34%. The order book stood robust at approximately ₹10,625.2 Cr.",
+  "business": "Electronics System Manufacturing (EMS), OSAT, and PCB manufacturing including smart meters, aerospace, railways, and medical equipment.",
+  "plants": [],
   "numbers": [
    {
-    "metric": "Consolidated Revenue (Q2 FY27)",
-    "value": "INR9,525 million",
+    "metric": "Q2 FY27 Consolidated Revenue",
+    "value": "₹952.5 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "EBITDA (Q2 FY27)",
-    "value": "INR1,256 million",
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹125.6 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "EBITDA Margin (Q2 FY27)",
+    "metric": "Q2 FY27 EBITDA Margin",
     "value": "13.2%",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Profit After Tax (Q2 FY27)",
-    "value": "INR398 million",
+    "metric": "Q2 FY27 Profit After Tax",
+    "value": "₹39.8 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Consolidated Revenue (H1 FY27)",
-    "value": "INR18,987 million",
+    "metric": "H1 FY27 Revenue",
+    "value": "₹1,898.7 Cr",
     "period": "H1 FY27"
    },
    {
-    "metric": "EBITDA (H1 FY27)",
-    "value": "INR2,681 million",
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹268.1 Cr",
     "period": "H1 FY27"
    },
    {
-    "metric": "EBITDA Margin (H1 FY27)",
+    "metric": "H1 FY27 EBITDA Margin",
     "value": "14.1%",
     "period": "H1 FY27"
    },
    {
     "metric": "Order Book",
-    "value": "INR106,252 million",
+    "value": "₹10,625.2 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Smart Meter Revenue (H1 FY27)",
-    "value": "INR270 crore",
+    "metric": "Smart Meter Revenue Q2",
+    "value": "₹54 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Smart Meter Revenue",
+    "value": "₹27 Cr",
     "period": "H1 FY27"
    },
    {
-    "metric": "Incremental Capex Added (H1 FY27)",
-    "value": "INR221 crores",
+    "metric": "Incremental Capex Q1-Q2",
+    "value": "₹22.1 Cr",
     "period": "H1 FY27"
    }
   ],
   "segments": [
    {
-    "name": "Smart Metering",
-    "comment": "Revenue declined by 80% in Q2 FY27 as management prioritized balance sheet and disciplined, profitable growth."
+    "name": "EMS Business",
+    "comment": "Grew consistently with EMS business up by more than 34%, accounting for over 92% of the revenue mix."
    },
    {
-    "name": "EMS Business",
-    "comment": "Grew consistently by over 34%, offsetting the decline in smart meter revenue."
+    "name": "Smart Metering Business",
+    "comment": "Declined by about 12% in Q1 and 80% in Q2 FY27 as a conscious decision by management to prioritize the balance sheet."
    },
    {
     "name": "Aerospace",
-    "comment": "Grew by more than 70%, improving the business mix."
+    "comment": "Grew by more than 70%."
    },
    {
     "name": "Railways",
-    "comment": "Grew by more than 50%, improving the business mix."
-   },
-   {
-    "name": "Medical",
-    "comment": "New area of focus contributing to high-margin segment growth."
+    "comment": "Grew by more than 50%."
    }
   ],
   "guidance": [
    {
-    "item": "Electronic business growth for FY27",
-    "target": "More than 30% (double the market growth)"
+    "item": "Export Revenue by 2030 (Mission 30)",
+    "target": "25% plus"
    },
    {
-    "item": "Export revenue by 2030 (Mission 30)",
-    "target": "25% plus"
+    "item": "Electronic Business Growth for FY27",
+    "target": "More than 30%"
    }
   ],
   "launches": [],
   "exits": [],
-  "capex": "Incremental capex of INR221 crores added between Q1 and Q2 FY27 (INR115 crores in Semicon, INR140 crores in circuits, INR21 crores in EMS).",
-  "orderBook": "INR106,252 million",
-  "demand": "Robust demand in core EMS, aerospace, railways, and medical segments; global customers view Kaynes as a credible long-term supplier.",
-  "margins": "Q2 FY27 EBITDA margin at 13.2% and H1 FY27 at 14.1%; expected to be stronger in the second half.",
+  "capex": "Incremental capex of ₹22.1 Cr added between Q1 and Q2, split into ₹11.5 Cr in Semicon, ₹14.0 Cr in circuits, and ₹2.1 Cr in EMS.",
+  "orderBook": "₹10,625.2 Cr",
+  "demand": "Global customers see Kaynes as a credible long-term supplier in new businesses; aerospace grew over 70% and railways over 50%.",
+  "margins": "Q2 FY27 EBITDA margin stood at 13.2% and H1 FY27 at 14.1%. Management expects profitability to normalize over coming quarters due to cost improvement and VAVE initiatives.",
   "customers": [
    "Vishay"
   ],
@@ -106,14 +107,13 @@
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Global conflicts impacting growth in North America via August Electronics",
-   "End-product validation timelines"
+   "Conflicts in various parts of the world affecting international growth",
+   "End product validation uncertainties"
   ],
   "themes": [
-   "Balance sheet priority",
-   "Export growth",
-   "Product mix optimization",
-   "VAVE cost improvement initiatives"
+   "Balance sheet priority over revenue volume in smart metering",
+   "Shift toward high-margin segments like aerospace and railways",
+   "Export growth focus via Mission 30"
   ]
  }
 }

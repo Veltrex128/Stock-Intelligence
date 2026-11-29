@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27648_BANCOINDIA_2024_2025_A_9486655_25082025170444.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27648_BANCOINDIA_2024_2025_A_9486655_25082025170444.pdf",
+ "note": {
+  "summary": "Banco Products (India) Limited is a leading manufacturer of thermal management and sealing solutions for the automotive and off-highway sectors. The company has demonstrated strong growth, leveraging its 64-year legacy and robust R&D capabilities to serve a diversified global and domestic customer base.",
+  "business": "Manufacturing of automobile components, specifically thermal management systems (radiators, intercoolers, oil coolers) and sealing solutions.",
+  "plants": "Not specifically listed by location or capacity in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,213 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,768 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "null"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹392 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹271 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automobile Components",
+    "comment": "The company operates in a single business segment focused on manufacturing automobile components."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Increased demand from OEMs in automotive and off-highway sectors, supported by government infrastructure spending and agriculture sector growth.",
+  "margins": "Operating Profit (PBT) margin was 29% in FY25 compared to 30% in FY24.",
+  "customers": [
+   "OEMs in automotive and off-highway equipment sectors"
+  ],
+  "competitors": [
+   "International players in the Indian market"
+  ],
+  "suppliers": [
+   "BPIL (parent company)"
+  ],
+  "partners": [],
+  "risks": [
+   "Inflationary pressures",
+   "Volatility in metal prices (copper and aluminium)",
+   "Foreign exchange rate fluctuations",
+   "Supply chain disruptions",
+   "Geopolitical risks",
+   "Evolving customer expectations for EV/hybrid applications"
+  ],
+  "themes": [
+   "Thermal management",
+   "Innovation-led growth",
+   "Operational efficiency",
+   "Global scalability"
+  ]
+ }
+}

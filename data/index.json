@@ -3370,6 +3370,43 @@
   "file": "BALUFORGE"
  },
  {
+  "symbol": "BANCOINDIA",
+  "industry": "Automobile and Auto Components",
+  "name": "Banco Products (India) Limited",
+  "oneLiner": "Manufacturer of thermal management systems and sealing solutions for automotive, industrial, and off-highway applications.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Thermal management focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Export-oriented manufacturing",
+    "kind": "pos"
+   },
+   {
+    "t": "Input-cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Technology transition risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Global supply chain",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical uncertainty",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795995010932,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BANCOINDIA"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

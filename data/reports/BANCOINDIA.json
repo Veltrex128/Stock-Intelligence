@@ -1,0 +1,278 @@
+{
+ "symbol": "BANCOINDIA",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995010932,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30717_BANCOINDIA_2025_2026_A_20302530_27082026162852.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27648_BANCOINDIA_2024_2025_A_9486655_25082025170444.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25067_BANCOINDIA_2023_2024_22082024143449.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BANCOINDIA",
+  "name": "Banco Products (India) Limited",
+  "sector": "Automobile and Auto Components · Auto Components",
+  "oneLiner": "Manufacturer of thermal management systems and sealing solutions for automotive, industrial, and off-highway applications.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Revenue from operations",
+    "value": "₹3,896 Cr",
+    "sub": "FY26 Consolidated"
+   },
+   {
+    "label": "Profit after tax",
+    "value": "₹482 Cr",
+    "sub": "FY26 Consolidated"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "20.7%",
+    "sub": "FY26"
+   },
+   {
+    "label": "Manufacturing Capacity (Poland)",
+    "value": "11,900 sq mtrs",
+    "sub": "FY26"
+   }
+  ],
+  "model": {
+   "summary": "Banco Products specializes in engine cooling modules and static sealing applications, serving a diverse global customer base across automotive, agriculture, and industrial sectors. The company leverages a 64-year legacy and bespoke engineering capabilities to maintain strategic supplier status with OEMs. Growth is currently driven by international expansion through its subsidiary NRF and greenfield platforms in Europe.",
+   "howMoney": "Revenue is generated through the sale of thermal management systems (radiators, intercoolers, oil coolers) and sealing solutions (metal layered and elastomeric gaskets) to OEMs and aftermarket partners.",
+   "customers": "Automotive OEMs, global aftermarket partners, and large industrial multinational corporations.",
+   "moat": "Long-standing 64-year legacy, bespoke engineering expertise, and a robust global supply chain footprint including manufacturing and warehousing in Europe."
+  },
+  "segments": [
+   {
+    "name": "Automobile Components",
+    "offerings": "Radiators, intercoolers, oil coolers, fuel coolers, AC condensers, de-aeration plastic tanks, metal layered gaskets, elastomeric moulded gaskets.",
+    "sharePct": 100,
+    "trend": "up",
+    "note": "The company operates in a single business segment."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Copper, aluminium, and other industrial materials",
+    "role": "in-house",
+    "players": "Global commodity suppliers"
+   },
+   {
+    "stage": "R&D and Engineering",
+    "what": "Bespoke design of cooling and sealing systems",
+    "role": "in-house",
+    "players": "Internal engineering teams"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Production of cooling modules and gaskets",
+    "role": "in-house",
+    "players": "Facilities in India (Bharuch) and Poland"
+   },
+   {
+    "stage": "Warehousing and Logistics",
+    "what": "Storage and distribution of components",
+    "role": "in-house",
+    "players": "Bucharest and Florence warehouses"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Supply to OEMs and aftermarket",
+    "role": "in-house",
+    "players": "Automotive OEMs, Industrial customers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "BPIL (parent company)"
+   ],
+   "customers": [
+    "Automotive OEMs",
+    "Replacement-market partners",
+    "Global industrial corporations"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic suppliers",
+     "note": "Local Indian auto component manufacturers"
+    },
+    {
+     "name": "International suppliers",
+     "note": "Global players operating in the Indian and international markets"
+    }
+   ],
+   "partners": [],
+   "regulators": []
+  },
+  "tags": [
+   {
+    "t": "Thermal management focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Export-oriented manufacturing",
+    "kind": "pos"
+   },
+   {
+    "t": "Input-cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Technology transition risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Global supply chain",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical uncertainty",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2768.0,
+    "ebitda": null,
+    "pat": 271.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Specialization in engine cooling modules and sealing systems",
+     "Strategic supplier-partner status with OEMs",
+     "Operating profit margin of 30%"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 3213.0,
+    "ebitda": null,
+    "pat": 392.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Strong growth in off-highway and automotive sectors",
+     "Operating profit margin of 29%",
+     "Leveraging 64-year legacy"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 3896.0,
+    "ebitda": null,
+    "pat": 482.0,
+    "ebitdaMargin": 20.7,
+    "highlights": [
+     "Expansion of global footprint via NRF subsidiary",
+     "Commissioning of new greenfield platforms in Poland, Bucharest, and Florence",
+     "Strong demand across automotive, agriculture, and infrastructure"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Domestic-focused manufacturing",
+    "to": "Global-scale operations",
+    "why": "Strategic expansion of manufacturing and warehousing footprint in Europe via NRF subsidiary."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Gdansk factory",
+    "detail": "New manufacturing facility in Poland with 11,900 sq mtrs capacity."
+   },
+   {
+    "fy": "FY26",
+    "item": "Bucharest and Florence warehouses",
+    "detail": "New greenfield growth platforms to support global supply chain."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Thermal management systems",
+    "why": "High demand from automotive, agriculture, and industrial sectors."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Operating margins",
+    "why": "Slight compression observed from 30% in FY24 to 29% in FY25."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Thermal management",
+    "said": "Core focus area for growth across all segments.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Global supply chain expansion",
+    "said": "Focus on greenfield platforms in Europe to serve global markets.",
+    "status": "new"
+   },
+   {
+    "theme": "Technology transition",
+    "said": "Managing risks related to EV/hybrid applications.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "Invested in three greenfield growth platforms and Poland capacity expansion.",
+   "balanceSheet": "Strong growth supported by internal accruals and subsidiary expansion.",
+   "dividends": "",
+   "mna": "Expansion through NRF subsidiary."
+  },
+  "watch": [
+   {
+    "metric": "Commodity prices",
+    "why": "Volatility in copper and aluminium prices directly impacts margins."
+   },
+   {
+    "metric": "Foreign exchange",
+    "why": "Significant exposure due to export-oriented manufacturing."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Input-cost volatility (copper, aluminium)",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical uncertainty",
+    "sev": "med"
+   },
+   {
+    "risk": "Technology transition (EV/Hybrid)",
+    "sev": "high"
+   }
+  ],
+  "bull": "Strong global demand and successful scaling of European manufacturing platforms provide a clear path for sustained revenue growth.",
+  "bear": "High sensitivity to commodity price cycles and potential disruption from rapid automotive technology shifts (EV transition) could pressure margins.",
+  "basis": "Built by an AI model from 3 filings (FY24, FY25, FY26 annual reports).",
+  "confidence": "high"
+ }
+}

@@ -1227,5 +1227,14 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:28:24+00:00"
+ },
+ "BANCOINDIA": {
+  "seen": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_30717_BANCOINDIA_2025_2026_A_20302530_27082026162852.pdf": "2026-08-31_annual_e0bf0a93.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27648_BANCOINDIA_2024_2025_A_9486655_25082025170444.pdf": "2025-08-31_annual_ef38f2b4.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25067_BANCOINDIA_2023_2024_22082024143449.pdf": "2024-08-31_annual_3342722d.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:30:05+00:00"
  }
 }

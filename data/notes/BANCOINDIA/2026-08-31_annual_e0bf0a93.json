@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30717_BANCOINDIA_2025_2026_A_20302530_27082026162852.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30717_BANCOINDIA_2025_2026_A_20302530_27082026162852.pdf",
+ "note": {
+  "summary": "Banco Products (India) Limited is a manufacturer of automobile components, primarily focusing on cooling systems and gaskets. The company has demonstrated strong financial growth, driven by both domestic and export markets, and is expanding its global footprint through its subsidiary, NRF.",
+  "business": "The company manufactures automobile components, including cooling systems and gaskets, serving automotive, agriculture, construction, industrial, power generation, and aftermarket segments.",
+  "plants": "The company operates a manufacturing facility in Poland with a capacity of 11,900 sq mtrs. Other facilities include greenfield growth platforms in Bucharest and Florence.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,896 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,213 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": ""
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹482 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹392 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automobile components",
+    "comment": "The company operates in a single business segment."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New Gdansk factory",
+   "New Bucharest warehouse",
+   "New Florence warehouse"
+  ],
+  "exits": [],
+  "capex": "The company invested in three greenfield growth platforms and expanded manufacturing capacity in Poland.",
+  "orderBook": "",
+  "demand": "Strong demand in automotive, agriculture, construction, infrastructure, and industrial sectors.",
+  "margins": "EBITDA margin rose to 20.7% in FY26.",
+  "customers": [
+   "Automotive OEMs",
+   "Replacement-market partners",
+   "Global industrial customers"
+  ],
+  "competitors": [
+   "Domestic suppliers",
+   "International suppliers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Input-cost volatility (copper, aluminium)",
+   "Foreign exchange movements",
+   "Geopolitical uncertainty",
+   "Competitive intensity",
+   "Technology transition risks"
+  ],
+  "themes": [
+   "Thermal management",
+   "Export-oriented manufacturing",
+   "Digitalization and automation",
+   "Global supply chain expansion"
+  ]
+ }
+}

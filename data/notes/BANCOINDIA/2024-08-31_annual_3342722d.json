@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25067_BANCOINDIA_2023_2024_22082024143449.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25067_BANCOINDIA_2023_2024_22082024143449.pdf",
+ "note": {
+  "summary": "Banco Products (India) Limited is an automotive component manufacturer specializing in engine cooling modules and sealing systems for OEM and aftermarket segments. The company operates globally with a focus on bespoke engineering and maintains a strategic supplier-partner status with various OEMs.",
+  "business": "Manufacturing of automobile components, specifically engine cooling modules (radiators, charged air coolers, fuel coolers, oil coolers, AC condensers, de-aeration plastic tanks) and static sealing applications (metal layered gaskets, elastomeric moulded gaskets).",
+  "plants": "Manufacturing facility located at 1329, Taluka Jambusar, Village Anki, Bharuch, Gujarat-392150.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,768.43 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,331.82 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "null"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹271.39 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹235.58 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automobile Components",
+    "comment": "The company operates in a single line of business: automobile components."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Ongoing investment into advanced low-cost manufacturing and capacity expansion in areas with high demand potential.",
+  "orderBook": "null",
+  "demand": "Driven by growth in the automotive industry, new model introductions by OEMs, and increased government spending on infrastructure and agriculture.",
+  "margins": "Operating Profit (PBT) margin was 30% in FY24 compared to 29% in FY23.",
+  "customers": [
+   "Original Equipment Manufacturers (OEMs)",
+   "Global aftermarket customers",
+   "Large industrial multinational corporations"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Unprecedented increases in commodity prices",
+   "Inflationary pressures",
+   "Global supply chain disruptions",
+   "Foreign Exchange volatility"
+  ],
+  "themes": [
+   "Bespoke engineering",
+   "Global expansion",
+   "Technology-led strategy",
+   "Sustainability"
+  ]
+ }
+}

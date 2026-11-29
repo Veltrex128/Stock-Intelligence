@@ -1,0 +1,154 @@
+{
+ "v": 3,
+ "key": "seq:106741157",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AFCONS_13082026122616_Afcons_Intimation_TranscriptofEarningsCall_Q1FY27.pdf",
+ "note": {
+  "summary": "Afcons reported a total income of ₹2,727 Cr and an EBITDA of ₹263 Cr with a margin of 9.6% for Q1 FY27, impacted by lower revenues and turnover. Profit after tax stood at ₹30 Cr. The company secured order inflows of ₹13,219 Cr in Q1 FY27, bringing the total order book to ₹43,290 Cr (and over ₹45,000 Cr as of recent booking), and maintains its full-year order inflow guidance of ₹30,000 Cr.",
+  "business": "Construction and infrastructure development across transportation, marine, hydro, underground, water, urban infrastructure, and industrial infrastructure segments.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Total income",
+    "value": "₹2,727 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total income",
+    "value": "₹3,419 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹263 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "9.6%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹445 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "13%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹30 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹137 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit before tax (PBT)",
+    "value": "₹51 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit before tax (PBT)",
+    "value": "₹183 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Other income",
+    "value": "₹56 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order inflows",
+    "value": "₹13,219 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order book",
+    "value": "₹43,290 Cr",
+    "period": "Q1 FY27 end"
+   },
+   {
+    "metric": "Order book",
+    "value": "in excess of ₹45,000 Cr",
+    "period": "FY27 till date"
+   },
+   {
+    "metric": "Order booking",
+    "value": "₹15,695 Cr",
+    "period": "FY27 till date"
+   },
+   {
+    "metric": "Bid pipeline",
+    "value": "₹1.5 lakh crores",
+    "period": "Remaining 9 months of FY27"
+   },
+   {
+    "metric": "Bid pipeline",
+    "value": "₹3.96 lakh crores",
+    "period": "Next 2 years"
+   },
+   {
+    "metric": "Depreciation",
+    "value": "₹83.52 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹700 Cr to ₹800 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Net debt target",
+    "value": "₹2,700 to ₹2,800 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹600 Cr to ₹650 Cr",
+    "period": "FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Transportation, marine, hydro, underground, water, urban infrastructure, and industrial infrastructure",
+    "comment": "Diversified segments forming the bid pipeline and order book."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year order inflow guidance",
+    "target": "₹30,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹700 Cr to ₹800 Cr for FY27; ₹600 Cr to ₹650 Cr for FY28",
+  "orderBook": "₹43,290 Cr at the end of Q1 FY27 (in excess of ₹45,000 Cr recently booked)",
+  "demand": "Demand and execution impacted by geopolitical uncertainty, war, and slow-moving categories.",
+  "margins": "EBITDA margin at 9.6% in Q1 FY27; individual project margins remain robust, but lower overall turnover reduced contributions to overhead costs.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Uncertainty around economic activity because of war and geopolitics",
+   "Slow-moving order categories (Bangladesh orders constitute about 2%, Jal Jeevan Mission orders constitute about 3%, total slow-moving roughly 5.65%)",
+   "Increase in energy, transport, and logistics costs",
+   "Client payment delays impacting working capital and execution"
+  ],
+  "themes": [
+   "Order inflows",
+   "Margin moderation due to lower turnover",
+   "Working capital and debt reduction",
+   "Geographical revenue mix"
+  ]
+ }
+}

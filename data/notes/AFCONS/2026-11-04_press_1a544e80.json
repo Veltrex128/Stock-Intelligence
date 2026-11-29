@@ -1,0 +1,132 @@
+{
+ "v": 3,
+ "key": "seq:106845648",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AFCONS_04112026195458_Afcons_Press_Release_date04112026.pdf",
+ "note": {
+  "summary": "Afcons Infrastructure Limited reported its financial results for Q2 FY27, noting total income of ₹2,906 Cr and a PAT of ₹41 Cr. Strong order inflows in H1 FY27 pushed the pending order book to ₹43,837 Cr, bolstered by milestones such as the Thilamalé bridge connection in the Greater Malé Connectivity Project.",
+  "business": "The flagship infrastructure engineering and construction company of the Shapoorji Pallonji Group, executing large-scale, complex and high-value projects in domestic and overseas markets including expressways, underground and elevated metros, railways, bridges, dams, irrigation systems, hydro, water supply, ports, breakwaters, and oil & gas.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹2,906 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹316 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "10.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹41 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "1.4%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Diluted EPS",
+    "value": "₹1.12",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹5,633 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹578 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "10.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹71 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹43,837 Cr",
+    "period": "as on 30th September, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Urban Infra - UG & Elevated Metro",
+    "comment": "₹10,714 Cr (24.4% of Order Book)"
+   },
+   {
+    "name": "Urban Infra - Bridges & Elevated Corridor",
+    "comment": "₹6,650 Cr (15.2% of Order Book)"
+   },
+   {
+    "name": "Hydro & Underground",
+    "comment": "₹6,836 Cr (15.6% of Order Book)"
+   },
+   {
+    "name": "Marine & Industrial",
+    "comment": "₹9,311 Cr (21.2% of Order Book)"
+   },
+   {
+    "name": "Surface Transport",
+    "comment": "₹10,128 Cr (23.2% of Order Book)"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "₹198 Cr (0.4% of Order Book)"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year order inflow guidance",
+    "target": "₹30,000 crore"
+   }
+  ],
+  "launches": [
+   "Completed final segment of Thilamalé bridge under the Greater Malé Connectivity Project connecting Vilimalé Island with Malé",
+   "Phase II of the Mithapur-Sipara Elevated Corridor in Bihar inaugurated"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹43,837 Cr",
+  "demand": "",
+  "margins": "EBITDA margin stood at 10.9% for Q2 FY27 and 10.3% for H1 FY27; PAT margin at 1.4% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Downtrend in the industry, global or domestic or both",
+   "Significant changes in political and economic environment in India or key markets abroad",
+   "Tax laws",
+   "Litigation",
+   "Labour relations",
+   "Exchange rate fluctuations",
+   "Technological changes",
+   "Investment and business income",
+   "Cash flow projections",
+   "Interest, and other costs"
+  ],
+  "themes": [
+   "Infrastructure construction",
+   "Order inflow growth",
+   "Project execution"
+  ]
+ }
+}

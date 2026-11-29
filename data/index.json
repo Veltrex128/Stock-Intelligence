@@ -1294,6 +1294,43 @@
   "file": "AETHER"
  },
  {
+  "symbol": "AFCONS",
+  "industry": "Construction",
+  "name": "Afcons Infrastructure Limited",
+  "oneLiner": "A leading global EPC contractor specializing in complex infrastructure projects across marine, surface transport, urban infrastructure, and hydro segments.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Order Book Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Slowdown",
+    "kind": "neg"
+   },
+   {
+    "t": "Working Capital Constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Global Infrastructure EPC",
+    "kind": "pos"
+   },
+   {
+    "t": "Fixed Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Strong Bid Pipeline",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983057723,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AFCONS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,69 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29653_AFCONS_2025_2026_A_7366065_08072026154733.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29653_AFCONS_2025_2026_A_7366065_08072026154733.pdf",
+ "note": {
+  "summary": "Afcons Infrastructure Limited is a major Indian construction and engineering company with a well-diversified order book across domestic and international geographies. For FY26, the company reported a standalone revenue from operations of ₹11,938.32 Cr and a profit after tax of ₹251 Cr (consolidated PAT) along with an order book of ₹32,496 Cr.",
+  "business": "Construction and engineering infrastructure projects including transport networks, energy infrastructure, and marine contracting.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,938.32 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,499.93 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹251 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹487 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,439 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,662 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹32,496 Cr",
+  "demand": "Transport networks, energy infrastructure and urban development",
+  "margins": "",
+  "customers": [
+   "Government",
+   "Multilateral",
+   "Private Sector",
+   "ONGC"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "New labour code impact"
+  ],
+  "themes": [
+   "Infrastructure construction",
+   "Global expansion"
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "v": 3,
+ "key": "seq:106731720",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/AFCONS_07082026175119_Afcons_Investor_Presenation_07082026.pdf",
+ "note": {
+  "summary": "Afcons Infrastructure reported a total income of ₹2,727 Cr and a PAT of ₹30 Cr for Q1 FY27, with an order book of ₹43,290 Cr as of June 2026. The company operates globally as a flagship infrastructure engineering and construction entity of the Shapoorji Pallonji Group, maintaining strong capabilities across marine, surface transport, urban infrastructure, and hydro projects.",
+  "business": "Engineering, Procurement and Construction (EPC) services across major infrastructure segments including ports & harbours, highways & roads, railways, elevated & underground metro works, bridges & flyovers, dams & barrages, tunnels, water & irrigation, and oil & gas.",
+  "plants": "Strategic equipment base including 13 Marine Barges (200-1,200 tonne), 20 Tunnel Boring Machines (TBMs), 9 Large-capacity Jack ups (200-750 tonne), 141 Cranes, and 24 Jumbo drills, supported by two workshops in Delhi and Nagpur.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹2,727 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹263 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹30 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order Inflow",
+    "value": "₹13,219 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹43,290 Cr",
+    "period": "As on Jun’26"
+   },
+   {
+    "metric": "Net Debt to Equity",
+    "value": "0.7x",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "2.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROCE",
+    "value": "7.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Book to Bill",
+    "value": "3.8x",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bid Pipeline for FY27",
+    "value": "₹1,50,681 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Urban Infra - Underground & Elevated Metro",
+    "comment": "Comprises 22% of the order book as of Jun 2026."
+   },
+   {
+    "name": "Urban Infra - Bridges & Elevated Corridor",
+    "comment": "Comprises 21% of the order book as of Jun 2026."
+   },
+   {
+    "name": "Hydro & Underground",
+    "comment": "Comprises 16% of the order book as of Jun 2026."
+   },
+   {
+    "name": "Marine & Industrial",
+    "comment": "Comprises 24% of the order book as of Jun 2026."
+   },
+   {
+    "name": "Surface Transport",
+    "comment": "Comprises 16% of the order book as of Jun 2026."
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "Comprises 1% of the order book as of Jun 2026."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹43,290 Cr",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of the Indian economy and international markets",
+   "Industry performance in India and world-wide",
+   "Competition",
+   "Company’s ability to successfully implement its strategy",
+   "Future levels of growth and expansion",
+   "Technological implementation, changes and advancements",
+   "Changes in revenue, income or cashflows",
+   "Market preferences and exposure to market risks"
+  ],
+  "themes": [
+   "Green Revenue",
+   "Clean Mobility",
+   "Water Resilience Systems",
+   "Renewable Energy Infrastructure"
+  ]
+ }
+}

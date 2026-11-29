@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106845662",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AFCONS_04112026200025_Afcons_Investor_Presenation_04112026.pdf",
+ "note": {
+  "summary": "Afcons Infrastructure Limited reported its Q2 and H1 FY27 financial results, posting a total income of ₹2,906 Cr for Q2 FY27 and an order book of ₹43,837 Cr as of September 2026. The company is a leading global EPC contractor specializing in various infrastructure segments such as marine, surface transport, and urban infrastructure.",
+  "business": "Engineering, Procurement and Construction (EPC) services across major infrastructure segments including ports & harbours, highways & roads, railways, urban infrastructure (metros, bridges), hydro & underground, and oil & gas.",
+  "plants": "plants, capacity",
+  "numbers": [
+   {
+    "metric": "Total Income Q2 FY27",
+    "value": "₹2,906 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Income H1 FY27",
+    "value": "₹5,633 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Q2 FY27",
+    "value": "₹316 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA H1 FY27",
+    "value": "₹578 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT Q2 FY27",
+    "value": "₹41 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT H1 FY27",
+    "value": "₹71 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Debt to Equity H1 FY27",
+    "value": "0.7 x",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin H1 FY27",
+    "value": "10.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "NWC Days H1 FY27",
+    "value": "147 Days",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Order Inflow H1 FY27",
+    "value": "₹15,968 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Order Book as of Sep 2026",
+    "value": "₹43,837 Cr",
+    "period": "As of Sep’26"
+   },
+   {
+    "metric": "Book to Bill H1 FY27",
+    "value": "3.95 x",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Marine & Industrial",
+    "comment": "Ports & Harbours Jetties, Dry Docks, Wet Basins, Breakwaters, Outfall & Intake structure, LNG Tanks, Material Handling Systems"
+   },
+   {
+    "name": "Surface Transport",
+    "comment": "Highways & Roads, Interchanges, Mining-related infra, Railways"
+   },
+   {
+    "name": "Urban Infrastructure",
+    "comment": "Elevated & Underground Metro Works, Bridges & Flyovers, Elevated Corridors"
+   },
+   {
+    "name": "Hydro & Underground",
+    "comment": "Dams & Barrages, Tunnels (including large road tunnels) & Underground Works, Water & Irrigation"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "Offshore Oil & Gas, Onshore Oil & Gas"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹43,837 Cr",
+  "demand": "",
+  "margins": "10.3% EBITDA Margin H1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of the Indian economy and international markets",
+   "Industry performance",
+   "Competition",
+   "Company's ability to successfully implement strategy",
+   "Technological implementation, changes and advancements",
+   "Changes in revenue, income or cashflows",
+   "Market preferences and exposure to market risks"
+  ],
+  "themes": [
+   ""
+  ]
+ }
+}

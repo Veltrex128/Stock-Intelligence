@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26649_AFCONS_2024_2025_A_30062025183237.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26649_AFCONS_2024_2025_A_30062025183237.pdf",
+ "note": {
+  "summary": "Afcons Infrastructure delivered steady growth in FY2025, with consolidated EBITDA growing 5% to ₹1,662 Cr and profit after tax rising 8% to ₹487 Cr. The company's order book stood at ₹36,869 Cr as of March 31, 2025, underpinned by a diverse geographic and vertical presence.",
+  "business": "Construction and infrastructure engineering services, operating across business verticals such as Marine & Industrial, Surface Transport, Urban Infrastructure, Hydro & Underground, and Oil & Gas.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "13,023 Cr",
+    "period": "FY24-25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "13,647 Cr",
+    "period": "FY23-24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "1,662 Cr",
+    "period": "FY24-25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "1,583 Cr",
+    "period": "FY23-24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "487 Cr",
+    "period": "FY24-25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "450 Cr",
+    "period": "FY23-24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Marine & Industrial",
+    "comment": "Contributes to order book"
+   },
+   {
+    "name": "Surface Transport",
+    "comment": "Contributes to order book"
+   },
+   {
+    "name": "Urban Infrastructure",
+    "comment": "Contributes to order book"
+   },
+   {
+    "name": "Hydro & Underground",
+    "comment": "Contributes to order book"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "Contributes to order book"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹36,869 Cr",
+  "demand": null,
+  "margins": "EBITDA margin improved by 120 basis points to 12.8% in FY24-25.",
+  "customers": [
+   "Government",
+   "Multilateral",
+   "Private Sector"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Industry known for its ups and downs"
+  ],
+  "themes": []
+ }
+}

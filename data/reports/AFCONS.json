@@ -1,0 +1,376 @@
+{
+ "symbol": "AFCONS",
+ "industry": "Construction",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983057723,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/AFCONS_06112026175905_Afcons_Intimation_TranscriptofEarningsCall_Q2H1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AFCONS_04112026200025_Afcons_Investor_Presenation_04112026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AFCONS_04112026195458_Afcons_Press_Release_date04112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29653_AFCONS_2025_2026_A_7366065_08072026154733.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AFCONS_13082026122616_Afcons_Intimation_TranscriptofEarningsCall_Q1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/AFCONS_07082026175119_Afcons_Investor_Presenation_07082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26649_AFCONS_2024_2025_A_30062025183237.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AFCONS",
+  "name": "Afcons Infrastructure Limited",
+  "sector": "Industrials · Construction",
+  "oneLiner": "A leading global EPC contractor specializing in complex infrastructure projects across marine, surface transport, urban infrastructure, and hydro segments.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹2,906 Cr",
+    "sub": "Total Income"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹316 Cr",
+    "sub": "10.9% Margin"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹41 Cr",
+    "sub": "1.4% Margin"
+   },
+   {
+    "label": "Total Order Book",
+    "value": "₹43,837 Cr",
+    "sub": "As of Sep 2026"
+   },
+   {
+    "label": "H1 FY27 Order Inflow",
+    "value": "₹15,968 Cr",
+    "sub": "Strong order securing"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹4,050 Cr",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Afcons Infrastructure Limited, the flagship infrastructure engineering and construction company of the Shapoorji Pallonji Group, executes large-scale, complex, and high-value domestic and international projects. The company's operations span across diverse segments including marine & industrial, surface transport, urban infrastructure, hydro & underground, and oil & gas. Despite near-term margin impacts from lower turnover and fixed cost under-absorption, the company benefits from a robust order book and strong medium-term demand pipeline.",
+   "howMoney": "The company generates revenue through Engineering, Procurement, and Construction (EPC) contracts awarded by government entities, multilateral agencies, private sector clients, and corporations such as ONGC, based on milestone achievements and project execution.",
+   "customers": "Government bodies, multilateral agencies, the private sector, and corporations like ONGC.",
+   "moat": "Strong technical capabilities backed by a strategic equipment base including 20 Tunnel Boring Machines (TBMs), 13 marine barges, large-capacity jack-up rigs, specialized cranes, and jumbo drills, alongside deep execution expertise in complex terrains."
+  },
+  "segments": [
+   {
+    "name": "Marine & Industrial",
+    "offerings": "Ports & Harbours Jetties, Dry Docks, Wet Basins, Breakwaters, Outfall & Intake structures, LNG Tanks, Material Handling Systems",
+    "sharePct": 21.2,
+    "trend": "flat",
+    "note": "Represents 21.2% of the order book"
+   },
+   {
+    "name": "Surface Transport",
+    "offerings": "Highways & Roads, Interchanges, Mining-related infrastructure, Railways",
+    "sharePct": 23.2,
+    "trend": "flat",
+    "note": "Represents 23.2% of the order book"
+   },
+   {
+    "name": "Urban Infrastructure",
+    "offerings": "Elevated & Underground Metro Works, Bridges & Flyovers, Elevated Corridors",
+    "sharePct": 39.6,
+    "trend": "up",
+    "note": "Combined UG/Elevated Metro (24.4%) and Bridges/Corridors (15.2%)"
+   },
+   {
+    "name": "Hydro & Underground",
+    "offerings": "Dams & Barrages, Tunnels including large road tunnels and underground works, Water & Irrigation",
+    "sharePct": 15.6,
+    "trend": "flat",
+    "note": "Represents 15.6% of the order book"
+   },
+   {
+    "name": "Oil & Gas",
+    "offerings": "Offshore Oil & Gas, Onshore Oil & Gas",
+    "sharePct": 0.4,
+    "trend": "down",
+    "note": "Represents 0.4% of the order book"
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procurement of construction materials like steel, cement, energy, and logistics support.",
+    "role": "partner",
+    "players": "Third-party material suppliers and logistics providers"
+   },
+   {
+    "stage": "Equipment & Technology Deployment",
+    "what": "Utilization of specialized heavy machinery including TBMs, marine barges, jack-up rigs, and cranes.",
+    "role": "in-house",
+    "players": "Afcons asset base supported by workshops in Delhi and Nagpur"
+   },
+   {
+    "stage": "Engineering & Design (EPC)",
+    "what": "Detailed project engineering, planning, and architectural design for infrastructure works.",
+    "role": "in-house",
+    "players": "Afcons engineering teams and specialist consultants"
+   },
+   {
+    "stage": "Construction & Execution",
+    "what": "On-site execution of complex projects including bridges, tunnels, metros, marine structures, and dams.",
+    "role": "in-house",
+    "players": "Afcons site execution teams and local/international labor"
+   },
+   {
+    "stage": "Project Handover & Operation",
+    "what": "Final delivery and commissioning of completed infrastructure assets to project owners.",
+    "role": "partner",
+    "players": "Government authorities, port trusts, and public sector clients"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Material and equipment providers",
+    "Energy and logistics suppliers"
+   ],
+   "customers": [
+    "Government bodies",
+    "Multilateral agencies",
+    "Private sector clients",
+    "ONGC"
+   ],
+   "competitors": [
+    {
+     "name": "Larsen & Toubro (L&T)",
+     "note": "Major domestic EPC and infrastructure competitor"
+    },
+    {
+     "name": "Other large domestic and international EPC contractors",
+     "note": "Competing for urban infrastructure, transport, and marine tenders"
+    }
+   ],
+   "partners": [
+    "Joint venture partners",
+    "Subcontractors"
+   ],
+   "regulators": [
+    "Central and state government authorities in India",
+    "International project authorities and regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Order Book Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Slowdown",
+    "kind": "neg"
+   },
+   {
+    "t": "Working Capital Constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Global Infrastructure EPC",
+    "kind": "pos"
+   },
+   {
+    "t": "Fixed Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Strong Bid Pipeline",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 13023.0,
+    "ebitda": 1662.0,
+    "pat": 487.0,
+    "ebitdaMargin": 12.8,
+    "highlights": [
+     "Steady revenue generation across segments",
+     "EBITDA at ₹1,583 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 12499.9,
+    "ebitda": 1662.0,
+    "pat": 487.0,
+    "ebitdaMargin": 13.3,
+    "highlights": [
+     "Consolidated EBITDA grew 5% to ₹1,662 Cr",
+     "Profit after tax rose 8% to ₹487 Cr",
+     "EBITDA margin improved by 120 basis points to 12.8%",
+     "Order book stood at ₹36,869 Cr as of March 31, 2025"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 11938.3,
+    "ebitda": 1439.0,
+    "pat": 251.0,
+    "ebitdaMargin": 12.1,
+    "highlights": [
+     "Standalone revenue from operations of ₹11,938.32 Cr",
+     "Consolidated PAT of ₹251 Cr",
+     "Order book at ₹32,496 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Higher revenue scale in FY24 (₹13,647 Cr)",
+    "to": "Softer revenue in FY26 (₹11,938.32 Cr) and slower execution turnover in H1 FY27",
+    "why": "Execution slowdowns, geopolitical uncertainty, war, and slow-moving order categories impacting top-line conversion"
+   },
+   {
+    "from": "Order book of ₹36,869 Cr at end of FY25",
+    "to": "Expanded order book exceeding ₹45,000 Cr in FY27",
+    "why": "Strong order inflows particularly in H1 FY27 totaling ₹16,000 Cr"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Thilamalé Bridge Connection",
+    "detail": "Completed final segment of Thilamalé bridge under the Greater Malé Connectivity Project connecting Vilimalé Island with Malé"
+   },
+   {
+    "fy": "FY27",
+    "item": "Mithapur-Sipara Elevated Corridor Phase II",
+    "detail": "Phase II of the Mithapur-Sipara Elevated Corridor in Bihar inaugurated"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Marine & Industrial",
+    "why": "Robust portfolio contributing significantly to the order book (21.2% to 24% of order book across periods) with specialized equipment like 13 Marine Barges and 9 Jack-up rigs"
+   },
+   {
+    "item": "Urban Infrastructure",
+    "why": "Strong execution in underground and elevated metros, bridges, and flyovers, maintaining a large share of the order pipeline"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Slow-moving categories (Bangladesh orders and Jal Jeevan Mission)",
+    "why": "Constitutes roughly 5.65% of categories experiencing delays and impacting overall execution velocity"
+   },
+   {
+    "item": "Oil & Gas segment",
+    "why": "Comprises a minimal portion of the current order book (0.4% to 1%)"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Order inflow growth",
+    "said": "Maintaining full-year order inflow guidance of ₹30,000 Cr and beyond, backed by robust H1 order securing of ₹16,000 Cr",
+    "status": "recurring"
+   },
+   {
+    "theme": "Execution slowdown",
+    "said": "Lower turnover failed to fully cover fixed costs, impacting EBITDA margins in Q1 and Q2 FY27",
+    "status": "new"
+   },
+   {
+    "theme": "Working capital and debt reduction",
+    "said": "Focus on managing client payment delays, reducing net debt targets to ₹2,700 - ₹2,800 Cr, and optimizing working capital",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year order inflow guidance",
+    "target": "₹30,000 Cr and beyond",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY28 Revenue growth",
+    "target": "20%-25% over the full year of March 2026 base",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹700 Cr done so far in FY27; ₹700 Cr to ₹800 Cr projected for full-year FY27; ₹600 Cr to ₹650 Cr for FY28",
+   "balanceSheet": "Gross debt at ₹4,765 Cr and net debt at ₹4,050 Cr in H1 FY27; net debt to equity at 0.7x; NWC days at 147",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Order Book Execution Velocity",
+    "why": "To ensure strong revenue conversion from the ₹43,837 Cr order book and cover fixed overheads"
+   },
+   {
+    "metric": "Working Capital and Net Debt",
+    "why": "Client payment delays and elevated NWC days (147 days in H1 FY27) require close monitoring"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Payment issues in operations and overseas locations causing working capital strain",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical uncertainties, war, and macroeconomic volatility impacting execution",
+    "sev": "med"
+   },
+   {
+    "risk": "Higher tax rates in certain JVs and turnover-based taxes in international markets like Bangladesh",
+    "sev": "med"
+   },
+   {
+    "risk": "Intense industry competition and fluctuations in energy, transport, and logistics costs",
+    "sev": "med"
+   }
+  ],
+  "bull": "Afcons possesses a well-diversified global EPC order book exceeding ₹45,000 Cr recently, with strong capabilities in high-barrier-to-entry segments like marine, underground metros, and hydro projects. Backed by the Shapoorji Pallonji Group and a healthy total addressable market pipeline, management's guided revenue growth of 20-25% for FY28 indicates a strong operational rebound.",
+  "bear": "Recent quarters have shown margin moderation due to lower turnover failing to cover fixed overhead costs. Elevated net debt of ₹4,050 Cr, high net working capital days (147 days), and persistent client payment delays in domestic and international operations pose near-term cash flow and profitability risks.",
+  "basis": "It was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

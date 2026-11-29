@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24409_ARE&M_2023_2024_10072024185811.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24409_ARE&M_2023_2024_10072024185811.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility Limited (ARE&M) is a leading Indian manufacturer of lead-acid batteries for automotive and industrial applications. The company is focused on expanding its global footprint and investing in advanced energy technologies, including lithium-ion and renewable energy solutions.",
+  "business": "The company manufactures lead-acid batteries for automotive and industrial segments, and is expanding into advanced cell technologies, renewable energy, and battery recycling.",
+  "plants": "The company operates integrated manufacturing facilities in India, though specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,260 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,390 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,692 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,495 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹906 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹731 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Lead-acid batteries for automotive applications."
+   },
+   {
+    "name": "Industrial",
+    "comment": "Lead-acid batteries for industrial applications including UPS and data centers."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Market growth",
+    "target": "8-10%"
+   }
+  ],
+  "launches": [
+   "New products and variants for GeM and data center segments"
+  ],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "null",
+  "demand": "Driven by government capital spending, domestic consumption, and FDI.",
+  "margins": "EBITDA margin of 15.03% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical instability",
+   "Supply chain disruptions",
+   "Trade barriers",
+   "Financial risks",
+   "Demand slowdown",
+   "Technological shifts (lithium battery penetration in UPS)"
+  ],
+  "themes": [
+   "Net Zero Road Map",
+   "Decarbonization",
+   "Renewable Energy",
+   "Battery Recycling"
+  ]
+ }
+}

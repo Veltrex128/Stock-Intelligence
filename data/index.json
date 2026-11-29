@@ -1590,6 +1590,43 @@
   "file": "AMAGI"
  },
  {
+  "symbol": "ARE&M",
+  "industry": "Automobile and Auto Components",
+  "name": "Amara Raja Energy & Mobility Limited",
+  "oneLiner": "Manufacturer of lead-acid batteries and developer of lithium-ion cells, battery packs, and energy storage solutions for automotive and industrial applications.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Shift to lithium-ion",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin compression",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Energy storage",
+    "kind": "pos"
+   },
+   {
+    "t": "Manufacturing excellence",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795985772375,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ARE_and_M"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

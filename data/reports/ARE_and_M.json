@@ -1,0 +1,353 @@
+{
+ "symbol": "ARE&M",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795985772375,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-08",
+   "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_08112026113924_Reg30EarningscalltranscriptQ2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_02112026203014_Earnings_presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29850_ARE&M_2025_2026_A_21670690_17072026153325.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_14082026215348_EarningscallTranscriptQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-10",
+   "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_10082026200242_EarningspresentationQ1FY27.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q1 FY27",
+   "filed": "2026-08-10",
+   "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_10082026163451_BMoutcomePressRelease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27048_ARE&M_2024_2025_A_21072025180931.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24409_ARE&M_2023_2024_10072024185811.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ARE&M",
+  "name": "Amara Raja Energy & Mobility Limited",
+  "sector": "Automobile and Auto Components · Auto Components",
+  "oneLiner": "Manufacturer of lead-acid batteries and developer of lithium-ion cells, battery packs, and energy storage solutions for automotive and industrial applications.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹4,108 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹153 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "New Energy Revenue",
+    "value": "₹232 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "FY27 Total Capex Outlay",
+    "value": "₹2,200 Cr",
+    "sub": "Planned"
+   },
+   {
+    "label": "Consolidated EBITDA Margin",
+    "value": "8.8%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Amara Raja Energy & Mobility is a dominant player in the Indian lead-acid battery market, currently undergoing a strategic transition toward new energy solutions. The company is heavily investing in a 5 GWh LFP-based prismatic cell gigafactory to capture the growing EV and energy storage demand. While the core lead-acid business provides stable cash flows, the company is experiencing temporary margin compression due to strategic investments and cash burn in its new energy division.",
+   "howMoney": "Revenue is generated primarily through the sale of lead-acid batteries for automotive and industrial segments, supplemented by emerging revenue streams from lithium-ion battery packs, EV chargers, and industrial energy storage systems.",
+   "customers": "Automotive OEMs (Ashok Leyland, Ford India, Honda, Hyundai, Mahindra & Mahindra, Maruti Suzuki, Tata Motors), telecom operators, UPS manufacturers, Indian Railways, and the power and oil & gas industries.",
+   "moat": "Strong brand equity in the automotive aftermarket, deep-rooted relationships with major Indian OEMs, and a vertically integrated manufacturing footprint including battery recycling capabilities."
+  },
+  "segments": [
+   {
+    "name": "Lead-Acid Business",
+    "offerings": "Automotive and industrial batteries",
+    "sharePct": 94,
+    "trend": "up",
+    "note": "Core segment showing 18% YoY growth."
+   },
+   {
+    "name": "New Energy Business",
+    "offerings": "Lithium-ion cells, EV packs, battery energy storage systems (BESS), EV chargers",
+    "sharePct": 6,
+    "trend": "up",
+    "note": "Strategic growth segment growing over 30% YoY."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Lead, lead alloys, lithium, chemicals",
+    "role": "partner",
+    "players": "Global commodity suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Lead-acid batteries, Li-ion cells, battery packs",
+    "role": "in-house",
+    "players": "ARE&M plants, ePositive Lab, Gigafactory"
+   },
+   {
+    "stage": "Assembly",
+    "what": "Battery pack integration",
+    "role": "in-house",
+    "players": "ARE&M assembly lines"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Aftermarket and OEM supply",
+    "role": "partner",
+    "players": "Dealer networks, OEM logistics"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Automotive, Telecom, UPS, Industrial",
+    "role": "not present",
+    "players": "Automotive OEMs, Telecom operators, Industrial users"
+   },
+   {
+    "stage": "Recycling",
+    "what": "Battery recycling and material recovery",
+    "role": "in-house",
+    "players": "Cheyyar recycling facility"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global commodity suppliers"
+   ],
+   "customers": [
+    "Ashok Leyland",
+    "Ford India",
+    "Honda",
+    "Hyundai",
+    "Mahindra & Mahindra",
+    "Maruti Suzuki",
+    "Tata Motors",
+    "Telecom operators"
+   ],
+   "competitors": [
+    {
+     "name": "Exide Industries",
+     "note": "Primary domestic competitor in lead-acid and energy storage"
+    }
+   ],
+   "partners": [
+    "Amara Raja Battery Middle East FZE"
+   ],
+   "regulators": [
+    "Ministry of Heavy Industries",
+    "SEBI",
+    "NSE/BSE"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Shift to lithium-ion",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin compression",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Energy storage",
+    "kind": "pos"
+   },
+   {
+    "t": "Manufacturing excellence",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 11708.0,
+    "ebitda": 1692.0,
+    "pat": 906.0,
+    "ebitdaMargin": 14.5,
+    "highlights": [
+     "Strong domestic consumption",
+     "Focus on decarbonization",
+     "Battery recycling initiatives"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 12846.3,
+    "ebitda": 1812.0,
+    "pat": 944.7,
+    "ebitdaMargin": 14.1,
+    "highlights": [
+     "Broad-based recovery in exports",
+     "Expansion into lithium battery packs",
+     "Commissioned Cheyyar recycling plant"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 13814.0,
+    "ebitda": 1558.8,
+    "pat": 895.8,
+    "ebitdaMargin": 11.3,
+    "highlights": [
+     "Focus on data center-linked power applications",
+     "Strategic growth in advanced cell technologies",
+     "Margin compression due to strategic investments"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play lead-acid battery manufacturer",
+    "to": "Energy and mobility solutions provider",
+    "why": "Strategic transition to lithium-ion cells, EV packs, and BESS to capture new energy market growth."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "High-wattage VRLA batteries",
+    "detail": "Enhanced industrial battery portfolio."
+   },
+   {
+    "fy": "FY26",
+    "item": "Data center-specific power products",
+    "detail": "Tailored solutions for high-growth data center segment."
+   },
+   {
+    "fy": "FY27",
+    "item": "ePositive Lab",
+    "detail": "Customer qualification and R&D facility."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Lead-acid aftermarket and OEM segments",
+    "why": "Consistent volume growth and dominant market share."
+   },
+   {
+    "item": "Home energy segment",
+    "why": "Strong demand supported by seasonal factors."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "International business",
+    "why": "Geopolitical uncertainties and volume drops in Middle East markets."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "New Energy Transition",
+    "said": "Aggressive investment in Giga 1 and BESS plants to secure future mobility and storage market.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Margin Compression",
+    "said": "Margins impacted by cash burn in new energy and capacity expansion costs.",
+    "status": "new"
+   },
+   {
+    "theme": "Capacity Expansion",
+    "said": "Planned 5 GWh LFP-based prismatic cell gigafactory.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Lead-acid business growth",
+    "target": "8-10%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Gigafactory utilization",
+    "target": "50-60% by FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹2,320 Cr for gigafactory; ₹2,200 Cr total for FY27",
+   "balanceSheet": "Leveraged for strategic growth in new energy",
+   "dividends": "Not stated",
+   "mna": "Subsidiary Amara Raja Advanced Cell Technologies"
+  },
+  "watch": [
+   {
+    "metric": "New Energy Revenue",
+    "why": "Key indicator of successful transition from lead-acid."
+   },
+   {
+    "metric": "Gigafactory Execution",
+    "why": "Critical for long-term competitiveness in lithium-ion space."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical instability in export markets",
+    "sev": "high"
+   },
+   {
+    "risk": "Raw material price volatility",
+    "sev": "med"
+   },
+   {
+    "risk": "Execution risk of Giga 1 and BESS projects",
+    "sev": "high"
+   }
+  ],
+  "bull": "Successful transition to a multi-technology energy player with dominant lead-acid cash flows funding high-growth lithium-ion and BESS expansion.",
+  "bear": "Prolonged margin pressure from new energy cash burn and failure to scale gigafactory capacity against global competitors.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

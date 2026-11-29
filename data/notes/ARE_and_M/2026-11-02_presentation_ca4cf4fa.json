@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "seq:106840627",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_02112026203014_Earnings_presentation.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility (ARE&M) is an automobile and auto components company primarily focused on lead-acid battery manufacturing and other energy solutions. For Q2 FY27, the company reported consolidated revenue of ₹4,109 Cr and a PAT of ₹153 Cr, reflecting a challenging quarter with margin compression.",
+  "business": "The company manufactures lead-acid batteries and other energy storage solutions for the automotive and industrial sectors.",
+  "plants": "The company operates a tubular plant (TBD). Specific capacity figures are not provided.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹4,109 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹362 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹153 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Diluted EPS",
+    "value": "₹8.33",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹8,323 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lead Acid Business",
+    "comment": "Contributed 94% of revenue in Q2 FY27."
+   },
+   {
+    "name": "Other Business",
+    "comment": "Contributed 6% of revenue in Q2 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Consolidated EBITDA margin was 8.8% and PAT margin was 3.7% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Changes in labor codes",
+   "Operational risks associated with plant performance"
+  ],
+  "themes": [
+   "Energy storage",
+   "Automotive components",
+   "Lead-acid battery manufacturing"
+  ]
+ }
+}

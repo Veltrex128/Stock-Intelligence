@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27048_ARE&M_2024_2025_A_21072025180931.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27048_ARE&M_2024_2025_A_21072025180931.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility (ARE&M) is a leading manufacturer of automotive and industrial batteries, currently expanding into new energy solutions including lithium-ion battery packs and cells. The company reported steady growth in FY25, driven by increased volumes in both automotive and industrial segments, while advancing its green energy transition.",
+  "business": "The company manufactures automotive and industrial batteries, and is expanding into the New Energy Business (NEB) including lithium battery packs and giga-cell production.",
+  "plants": "Automotive battery capacity: 66 million units; Industrial battery capacity: 3.2 billion Ah; Lithium battery pack plants: 1.5 GWh (Mobility) and 1 GWh (Stationary); Giga-cell factory: 2 GWh (Phase 1 under construction); Battery recycling plant: Cheyyar, Tamil Nadu (50K MT per annum refinery capacity).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,846 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,708 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,812 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹945 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive Batteries",
+    "comment": "Core business segment showing volume growth."
+   },
+   {
+    "name": "Industrial Batteries",
+    "comment": "Core business segment showing volume growth."
+   },
+   {
+    "name": "New Energy Business",
+    "comment": "Focus on lithium battery packs, 21700 cylindrical cells, and recycling."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Outlook",
+    "target": "Stable"
+   }
+  ],
+  "launches": [
+   "High-wattage VRLA batteries",
+   "Expanded LiB portfolio"
+  ],
+  "exits": [],
+  "capex": "₹1,200 Cr focused on long-term capabilities including recycling, tubular batteries, and NEB.",
+  "orderBook": "",
+  "demand": "Stable with broad-based recovery in exports, particularly in Africa and the Middle East.",
+  "margins": "EBITDA margin 14.1%; PAT margin 7.4%.",
+  "customers": [
+   "Global UPS OE partners"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Amara Raja Battery Middle East FZE"
+  ],
+  "risks": [
+   "Demand variability from key user industries",
+   "Dependency on limited applications or geographies"
+  ],
+  "themes": [
+   "Accelerating Responsibly",
+   "Circular Economy",
+   "Renewable Energy",
+   "Energy Storage"
+  ]
+ }
+}

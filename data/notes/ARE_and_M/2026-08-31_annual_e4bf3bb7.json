@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29850_ARE&M_2025_2026_A_21670690_17072026153325.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29850_ARE&M_2025_2026_A_21670690_17072026153325.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility Limited is a leading manufacturer of lead-acid batteries and energy storage solutions. The company is expanding into advanced cell technologies and data center-linked power applications to drive future growth.",
+  "business": "The company manufactures lead-acid batteries and power systems, with a strategic focus on energy storage, advanced cell technologies, and data center-linked power applications.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹13,814 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹12,846.32 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA (Profit before exceptional items and tax + Depreciation and amortisation)",
+    "value": "₹1,558.76 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA (Profit before exceptional items and tax + Depreciation and amortisation)",
+    "value": "₹1,687.76 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹895.77 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹944.67 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lead-acid batteries",
+    "comment": "Core business segment with focus on automotive and industrial applications."
+   },
+   {
+    "name": "Advanced Cell Technologies",
+    "comment": "Strategic growth area through subsidiary Amara Raja Advanced Cell Technologies Private Limited."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Market share in data center segment",
+    "target": "50%"
+   }
+  ],
+  "launches": [
+   "New products specifically designed for the data center segment"
+  ],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "",
+  "demand": "Data center-linked applications are expected to witness materially higher growth rates compared to banking, financial services, and IT applications.",
+  "margins": "Operating profit to net sales was 9.86% in FY26 compared to 10.69% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market maturity in banking, financial services, and IT applications"
+  ],
+  "themes": [
+   "Environmental stewardship",
+   "Social responsibility",
+   "Governance",
+   "Energy transition"
+  ]
+ }
+}

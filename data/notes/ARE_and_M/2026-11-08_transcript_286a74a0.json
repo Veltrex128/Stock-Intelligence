@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106852864",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-08",
+ "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_08112026113924_Reg30EarningscalltranscriptQ2FY27.pdf",
+ "note": {
+  "summary": "Amara Raja Energy and Mobility reported consolidated revenue of ₹4,108 Cr for Q2 FY27, driven by 18% growth in the lead-acid business and over 30% in new energy. The company is investing ₹2,320 Cr in a new 5 GWh LFP-based prismatic cell gigafactory to support future storage and mobility applications.",
+  "business": "Manufacturer of lead-acid batteries for automotive and industrial applications, and developer of new energy solutions including lithium-ion packs and cells.",
+  "plants": "Existing automotive plants (capacity enhancement ongoing); ePositive Lab (commenced operations Oct 2026); Prismatic cell gigafactory (5 GWh capacity planned).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹4,108 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "New Energy Revenue",
+    "value": "₹232 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "FY27 Total Capex Outlay",
+    "value": "₹2,200 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "New Energy Capex Outlay",
+    "value": "₹1,600 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lead-Acid Business",
+    "comment": "Contributes 94% of revenue; grew 18% YoY."
+   },
+   {
+    "name": "New Energy Business",
+    "comment": "Grew over 30%; includes telecom packs and home energy."
+   },
+   {
+    "name": "International Business",
+    "comment": "De-grew 20% YoY due to volume drops in Middle East markets."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Lead-acid business volume/revenue growth",
+    "target": "8% to 10%"
+   },
+   {
+    "item": "Gigafactory capacity utilization",
+    "target": "50-60% by FY28; 100% by FY29"
+   }
+  ],
+  "launches": [
+   "ePositive Lab (operational Oct 2026)"
+  ],
+  "exits": [],
+  "capex": "₹2,320 Cr for new prismatic cell gigafactory and pack assembly over 30 months; ₹2,200 Cr total planned for FY27.",
+  "orderBook": "",
+  "demand": "Strong momentum in aftermarket and OEM segments; EV volumes faced temporary headwinds; telecom pack demand increased.",
+  "margins": "Moderated by 1% due to cash burn in new energy business and manufacturing capacity enhancement expenses.",
+  "customers": [
+   "OEMs (Automotive)",
+   "Telecom operators"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainties",
+   "Supply chain challenges",
+   "Raw material price volatility",
+   "Volume drop in Middle East markets"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Shift to lithium-ion",
+   "Energy storage",
+   "Manufacturing excellence"
+  ]
+ }
+}

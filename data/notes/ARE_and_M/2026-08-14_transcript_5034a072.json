@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "seq:106745726",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_14082026215348_EarningscallTranscriptQ1FY27.pdf",
+ "note": {
+  "summary": "Amara Raja Energy and Mobility reported a 24% consolidated revenue growth in Q1 FY27, driven by strong performance in both lead-acid and new energy segments. The company is aggressively investing in its Giga 1 and BESS plants while navigating margin pressures from elevated material costs and strategic brand initiatives.",
+  "business": "Manufacturer of lead-acid batteries for automotive and industrial applications, and an emerging player in the new energy sector including lithium-ion cells, EV packs, and BESS.",
+  "plants": "Tubular manufacturing plant (100% capacity), customer qualification plant (inaugurated July 2026), E Positive facility (commencing Q2 FY27), Giga 1 plant (under construction), BESS 10-gigawatt-hour factory (under construction).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹4,215 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "New Energy Revenue",
+    "value": "₹209 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin",
+    "value": "9.6%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA Margin",
+    "value": "10.1%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lead Acid",
+    "comment": "95% of revenue; grew 22% YoY; includes automotive and industrial batteries."
+   },
+   {
+    "name": "New Energy",
+    "comment": "Grew >70% YoY; includes telecom packs, 3-wheeler packs, and EV/ESS solutions."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Capex",
+    "target": "₹1,700 Cr"
+   },
+   {
+    "item": "Lead Acid Industry Volume Growth",
+    "target": "9% to 10%"
+   }
+  ],
+  "launches": [
+   "Customer qualification plant (July 2026)",
+   "E Positive facility (Q2 FY27)"
+  ],
+  "exits": [],
+  "capex": "₹1,700 Cr planned for FY27 (₹1,300 Cr for New Energy, remainder for Lead Acid/Recycling).",
+  "orderBook": null,
+  "demand": "Strong volume momentum in aftermarket and OEM segments; telecom lead-acid demand migrating to lithium-ion.",
+  "margins": "Consolidated margin 9.6%; impacted by elevated material costs, brand promotions (e.g., IPL), and strategic investments.",
+  "customers": [
+   "Automotive OEMs",
+   "Telecom operators"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material price volatility",
+   "Geopolitical issues in Middle East affecting exports",
+   "Migration of telecom sector to lithium-ion",
+   "Execution risks for Giga 1 and BESS projects"
+  ],
+  "themes": [
+   "New Energy transition",
+   "Manufacturing excellence",
+   "Brand equity enhancement",
+   "Capacity expansion"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "v": 3,
+ "key": "seq:106735497",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_10082026200242_EarningspresentationQ1FY27.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility (ARE&M) reported a consolidated revenue of ₹4,215 Cr for Q1 FY27, reflecting a 23.9% year-on-year growth. The company achieved an EBITDA of ₹406 Cr with a 9.6% margin, while PAT stood at ₹191 Cr.",
+  "business": "Amara Raja Energy & Mobility is an automobile and auto components company primarily focused on the lead-acid battery business and other energy solutions.",
+  "plants": "The company operates a tubular plant (TBD) and other manufacturing facilities; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹4,215 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹406 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹191 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Diluted EPS",
+    "value": "₹10.43",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lead Acid Business",
+    "comment": "Contributed 95% of consolidated revenue in Q1 FY27."
+   },
+   {
+    "name": "Other Business",
+    "comment": "Contributed 5% of consolidated revenue in Q1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Exports experienced degrowth during Q1 FY27 due to geopolitical factors.",
+  "margins": "Consolidated EBITDA margin was 9.6% and PAT margin was 4.5% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical factors impacting exports"
+  ],
+  "themes": [
+   "Sustainability",
+   "Safety"
+  ]
+ }
+}

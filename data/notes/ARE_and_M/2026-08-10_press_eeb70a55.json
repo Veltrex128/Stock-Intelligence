@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106734661",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/AMARARAJA_10082026163451_BMoutcomePressRelease.pdf",
+ "note": {
+  "summary": "Amara Raja Energy & Mobility Limited reported a 21% year-on-year revenue growth for Q1 FY27, reaching ₹4,041 Cr. The company saw broad-based growth across automotive, home energy, and industrial battery segments, while continuing to invest in new energy technologies and infrastructure.",
+  "business": "Comprehensive solutions provider in the Energy & Mobility space, manufacturing energy storage solutions, Lithium-ion cells, EV chargers, battery packs, and automotive/industrial lubricants.",
+  "plants": "Customer Qualification Plant (commissioned), Battery Energy Storage Systems facility (under progress), Giga Factory (under progress).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹4,041 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit before exceptional items and tax",
+    "value": "₹272 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automotive",
+    "comment": "Domestic business grew over 20% YoY driven by OEM demand and aftermarket growth."
+   },
+   {
+    "name": "Home Energy",
+    "comment": "Grew over 30% YoY supported by a strong summer season."
+   },
+   {
+    "name": "Industrial Battery",
+    "comment": "Sustained momentum with double-digit revenue growth in the UPS segment."
+   },
+   {
+    "name": "International Business",
+    "comment": "Faced headwinds from geopolitical uncertainty and shifting global trade dynamics."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Healthy OEM demand and strong summer season for home energy products.",
+  "margins": null,
+  "customers": [
+   "Telecom service providers",
+   "Telecom equipment manufacturers",
+   "UPS sector (OEM & Replacement)",
+   "Indian Railways",
+   "Power industry",
+   "Oil & Gas industry",
+   "Ashok Leyland",
+   "Ford India",
+   "Honda",
+   "Hyundai",
+   "Mahindra & Mahindra",
+   "Maruti Suzuki",
+   "Tata Motors"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainty",
+   "Shifting global trade dynamics",
+   "Market demand fluctuations",
+   "Highly competitive market",
+   "Currency fluctuations"
+  ],
+  "themes": [
+   "Energy transition",
+   "New energy business expansion",
+   "Vertical integration",
+   "Resilient export franchise"
+  ]
+ }
+}

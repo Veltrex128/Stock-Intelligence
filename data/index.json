@@ -2659,6 +2659,43 @@
   "file": "AUROPHARMA"
  },
  {
+  "symbol": "AIIL",
+  "industry": "Financial Services",
+  "name": "Authum Investment & Infrastructure Limited",
+  "oneLiner": "A financial services company engaged in investment, infrastructure activities, credit lending, and asset reconstruction through various subsidiaries.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Financial Services",
+    "kind": "neu"
+   },
+   {
+    "t": "Asset Reconstruction",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Investment Portfolio",
+    "kind": "neu"
+   },
+   {
+    "t": "Liquidity Risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992575388,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AIIL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

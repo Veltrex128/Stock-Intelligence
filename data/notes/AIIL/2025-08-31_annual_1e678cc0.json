@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28505_AIIL_2024_2025_A_5140819_04092025215649.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28505_AIIL_2024_2025_A_5140819_04092025215649.pdf",
+ "note": {
+  "summary": "Authum Investment & Infrastructure Limited is a financial services company focused on investment and credit businesses. The company has transitioned into a fully integrated credit platform, recently acquiring an 88.37% stake in India SME Asset Reconstruction Company Ltd.",
+  "business": "The company operates as an NBFC engaged in investment activities and credit business, providing loans against shares, corporate loans, and personal loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,566 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,413 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,248 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,920 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investment Business",
+    "comment": "Focuses on capital market investments and fair value changes."
+   },
+   {
+    "name": "Credit Business",
+    "comment": "Includes loans against shares, corporate loans, and personal loans."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Corporate borrowers",
+   "MSME",
+   "Retail customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Geopolitical tensions",
+   "Regulatory risk"
+  ],
+  "themes": [
+   "Financial services",
+   "NBFC",
+   "Asset reconstruction",
+   "Credit platform integration"
+  ]
+ }
+}

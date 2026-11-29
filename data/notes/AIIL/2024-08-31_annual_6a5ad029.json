@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25918_AIIL_2023_2024_0509202421720.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25918_AIIL_2023_2024_0509202421720.pdf",
+ "note": {
+  "summary": "Authum Investment and Infrastructure Limited is a financial services company engaged in investment and lending activities. The company operates through its subsidiaries, including Reliance Commercial Finance Limited, focusing on credit and asset management.",
+  "business": "The company is an NBFC engaged in investment and infrastructure activities, including lending, trading in securities, and asset management through its subsidiaries.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,412.01 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹374.22 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,990.20 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹334.17 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,923.68 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹240.20 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investment and Lending",
+    "comment": "Core business activities including interest income, dividend income, and gains from sale of investments."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong credit demand driven by robust economic performance in India.",
+  "margins": "The company reported a 794.81% increase in EBITDA margin in FY24 compared to FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "Bajaj Finance Limited",
+   "Tata Capital Limited",
+   "HDFC Bank"
+  ],
+  "partners": [],
+  "risks": [
+   "Credit risk arising from customer or counterparty default",
+   "Rising funding costs",
+   "Geoeconomic fragmentation",
+   "Climate change impacts"
+  ],
+  "themes": [
+   "NBFC sector growth",
+   "Asset quality management",
+   "Digital payment growth (UPI)",
+   "Interest rate volatility"
+  ]
+ }
+}

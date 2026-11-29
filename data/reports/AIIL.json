@@ -1,0 +1,292 @@
+{
+ "symbol": "AIIL",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992575388,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31505_AIIL_2025_2026_A_7513500_05092026144745.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28505_AIIL_2024_2025_A_5140819_04092025215649.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25918_AIIL_2023_2024_0509202421720.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AIIL",
+  "name": "Authum Investment & Infrastructure Limited",
+  "sector": "Financial Services · NBFC",
+  "oneLiner": "A financial services company engaged in investment, infrastructure activities, credit lending, and asset reconstruction through various subsidiaries.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Revenue from operations",
+    "value": "₹2,608.8 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Profit after tax",
+    "value": "₹1,929.35 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "EBIT",
+    "value": "₹2,313.83 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Net profit margin",
+    "value": "73.96%",
+    "sub": "FY26"
+   }
+  ],
+  "model": {
+   "summary": "Authum Investment & Infrastructure Limited operates as an NBFC focused on investment, credit, and infrastructure activities. The company has expanded its footprint through strategic acquisitions, including India SME Asset Reconstruction Company Limited and Reliance Commercial Finance Limited. It generates revenue through interest, dividends, rental income, and gains from financial instrument fair value changes.",
+   "howMoney": "Revenue is generated via interest income from loans, dividend income, rental income, fees/commission, and capital gains from trading in securities and financial instruments.",
+   "customers": "Corporate borrowers, MSMEs, and retail customers.",
+   "moat": "Diversified business model across asset reconstruction, sports, and real estate, supported by a fully integrated credit platform."
+  },
+  "segments": [
+   {
+    "name": "Investment and Infrastructure",
+    "offerings": "Capital market investments, interest, dividend, and rental income",
+    "sharePct": null,
+    "trend": "down",
+    "note": "Core business involving fair value changes in financial instruments."
+   },
+   {
+    "name": "Asset Reconstruction",
+    "offerings": "Asset reconstruction services via ISARC",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Operated through subsidiary India SME Asset Reconstruction Company Limited."
+   },
+   {
+    "name": "Sports and Real Estate",
+    "offerings": "Sports management and real estate development",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Operated through subsidiaries Billion Dream Sports Private Limited and Open Elite Developers Limited."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Raising funds for lending and investment",
+    "role": "in-house",
+    "players": "Internal capital and debt markets"
+   },
+   {
+    "stage": "Credit Origination",
+    "what": "Sourcing corporate, MSME, and retail loans",
+    "role": "in-house",
+    "players": "Authum and Reliance Commercial Finance"
+   },
+   {
+    "stage": "Asset Reconstruction",
+    "what": "Managing distressed assets",
+    "role": "in-house",
+    "players": "India SME Asset Reconstruction Company Limited"
+   },
+   {
+    "stage": "Investment Management",
+    "what": "Trading and portfolio management",
+    "role": "in-house",
+    "players": "Authum Investment"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Providing credit and financial services",
+    "role": "in-house",
+    "players": "Corporate, MSME, and retail borrowers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Bajaj Finance Limited",
+    "Tata Capital Limited",
+    "HDFC Bank"
+   ],
+   "customers": [
+    "Corporate borrowers",
+    "MSME",
+    "Retail customers"
+   ],
+   "competitors": [
+    {
+     "name": "Bajaj Finance Limited",
+     "note": "Competitor in the NBFC and lending space"
+    },
+    {
+     "name": "Tata Capital Limited",
+     "note": "Competitor in the NBFC and lending space"
+    }
+   ],
+   "partners": [],
+   "regulators": [
+    "SEBI",
+    "RBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Financial Services",
+    "kind": "neu"
+   },
+   {
+    "t": "Asset Reconstruction",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Investment Portfolio",
+    "kind": "neu"
+   },
+   {
+    "t": "Liquidity Risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2413.0,
+    "ebitda": 2990.2,
+    "pat": 2920.0,
+    "ebitdaMargin": 123.9,
+    "highlights": [
+     "Strong credit demand driven by robust economic performance",
+     "Focus on lending and investment activities",
+     "Operations through subsidiaries like Reliance Commercial Finance Limited"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4578.3,
+    "ebitda": null,
+    "pat": 4241.4,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Transitioned into a fully integrated credit platform",
+     "Acquired 88.37% stake in India SME Asset Reconstruction Company Ltd (ISARC)",
+     "Expanded credit business including loans against shares and corporate loans"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2608.8,
+    "ebitda": null,
+    "pat": 1929.3,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Diversified into sports and real estate through subsidiaries",
+     "Net profit margin declined to 73.96%",
+     "Continued focus on asset reconstruction via ISARC"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Core NBFC lending and investment",
+    "to": "Integrated credit platform with diversified subsidiaries",
+    "why": "Strategic expansion into asset reconstruction, sports, and real estate"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Asset Reconstruction",
+    "detail": "Acquisition of 88.37% stake in India SME Asset Reconstruction Company Limited"
+   },
+   {
+    "fy": "FY26",
+    "item": "Sports and Real Estate",
+    "detail": "Operations through Billion Dream Sports Private Limited and Open Elite Developers Limited"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Asset Reconstruction",
+    "why": "Provides a specialized platform for distressed asset management"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Core Investment Portfolio",
+    "why": "Volatility in fair value changes impacting overall revenue and profit margins"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Financial Services/NBFC",
+    "said": "Focus on credit platform integration and asset quality",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset Reconstruction",
+    "said": "Expansion through ISARC acquisition",
+    "status": "new"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "null",
+   "balanceSheet": "Focus on credit business and subsidiary investments",
+   "dividends": "null",
+   "mna": "Acquisition of 88.37% stake in ISARC"
+  },
+  "watch": [
+   {
+    "metric": "Net Profit Margin",
+    "why": "Significant decline observed from FY25 to FY26"
+   },
+   {
+    "metric": "Contingent Liabilities",
+    "why": "Related to SEBI orders against subsidiaries"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Credit risk from counterparty defaults",
+    "sev": "high"
+   },
+   {
+    "risk": "Regulatory risk and SEBI orders",
+    "sev": "high"
+   },
+   {
+    "risk": "Liquidity risk",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful integration of diverse subsidiaries in sports, real estate, and asset reconstruction creating a multi-faceted financial conglomerate.",
+  "bear": "High volatility in revenue and profit margins combined with regulatory scrutiny and contingent liabilities related to subsidiaries.",
+  "basis": "Built by an AI model from 3 filings (FY24, FY25, FY26 annual reports).",
+  "confidence": "high"
+ }
+}

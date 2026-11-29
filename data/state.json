@@ -994,5 +994,14 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:48:43+00:00"
+ },
+ "AIIL": {
+  "seen": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_31505_AIIL_2025_2026_A_7513500_05092026144745.pdf": "2026-08-31_annual_e9e63e44.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28505_AIIL_2024_2025_A_5140819_04092025215649.pdf": "2025-08-31_annual_1e678cc0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25918_AIIL_2023_2024_0509202421720.pdf": "2024-08-31_annual_6a5ad029.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:49:28+00:00"
  }
 }

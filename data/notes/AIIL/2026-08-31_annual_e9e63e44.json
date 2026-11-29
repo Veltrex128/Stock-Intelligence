@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31505_AIIL_2025_2026_A_7513500_05092026144745.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31505_AIIL_2025_2026_A_7513500_05092026144745.pdf",
+ "note": {
+  "summary": "Authum Investment & Infrastructure Limited is a financial services company engaged in investment and infrastructure activities. The company operates through a mix of standalone investments and various subsidiaries across sectors including asset reconstruction, sports, and real estate.",
+  "business": "The company is a financial services entity involved in investment and infrastructure, providing interest income, dividend income, rental income, and fees/commission income. It also manages a portfolio of financial instruments and operates subsidiaries in asset reconstruction, asset management, sports, and real estate development.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,608.8 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,578.34 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBIT",
+    "value": "₹2,313.83 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBIT",
+    "value": "₹4,119.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,929.35 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,241.41 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investment and Infrastructure",
+    "comment": "Core business involving interest, dividend, and rental income, alongside fair value changes in financial instruments."
+   },
+   {
+    "name": "Asset Reconstruction",
+    "comment": "Operated through subsidiary India SME Asset Reconstruction Company Limited (ISARC)."
+   },
+   {
+    "name": "Sports and Real Estate",
+    "comment": "Operated through subsidiaries Billion Dream Sports Private Limited and Open Elite Developers Limited."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Net profit margin was 73.96% in FY26 compared to 92.64% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Economic risk due to adverse macroeconomic conditions",
+   "Credit risk arising from repayment defaults by customers or counterparties",
+   "Liquidity risk",
+   "Contingent liabilities related to SEBI orders against subsidiaries"
+  ],
+  "themes": [
+   "Financial Services",
+   "Investment Portfolio",
+   "Asset Reconstruction",
+   "Subsidiary Management"
+  ]
+ }
+}

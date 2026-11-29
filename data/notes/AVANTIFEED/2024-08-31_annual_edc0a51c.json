@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24454_AVANTIFEED_2023_2024_12072024191923.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24454_AVANTIFEED_2023_2024_12072024191923.pdf",
+ "note": {
+  "summary": "Avanti Feeds is a leading player in the shrimp feed manufacturing and shrimp processing sector in India. The company reported a 6% growth in revenue and a significant surge in profit after tax for FY24, supported by strong export market positioning.",
+  "business": "The company is primarily engaged in the manufacturing of shrimp feed and processing of shrimp for export. It operates through its parent entity and subsidiaries, including Avanti Frozen Foods Private Limited.",
+  "plants": "The company operates shrimp feed manufacturing facilities and shrimp processing plants, though specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,505 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,179 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹398 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹308 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Feed Manufacturing",
+    "comment": "Core business segment focusing on shrimp feed production."
+   },
+   {
+    "name": "Shrimp Processing",
+    "comment": "Export-oriented business conducted primarily through subsidiary Avanti Frozen Foods."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Shrimp demand growth",
+    "target": "3%-5%"
+   },
+   {
+    "item": "India shrimp industry growth",
+    "target": "5%-7%"
+   },
+   {
+    "item": "Sustainable margin",
+    "target": "8%-10%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Global seafood consumption is growing, with India being a major source of shrimp culture and processed shrimp.",
+  "margins": "Operating Profit Margin was 7.48% in FY24 compared to 6.06% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk",
+   "Liquidity risk",
+   "Credit risk",
+   "Fluctuating market conditions"
+  ],
+  "themes": [
+   "Export-oriented growth",
+   "Shrimp feed manufacturing",
+   "Sustainable aquaculture"
+  ]
+ }
+}

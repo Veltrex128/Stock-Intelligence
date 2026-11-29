@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106869128",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-23",
+ "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_23112026181229_AFL_Transcript_SE_-_Q2_FY_27.pdf",
+ "note": {
+  "summary": "Avanti Feeds reported a challenging Q2 FY27 due to rising raw material costs and supply-side constraints, leading to a significant decline in profitability. The company has lowered its FY27 shrimp export guidance to 17,500 MT, citing production impacts from climate events and disease.",
+  "business": "The company manufactures shrimp feed and processes/exports shrimp products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Income (Standalone)",
+    "value": "₹1,803 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PBT (Standalone)",
+    "value": "₹96 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Feed Sales Volume",
+    "value": "1,52,888 MT",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Shrimp Export Volume",
+    "value": "16,976 MT",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Shrimp Feed",
+    "comment": "Profitability pressured by rising costs of fish meal, soya bean meal, and wheat flour."
+   },
+   {
+    "name": "Shrimp Processing/Export",
+    "comment": "Margins impacted by ocean freight rates and increased anti-dumping duty (1.35-5.53%)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Shrimp Exports",
+    "target": "17,500 MT"
+   }
+  ],
+  "launches": [
+   "New flavours and variants for Avant Furst brand"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Global demand for shrimp is facing pressure; domestic production impacted by cyclones, floods, and disease.",
+  "margins": "PBT margin on total income was 6.03% in Q2 FY27, down from 15.05% in Q2 FY26.",
+  "customers": [
+   "USA",
+   "China",
+   "European Union",
+   "Southeast Asia",
+   "Japan",
+   "Middle East"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Rising raw material prices (fish meal, soya bean meal, wheat flour)",
+   "Supply-side constraints",
+   "Climate events (cyclones, floods)",
+   "Shrimp disease",
+   "Increased anti-dumping duties",
+   "Higher ocean freight rates"
+  ],
+  "themes": [
+   "Inflationary pressure",
+   "Export duty structure",
+   "Supply chain challenges",
+   "Value-added exports"
+  ]
+ }
+}

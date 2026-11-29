@@ -1,0 +1,339 @@
+{
+ "symbol": "AVANTIFEED",
+ "industry": "Fast Moving Consumer Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992733990,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-23",
+   "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_23112026181229_AFL_Transcript_SE_-_Q2_FY_27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_19112026163229_AFL_Intimation_Q2FY_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30167_AVANTIFEED_2025_2026_A_13562225_04082026112624.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-28",
+   "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_28082026165029_ALF_Investors_Call_Transcript_Q1_FY_27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-26",
+   "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_26082026161510_AFL_Presentation_Q1_FY_27_-_SE.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27039_AVANTIFEED_2024_2025_U_19072025221059.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24454_AVANTIFEED_2023_2024_12072024191923.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AVANTIFEED",
+  "name": "Avanti Feeds Limited",
+  "sector": "FMCG · Aquaculture",
+  "oneLiner": "Leading manufacturer of shrimp feed and processor/exporter of shrimp products with an emerging presence in the pet food market.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹17,525 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹739 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Shrimp Feed Revenue",
+    "value": "₹13,782 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Shrimp Processing Revenue",
+    "value": "₹3,744 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Feed Sales Volume",
+    "value": "1,52,888 MT",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Avanti Feeds operates as a vertically integrated player in the aquaculture value chain, dominating the Indian shrimp feed market. The company leverages strong farmer relationships to drive feed sales while processing and exporting shrimp to global markets. Recently, it has diversified into the pet food segment under the 'Avant Furst' brand to mitigate cyclical aquaculture risks.",
+   "howMoney": "Revenue is generated primarily through the sale of shrimp feed to aquaculture farmers and the export of processed shrimp products to international markets, with a nascent contribution from pet food sales.",
+   "customers": "Global seafood importers across North America (USA), Europe (EU), Asia (China, Japan, Southeast Asia), and the Middle East.",
+   "moat": "Market leadership with an estimated 51-53% share in the Indian shrimp feed market, supported by ISO/BAP-certified manufacturing infrastructure and long-standing relationships with shrimp farmers."
+  },
+  "segments": [
+   {
+    "name": "Shrimp Feed",
+    "offerings": "High-quality shrimp feed for aquaculture",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Revenue grew 19% YoY in Q2 FY27, though margins are pressured by rising raw material costs."
+   },
+   {
+    "name": "Shrimp Processing",
+    "offerings": "Frozen shrimp products for export",
+    "sharePct": 0,
+    "trend": "down",
+    "note": "Revenue declined 17.1% YoY in Q2 FY27 due to lower sales volumes and increased anti-dumping duties."
+   },
+   {
+    "name": "Pet Care",
+    "offerings": "Avant Furst brand cat and dog food",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Emerging segment with ongoing digital marketing and new facility investment."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Fish meal, soybean meal, wheat flour",
+    "role": "partner",
+    "players": "Commodity suppliers"
+   },
+   {
+    "stage": "Feed Manufacturing",
+    "what": "Shrimp feed production",
+    "role": "in-house",
+    "players": "Avanti Feeds"
+   },
+   {
+    "stage": "Aquaculture Farming",
+    "what": "Shrimp cultivation",
+    "role": "partner",
+    "players": "Contracted shrimp farmers"
+   },
+   {
+    "stage": "Shrimp Processing",
+    "what": "Cleaning, freezing, and packaging",
+    "role": "in-house",
+    "players": "Avanti Frozen Foods"
+   },
+   {
+    "stage": "Logistics/Export",
+    "what": "International shipping",
+    "role": "partner",
+    "players": "Global logistics providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Retail and food service distribution",
+    "role": "not present",
+    "players": "Global seafood distributors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Fish meal producers",
+    "Soybean meal producers",
+    "Wheat flour producers"
+   ],
+   "customers": [
+    "USA",
+    "China",
+    "European Union",
+    "Japan",
+    "Southeast Asia",
+    "Middle East"
+   ],
+   "competitors": [
+    {
+     "name": "Local/Global Feed Manufacturers",
+     "note": "Competes for market share in the Indian shrimp feed sector."
+    },
+    {
+     "name": "International Seafood Exporters",
+     "note": "Competes in global markets for processed shrimp volume."
+    }
+   ],
+   "partners": [
+    "Shrimp farmers",
+    "Avanti Frozen Foods (Subsidiary)"
+   ],
+   "regulators": [
+    "US Department of Commerce (Anti-Dumping Duty)",
+    "BAP (Best Aquaculture Practices)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Export duty pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Market leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Pet food expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Climate risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 5534.0,
+    "ebitda": null,
+    "pat": 394.0,
+    "ebitdaMargin": 7.48,
+    "highlights": [
+     "Core focus on shrimp feed and processing",
+     "Significant surge in PAT",
+     "Export-oriented growth strategy"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 5598.7,
+    "ebitda": null,
+    "pat": 556.9,
+    "ebitdaMargin": 14.87,
+    "highlights": [
+     "Strong farmer relationships",
+     "Improved operational efficiencies",
+     "Volume increase to 5.5 lakh MT"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 6065.9,
+    "ebitda": null,
+    "pat": 655.8,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Record feed volumes",
+     "43% growth in processed shrimp segment",
+     "51-53% market share in Indian shrimp feed"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play aquaculture",
+    "to": "Diversified aquaculture and pet food",
+    "why": "Strategic expansion into pet care (Avant Furst) to reduce reliance on cyclical shrimp markets"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Avant Furst",
+    "detail": "New flavours and variants for cat and dog food"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Shrimp Feed Segment",
+    "why": "Dominant market share (51-53%) and consistent volume growth"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Shrimp Processing",
+    "why": "Impacted by anti-dumping duties, ocean freight costs, and volume declines"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Raw material inflation",
+    "said": "Rising costs of fish meal, soya bean meal, and wheat flour pressuring margins",
+    "status": "recurring"
+   },
+   {
+    "theme": "Pet food expansion",
+    "said": "Investment in new manufacturing facility near Hyderabad",
+    "status": "new"
+   },
+   {
+    "theme": "Anti-dumping duty",
+    "said": "Liability increased from 1.35% to 3.76%",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Shrimp Exports",
+    "target": "17,500 MT",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹175 Cr for new pet food facility",
+   "balanceSheet": "Stable, supported by strong cash flows from feed business",
+   "dividends": null,
+   "mna": "None"
+  },
+  "watch": [
+   {
+    "metric": "Feed Division PBT Margin",
+    "why": "Critical indicator of raw material cost pass-through capability"
+   },
+   {
+    "metric": "Shrimp Export Volume",
+    "why": "Key driver for the processing segment"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Climate events (cyclones/floods) and shrimp disease",
+    "sev": "high"
+   },
+   {
+    "risk": "Anti-dumping duties and trade barriers",
+    "sev": "high"
+   },
+   {
+    "risk": "Raw material price volatility",
+    "sev": "med"
+   }
+  ],
+  "bull": "Market leadership in shrimp feed provides a stable cash cow to fund high-growth pet food expansion and weather cyclical export downturns.",
+  "bear": "Sustained margin compression due to raw material inflation and rising anti-dumping duties could significantly impair profitability in the near term.",
+  "basis": "Built by an AI model from 7 filings including annual reports (FY24-FY26) and quarterly transcripts/presentations (Q1-Q2 FY27).",
+  "confidence": "high"
+ }
+}

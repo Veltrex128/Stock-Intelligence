@@ -1,0 +1,110 @@
+{
+ "v": 3,
+ "key": "seq:106760557",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_28082026165029_ALF_Investors_Call_Transcript_Q1_FY_27.pdf",
+ "note": {
+  "summary": "Avanti Feeds reported a challenging Q1 FY27 with consolidated gross income of ₹1,966 Cr, though profitability was pressured by rising raw material costs in the feed division. The company is navigating industry-wide headwinds in aquaculture while expanding its pet food segment, Avant Furst, and planning a new manufacturing facility.",
+  "business": "Manufacturer of shrimp feed and processor/exporter of frozen shrimp, with a growing presence in the pet food market.",
+  "plants": "Land purchased near Hyderabad for a new state-of-the-art pet food manufacturing facility.",
+  "numbers": [
+   {
+    "metric": "Consolidated Gross Income",
+    "value": "₹1,966 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PBT",
+    "value": "₹157 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Feed Division Gross Income",
+    "value": "₹1,615 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Feed Division PBT",
+    "value": "₹114 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Shrimp Processing Gross Income",
+    "value": "₹350 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Shrimp Processing PBT",
+    "value": "₹45 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pet Food Sales",
+    "value": "₹1.8 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Feed Division",
+    "comment": "Volume growth of 17% YoY, but margins compressed due to rising fish meal and soybean meal prices."
+   },
+   {
+    "name": "Shrimp Processing and Export",
+    "comment": "Revenue declined 7% YoY due to lower volumes, though PBT improved due to better price realization and forex gains."
+   },
+   {
+    "name": "Pet Care (Avant Furst)",
+    "comment": "Growing acceptance of cat and dog food products; digital marketing efforts ongoing."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Feed Sales Volume",
+    "target": "5.85 lakh MT"
+   },
+   {
+    "item": "FY27 Shrimp Export Volume",
+    "target": "19,000 MT"
+   }
+  ],
+  "launches": [
+   "New flavors and variants for Avant Furst pet food"
+  ],
+  "exits": [],
+  "capex": "Estimated ₹175 Cr investment for pet food facility, with ₹25 Cr already spent on land.",
+  "orderBook": "",
+  "demand": "Shrimp industry facing pressure from global demand fluctuations and export barriers.",
+  "margins": "Feed division PBT margin declined to 7.06% in Q1 FY27 from 17% in Q1 FY26 due to raw material inflation.",
+  "customers": [
+   "USA",
+   "China",
+   "European Union",
+   "Southeast Asia",
+   "Japan",
+   "Middle East"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Fish meal producers",
+   "Soybean meal producers",
+   "Wheat flour producers"
+  ],
+  "partners": [],
+  "risks": [
+   "Climatic changes",
+   "Aquaculture diseases",
+   "Fluctuating raw material prices (fish meal, soybean meal)",
+   "Export trade barriers",
+   "Global shrimp demand volatility"
+  ],
+  "themes": [
+   "Raw material price inflation",
+   "Aquaculture industry sustainability",
+   "Pet food segment expansion",
+   "Supply chain integration"
+  ]
+ }
+}

@@ -2733,6 +2733,43 @@
   "file": "AVALON"
  },
  {
+  "symbol": "AVANTIFEED",
+  "industry": "Fast Moving Consumer Goods",
+  "name": "Avanti Feeds Limited",
+  "oneLiner": "Leading manufacturer of shrimp feed and processor/exporter of shrimp products with an emerging presence in the pet food market.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Export duty pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Market leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Pet food expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Climate risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795992733990,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AVANTIFEED"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

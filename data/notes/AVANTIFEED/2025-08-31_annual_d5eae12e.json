@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27039_AVANTIFEED_2024_2025_U_19072025221059.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27039_AVANTIFEED_2024_2025_U_19072025221059.pdf",
+ "note": {
+  "summary": "Avanti Feeds is a leader in the Indian aquaculture industry, specializing in shrimp feed and processing. The company delivered a consolidated revenue of ₹5,778 Cr in FY25, driven by strong farmer relationships and improved operational efficiencies.",
+  "business": "The company operates in the aquaculture industry, primarily manufacturing shrimp feed and processing shrimp for export. It also has interests in power generation and pet care.",
+  "plants": "The report mentions total volume increased to 5.5 lakh MT in FY25, but specific plant locations and individual capacities are not detailed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,778 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,534 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹557 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹394 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aquaculture",
+    "comment": "Includes shrimp feed manufacturing and shrimp processing."
+   },
+   {
+    "name": "Power",
+    "comment": "Operated through Srivathsa Power Projects Private Limited."
+   },
+   {
+    "name": "Pet Care",
+    "comment": "Operated through Avanti Pet Care Private Limited."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Total volume increased to 5.5 lakh MT from 5.32 lakh MT in FY24.",
+  "margins": "Operating Profit Margin improved to 14.87% in FY25 from 9.50% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "Soybean suppliers",
+   "Fish meal suppliers"
+  ],
+  "partners": [],
+  "risks": [
+   "External volatility",
+   "Market headwinds",
+   "Liquidity risk",
+   "Interest rate risk"
+  ],
+  "themes": [
+   "Aquaculture",
+   "Shrimp processing",
+   "Cost optimization"
+  ]
+ }
+}

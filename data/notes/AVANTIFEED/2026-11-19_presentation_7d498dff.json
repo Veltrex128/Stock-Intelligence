@@ -1,0 +1,70 @@
+{
+ "v": 3,
+ "key": "seq:106866267",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-19",
+ "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_19112026163229_AFL_Intimation_Q2FY_Presentation.pdf",
+ "note": {
+  "summary": "Avanti Feeds Limited reported a decline in consolidated performance for Q2 FY27, with profit after tax dropping 56.2% YoY to ₹739 Cr, primarily due to elevated raw material costs and increased anti-dumping duty liabilities. While shrimp feed revenues grew by 19% due to price increases, shrimp processing revenues fell by 17.1% driven by lower sales volumes.",
+  "business": "Avanti Feeds Limited is engaged in the manufacturing of shrimp feed and the processing and export of shrimp products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹17,525 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹739 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Shrimp Feed Revenue",
+    "value": "₹13,782 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Shrimp Processing Revenue",
+    "value": "₹3,744 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Shrimp Feed",
+    "comment": "Revenue grew 19% YoY to ₹13,782 Cr driven by higher sale prices."
+   },
+   {
+    "name": "Shrimp Processing",
+    "comment": "Revenue declined 17.1% YoY to ₹3,744 Cr due to a 20% decline in sales volume and increased stock-in-transit."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated EBITDA margin was impacted by elevated raw material prices and increased ocean freight rates; Shrimp processing EBITDA margin declined to 7.3% from 13.5% YoY.",
+  "customers": [
+   "North America",
+   "Asia",
+   "Europe"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated raw material prices",
+   "Increase in Anti-Dumping Duty (ADD) liability from 1.35% to 3.76%",
+   "Increase in ocean freight rates",
+   "Foreign exchange fluctuations"
+  ],
+  "themes": [
+   "Sustainability",
+   "Aquaculture"
+  ]
+ }
+}

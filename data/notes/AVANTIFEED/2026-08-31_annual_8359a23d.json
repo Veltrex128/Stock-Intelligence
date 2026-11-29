@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30167_AVANTIFEED_2025_2026_A_13562225_04082026112624.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30167_AVANTIFEED_2025_2026_A_13562225_04082026112624.pdf",
+ "note": {
+  "summary": "Avanti Feeds is a leading Indian company primarily engaged in the manufacturing of shrimp feed and processing of shrimp for export. Despite a challenging environment for seafood exporters, the company achieved record feed volumes and significant growth in its processed shrimp segment during FY26.",
+  "business": "The company operates in the shrimp feed and processed shrimp segments. It manufactures high-quality shrimp feed and processes shrimp for global markets, supported by subsidiaries like Avanti Frozen Foods.",
+  "plants": "Feed segment: 775,000 MT per annum capacity across five ISO and BAP-certified plants. Processed shrimp segment: ~26,000–28,000 MT per annum capacity across three processing plants.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹6,065.86 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹5,598.69 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated PBT from Continuing Ops",
+    "value": "₹893.24 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated PBT from Continuing Ops",
+    "value": "₹737.26 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated PAT from Continuing Operations",
+    "value": "₹655.76 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated PAT from Continuing Operations",
+    "value": "₹556.88 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Feed",
+    "comment": "Revenue of ₹4,366.81 Cr; holds an estimated 51–53% market share in the Indian shrimp feed market."
+   },
+   {
+    "name": "Processed Shrimp",
+    "comment": "Revenue of ₹1,689.46 Cr; experienced 43% growth in segment revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Export Target (Processed Shrimp)",
+    "target": "~19,000 MT"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Global shrimp consumption is growing at approximately 3% CAGR; Indian shrimp export growth is estimated at 3%-5% annually.",
+  "margins": "Feed segment PBT margin: 15.50% (FY26). Processed shrimp segment margin: 7.59% (FY26).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk",
+   "Liquidity risk",
+   "Credit risk",
+   "Macroeconomic and business challenges in the seafood export sector"
+  ],
+  "themes": [
+   "Shrimp feed market leadership",
+   "Seafood export growth",
+   "Operational efficiency"
+  ]
+ }
+}

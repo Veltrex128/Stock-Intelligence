@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "seq:106757455",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-26",
+ "url": "https://nsearchives.nseindia.in/corporate/AVANTIFEEDS_26082026161510_AFL_Presentation_Q1_FY_27_-_SE.pdf",
+ "note": {
+  "summary": "Avanti Feeds Limited reported a consolidated revenue of ₹1,899.9 Cr for Q1 FY27, representing an 18.3% YoY growth driven by the shrimp feed business. However, profitability was significantly impacted by rising raw material costs, leading to a 37.4% decline in PAT to ₹116.3 Cr.",
+  "business": "The company is engaged in the manufacturing of shrimp feed and the processing and export of shrimp products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,899.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹116.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Shrimp Feed Revenue",
+    "value": "₹1,566.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Shrimp Processing Revenue",
+    "value": "₹333.7 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Shrimp Feed",
+    "comment": "Revenue grew 26.8% YoY to ₹1,566.2 Cr, but PBT margins were pressured to 5.3% due to higher raw material prices."
+   },
+   {
+    "name": "Shrimp Processing",
+    "comment": "Revenue declined 10.1% YoY to ₹333.7 Cr, primarily due to a 17% decline in sales volume."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Shrimp processing segment experienced a 17% decline in sales volume.",
+  "margins": "Consolidated PAT margin stood at 6.1% for Q1 FY27, down from 11.6% in Q1 FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated raw material prices",
+   "Performance of Indian and international economies",
+   "Competition",
+   "Withdrawal of governmental fiscal incentives",
+   "Market risks"
+  ],
+  "themes": [
+   "Shrimp Feed volume growth",
+   "Raw material price inflation",
+   "Export market dynamics"
+  ]
+ }
+}

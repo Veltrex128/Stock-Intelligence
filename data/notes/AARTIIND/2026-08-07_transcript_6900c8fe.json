@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106731833",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_07082026181024_Reg30.pdf",
+ "note": {
+  "summary": "Aarti Industries reported a strong Q1 FY27 with revenue of ₹2,627 Cr and EBITDA of ₹385 Cr, driven by product mix optimization and inventory gains, despite disruptions in the West Asia crisis affecting its energy business. The company maintains its FY27 capex guidance of ₹700 to ₹800 Cr and expects volume recoveries in non-energy segments in Q2.",
+  "business": "Chemical manufacturing company specializing in specialty chemicals, pharmaceuticals, dyes, pigments, polymers, and energy-related products.",
+  "plants": [
+   {
+    "name": "DCB capacity",
+    "capacity": "140 KTPA"
+   },
+   {
+    "name": "Zone IV multipurpose plant and calcium chloride unit",
+    "capacity": ""
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,627 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹385 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹155 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Capex",
+    "value": "₹700 to ₹800 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Q1 FY27 Deployed Capex",
+    "value": "₹180 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy",
+    "comment": "Impacted by West Asia crisis; exports temporarily halted; West Asia share in revenues declined from 15% to 2%; volumes down 17% quarter-on-quarter."
+   },
+   {
+    "name": "Non-Energy",
+    "comment": "Demand trends mixed; volumes down 7% quarter-on-quarter; polymers soft due to US and China; dyes and pigments face headwinds; pharma stable; agrochemicals marginally lower with recovery expected in Q2."
+   },
+   {
+    "name": "NCB value chain",
+    "comment": "Benefiting from the suspension of export tax rebates in China."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 CAPEX",
+    "target": "₹700 to ₹800 Cr"
+   },
+   {
+    "item": "EBITDA target by FY28",
+    "target": "₹1,800 Cr"
+   }
+  ],
+  "launches": [
+   "Augene Chemicals JV commissioning in Q2FY27",
+   "RESL commissioning",
+   "Multipurpose plant and calcium chloride unit in Zone IV commissioning"
+  ],
+  "exits": [],
+  "capex": "₹700 to ₹800 crore range for FY27, with about ₹180 crore deployed in Q1FY27.",
+  "orderBook": "",
+  "demand": "Mixed demand across segments; soft polymer demand in US & China with recovery expected in Q2; stable pharma demand; stable agrochemical underlying demand; subdued dyes and pigments demand.",
+  "margins": "Higher margins achieved via product mix optimization and inventory gains despite elevated prices.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Superform",
+   "Superform Chemistries (Augene Chemicals JV)",
+   "RESL"
+  ],
+  "risks": [
+   "West Asia crisis impacting energy business exports",
+   "Volatility in feedstock prices and gasoline-naphtha crack spreads",
+   "Raw material pricing environment and customer resistance to elevated RM prices"
+  ],
+  "themes": [
+   "Product mix optimization",
+   "Inventory gains",
+   "Capacity expansion",
+   "Export footprint shifting to longer destinations like US"
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "v": 3,
+ "key": "seq:106850967",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_06112026172747_AARTIIND_Transcript.pdf",
+ "note": {
+  "summary": "Aarti Industries reported robust volume growth and record financial performance in Q2 FY27, driven by resilient export and domestic demand. EBITDA surpassed ₹400 crore for the quarter, reaching ₹418 crore, while PAT grew 60% year-on-year to ₹169 crore, despite inflationary pressures on raw materials like sulphur and working capital challenges.",
+  "business": "Chemical manufacturing company producing specialty chemicals, pharmaceuticals, agrochemicals, dyes & pigments, polymers & additives, and energy-linked products.",
+  "plants": [
+   {
+    "name": "Calcium Chloride plant",
+    "capacity": "Achieved more than design capacity within first three months of operation"
+   },
+   {
+    "name": "PEDA plant",
+    "capacity": "Achieved design capacity and design norms within the first two months of operation"
+   },
+   {
+    "name": "Augene Chemicals JV facility (Superform partnership)",
+    "capacity": "Facility ready with trial production underway"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹418 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue (Energy segment)",
+    "value": "₹1,900 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹802 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBITDA",
+    "value": "₹507 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹169 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹324 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 PAT",
+    "value": "₹149 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Augene Chemicals JV steady-state revenue",
+    "value": "₹300-400 Cr",
+    "period": "Steady-state"
+   },
+   {
+    "metric": "Zone IV bottom line target",
+    "value": "₹250-350 Cr",
+    "period": "First 18 months"
+   },
+   {
+    "metric": "FY28 EBITDA target",
+    "value": "₹1,800-2,200 Cr",
+    "period": "FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Dyes & Pigments",
+    "comment": "Steady growth anchored by resilient domestic demand for NCB chain despite inflationary price pressures from key raw materials like sulphur."
+   },
+   {
+    "name": "Agrochemicals",
+    "comment": "Volume growth achieved as demand remains stable across select categories; pricing trends mixed, with potential H2 impact from weaker domestic monsoon."
+   },
+   {
+    "name": "Pharma & Fluoro Products",
+    "comment": "Pricing and volume gains achieved in PNCB; robust demand for paracetamol building blocks aided by Chinese capacity rationalizations. Fluoro product margins under pressure."
+   },
+   {
+    "name": "Polymers & Additives",
+    "comment": "Robust demand across high-end engineering, EV, and defense markets. PDA chain caused short-term Q2 drag, with traction expected to resume in Q3 FY27 backed by DCB demand."
+   },
+   {
+    "name": "Energy-Linked Portfolio",
+    "comment": "Favorable blending dynamics supported by elevated crude oil prices and strong gasoline-naphtha cracks."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Zone IV bottom line target",
+    "target": "₹250 crore to ₹350-odd crore in the first 18 months"
+   },
+   {
+    "item": "FY28 EBITDA target",
+    "target": "₹1,800 crore to ₹2,200 crore"
+   }
+  ],
+  "launches": [
+   "Dedicated facility using proprietary technology with structured CAPEX financing under US$ 25 million (commercial operations targeted for FY29)"
+  ],
+  "exits": [],
+  "capex": "US$ 25 million for a dedicated facility using proprietary technology; focusing on debottlenecking capex (e.g., NCB) rather than large greenfield projects.",
+  "orderBook": "",
+  "demand": "Steady and strong demand tailwinds in non-energy applications across domestic and global markets.",
+  "margins": "Gross margins experienced a drag due to raw material price increases (such as in Aniline) and inventory on waters, while absolute EBITDA contribution margins are protected on pass-through portions.",
+  "customers": [],
+  "competitors": [
+   "China"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Superform"
+  ],
+  "risks": [
+   "Supply chain gaps for imported raw materials in Q3",
+   "Impact of weaker domestic monsoon on Agrochemicals",
+   "Crude price volatility affecting revenue and working capital requirements"
+  ],
+  "themes": [
+   "Volume Growth",
+   "Raw Material Inflation",
+   "Working Capital Expansion",
+   "Capacity Utilization"
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30737_AARTIIND_2025_2026_A_22486837_27082026184733.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30737_AARTIIND_2025_2026_A_22486837_27082026184733.pdf",
+ "note": {
+  "summary": "Aarti Industries Limited reported a consolidated revenue of ₹9,018 Cr for FY26, representing a 12.1% growth year-on-year, driven by volume growth, improving capacity utilisation, and stable domestic demand. EBITDA stood at ₹1,172 Cr and Profit After Tax reached ₹419 Cr, supported by higher-margin, value-added products despite global oversupply and Chinese competition pressures.",
+  "business": "Speciality chemicals manufacturer operating across multiple chemistry-led sectors including agrochemicals, polymers, home and personal care, pigments, pharmaceuticals, and energy segments.",
+  "plants": "Zone IV multi-purpose plants and downstream blocks; Energy segment capacity scaled up to 290 KTPA (from 200 KTPA) in FY26.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,018 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,044 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,172 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,014 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹419 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹331 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy",
+    "comment": "Accounted for 43% of total revenue in FY26 compared to 36% in FY25; capacity scaled up to 290 KTPA."
+   },
+   {
+    "name": "Agrochemicals and Fertilisers",
+    "comment": "Accounted for 18% of total revenue in FY26; stable in volume but faced margin pressure due to global oversupply."
+   },
+   {
+    "name": "Polymers and Additives",
+    "comment": "Accounted for 14% of total revenue in FY26; EV-linked demand remained a strong contributor while other polymer additive chains faced US market pressure."
+   },
+   {
+    "name": "Dyes, Pigments and Printing Inks",
+    "comment": "Accounted for 11% of total revenue in FY26; generated steady cash flows supported by a refined pricing strategy."
+   },
+   {
+    "name": "Pharmaceuticals",
+    "comment": "Accounted for 10% of total revenue in FY26; stable in volume but experienced margin pressures from global oversupply."
+   },
+   {
+    "name": "Others",
+    "comment": "Accounted for 4% of total revenue in FY26 compared to 9% in FY25."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Energy segment revenue share",
+    "target": "30-40% of overall business over the long term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,125 Cr for FY26, primarily directed towards Zone IV expansion and fast-track capacity additions such as MMA, DCB, and PEDA-related initiatives.",
+  "orderBook": "",
+  "demand": "EV-linked demand remains strong; commodity chemicals face soft demand and excess capacity; speciality chemicals expected to witness stronger medium-term growth.",
+  "margins": "EBITDA margin improved to 13.0% in FY26 from 12.6% in FY25; Net Profit Ratio improved to 5.06% in FY26 from 4.10% in FY25.",
+  "customers": [
+   "More than 700 customers across India",
+   "400 international customers across key global markets"
+  ],
+  "competitors": [
+   "Chinese competitors"
+  ],
+  "suppliers": [
+   "MSMEs/small producers (accounting for 13% of direct input material by value in FY26)"
+  ],
+  "partners": [
+   "Global partners for advanced chemistry-led partnerships including a USD 150 million supply agreement and a 15-year backward integration arrangement"
+  ],
+  "risks": [
+   "Currency fluctuations (revaluation of long-term loans due to rupee depreciation)",
+   "Global overcapacity, particularly from China, impacting pricing and profitability",
+   "Uncertainty relating to US tariffs on Indian chemical exports",
+   "Broader supply chain disruptions"
+  ],
+  "themes": [
+   "ESG performance integration",
+   "Diversity, Equity, and Inclusion (DEI)",
+   "Resource optimisation",
+   "CRDMO expansion"
+  ]
+ }
+}

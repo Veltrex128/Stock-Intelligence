@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106717878",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_30072026191137_AARTIIND_Q1_PressRelease.pdf",
+ "note": {
+  "summary": "Aarti Industries delivered a strong start to FY27, reporting a 41% YoY growth in revenue to ₹2,627 crore and a 260% YoY increase in PAT to ₹155 crore, driven by an optimised product mix and forex gains despite a challenging global environment. The company reaffirmed its long-term growth outlook and kept its FY27 capex guidance on track at ₹700–800 crore.",
+  "business": "Leading global speciality chemicals company combining process chemistry with scale-up engineering competence.",
+  "plants": "Fuel Additives capacity expanded from 290 KTPA to 360 KTPA in July 2026.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,627 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹385 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹155 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capital Expenditure",
+    "value": "₹180 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Growth YoY",
+    "value": "79%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Growth QoQ",
+    "value": "13%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy",
+    "comment": "Temporary disruption in exports to West Asia impacted the Energy business during the quarter, though a significant portion of volumes was successfully redirected to other international markets."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Capital Expenditure",
+    "target": "₹700-800 crore"
+   }
+  ],
+  "launches": [
+   "PEDA",
+   "MPP products"
+  ],
+  "exits": [],
+  "capex": "₹700-800 crore for FY27",
+  "orderBook": "",
+  "demand": "Stable demand in key industries and emerging recoveries",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Superform JV",
+   "Re Aarti"
+  ],
+  "risks": [
+   "Geopolitical tensions in West Asia",
+   "Disrupted global supply chains",
+   "Increased freight costs",
+   "Inflationary pressure on crude-linked raw materials",
+   "Labour constraints affecting Zone IV and chlorotoluene value chain projects"
+  ],
+  "themes": [
+   "Sustainability Leadership",
+   "Digital & AI Transformation",
+   "Operational Excellence & Cost Optimisation"
+  ]
+ }
+}

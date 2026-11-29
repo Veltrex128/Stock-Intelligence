@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27210_AARTIIND_2024_2025_A_31072025221218.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27210_AARTIIND_2024_2025_A_31072025221218.pdf",
+ "note": {
+  "summary": "Aarti Industries Limited reported consolidated revenue of ₹8,046 Cr for FY25, up from ₹7,011 Cr in FY24, driven by strategic pricing, export growth, and capacity expansions. Profit after tax stood at ₹331 Cr compared to ₹416 Cr in the previous fiscal year, navigating challenges such as raw material price volatility and market competition.",
+  "business": "Manufactures and supplies speciality chemicals and intermediates with over 100 products and a global footprint serving diverse end-user industries.",
+  "plants": "16 manufacturing facilities, 2 pilot plants, 5 co-generation power plants, and 8 zero liquid discharge plants.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,046 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,011 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,016 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹984 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹331 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹416 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharmaceuticals",
+    "comment": "Contributed 36% of segment-wise revenue in FY25."
+   },
+   {
+    "name": "Dyes & Pigments",
+    "comment": "Contributed 18% of segment-wise revenue in FY25."
+   },
+   {
+    "name": "Polymers and Additives",
+    "comment": "Contributed 10% of segment-wise revenue in FY25."
+   },
+   {
+    "name": "Energy",
+    "comment": "Contributed 9% of segment-wise revenue in FY25."
+   },
+   {
+    "name": "Agrochemical",
+    "comment": "Contributed 12% of segment-wise revenue in FY25."
+   },
+   {
+    "name": "Others",
+    "comment": "Contributed 15% of segment-wise revenue in FY25."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "20 new products/services launched in FY25",
+   "Commissioned a pilot plant to accelerate new product development"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Volume recovery observed in the Energy business through new client introductions and strategic development.",
+  "margins": "Profit margins enhanced through strategic pricing and higher-margin, value-added products, despite persistent margin pressure in the Energy business.",
+  "customers": [
+   "400+ global customers",
+   "Over 85% revenue from customers with relationship of more than 10 years"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "3,000+ suppliers and vendors"
+  ],
+  "partners": [
+   "UPL",
+   "Re Sustainability and Recycling Private Limited"
+  ],
+  "risks": [
+   "Raw material price volatility",
+   "Regulatory and compliance risks",
+   "Liquidity risk",
+   "Foreign exchange fluctuations",
+   "Credit and debt risk",
+   "Geopolitical and trade uncertainties"
+  ],
+  "themes": [
+   "ESG-led transformation",
+   "Circular economy models and resource efficiency",
+   "CAPEX-led growth"
+  ]
+ }
+}

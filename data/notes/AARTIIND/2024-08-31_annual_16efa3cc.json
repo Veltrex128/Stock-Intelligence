@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24411_AARTIIND_2023_2024_1007202419150.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24411_AARTIIND_2023_2024_1007202419150.pdf",
+ "note": {
+  "summary": "Aarti Industries Limited is a specialty chemicals company engaged in manufacturing various organic chemicals, operating 16 manufacturing facilities and 2 R&D centres in India. For FY24, the company reported consolidated revenue from operations of ₹7,012.08 Cr and a profit after tax of ₹416.46 Cr.",
+  "business": "Specialty chemicals manufacturer focusing on NCB, DCB, hydrogenation, and custom manufacturing for diverse industries.",
+  "plants": "16 strategically located manufacturing facilities near ports (including Vapi, Jhagadia, Dahej, Bhachau, Tarapur) and 2 advanced R&D centres (Vapi, Navi Mumbai). Zone IV plant caters majorly to agrochemicals and pharma applications.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,012.08 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,282.62 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹984 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,089 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹416.46 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹545.23 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy",
+    "comment": "Accounts for 34% of key customer industries"
+   },
+   {
+    "name": "Dyes & Pigments",
+    "comment": "Accounts for 12% of key customer industries"
+   },
+   {
+    "name": "Agrochemical",
+    "comment": "Accounts for 21% of key customer industries"
+   },
+   {
+    "name": "Pharmaceuticals",
+    "comment": "Accounts for 9% of key customer industries"
+   },
+   {
+    "name": "Polymers & Additives",
+    "comment": "Accounts for 9% of key customer industries"
+   },
+   {
+    "name": "Home & Personal care (FMCG)",
+    "comment": "Accounts for 6% of key customer industries"
+   },
+   {
+    "name": "Others",
+    "comment": "Accounts for 9% of key customer industries"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Over ₹1,358 Crore for FY24",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Zone IV plant EBITDA margins of ~25-30%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Specialty Chemicals",
+   "Consolidated Financials",
+   "Exports"
+  ]
+ }
+}

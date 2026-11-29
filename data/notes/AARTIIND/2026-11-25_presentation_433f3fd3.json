@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106870220",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-25",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_25112026112718_AARTIIND_PPT.pdf",
+ "note": {
+  "summary": "Aarti Industries Limited is a specialty chemicals manufacturer operating across benzene, toluene, and other aromatic-based derivative value chains. The company reported financial snapshot highlights for H1 FY27 including revenue of ₹6,513 Cr, EBITDA of ₹802 Cr, and PAT of ₹324 Cr. Strategic focus areas include scaling up new product development, expanding manufacturing opportunities at Zone IV, and executing projects in chemical recycling and downstream integration.",
+  "business": "Specialty Chemicals Manufacturer with presence across Benzene, Toluene, and other Aromatic-based Derivative Value Chains",
+  "plants": "16 Manufacturing plants including 4 state-of-the-art R&D centres (including 2 pilot plants at Vapi and Jhagadia) across Kutch (1), Dahej (3), Jhagadia (5), Vapi (6), and Tarapur (1)",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹6,513 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹802 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹324 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Debt to Equity Ratio",
+    "value": "0.72 times",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Sulphuric acid products",
+    "comment": ""
+   },
+   {
+    "name": "Toluene based downstream products",
+    "comment": ""
+   },
+   {
+    "name": "Benzene based downstream products",
+    "comment": ""
+   },
+   {
+    "name": "Specialty chemicals",
+    "comment": ""
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Commissioning of all projects",
+    "target": "FY27"
+   },
+   {
+    "item": "Commissioning of chemical recycling of plastics",
+    "target": "CY27"
+   }
+  ],
+  "launches": [
+   "Calcium Chloride",
+   "PEDA (2,6-Diethyl-N-(2-Propoxyethyl) Aniline)",
+   "Multipurpose Plant (MPP 1) products"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growth driven by rising demand across agrochemicals, EVs, semiconductors, energy and healthcare, alongside increasing adoption of sustainable, bio-based and high-performance chemicals.",
+  "margins": "",
+  "customers": [
+   "1,100+ Customers globally"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Superform"
+  ],
+  "risks": [],
+  "themes": [
+   "Sustainability",
+   "Circular economy",
+   "CDMO/CMO services",
+   "Supply chain diversification"
+  ]
+ }
+}

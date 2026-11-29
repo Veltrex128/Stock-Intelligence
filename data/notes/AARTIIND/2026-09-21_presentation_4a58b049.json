@@ -1,0 +1,115 @@
+{
+ "v": 3,
+ "key": "seq:106786577",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-09-21",
+ "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_21092026185328_PPT.pdf",
+ "note": {
+  "summary": "Aarti Industries reported an FY26 revenue of ₹9,018 crore with an EBITDA of ₹1,172 crore, driven by volume growth across major value chains despite margin pressures from competitive landscapes and West Asia conflict. The company is expanding capacities (MMA scaled up to 360 kTPA in Q1FY27) and executing strategic JVs and long-term supply contracts to support future growth.",
+  "business": "Speciality chemicals manufacturer with integrated operations across Nitro Chloro Benzenes, Di-Chlorobenzenes, Phenylenediamines, Nitro Toluene Value Chain, and Sulphuric Acid & downstream, serving agrochemicals, pharmaceuticals, polymers, and other industries.",
+  "plants": "16 Manufacturing Plants, 11 Zero Liquid Discharge Plants, 5 Co-generation Power Plants, 4 State-of-the-art R&D Centers (including 2 pilot plants). MMA/Fuel Additives capacity expanded to 360 kTPA in Q1FY27.",
+  "numbers": [
+   {
+    "metric": "FY26 Revenue",
+    "value": "₹9,018 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY26 EBITDA",
+    "value": "₹1,172 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 Revenue",
+    "value": "₹8,046 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY25 EBITDA",
+    "value": "₹1,016 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Q2FY26 Revenue",
+    "value": "₹2,250 Cr",
+    "period": "Q2FY26"
+   },
+   {
+    "metric": "Q3FY26 Revenue",
+    "value": "₹2,492 Cr",
+    "period": "Q3FY26"
+   },
+   {
+    "metric": "Q4FY26 Revenue",
+    "value": "₹2,422 Cr",
+    "period": "Q4FY26"
+   },
+   {
+    "metric": "Q1FY26 Revenue",
+    "value": "₹1,867 Cr",
+    "period": "Q1FY26"
+   },
+   {
+    "metric": "Total CSR Spent",
+    "value": "₹8.9 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Agrochemicals & Fertilizers",
+    "comment": "Application showing steady volume growth; margins continue to remain under pressure."
+   },
+   {
+    "name": "Dyes, Pigments and Printing Inks",
+    "comment": "Applications operating at steady levels."
+   },
+   {
+    "name": "Energy",
+    "comment": "Higher volumes driven by favorable blending economics, expanded capacities; Volume increase across US and EMEA regions."
+   },
+   {
+    "name": "Pharma",
+    "comment": "Volumes operating at steady levels and expected to improve going forward."
+   },
+   {
+    "name": "Polymer and Additives",
+    "comment": "Witnessing good demand and volumes especially for China EV markets; US volumes recovery underway."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Renewable Energy Power Purchased",
+    "target": "70% by end of FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Recovering demand in agrochemicals, pharmaceuticals, and polymers end uses.",
+  "margins": "Continued margin pressure due to competitive landscape resulted in muted EBITDA growth.",
+  "customers": [
+   "Global agro major"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Superform",
+   "Augene JV",
+   "Re Aarti JV"
+  ],
+  "risks": [
+   "US Tariffs",
+   "Competition from China",
+   "West Asia conflict impacting raw material prices"
+  ],
+  "themes": [
+   "Sustainability",
+   "Volume Growth",
+   "Cost Savings",
+   "Backward Integration"
+  ]
+ }
+}

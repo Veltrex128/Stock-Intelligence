@@ -1,0 +1,392 @@
+{
+ "symbol": "AARTIIND",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980689518,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-25",
+   "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_25112026112718_AARTIIND_PPT.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_06112026172747_AARTIIND_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-21",
+   "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_21092026185328_PPT.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30737_AARTIIND_2025_2026_A_22486837_27082026184733.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_07082026181024_Reg30.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AARTIIND_30072026191137_AARTIIND_Q1_PressRelease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27210_AARTIIND_2024_2025_A_31072025221218.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24411_AARTIIND_2023_2024_1007202419150.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AARTIIND",
+  "name": "Aarti Industries Limited",
+  "sector": "Materials · Specialty Chemicals",
+  "oneLiner": "Aarti Industries is a specialty chemicals manufacturer operating across benzene, toluene, and aromatic-based derivative value chains serving global industries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹6,513 Cr",
+    "sub": "Up YoY from strong export and domestic demand"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹802 Cr",
+    "sub": "Compared to ₹507 Cr in H1 FY26"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹324 Cr",
+    "sub": "Compared to ₹149 Cr in H1 FY26"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹418 Cr",
+    "sub": "Surpassed ₹400 crore for the quarter"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹169 Cr",
+    "sub": "Grew 60% year-on-year"
+   },
+   {
+    "label": "FY26 Revenue",
+    "value": "₹9,018 Cr",
+    "sub": "Consolidated annual revenue"
+   }
+  ],
+  "model": {
+   "summary": "Aarti Industries operates 16 manufacturing facilities and 4 R&D centres in India, producing specialty chemicals, pharmaceuticals, agrochemicals, polymers, and energy-linked products. The company leverages process chemistry and scale-up engineering competence to convert basic petrochemicals into high-value downstream derivatives. Strategic capacity expansions, continuous R&D, and long-term customer engagements drive its long-term growth.",
+   "howMoney": "Generates revenue by manufacturing and selling specialty chemicals, nitro-chloro benzenes, sulphuric acid derivatives, toluene-based downstream products, and energy-linked fuel additives to global and domestic customers across diverse industries.",
+   "customers": "Over 1,100 customers globally across agrochemicals, pharmaceuticals, polymers & additives, dyes & pigments, and energy-linked sectors.",
+   "moat": "Strong technological capabilities in complex chemistries like nitration, chlorination, and hydrogenation, combined with extensive backward and forward integration, 16 strategically located plants, and ZLD compliance."
+  },
+  "segments": [
+   {
+    "name": "Energy-Linked Portfolio",
+    "offerings": "Fuel additives, MMA, and energy-linked products",
+    "sharePct": 43,
+    "trend": "up",
+    "note": "Supported by favorable blending economics, elevated crude prices, and strong gasoline-naphtha cracks."
+   },
+   {
+    "name": "Agrochemicals & Fertilizers",
+    "offerings": "Intermediates for agrochemicals and fertilizer applications",
+    "sharePct": 18,
+    "trend": "flat",
+    "note": "Stable underlying volume demand, though margins faced pressure from global oversupply."
+   },
+   {
+    "name": "Polymers & Additives",
+    "offerings": "Specialty polymers, additives, and high-end engineering plastics",
+    "sharePct": 14,
+    "trend": "up",
+    "note": "Robust demand driven by EV markets and defense; some pockets faced US market pressures."
+   },
+   {
+    "name": "Dyes, Pigments and Printing Inks",
+    "offerings": "NCB chain derivatives, dyes, pigments, and printing ink components",
+    "sharePct": 11,
+    "trend": "flat",
+    "note": "Steady cash flows supported by refined pricing strategies and resilient domestic demand."
+   },
+   {
+    "name": "Pharmaceuticals",
+    "offerings": "Paracetamol building blocks, PNCB derivatives, and pharma intermediates",
+    "sharePct": 10,
+    "trend": "flat",
+    "note": "Stable volumes with benefits from Chinese capacity rationalizations."
+   },
+   {
+    "name": "Others",
+    "offerings": "Sulphuric acid products, calcium chloride, and miscellaneous chemicals",
+    "sharePct": 4,
+    "trend": "flat",
+    "note": "Includes newer launches and miscellaneous industrial chemical products."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials",
+    "what": "Sourcing basic petrochemicals, benzene, toluene, and sulphur",
+    "role": "outsourced",
+    "players": "Global petrochemical and chemical suppliers"
+   },
+   {
+    "stage": "Basic Chemistry & Intermediates",
+    "what": "Performing complex unit processes like nitration, chlorination, and hydrogenation",
+    "role": "in-house",
+    "players": "Aarti Industries (NCB, DCB, Sulphuric Acid)"
+   },
+   {
+    "stage": "Advanced Derivatives",
+    "what": "Manufacturing downstream products, PEDA, calcium chloride, and fuel additives",
+    "role": "in-house",
+    "players": "Aarti Industries (Zone IV, Vapi, Jhagadia, Dahej plants)"
+   },
+   {
+    "stage": "Formulation & Blending",
+    "what": "Custom manufacturing and specialized blending for specific industrial applications",
+    "role": "in-house",
+    "players": "Aarti Industries and joint ventures (Augene Chemicals)"
+   },
+   {
+    "stage": "Distribution & Export",
+    "what": "Global and domestic supply chain logistics to end customers",
+    "role": "partner",
+    "players": "Logistics partners and Superform"
+   },
+   {
+    "stage": "End Application",
+    "what": "Utilization in agrochemicals, EVs, pharma, semiconductors, and energy",
+    "role": "outsourced",
+    "players": "Global agro majors, pharma companies, polymer manufacturers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global petrochemical feedstock providers",
+    "Sulphur and basic chemical suppliers"
+   ],
+   "customers": [
+    "1,100+ Customers globally",
+    "Global agro majors",
+    "Pharmaceutical companies",
+    "Polymer and EV manufacturers"
+   ],
+   "competitors": [
+    {
+     "name": "China",
+     "note": "Major global competitor with large-scale capacity and aggressive pricing dynamics"
+    }
+   ],
+   "partners": [
+    "Superform",
+    "Augene Chemicals JV",
+    "Re Aarti JV (RESL)"
+   ],
+   "regulators": [
+    "Ministry of Environment, Forest and Climate Change (India)",
+    "State Pollution Control Boards"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Working Capital Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Chinese Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability and Circularity",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 7011.0,
+    "ebitda": 984.0,
+    "pat": 416.0,
+    "ebitdaMargin": 14.0,
+    "highlights": [
+     "Reported consolidated revenue of ₹7,012 Cr and PAT of ₹416 Cr.",
+     "Deployed over ₹1,358 Cr in total capex.",
+     "Operated 16 manufacturing facilities and 2 R&D centres."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 8044.0,
+    "ebitda": 1014.0,
+    "pat": 331.0,
+    "ebitdaMargin": 12.6,
+    "highlights": [
+     "Revenue grew to ₹8,046 Cr driven by strategic pricing and export growth.",
+     "Launched 20 new products/services and commissioned a pilot plant.",
+     "PAT moderated to ₹331 Cr due to raw material volatility and market competition."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 9018.0,
+    "ebitda": 1172.0,
+    "pat": 419.0,
+    "ebitdaMargin": 13.0,
+    "highlights": [
+     "Consolidated revenue reached ₹9,018 Cr, up 12.1% YoY.",
+     "EBITDA improved to ₹1,172 Cr with EBITDA margin expanding to 13.0%.",
+     "Scaled up Energy segment capacity to 290 kTPA and directed ₹1,125 Cr towards Zone IV and fast-track capacity additions."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Lower contribution from the Energy-linked segment and concentrated capacities",
+    "to": "Energy segment scaling up to account for 43% of total revenue in FY26 alongside massive capacity expansions in MMA, DCB, and Zone IV",
+    "why": "Favorable blending economics, expanded fuel additive capacities up to 360 kTPA, and strategic long-term supply contracts"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "20 New Products/Services",
+    "detail": "Expanded specialty chemical portfolio supported by new pilot plant commissioning."
+   },
+   {
+    "fy": "FY27",
+    "item": "Calcium Chloride & PEDA",
+    "detail": "Calcium Chloride and PEDA plants exceeded or rapidly achieved design capacity within months of launch."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Energy-Linked Portfolio",
+    "why": "Benefited from elevated crude oil prices, robust gasoline-naphtha cracks, and expanded capacities (up to 360 kTPA for fuel additives)."
+   },
+   {
+    "item": "NCB Value Chain",
+    "why": "Gained pricing support and volume traction from the suspension of export tax rebates in China."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Agrochemicals & Fluoro Products",
+    "why": "Faced global oversupply, mixed pricing trends, and margin pressures compounded by weaker domestic monsoon risks."
+   },
+   {
+    "item": "Energy Segment Exports (Q1-Q2 FY27)",
+    "why": "Temporarily disrupted by the West Asia crisis, forcing redirection of volumes to alternative international routes."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Sustainability & Circular Economy",
+    "said": "Focus on chemical recycling of plastics, increasing renewable energy purchase share to 70% by FY27, and eco-friendly chemistries.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Volume Growth & Capacity Utilization",
+    "said": "Strong volume recovery across core value chains and successful fast-track scale-ups in Zone IV, Calcium Chloride, and PEDA plants.",
+    "status": "new"
+   },
+   {
+    "theme": "Raw Material Inflation & Working Capital",
+    "said": "Input cost pressures on sulphur and aniline along with inventory-on-waters causing short-term gross margin drags.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 CAPEX",
+    "target": "₹700 to ₹800 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Zone IV bottom line target",
+    "target": "₹250 crore to ₹350-odd crore in the first 18 months",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY28 EBITDA target",
+    "target": "₹1,800 crore to ₹2,200 crore",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "FY26 capex was ₹1,125 Cr; FY27 capex guidance maintained at ₹700 to ₹800 Cr, focusing on debottlenecking and Zone IV rather than large greenfield projects.",
+   "balanceSheet": "Debt to Equity ratio stood at 0.72x as of H1 FY27; working capital expanded due to crude volatility and raw material inflation.",
+   "dividends": "",
+   "mna": "Formed strategic JVs including Augene Chemicals (Superform partnership) and Re Aarti JV."
+  },
+  "watch": [
+   {
+    "metric": "Zone IV ramp-up and bottom-line delivery",
+    "why": "Targeting ₹250-350 Cr in the first 18 months to drive earnings growth."
+   },
+   {
+    "metric": "Energy segment cracks and West Asia stability",
+    "why": "Drives a major portion of revenues and is sensitive to geopolitical conflicts and freight costs."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Global oversupply and intense competition from Chinese chemical manufacturers",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical tensions in West Asia impacting energy exports and logistics",
+    "sev": "med"
+   },
+   {
+    "risk": "Crude oil price volatility affecting feedstock prices and working capital requirements",
+    "sev": "med"
+   },
+   {
+    "risk": "Potential US tariffs on Indian chemical exports",
+    "sev": "med"
+   }
+  ],
+  "bull": "Aarti Industries is well-positioned to scale its EBITDA towards the ₹1,800–2,200 Cr target by FY28, backed by expanding high-value specialty portfolios, rapid ramp-ups in Zone IV, strong EV and semiconductor-linked polymer demand, and robust blending economics in the energy business.",
+  "bear": "Persistent raw material inflation (sulphur, aniline), global overcapacity pressures from China, geopolitical disruptions in West Asia, and working capital blockages could depress margins and derail earnings guidance.",
+  "basis": "This report was built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

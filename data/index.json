@@ -382,6 +382,43 @@
   "file": "AADHARHFC"
  },
  {
+  "symbol": "AARTIIND",
+  "industry": "Chemicals",
+  "name": "Aarti Industries Limited",
+  "oneLiner": "Aarti Industries is a specialty chemicals manufacturer operating across benzene, toluene, and aromatic-based derivative value chains serving global industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Working Capital Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Chinese Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Sustainability and Circularity",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795980689518,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AARTIIND"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

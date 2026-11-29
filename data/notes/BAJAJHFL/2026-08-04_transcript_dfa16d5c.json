@@ -1,0 +1,115 @@
+{
+ "v": 3,
+ "key": "seq:106725072",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BHFL_04082026195020_BHFL_Transcript_Final.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance reported strong Q1 FY27 performance with 33% growth in disbursements and 24% growth in AUM. The company maintains a cautious outlook due to geopolitical uncertainties and competitive pricing pressures, while targeting continued operational efficiency and stable asset quality.",
+  "business": "Housing finance company providing home loans, loan against property (LAP), lease rental discounting (LRD), and developer finance.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Disbursements",
+    "value": "₹19,509 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "AUM Growth",
+    "value": "₹8,918 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹715 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "2.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "12.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "3.7%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "54.1% of AUM mix"
+   },
+   {
+    "name": "LAP",
+    "comment": "10.3% of AUM mix"
+   },
+   {
+    "name": "LRD",
+    "comment": "23.1% of AUM mix"
+   },
+   {
+    "name": "Developer Finance",
+    "comment": "11.4% of AUM mix"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Disbursement target",
+    "target": "₹600 Cr+ monthly run rate"
+   },
+   {
+    "item": "NIM",
+    "target": "Moderate by 20-25 bps in FY27"
+   },
+   {
+    "item": "Opex to net income",
+    "target": "19% to 20%"
+   },
+   {
+    "item": "GNPA",
+    "target": "30-35 bps"
+   },
+   {
+    "item": "Credit costs",
+    "target": "10-15 bps"
+   },
+   {
+    "item": "ROA",
+    "target": "2.1% to 2.3%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Slightly muted compared to historical trends; industry growth projected at 9%-10.5%.",
+  "margins": "Gross spread stable at 1.7%; NIM dropped 14 bps to 3.7% in Q1.",
+  "customers": [
+   "Salaried (68% mix)",
+   "Prime",
+   "Sambhav (Affordable)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical factors",
+   "Macroeconomic uncertainty",
+   "Inflation",
+   "Volatile borrowing costs",
+   "Competitive pricing pressure"
+  ],
+  "themes": [
+   "Asset quality resilience",
+   "Operational efficiency improvement",
+   "Stable interest rate regime"
+  ]
+ }
+}

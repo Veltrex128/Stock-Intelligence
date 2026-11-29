@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26655_BAJAJHFL_2024_2025_A_30062025212714.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26655_BAJAJHFL_2024_2025_A_30062025212714.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance Limited (BHFL) is a non-deposit taking Housing Finance Company and a subsidiary of Bajaj Finance Limited. In FY2025, the company achieved significant growth with AUM reaching ₹1,14,684 Cr and PAT rising to ₹2,163 Cr, while maintaining strong capital adequacy ratios.",
+  "business": "BHFL is a mortgage lender providing a full suite of mortgage solutions including home loans, loan against property, lease rental discounting, and developer finance to individuals, developers, and enterprises.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,576 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,617 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Pre-impairment operating profit",
+    "value": "₹2,850 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Pre-impairment operating profit",
+    "value": "₹2,222 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,163 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,731 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing loans",
+    "comment": "Includes top-ups; 56% of AUM"
+   },
+   {
+    "name": "Loan against property",
+    "comment": "11% of AUM"
+   },
+   {
+    "name": "Lease rental discounting",
+    "comment": "19% of AUM"
+   },
+   {
+    "name": "Developer finance",
+    "comment": "13% of AUM"
+   },
+   {
+    "name": "Other loans",
+    "comment": "1% of AUM"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Affordable and Near Prime Strategic Business Unit (SBU)"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Deepening presence in existing markets and expanding into emerging ones, specifically NCR and northern India.",
+  "margins": "Net total income to average loans at 4.0%; Operating expenses to NTI improved to 20.8%.",
+  "customers": [
+   "Individuals",
+   "Developers",
+   "Enterprises",
+   "Near Prime and Affordable segment customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Market risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Operational risk",
+   "Technological risk"
+  ],
+  "themes": [
+   "Digitalisation",
+   "Upper Layer NBFC classification",
+   "Mortgage lending"
+  ]
+ }
+}

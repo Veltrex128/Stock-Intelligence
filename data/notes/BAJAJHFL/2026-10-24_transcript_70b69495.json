@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106827509",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-24",
+ "url": "https://nsearchives.nseindia.in/corporate/BHFL_24102026144427_Transcript_of_conferance_call_signed.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance reported a strong Q2 FY27 with 25% Y-o-Y growth in both disbursements and AUM, and an 18% increase in PAT to ₹980 Cr. Management maintains a cautious outlook on AUM growth guidance of 21-23% due to potential attrition risks if market acquisition pricing does not align with cost of fund movements.",
+  "business": "Housing finance company providing home loans, loan against property (LAP), lease rental discounting (LRD), and developer finance.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Disbursements",
+    "value": "₹19,900 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹980 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AUM Growth",
+    "value": "25%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "2.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "12.7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cost of Funds",
+    "value": "7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Credit Cost",
+    "value": "10 bps",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "AUM grew 22% Y-o-Y; constitutes 53.9% of total AUM."
+   },
+   {
+    "name": "LRD",
+    "comment": "Grew 39% Y-o-Y."
+   },
+   {
+    "name": "LAP",
+    "comment": "Grew 26% Y-o-Y."
+   },
+   {
+    "name": "Developer Finance",
+    "comment": "Grew 13% Y-o-Y."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM Growth",
+    "target": "21% to 23%"
+   },
+   {
+    "item": "ROA",
+    "target": "2.1% to 2.3%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Housing demand is considered a core need, driven more by real estate price expectations than interest rate fluctuations.",
+  "margins": "Gross spread inched up to 1.8% in Q2; management expects minimal margin compression unless acquisition pricing fails to track cost of funds.",
+  "customers": [
+   "Prime housing borrowers",
+   "LRD borrowers"
+  ],
+  "competitors": [
+   "Banks"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Attrition pressure due to acquisition pricing mismatch",
+   "Balance transfer (BT) pressure",
+   "Interest rate volatility"
+  ],
+  "themes": [
+   "Asset quality improvement",
+   "Portfolio re-pricing",
+   "Diversified AUM mix"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106748239",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/BHFL_18082026145645_BHFL_Intimation_of_Investor_Presentation_Signed.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance Limited (BHFL) is a mortgage-focused financial institution that has achieved significant AUM growth, reaching ₹1,40,706 Cr by FY26. The company employs an omnichannel sourcing strategy and maintains a diversified mortgage product suite including Home Loans, Lease Rental Discounting (LRD), Developer Financing (DF), and Loan Against Property (LAP).",
+  "business": "Financial services company providing mortgage products including home loans, developer financing, lease rental discounting, and loan against property.",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹1,40,706 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹2,560 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Home Loans Market Share",
+    "value": "1.7%",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "54.1% of portfolio; includes Prime and Sambhav segments."
+   },
+   {
+    "name": "Lease Rental Discounting (LRD)",
+    "comment": "23.1% of portfolio; backed by cash flows and collateral."
+   },
+   {
+    "name": "Developer Financing (DF)",
+    "comment": "11.4% of portfolio; serves as a funnel for retail home loans."
+   },
+   {
+    "name": "Loan Against Property (LAP)",
+    "comment": "10.3% of portfolio."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "ROA",
+    "target": "2.0-2.2%"
+   },
+   {
+    "item": "ROE",
+    "target": "13-15%"
+   },
+   {
+    "item": "Construction Finance Mix",
+    "target": "12-15%"
+   },
+   {
+    "item": "LAP Mix",
+    "target": "10-12%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Home loans industry expected to grow at 14-16% CAGR till FY28.",
+  "margins": "",
+  "customers": [
+   "Sovereign Wealth Funds",
+   "REITs",
+   "Large Multinational Funds",
+   "Large Rated Corporates",
+   "Large Commercial Developers"
+  ],
+  "competitors": [
+   "Public Sector Banks",
+   "Private Sector Banks",
+   "Other HFCs",
+   "NBFCs"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Digital Partners",
+   "Digital Ecosystem Aggregators",
+   "Channel Partners",
+   "Connectors",
+   "Direct Selling Agents"
+  ],
+  "risks": [
+   "Market share moderation in HFC sector",
+   "Credit risk in mortgage lending"
+  ],
+  "themes": [
+   "Housing for All",
+   "Omnichannel Sourcing",
+   "Digital Transformation",
+   "Low Risk Business Model"
+  ]
+ }
+}

@@ -1162,5 +1162,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:20:45+00:00"
+ },
+ "BAJAJHFL": {
+  "seen": {
+   "seq:106827509": "2026-10-24_transcript_70b69495.json",
+   "seq:106820218": "2026-10-16_presentation_ac0e237b.json",
+   "seq:106748239": "2026-08-18_presentation_8ac5e3a6.json",
+   "seq:106725072": "2026-08-04_transcript_dfa16d5c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29661_BAJAJHFL_2025_2026_A_11897915_08072026172518.pdf": "2026-08-31_annual_f0c07bac.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26655_BAJAJHFL_2024_2025_A_30062025212714.pdf": "2025-08-31_annual_d2431d50.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:21:57+00:00"
  }
 }

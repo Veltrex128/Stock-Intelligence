@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29661_BAJAJHFL_2025_2026_A_11897915_08072026172518.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29661_BAJAJHFL_2025_2026_A_11897915_08072026172518.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance Limited (BHFL) is a leading housing finance company in India, providing a diverse range of mortgage products including home loans, loan against property, lease rental discounting, and developer finance. The company has demonstrated strong growth in assets under management and profitability, supported by a robust distribution network and a focus on risk management.",
+  "business": "Financial services company primarily engaged in mortgage lending, including home loans, loan against property (LAP), lease rental discounting (LRD), and developer finance.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,147 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,554 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Pre-impairment operating profit)",
+    "value": "₹3,524 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Pre-impairment operating profit)",
+    "value": "₹2,828 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,560 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,163 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing loans",
+    "comment": "Includes top-ups; 54% of AUM mix."
+   },
+   {
+    "name": "Lease rental discounting",
+    "comment": "22% of AUM mix."
+   },
+   {
+    "name": "Developer finance",
+    "comment": "12% of AUM mix."
+   },
+   {
+    "name": "Loan against property",
+    "comment": "11% of AUM mix."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Home loans origination market share",
+    "target": "5% over the medium term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growth in home loans (18%), LAP (24%), LRD (44%), and developer finance (13%) on a Y-o-Y basis.",
+  "margins": "Net total income to average loan receivable was 3.9% in FY26 compared to 4.0% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Market risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Operational risk",
+   "Reputational risk",
+   "Technology risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Portfolio diversification",
+   "Regulatory compliance",
+   "Asset quality management"
+  ]
+ }
+}

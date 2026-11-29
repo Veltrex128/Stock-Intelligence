@@ -3185,6 +3185,43 @@
   "file": "BAJAJHLDNG"
  },
  {
+  "symbol": "BAJAJHFL",
+  "industry": "Financial Services",
+  "name": "Bajaj Housing Finance Limited",
+  "oneLiner": "A mortgage-focused financial institution providing home loans, developer finance, lease rental discounting, and loan against property.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Asset quality resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Pricing pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest rate volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Portfolio diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Macroeconomic uncertainty",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795994523139,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJAJHFL"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

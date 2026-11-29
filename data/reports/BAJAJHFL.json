@@ -1,0 +1,340 @@
+{
+ "symbol": "BAJAJHFL",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994523139,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-24",
+   "url": "https://nsearchives.nseindia.in/corporate/BHFL_24102026144427_Transcript_of_conferance_call_signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-16",
+   "url": "https://nsearchives.nseindia.in/corporate/BHFL_16102026161805_CoveringInvestorPresentationuploading.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29661_BAJAJHFL_2025_2026_A_11897915_08072026172518.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/BHFL_18082026145645_BHFL_Intimation_of_Investor_Presentation_Signed.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/BHFL_04082026195020_BHFL_Transcript_Final.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26655_BAJAJHFL_2024_2025_A_30062025212714.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BAJAJHFL",
+  "name": "Bajaj Housing Finance Limited",
+  "sector": "Financial Services · Housing Finance",
+  "oneLiner": "A mortgage-focused financial institution providing home loans, developer finance, lease rental discounting, and loan against property.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "AUM",
+    "value": "₹1,58,205 Cr",
+    "sub": "25% Y-o-Y growth"
+   },
+   {
+    "label": "PAT",
+    "value": "₹980 Cr",
+    "sub": "18% Y-o-Y increase"
+   },
+   {
+    "label": "Disbursements",
+    "value": "₹19,900 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "GNPA",
+    "value": "0.29%",
+    "sub": "Stable asset quality"
+   },
+   {
+    "label": "CRAR",
+    "value": "21.24%",
+    "sub": "Capital adequacy"
+   },
+   {
+    "label": "NIM",
+    "value": "3.7%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bajaj Housing Finance is a leading mortgage lender operating as an Upper Layer NBFC. It leverages an omnichannel sourcing strategy and digital transformation to provide a diversified suite of mortgage products. The company maintains strong asset quality and capital adequacy while focusing on both prime and affordable segments.",
+   "howMoney": "Revenue is generated primarily through interest income on home loans, LAP, LRD, and developer finance, supported by a net interest margin of 3.7%.",
+   "customers": "The customer base includes salaried individuals, self-employed professionals, large commercial developers, and institutional entities like REITs and sovereign wealth funds.",
+   "moat": "Strong brand equity as a Bajaj group company, extensive distribution network of 223 branches, and robust digital sourcing capabilities."
+  },
+  "segments": [
+   {
+    "name": "Home Loans",
+    "offerings": "Prime and Sambhav (affordable) home loans including top-ups",
+    "sharePct": 54.1,
+    "trend": "up",
+    "note": "Core segment driving volume"
+   },
+   {
+    "name": "Lease Rental Discounting (LRD)",
+    "offerings": "Loans backed by commercial lease cash flows and collateral",
+    "sharePct": 23.1,
+    "trend": "up",
+    "note": "High growth segment"
+   },
+   {
+    "name": "Developer Finance (DF)",
+    "offerings": "Construction finance for large commercial developers",
+    "sharePct": 11.4,
+    "trend": "up",
+    "note": "Serves as a funnel for retail home loans"
+   },
+   {
+    "name": "Loan Against Property (LAP)",
+    "offerings": "Mortgage loans against existing property assets",
+    "sharePct": 10.3,
+    "trend": "up",
+    "note": "Diversified product suite"
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Borrowing funds for lending",
+    "role": "in-house",
+    "players": "Banks, debt markets"
+   },
+   {
+    "stage": "Lead Generation",
+    "what": "Sourcing customers via omnichannel",
+    "role": "partner",
+    "players": "Digital partners, DSAs, connectors"
+   },
+   {
+    "stage": "Underwriting",
+    "what": "Credit assessment and risk evaluation",
+    "role": "in-house",
+    "players": ""
+   },
+   {
+    "stage": "Disbursement",
+    "what": "Loan issuance to borrowers",
+    "role": "in-house",
+    "players": ""
+   },
+   {
+    "stage": "Collections",
+    "what": "Repayment management and monitoring",
+    "role": "in-house",
+    "players": ""
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Banks",
+    "Debt market investors"
+   ],
+   "customers": [
+    "Salaried individuals",
+    "Self-employed professionals",
+    "Commercial developers",
+    "REITs",
+    "Sovereign Wealth Funds"
+   ],
+   "competitors": [
+    {
+     "name": "Public Sector Banks",
+     "note": "Primary competition in mortgage pricing"
+    },
+    {
+     "name": "Private Sector Banks",
+     "note": "Primary competition in mortgage pricing"
+    },
+    {
+     "name": "Other HFCs",
+     "note": "Market share competition"
+    }
+   ],
+   "partners": [
+    "Digital ecosystem aggregators",
+    "Channel partners",
+    "Direct Selling Agents (DSAs)",
+    "23 partner banks"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Asset quality resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Pricing pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest rate volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Portfolio diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Macroeconomic uncertainty",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 7617.0,
+    "ebitda": 2222.0,
+    "pat": 1731.0,
+    "ebitdaMargin": 29.2,
+    "highlights": [
+     "Strong growth in mortgage lending",
+     "Focus on digital transformation"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 9554.0,
+    "ebitda": 2828.0,
+    "pat": 2163.0,
+    "ebitdaMargin": 29.6,
+    "highlights": [
+     "AUM reached ₹1,14,684 Cr",
+     "Classified as Upper Layer NBFC"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 11147.0,
+    "ebitda": 3524.0,
+    "pat": 2560.0,
+    "ebitdaMargin": 31.6,
+    "highlights": [
+     "AUM reached ₹1,40,706 Cr",
+     "Strong portfolio diversification"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional mortgage lender",
+    "to": "Omnichannel digital-first mortgage institution",
+    "why": "To improve operational efficiency and reach a wider customer base"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Affordable and Near Prime SBU",
+    "detail": "Strategic business unit to target the affordable housing segment"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Lease Rental Discounting (LRD)",
+    "why": "High growth segment (39% YoY in Q2 FY27) backed by stable cash flows"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Developer Finance",
+    "why": "Lower growth rate (13% YoY) compared to other segments"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Asset quality",
+    "said": "Maintaining stable GNPA at 0.29% and NNPA at 0.12%",
+    "status": "recurring"
+   },
+   {
+    "theme": "Competitive pricing",
+    "said": "Pricing pressure from banks impacting acquisition and attrition",
+    "status": "new"
+   },
+   {
+    "theme": "Digital transformation",
+    "said": "Focus on omnichannel sourcing and digital ecosystem",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM Growth",
+    "target": "21% to 23%",
+    "delivery": "pending"
+   },
+   {
+    "item": "ROA",
+    "target": "2.1% to 2.3%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "null",
+   "balanceSheet": "CRAR at 21.24% as of Q2 FY27",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Cost of Funds",
+    "why": "Sensitivity to interest rate volatility and competitive pricing"
+   },
+   {
+    "metric": "GNPA",
+    "why": "Key indicator of asset quality resilience"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Attrition pressure due to acquisition pricing mismatch",
+    "sev": "high"
+   },
+   {
+    "risk": "Interest rate volatility",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong market position in the mortgage sector with a diversified product mix and robust digital infrastructure, enabling consistent AUM growth.",
+  "bear": "Intense competition from banks leading to margin compression and potential attrition in the prime housing segment.",
+  "basis": "Built by an AI model from 6 filings including annual reports and quarterly transcripts.",
+  "confidence": "high"
+ }
+}

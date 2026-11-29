@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106820218",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-16",
+ "url": "https://nsearchives.nseindia.in/corporate/BHFL_16102026161805_CoveringInvestorPresentationuploading.pdf",
+ "note": {
+  "summary": "Bajaj Housing Finance achieved a milestone of ₹1,58,205 Cr in AUM, reflecting a 25% YoY growth in Q2 FY27. The company reported a PAT of ₹980 Cr with stable asset quality, maintaining GNPA at 0.29% and NNPA at 0.12%.",
+  "business": "Bajaj Housing Finance is a housing finance company providing a diversified range of mortgage products including home loans, loan against property (LAP), and lease rental discounting (LRD).",
+  "plants": "The company operates through 223 branches across 182 locations in 20 States/UTs.",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹1,58,205 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹980 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "0.29%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "NNPA",
+    "value": "0.12%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CRAR",
+    "value": "21.24%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Accounts for 54.1% of the AUM mix."
+   },
+   {
+    "name": "LAP",
+    "comment": "Accounts for 10.3% of the AUM mix."
+   },
+   {
+    "name": "LRD",
+    "comment": "Accounts for 23.1% of the AUM mix."
+   },
+   {
+    "name": "DF",
+    "comment": "Accounts for 11.4% of the AUM mix."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Net Interest Margin (NIM) was 3.7% in Q2 FY27.",
+  "customers": [
+   "Salaried",
+   "Self-employed",
+   "Professional"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "23 banks"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital transformation",
+   "Diversified borrowing mix",
+   "Asset quality stability"
+  ]
+ }
+}

@@ -1,17 +1,17 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106700165",
  "kind": "presentation",
  "q": "Q1 FY27",
  "filed": "2026-07-16",
  "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_16072026155427_Investor_Presentation_signed.pdf",
  "note": {
-  "summary": "360 ONE WAM Limited reported strong financial results for Q1 FY27, with Total Revenue increasing by 20.0% YoY to ₹870 Cr and Profit After Tax growing 14.8% YoY to ₹330 Cr. Overall Assets Under Management (AUM) reached ₹7,76,755 Cr as of June 2026, driven by growth in both Wealth Management and Asset Management segments.",
-  "business": "Wealth and alternates asset management, providing bespoke portfolio solutions, distribution, lending, and asset management services.",
-  "plants": "",
+  "summary": "360 ONE WAM Limited reported its financial results for Q1 FY27, showcasing a 14.8% YoY increase in Profit After Tax to ₹330 Cr and a 20.0% YoY rise in total revenue to ₹870 Cr. Overall Assets Under Management (AUM) reached ₹7,76,755 Cr as of June 2026, driven by robust performance in both Wealth Management and Asset Management segments.",
+  "business": "Wealth and alternates asset management, providing bespoke portfolio solutions, distribution, lending, and estate planning services.",
+  "plants": null,
   "numbers": [
    {
-    "metric": "Q1 FY27 PAT",
+    "metric": "Q1 FY27 Profit After Tax (incl. OCI)",
     "value": "₹330 Cr",
     "period": "Q1 FY27"
    },
@@ -28,7 +28,7 @@
    {
     "metric": "Annual Recurring Revenue (ARR) AUM",
     "value": "₹3,42,035 Cr",
-    "period": "June 2026"
+    "period": "Q1 FY27"
    },
    {
     "metric": "ARR Net Flows",
@@ -73,11 +73,21 @@
    {
     "metric": "Tangible net worth",
     "value": "₹6,882 Cr",
-    "period": "June 2026"
+    "period": "Q1 FY27"
    },
    {
     "metric": "Tangible Return on Equity",
     "value": "19.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wealth Management ARR AUM",
+    "value": "₹2,41,896 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Asset Management ARR AUM",
+    "value": "₹1,00,139 Cr",
     "period": "Q1 FY27"
    },
    {
@@ -99,13 +109,11 @@
   "guidance": [],
   "launches": [],
   "exits": [],
-  "capex": "",
-  "orderBook": "",
-  "demand": "",
-  "margins": "",
-  "customers": [
-   "8,900+ families and corporates"
-  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [
@@ -113,8 +121,7 @@
   ],
   "risks": [],
   "themes": [
-   "Wealth management",
-   "Alternate asset management",
+   "Wealth creation",
    "Financialisation of savings"
   ]
  }

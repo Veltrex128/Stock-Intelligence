@@ -225,9 +225,9 @@
   "years": [
    {
     "fy": "FY24",
-    "revenue": null,
+    "revenue": 1804.6,
     "ebitda": null,
-    "pat": null,
+    "pat": 183.3,
     "ebitdaMargin": null,
     "highlights": [
      "Consolidated revenue from operations reached ₹1,804.62 Cr.",
@@ -237,9 +237,9 @@
    },
    {
     "fy": "FY25",
-    "revenue": null,
+    "revenue": 2721.8,
     "ebitda": null,
-    "pat": null,
+    "pat": 293.4,
     "ebitdaMargin": null,
     "highlights": [
      "Consolidated revenue from operations grew to ₹2,721.75 Cr.",
@@ -251,7 +251,7 @@
     "fy": "FY26",
     "revenue": null,
     "ebitda": null,
-    "pat": null,
+    "pat": 363.9,
     "ebitdaMargin": null,
     "highlights": [
      "Consolidated profit after tax grew 24% to ₹363.9 Cr.",

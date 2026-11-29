@@ -232,10 +232,10 @@
   "years": [
    {
     "fy": "FY24",
-    "revenue": null,
-    "ebitda": null,
-    "pat": null,
-    "ebitdaMargin": null,
+    "revenue": 17713.0,
+    "ebitda": 720.0,
+    "pat": 375.0,
+    "ebitdaMargin": 4.1,
     "highlights": [
      "Strong year-on-year growth driven primarily by mobile and EMS division",
      "Mobile phones and EMS revenue grew 109% to ₹10,919 Cr with operating profit of ₹355 Cr",
@@ -244,10 +244,10 @@
    },
    {
     "fy": "FY25",
-    "revenue": null,
-    "ebitda": null,
-    "pat": null,
-    "ebitdaMargin": null,
+    "revenue": 38860.0,
+    "ebitda": 1528.0,
+    "pat": 1233.0,
+    "ebitdaMargin": 3.9,
     "highlights": [
      "Consolidated revenue from operations reached ₹38,860 Cr",
      "Strong growth in mobile phones and EMS segment",
@@ -256,10 +256,10 @@
    },
    {
     "fy": "FY26",
-    "revenue": null,
-    "ebitda": null,
-    "pat": null,
-    "ebitdaMargin": null,
+    "revenue": 48873.0,
+    "ebitda": 2049.0,
+    "pat": 1644.0,
+    "ebitdaMargin": 4.2,
     "highlights": [
      "Consolidated revenue from operations grew to ₹48,873 Cr",
      "Robust growth in profitability with PAT reaching ₹1,644 Cr",

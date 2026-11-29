@@ -201,10 +201,10 @@
   "years": [
    {
     "fy": "FY24",
-    "revenue": 12375.11,
-    "ebitda": 2211.4,
-    "pat": 1477.46,
-    "ebitdaMargin": null,
+    "revenue": 12664.4,
+    "ebitda": 1248.7,
+    "pat": 1477.5,
+    "ebitdaMargin": 9.9,
     "highlights": [
      "Strong consolidated growth in revenue and PAT compared to FY23",
      "Expansion of retail footprint across lifestyle and grocery formats"
@@ -212,10 +212,10 @@
    },
    {
     "fy": "FY25",
-    "revenue": 17353.17,
+    "revenue": 17353.2,
     "ebitda": 1926.2,
-    "pat": 1534.41,
-    "ebitdaMargin": null,
+    "pat": 1534.4,
+    "ebitdaMargin": 11.1,
     "highlights": [
      "Total Income reached ₹17,353.17 Cr, up 37% over FY24",
      "Improvements in operating efficiency and scale efficiencies"
@@ -223,7 +223,7 @@
    },
    {
     "fy": "FY26",
-    "revenue": 20189.05,
+    "revenue": 20189.0,
     "ebitda": null,
     "pat": null,
     "ebitdaMargin": null

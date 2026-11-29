@@ -1,13 +1,13 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106705327",
  "kind": "transcript",
  "q": "Q1 FY27",
  "filed": "2026-07-21",
  "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21072026174535_20260721_TranscriptofEarningsCall-signed.pdf",
  "note": {
-  "summary": "360 ONE reported strong Q1 FY27 results with a 20% increase in total revenue to ₹870 Cr and a 14.8% rise in profit after tax to ₹330 Cr. The company is focusing on scaling its wealth and asset management businesses, achieving break-even in its HNI segment, and targeting profitability for ET Money by the end of the fiscal year.",
-  "business": "Financial services company providing wealth management, asset management, and institutional equity services.",
+  "summary": "360 ONE reported a strong Q1 FY27 with total ARR AUM increasing 19% to ₹3,42,000 Cr and overall AUM rising 17% to ₹7.8 lakh Cr as of June 30, 2026. Profit after tax grew 14.8% year-on-year to ₹330 Cr, driven by robust performance across wealth and asset management segments.",
+  "business": "Financial services, wealth management, asset management, and institutional equities",
   "plants": "",
   "numbers": [
    {
@@ -26,68 +26,92 @@
     "period": "Q1 FY27"
    },
    {
-    "metric": "ARR Net Flows",
+    "metric": "Overall AUM",
+    "value": "₹7.8 lakh Cr",
+    "period": "June 30, 2026"
+   },
+   {
+    "metric": "ARR net flows",
     "value": "₹10,815 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Total Revenue",
+    "metric": "Wealth business net flows",
+    "value": "₹13,379 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ARR revenues",
+    "value": "₹614 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "TBR",
+    "value": "₹208 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total revenue from operations",
     "value": "₹870 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Profit After Tax",
+    "metric": "Total cost",
+    "value": "₹446 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
     "value": "₹330 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Tangible ROE",
+    "value": "19.4%",
     "period": "Q1 FY27"
    }
   ],
   "segments": [
    {
     "name": "Wealth Management",
-    "comment": "Core UHNI franchise showing sustained momentum with strong net flows."
+    "comment": "Drove an increase in AUM and strong net flows of ₹13,379 Cr supported by core UHNI franchise momentum and new teams."
    },
    {
     "name": "Asset Management",
-    "comment": "Gross flows remained strong, though net flows were impacted by one large institutional mandate outflow."
+    "comment": "AUM increased by 8.2% to ₹1,00,000 Cr; net flows were negative due to one large institutional outflow despite strong gross flows of ~₹4,000 Cr."
    },
    {
-    "name": "ET Money",
-    "comment": "Undergoing strategic transformation to reach break-even by end of FY27."
+    "name": "Institutional Equity",
+    "comment": "Performs strongly with 550+ mid and small-cap companies under coverage and 300+ institutional clients."
    }
   ],
   "guidance": [
    {
-    "item": "ET Money profitability",
-    "target": "Break-even by end of FY27"
+    "item": "ET money business",
+    "target": "Reach break-even level by the end of the year"
    },
    {
-    "item": "TBR revenue contribution",
-    "target": "12-15% of total revenue"
+    "item": "HNI piece break-even",
+    "target": "Move into profitability this year itself"
    }
   ],
   "launches": [
-   "Execution platform"
+   "Execution platform on digital infrastructure"
   ],
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Sustained momentum in core UHNI franchise and strong institutional equity performance.",
-  "margins": "Cost to income ratio was 51.3% in Q1 FY27; expected to improve as businesses scale.",
-  "customers": [
-   "UHNI clients",
-   "Institutional clients"
-  ],
+  "demand": "Sustained momentum in core UHNI franchise and alternates",
+  "margins": "Cost to income ratio improved to 51.3% from 53.5% in Q4 FY26; ARR retention at 74 basis points (wealth at 71, asset management at 83 basis points)",
+  "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
-  "risks": [
-   "Market volatility",
-   "Lumpy nature of institutional mandates"
-  ],
+  "risks": [],
   "themes": [
-   "Digital-first operating model",
-   "Strategic acquisition synergies (B&K)",
-   "Productivity improvement of wealth teams"
+   "Digital transformation",
+   "Profitability focus",
+   "Synergy realization from B&K acquisition"
   ]
  }
 }

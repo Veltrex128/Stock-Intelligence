@@ -1,17 +1,17 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106818733",
  "kind": "presentation",
  "q": "Q2 FY27",
  "filed": "2026-10-15",
  "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_15102026162841_InvestorPresenationSigned.pdf",
  "note": {
-  "summary": "360 ONE WAM Limited announced its Q2 FY27 financial results with a Profit After Tax of ₹302 Cr and total revenue of ₹853 Cr. Overall Assets Under Management reached ₹8,99,481 Cr, supported by growth in both Wealth Management and Asset Management segments.",
+  "summary": "360 ONE WAM Limited reported its financial results for Q2 FY27, posting a total revenue of ₹853 Cr and a Profit After Tax (PAT) of ₹302 Cr. Overall Assets Under Management (AUM) reached ₹8,99,481 Cr as of September 2026, supported by strong performance across its wealth and asset management segments.",
   "business": "Wealth and alternate asset management",
   "plants": null,
   "numbers": [
    {
-    "metric": "Q2 FY27 Profit After Tax (incl. OCI)",
+    "metric": "Q2 FY27 PAT",
     "value": "₹302 Cr",
     "period": "Q2 FY27"
    },
@@ -23,16 +23,21 @@
    {
     "metric": "Overall Assets Under Management (AUM)",
     "value": "₹8,99,481 Cr",
-    "period": "September 2026"
+    "period": "Q2 FY27"
    },
    {
     "metric": "Annual Recurring Revenue (ARR) AUM",
     "value": "₹3,53,382 Cr",
-    "period": "September 2026"
+    "period": "Q2 FY27"
    },
    {
     "metric": "ARR Net Flows",
     "value": "₹12,482 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Interim Dividend per share",
+    "value": "₹7.50",
     "period": "Q2 FY27"
    },
    {
@@ -73,26 +78,31 @@
    {
     "metric": "Tangible net worth",
     "value": "₹7,268 Cr",
-    "period": "September 2026"
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Return on Tangible Equity",
+    "value": "16.9%",
+    "period": "Q2 FY27"
    }
   ],
   "segments": [
    {
     "name": "Wealth Management",
-    "comment": "ARR AUM rose to ₹2,52,627 Cr (+24.3% YoY); manages assets for 9,000+ families and corporates."
+    "comment": "ARR AUM rose to ₹2,52,627 Crs (+24.3% YoY); 360 ONE Plus proposition grew by 37.8% YoY; Distribution grew by 15.0% YoY. Manages assets for 9,000+ families and corporates."
    },
    {
     "name": "Asset Management",
-    "comment": "ARR AUM increased to ₹1,00,754 Cr (+9.4% YoY) driven by growth across Private Equity, Credit and Real Assets segments."
+    "comment": "ARR AUM increased to ₹1,00,754 Crs (+9.4% YoY) driven by growth across Private Equity, Credit and Real Assets segments."
    }
   ],
   "guidance": [],
   "launches": [],
   "exits": [],
-  "capex": "",
-  "orderBook": "",
-  "demand": "",
-  "margins": "",
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
   "customers": [
    "9,000+ families and corporates"
   ],
@@ -100,12 +110,10 @@
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Heightened macroeconomic volatility"
+   "heightened macroeconomic volatility"
   ],
   "themes": [
-   "Wealth Management",
-   "Asset Management",
-   "AI-native platform"
+   "AI-native on our own governed platform"
   ]
  }
 }

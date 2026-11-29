@@ -1,13 +1,13 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106823881",
  "kind": "transcript",
  "q": "Q2 FY27",
  "filed": "2026-10-21",
  "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21102026192907_20261021TranscriptofEarningsCallSigned.pdf",
  "note": {
-  "summary": "360 ONE reported a strong Q2 FY27 with total AUM reaching ₹9 lakh crore, up 31% year-on-year, and ARR AUM at ₹3,53,000 crore. Operating PBT grew 19.7% year-on-year to ₹434 crore, while PAT stood at ₹302 crore. The company declared a second interim dividend of ₹7.5 per share.",
-  "business": "Financial services, wealth management, asset management, alternate investment funds, and digital wealth platform.",
+  "summary": "360 ONE reported a strong Q2 FY27 with total AUM reaching ₹9 lakh crore, up 31% year-on-year. ARR AUM grew to ₹3,53,000 crore, and total revenue from operations stood at ₹896 crore, driven by robust net flows and higher retentions. Management highlighted ongoing synergy realization, platform expansion, and a target to double profits over the next 3.5 years.",
+  "business": "Financial services, wealth management, asset management, and digital wealth platform.",
   "plants": "",
   "numbers": [
    {
@@ -36,16 +36,6 @@
     "period": "Q2 FY27"
    },
    {
-    "metric": "Transaction and brokerage income",
-    "value": "₹190 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Other income",
-    "value": "-₹44 Cr",
-    "period": "Q2 FY27"
-   },
-   {
     "metric": "Total revenue",
     "value": "₹853 Cr",
     "period": "Q2 FY27"
@@ -53,16 +43,6 @@
    {
     "metric": "Total costs",
     "value": "₹462 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Employee costs",
-    "value": "₹342 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Admin and other costs",
-    "value": "₹120 Cr",
     "period": "Q2 FY27"
    },
    {
@@ -81,28 +61,18 @@
     "period": "Q2 FY27"
    },
    {
+    "metric": "Tangible ROE",
+    "value": "16.9%",
+    "period": "Q2 FY27"
+   },
+   {
     "metric": "Wealth ARR AUM",
     "value": "₹2,52,627 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Wealth ARR revenue",
-    "value": "₹503 Cr",
-    "period": "Q2 FY27"
-   },
-   {
     "metric": "Asset management ARR AUM",
     "value": "₹1,00,000 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Asset management net flows",
-    "value": "₹1,492 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Asset management ARR revenue",
-    "value": "₹203 Cr",
     "period": "Q2 FY27"
    },
    {
@@ -114,21 +84,21 @@
   "segments": [
    {
     "name": "Wealth Management",
-    "comment": "Saw a strong quarter backed by strong flows and higher retentions; ARR AUM grew 24.3% year-on-year."
+    "comment": "Strong quarter backed by flows and higher retentions; 360 ONE Plus crossed ₹1 lakh crore AUM."
    },
    {
     "name": "Asset Management",
-    "comment": "ARR AUM stood at over ₹1,00,000 crores, up 9.4% year-on-year with net flows improving to ₹1,492 crores."
+    "comment": "ARR AUM stood over ₹100,000 crores, net flows improved to ₹1,492 crores after Q1 redemptions."
    }
   ],
   "guidance": [
    {
-    "item": "Profit target over the next 3.5 years",
+    "item": "Profit target",
     "target": "Double profits over the next 3.5 years"
    },
    {
     "item": "ROE target",
-    "target": "20% in the short term, with potential to push to 25%"
+    "target": "Comfortable with 20% number initially, expandable to 25%"
    }
   ],
   "launches": [
@@ -139,21 +109,21 @@
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Strong demand in wealth management, broad-based net flows, and high client stickiness.",
-  "margins": "ARR retention improved to 79 basis points from 74 basis points in Q1; cost-to-operating income ratio improved to 51.5%.",
-  "customers": [
-   "Clients with more than ₹10 crores of AUM exceed 4,100"
-  ],
+  "demand": "Strong demand for wealth management, new client additions, and deeper wallet shares across segments.",
+  "margins": "Cost-to-operating income ratio improved to 51.5%; ARR retention improved to 79 basis points.",
+  "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [
    "UBS"
   ],
-  "risks": [],
+  "risks": [
+   "Constant war for talent"
+  ],
   "themes": [
-   "Wealth Management growth",
-   "Digital wealth expansion",
-   "Alternative assets growth"
+   "Digital wealth platform scaling",
+   "Synergies from 360 ONE Capital",
+   "Expansion in research coverage"
   ]
  }
 }

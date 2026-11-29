@@ -1,0 +1,352 @@
+{
+ "symbol": "360ONE",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795979612482,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-21",
+   "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21102026192907_20261021TranscriptofEarningsCallSigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-15",
+   "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_15102026162841_InvestorPresenationSigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30295_360ONE_2025_2026_A_13329916_11082026184412.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21072026174535_20260721_TranscriptofEarningsCall-signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-16",
+   "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_16072026155427_Investor_Presentation_signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27454_360ONE_2024_2025_A_14082025195558.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26248_360ONE_2023_2024_25092024193639.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "360ONE",
+  "name": "360 ONE WAM Limited",
+  "sector": "Financial Services · Wealth & Asset Management",
+  "oneLiner": "A leading provider of wealth management, asset management, alternative investment funds, and digital wealth platform services for high-net-worth individuals.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total AUM",
+    "value": "₹9,00,000 Cr",
+    "sub": "Up 31% YoY as of Q2 FY27"
+   },
+   {
+    "label": "ARR AUM",
+    "value": "₹3,53,000 Cr",
+    "sub": "Annual Recurring Revenue AUM in Q2 FY27"
+   },
+   {
+    "label": "Total Revenue",
+    "value": "₹853 Cr",
+    "sub": "Reported for Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹302 Cr",
+    "sub": "Reported for Q2 FY27"
+   },
+   {
+    "label": "Tangible ROE",
+    "value": "16.9%",
+    "sub": "Return on Tangible Equity in Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "360 ONE operates primarily in wealth management and asset management, catering to ultra-high-net-worth individuals (UHNIs), families, and corporates. It generates revenue through annual recurring revenue (ARR) fee streams on assets under management, transactional and brokerage income, and lending activities. The firm continues to scale its digital wealth platforms and alternate asset strategies such as private equity, credit, and real assets.",
+   "howMoney": "Earns advisory, management, and distribution fees on wealth and alternate asset platforms (ARR revenue), transactional brokerage income, lending interest, and other financial services.",
+   "customers": "9,000+ families, corporates, and high-net-worth individuals having total AUM of ₹10 Cr+",
+   "moat": "Deep relationships with core UHNI and family office franchises, highly scalable proprietary digital wealth infrastructure, specialized alternative investment capabilities, and cross-synergy realization."
+  },
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "offerings": "Holistic wealth and investment advisory, bespoke portfolio solutions, distribution, lending, estate planning services, and 360 ONE Plus proposition.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "ARR AUM rose to ₹2,52,627 Cr in Q2 FY27; 360 ONE Plus crossed ₹1 lakh crore AUM."
+   },
+   {
+    "name": "Asset Management",
+    "offerings": "Alternative Investment Funds (AIF), portfolio management services, mutual funds, private equity, credit, and real assets strategies (including multi-stage AI fund, defence and space fund, and ARISE credit fund).",
+    "sharePct": null,
+    "trend": "up",
+    "note": "ARR AUM stood over ₹1,00,000 Cr with net flows recovering to ₹1,492 Cr."
+   },
+   {
+    "name": "Institutional Equity",
+    "offerings": "Research coverage and institutional brokerage services.",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Covers 550+ mid and small-cap companies with 300+ institutional clients."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Acquiring and onboarding UHNIs, family offices, and corporate clients with ₹10 Cr+ AUM.",
+    "role": "in-house",
+    "players": "360 ONE Relationship Managers"
+   },
+   {
+    "stage": "Product Manufacturing",
+    "what": "Structuring alternative investment funds, private equity, credit, real assets, and portfolio management schemes.",
+    "role": "in-house",
+    "players": "360 ONE Asset Management"
+   },
+   {
+    "stage": "Platform & Execution",
+    "what": "Providing digital execution infrastructure, advisory tools, and wealth platforms.",
+    "role": "in-house",
+    "players": "360 ONE Digital Wealth & ET Money"
+   },
+   {
+    "stage": "Lending & Financing",
+    "what": "Extending structured credit and loan book facilities to clients.",
+    "role": "in-house",
+    "players": "360 ONE Lending"
+   },
+   {
+    "stage": "Global Distribution Partnership",
+    "what": "Expanding international reach and product access.",
+    "role": "partner",
+    "players": "UBS"
+   },
+   {
+    "stage": "End Client Service",
+    "what": "Delivering estate planning, bespoke portfolio oversight, and investment advisory.",
+    "role": "in-house",
+    "players": "360 ONE Wealth Advisors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [],
+   "customers": [
+    "High-net-worth individuals (HNIs)",
+    "Ultra-high-net-worth individuals (UHNIs)",
+    "9,000+ families and corporates"
+   ],
+   "competitors": [
+    {
+     "name": "Traditional and digital wealth managers",
+     "note": "Facing constant war for talent and market competition."
+    }
+   ],
+   "partners": [
+    "UBS"
+   ],
+   "regulators": [
+    "SEBI",
+    "RBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital wealth platform",
+    "kind": "pos"
+   },
+   {
+    "t": "Synergy realization",
+    "kind": "pos"
+   },
+   {
+    "t": "UHNI franchise momentum",
+    "kind": "pos"
+   },
+   {
+    "t": "War for talent",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "High recurring revenue",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1846.0,
+    "ebitda": 889.0,
+    "pat": 802.0,
+    "ebitdaMargin": 48.2,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹2,507.03 Cr",
+     "PAT grew to ₹804.21 Cr",
+     "Expanded presence globally and domestically targeting UHNIs"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 3370.7,
+    "ebitda": 1434.5,
+    "pat": 1015.3,
+    "ebitdaMargin": 42.6,
+    "highlights": [
+     "Operating profit before taxes (OPBT) expanded to ₹1,228 Cr",
+     "PAT crossed the ₹1,000 Cr mark at ₹1,015 Cr",
+     "Launched 360 ONE Wealth Open"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4361.6,
+    "ebitda": 1576.9,
+    "pat": 1216.2,
+    "ebitdaMargin": 36.2,
+    "highlights": [
+     "Revenue from operations scaled significantly to ₹4,361.62 Cr",
+     "EBITDA (PBT before exceptional items) reached ₹1,576.88 Cr",
+     "PAT increased to ₹1,216.17 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional wealth advisory and advisory-led revenue structures",
+    "to": "High-quality Annual Recurring Revenues (ARR) and scaled alternative investment offerings",
+    "why": "To build predictable, recurring revenue streams and capitalize on surging UHNI demand for alternatives like private equity and credit."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "360 ONE Wealth Open",
+    "detail": "New digital wealth platform proposition."
+   },
+   {
+    "fy": "FY27",
+    "item": "Multi-stage AI fund",
+    "detail": "New asset management fund catering to technology and AI investments."
+   },
+   {
+    "fy": "FY27",
+    "item": "Defence and space fund",
+    "detail": "Thematic alternative fund focusing on aerospace and defense."
+   },
+   {
+    "fy": "FY27",
+    "item": "ARISE credit fund",
+    "detail": "Specialized credit fund offering alternative debt solutions."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Wealth Management Segment",
+    "why": "Consistent client additions, robust net flows, and expansion of 360 ONE Plus crossing ₹1 lakh crore AUM."
+   },
+   {
+    "item": "Alternative Asset Management",
+    "why": "Strong traction across private equity, private debt, and real assets, maintaining strong ARR AUM."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Asset Management Net Flows in Q1 FY27",
+    "why": "Experienced temporary negative net flows due to one large institutional outflow despite strong gross inflows."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital wealth platform scaling",
+    "said": "Focus on AI-native infrastructure and expanding digital execution platforms.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Profitability focus and ET money break-even",
+    "said": "ET money business targeting break-even by the end of the year along with HNI piece profitability.",
+    "status": "new"
+   },
+   {
+    "theme": "Synergy realization",
+    "said": "Realizing cost and revenue synergies from strategic integrations like B&K acquisition and 360 ONE Capital.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Profit target",
+    "target": "Double profits over the next 3.5 years",
+    "delivery": "pending"
+   },
+   {
+    "item": "ROE target",
+    "target": "Comfortable with 20% number initially, expandable to 25%",
+    "delivery": "pending"
+   },
+   {
+    "item": "ET money business break-even",
+    "target": "Reach break-even level by the end of the year",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": null,
+   "balanceSheet": "Tangible net worth stood at ₹7,268 Cr as of Q2 FY27 with a loan book of ₹13,000 Cr as of Q1 FY27.",
+   "dividends": "Interim dividend of ₹7.50 per share declared in Q2 FY27.",
+   "mna": null
+  },
+  "watch": [
+   {
+    "metric": "ARR AUM growth and net flows",
+    "why": "Core driver of predictable annual recurring revenues."
+   },
+   {
+    "metric": "Cost-to-operating income ratio",
+    "why": "Indicator of operating leverage and efficiency (currently around 51.5%)."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Constant war for talent",
+    "sev": "high"
+   },
+   {
+    "risk": "Heightened macroeconomic volatility",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong structural tailwinds in Indian wealth creation, growing UHNI and family office penetration, scaling of high-margin ARR AUM, and ambitious medium-term profit-doubling targets.",
+  "bear": "Vulnerability to macroeconomic and market shocks impacting transactional incomes, execution risks in digital initiatives, and intense competition for specialized talent leading to rising costs.",
+  "basis": "This company report Part 2 was built by an AI model from 7 filings including annual reports, quarterly financial presentations, and earnings call transcripts.",
+  "confidence": "high"
+ }
+}

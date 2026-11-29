@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27454_360ONE_2024_2025_A_14082025195558.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27454_360ONE_2024_2025_A_14082025195558.pdf",
+ "note": {
+  "summary": "360 ONE WAM Limited provides wealth and asset management services to distinguished individuals and families. For FY25, consolidated total revenue from operations was ₹2,446 Cr, EBITDA or operating profit before tax (OPBT) was ₹1,228 Cr, and profit after tax (PAT) was ₹1,015 Cr.",
+  "business": "Wealth management and asset management platforms for high net worth individuals and families, offering alternative investment funds, portfolio management services, mutual funds, and other financial products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,446 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,846 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating Profit before Taxes (OPBT)",
+    "value": "₹1,228 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Profit before Taxes (OPBT)",
+    "value": "₹889 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹1,015 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹802 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "Net operating revenue of ₹1,845 Cr in FY25, up from ₹1,362 Cr in FY24."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Net operating revenue of ₹600 Cr in FY25, up from ₹483 Cr in FY24."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "360 ONE Wealth Open"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Family office and alternative asset allocations expected to increase across alternative offerings such as private equity, venture capital, private debt, and real estate funds.",
+  "margins": "",
+  "customers": [
+   "Clients having total AUM of ₹10 Cr+"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Wealth Management",
+   "Asset Management",
+   "Alternative Investment Funds"
+  ]
+ }
+}

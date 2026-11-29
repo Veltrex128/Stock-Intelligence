@@ -1,5 +1,42 @@
 [
  {
+  "symbol": "360ONE",
+  "industry": "Financial Services",
+  "name": "360 ONE WAM Limited",
+  "oneLiner": "A leading provider of wealth management, asset management, alternative investment funds, and digital wealth platform services for high-net-worth individuals.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital wealth platform",
+    "kind": "pos"
+   },
+   {
+    "t": "Synergy realization",
+    "kind": "pos"
+   },
+   {
+    "t": "UHNI franchise momentum",
+    "kind": "pos"
+   },
+   {
+    "t": "War for talent",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "High recurring revenue",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795979612482,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "360ONE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

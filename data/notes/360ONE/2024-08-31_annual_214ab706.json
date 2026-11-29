@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26248_360ONE_2023_2024_25092024193639.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26248_360ONE_2023_2024_25092024193639.pdf",
+ "note": {
+  "summary": "360ONE operates in the financial services sector, providing wealth management, investment advisory, asset allocation, and lending services. For FY24, the company reported consolidated revenue from operations of ₹2,507.03 crore and a profit after tax of ₹804.21 crore. The firm continues to expand its presence globally and domestically, capturing growing high-net-worth and ultra-high-net-worth segments.",
+  "business": "Wealth management, investment advisory, asset allocation, and lending services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,507.03 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,902.63 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹1,008.54 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹850.29 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹804.21 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹657.89 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "Provides holistic wealth and investment advisory proposition."
+   },
+   {
+    "name": "Lending",
+    "comment": "Includes lending book AUM."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Rising demand for luxury residences and alternative investments among high-net-worth individuals.",
+  "margins": "",
+  "customers": [
+   "High-net-worth individuals (HNIs)",
+   "Ultra-high-net-worth individuals (UHNIs)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Erosion of market share for active managers predominantly operating within public markets",
+   "Private market managers facing the imperative of substantially elevating target internal rates of return (IRR) if interest rates persist around 4%"
+  ],
+  "themes": [
+   "Wealth management",
+   "Global expansion",
+   "Shift towards high-quality Annual Recurring Revenues"
+  ]
+ }
+}

@@ -1,61 +1,47 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_30295_360ONE_2025_2026_A_13329916_11082026184412.pdf",
  "kind": "annual",
  "q": "FY26",
  "filed": "2026-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_30295_360ONE_2025_2026_A_13329916_11082026184412.pdf",
  "note": {
-  "summary": "360 ONE WAM Limited provides wealth and asset management services, managing total AUM of ₹6,74,492 Cr in FY26. Total revenue from operations reached ₹3,066 Cr, backed by strong growth in Annual Recurring Revenues.",
-  "business": "Wealth management, asset management, distribution, portfolio management, and related financial services.",
-  "plants": null,
+  "summary": "360 ONE WAM Limited provides financial services including wealth management, asset management, and distribution. For FY26, the company reported consolidated revenue from operations of ₹4,361.62 Cr and a profit after tax of ₹1,216.17 Cr.",
+  "business": "Wealth management, asset management, distribution, and related financial services through various subsidiaries.",
+  "plants": "",
   "numbers": [
    {
-    "metric": "Total Revenue from Operations",
-    "value": "₹3,066 Cr",
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹4,361.62 Cr",
     "period": "FY26"
    },
    {
-    "metric": "Total Revenues",
-    "value": "₹3,144 Cr",
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹3,370.71 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA / Profit before exceptional items and tax (Consolidated)",
+    "value": "₹1,576.88 Cr",
     "period": "FY26"
    },
    {
-    "metric": "Total Costs",
-    "value": "₹1,568 Cr",
+    "metric": "EBITDA / Profit before exceptional items and tax (Consolidated)",
+    "value": "₹1,434.45 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹1,216.17 Cr",
     "period": "FY26"
    },
    {
-    "metric": "Annual Recurring Revenues (ARR)",
-    "value": "₹2,289 Cr",
-    "period": "FY26"
-   },
-   {
-    "metric": "Profit After Tax (PAT)",
-    "value": "₹1,225 Cr",
-    "period": "FY26"
-   },
-   {
-    "metric": "Total AUM",
-    "value": "₹6,74,492 Cr",
-    "period": "FY26"
-   },
-   {
-    "metric": "Total ARR AUM",
-    "value": "₹3,11,940 Cr",
-    "period": "FY26"
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹1,015.30 Cr",
+    "period": "FY25"
    }
   ],
-  "segments": [
-   {
-    "name": "Wealth Management",
-    "comment": "Witnessed sustained growth driven by an increase in ARR-generating assets and strong retention."
-   },
-   {
-    "name": "Asset Management",
-    "comment": "Performance supported by healthy inflows across alternates and Mutual Funds."
-   }
-  ],
+  "segments": [],
   "guidance": [],
   "launches": [],
   "exits": [],
@@ -63,9 +49,7 @@
   "orderBook": "",
   "demand": "",
   "margins": "",
-  "customers": [
-   "8,500+ relevant clients"
-  ],
+  "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],

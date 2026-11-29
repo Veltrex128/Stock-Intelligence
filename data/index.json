@@ -1331,6 +1331,43 @@
   "file": "AFCONS"
  },
  {
+  "symbol": "AFFLE",
+  "industry": "Information Technology",
+  "name": "Affle (India) Limited",
+  "oneLiner": "A global technology company enabling AI-led solutions in digital advertising through a consumer platform stack and CPCU business model.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "AI-led Solutions",
+    "kind": "pos"
+   },
+   {
+    "t": "CPCU Business Model",
+    "kind": "pos"
+   },
+   {
+    "t": "Consumer Platform Stack",
+    "kind": "pos"
+   },
+   {
+    "t": "Emerging Markets Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795983160019,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AFFLE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

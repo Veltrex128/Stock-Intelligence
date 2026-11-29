@@ -1,0 +1,339 @@
+{
+ "symbol": "AFFLE",
+ "industry": "Information Technology",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983160019,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AFFLE_30102026190141_EarningsPresentation_30102026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30703_AFFLE_2025_2026_A_17022051_27082026133349.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-17",
+   "url": "https://nsearchives.nseindia.in/corporate/AFFLE_17082026161942_Earnings_call_Transcript_17082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-08",
+   "url": "https://nsearchives.nseindia.in/corporate/AFFLE_08082026171303_EarningsPresentation08082026.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q4 FY26",
+   "filed": "2026-05-18",
+   "url": "https://nsearchives.nseindia.in/corporate/AFFLE_18052026200901_Earning_call_transcript_Q4_18052026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27891_AFFLE_2024_2025_A_10642925_29082025174838.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25342_AFFLE_2023_2024_30082024191334.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AFFLE",
+  "name": "Affle (India) Limited",
+  "sector": "Information Technology · Digital Advertising",
+  "oneLiner": "A global technology company enabling AI-led solutions in digital advertising through a consumer platform stack and CPCU business model.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹783.6 Cr",
+    "sub": "21.2% Y-o-Y growth"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹181.4 Cr",
+    "sub": "23.2% margin"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹129.8 Cr",
+    "sub": "16.2% margin"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹1,530.8 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹349.1 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹258.2 Cr",
+    "sub": "Consolidated"
+   }
+  ],
+  "model": {
+   "summary": "Affle operates an AI-powered Consumer Platform Stack that connects global advertisers with targeted mobile and connected device users. It predominantly monetizes via a performance-driven Cost Per Converted User (CPCU) business model, aligning ad spend directly with verified consumer conversions. The company generates broad-based demand across high-growth verticals like E-commerce, Gaming, Entertainment, and Fintech.",
+   "howMoney": "Monetizes primarily through the CPCU model by charging advertisers on a per-conversion basis, alongside a minor share of non-CPCU brand awareness advertising.",
+   "customers": "Advertisers across E-commerce, Entertainment, EdTech, Fintech, Foodtech, FMCG, Gaming, Groceries, Government, Healthtech, Hospitality & Travel.",
+   "moat": "Proprietary AI-powered consumer intelligence platform stack, deep vernacular deep-learning capabilities, and strategic partnerships with OEMs and mobile operators."
+  },
+  "segments": [
+   {
+    "name": "India & Emerging Markets",
+    "offerings": "AI-led digital advertising and consumer conversion platforms across mobile apps and connected devices.",
+    "sharePct": 73.7,
+    "trend": "up",
+    "note": "Accounted for 73.7% of revenue split in Q2 FY27."
+   },
+   {
+    "name": "Developed Markets",
+    "offerings": "AI-powered consumer acquisition, retargeting, and transactions across mobile and connected TV ecosystems.",
+    "sharePct": 26.3,
+    "trend": "up",
+    "note": "Accounted for 26.3% of revenue split in Q2 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Data Sources & Device Infrastructure",
+    "what": "Smartphones, Connected TVs (CTV), and agentic autonomous intelligent connected devices providing user inventory.",
+    "role": "partner",
+    "players": "OEMs, Mobile Operators"
+   },
+   {
+    "stage": "Platform Stack & AI Processing",
+    "what": "Consumer intelligence platform leveraging AI, machine learning, and vernacular deep learning for intent prediction.",
+    "role": "in-house",
+    "players": "Affle Consumer Platform Stack"
+   },
+   {
+    "stage": "Ad Campaign Execution",
+    "what": "Targeted delivery of ads, consumer acquisition, retargeting, and online-to-offline engagements.",
+    "role": "in-house",
+    "players": "Affle"
+   },
+   {
+    "stage": "Conversion Verification & CPCU Model",
+    "what": "Tracking and verifying consumer actions and conversions to execute the Cost Per Converted User billing model.",
+    "role": "in-house",
+    "players": "Affle"
+   },
+   {
+    "stage": "Advertiser Delivery",
+    "what": "Final digital advertising campaigns driving user engagement and transactions for enterprise clients.",
+    "role": "in-house",
+    "players": "Advertisers across E-commerce, Gaming, Fintech, etc."
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "OEMs",
+    "Mobile Operators"
+   ],
+   "customers": [
+    "E-commerce",
+    "Entertainment",
+    "EdTech",
+    "Fintech",
+    "Foodtech",
+    "FMCG",
+    "Gaming",
+    "Groceries",
+    "Government",
+    "Healthtech",
+    "Hospitality & Travel"
+   ],
+   "competitors": [
+    {
+     "name": "Global and Regional Digital Advertising Platforms",
+     "note": "Competes for performance-linked advertising budgets across mobile and connected devices."
+    }
+   ],
+   "partners": [
+    "OEMs",
+    "Mobile Operators"
+   ],
+   "regulators": [
+    "Relevant national and international data privacy and regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "AI-led Solutions",
+    "kind": "pos"
+   },
+   {
+    "t": "CPCU Business Model",
+    "kind": "pos"
+   },
+   {
+    "t": "Consumer Platform Stack",
+    "kind": "pos"
+   },
+   {
+    "t": "Emerging Markets Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Macroeconomic Volatility",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1842.8,
+    "ebitda": 360.0,
+    "pat": 297.3,
+    "ebitdaMargin": 19.5,
+    "highlights": [
+     "Driven by ROI-linked CPCU model",
+     "EBITDA grew by 23.2% year-on-year",
+     "PAT increased by 21.5%"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2266.3,
+    "ebitda": 483.2,
+    "pat": 381.9,
+    "ebitdaMargin": 21.3,
+    "highlights": [
+     "Robust growth in digital advertising and CPCU model adoption",
+     "Expansion across emerging smartphone and connected TV ecosystems",
+     "CPCU contributed 99.6% to revenue from contracts with customers"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2709.3,
+    "ebitda": 610.1,
+    "pat": 454.9,
+    "ebitdaMargin": 22.5,
+    "highlights": [
+     "Consistent sequential top-line growth",
+     "EBITDA margin improved by 120 basis points y-o-y",
+     "CPCU model continued to drive nearly all revenue"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Broad digital advertising offerings",
+    "to": "AI-powered Consumer Platform Stack with verticalization strategy",
+    "why": "To deeply capture high-growth verticals and deliver ROI-driven CPCU conversions across connected devices."
+   }
+  ],
+  "launched": [],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "Jampp HQ S.A.",
+    "detail": "Struck off with effect from July 24, 2025"
+   }
+  ],
+  "winners": [
+   {
+    "item": "CPCU (Cost Per Converted User) Business Model",
+    "why": "Delivers ROI-linked performance advertising that consistently drives high user conversions and accounts for over 99% of revenues."
+   },
+   {
+    "item": "India & Emerging Markets Segment",
+    "why": "Continues to be the major growth engine, contributing over 70% of total revenue with strong double-digit year-on-year growth."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-CPCU Brand Awareness Advertising",
+    "why": "Represents a negligible portion (less than 1%) of total revenue as clients heavily favor performance-linked CPCU formats."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "AI-led Solutions & Consumer Platform Stack",
+    "said": "Leveraging advanced AI and vernacular deep learning to drive consumer conversions across connected devices including mobile, CTV, and agentic autonomous intelligent connected devices.",
+    "status": "recurring"
+   },
+   {
+    "theme": "CPCU Business Model Momentum",
+    "said": "Sustained outperformance driven by direct customer relationships contributing around 79% of revenue and broad-based vertical demand.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Decadal 10x Growth Vision",
+    "said": "Internal execution and momentum are pegged at 25% growth, outstripping standard analyst medium-term models of 20%.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Medium-term growth CAGR",
+    "target": "20%",
+    "delivery": "met"
+   },
+   {
+    "item": "EBITDA margin target over time",
+    "target": "23% to 25%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "",
+   "balanceSheet": "Strong operating cash flows of ₹5,020 Cr reported in FY26",
+   "dividends": "",
+   "mna": "Affle Holdings Warrants Investment of ₹11,000 Cr in FY26"
+  },
+  "watch": [
+   {
+    "metric": "Average CPCU Rate & Conversion Volume",
+    "why": "Directly correlates with top-line growth and pricing power in performance-led advertising."
+   },
+   {
+    "metric": "Developed vs Emerging Markets Revenue Split",
+    "why": "Monitors geographic diversification and relative growth momentum between regions."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Regulatory headwinds and data privacy policies impacting digital advertising",
+    "sev": "high"
+   },
+   {
+    "risk": "Macroeconomic uncertainties and geopolitical events causing temporary softness in select verticals/markets",
+    "sev": "med"
+   },
+   {
+    "risk": "Currency-related headwinds affecting specific customer segments like RMG",
+    "sev": "med"
+   }
+  ],
+  "bull": "Affle is positioned as a market leader in performance-led digital advertising via its ROI-linked CPCU model, capitalizing on the rapid digitalization and smartphone/CTV expansion across India and emerging markets, supported by strong margin expansion and robust cash generation.",
+  "bear": "Vulnerability to macroeconomic volatilities, geopolitical tensions, tightening data regulations, and currency fluctuations could temporarily impair advertising budgets and dampen growth across specific verticals.",
+  "basis": "This report was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

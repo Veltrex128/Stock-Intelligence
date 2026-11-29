@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106837242",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AFFLE_30102026190141_EarningsPresentation_30102026.pdf",
+ "note": {
+  "summary": "Affle reported a consolidated revenue of ₹783.6 Cr for Q2 FY27, representing a 21.2% Y-o-Y growth. EBITDA for the quarter stood at ₹181.4 Cr with an EBITDA margin of 23.2%, while PAT reached ₹129.8 Cr.",
+  "business": "A global technology company enabling AI-led solutions in digital advertising, driving performance across connected devices through its consumer platform stack and ROI-driven CPCU (Cost Per Converted User) business model.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Q2 FY2027 Revenue from Contracts with Customers",
+    "value": "₹783.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY2027 EBITDA",
+    "value": "₹181.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY2027 Profit After Tax",
+    "value": "₹129.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY2027 Revenue from Contracts with Customers",
+    "value": "₹1,530.8 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY2027 EBITDA",
+    "value": "₹349.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY2027 Profit After Tax",
+    "value": "₹258.2 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India & Emerging Markets",
+    "comment": "Accounted for 73.7% of revenue split in Q2 FY27"
+   },
+   {
+    "name": "Developed Markets",
+    "comment": "Accounted for 26.3% of revenue split in Q2 FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Q2 FY27 EBITDA Margin: 23.2%, PAT Margin: 16.2%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Forward-looking statements involve known and unknown risks and uncertainties"
+  ],
+  "themes": [
+   "AI-led solutions",
+   "Digital Advertising",
+   "CPCU Business Model"
+  ]
+ }
+}

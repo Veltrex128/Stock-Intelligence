@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106733311",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-08",
+ "url": "https://nsearchives.nseindia.in/corporate/AFFLE_08082026171303_EarningsPresentation08082026.pdf",
+ "note": {
+  "summary": "Affle reported a consolidated revenue from contracts with customers of ₹747.2 Cr for Q1 FY27, reflecting a 20.4% year-on-year growth compared to Q1 FY26. EBITDA for the quarter stood at ₹167.6 Cr with an EBITDA margin of 22.4%, while Profit After Tax was ₹128.4 Cr.",
+  "business": "A global technology company enabling AI-led solutions in digital advertising, driving performance across connected devices through an ROI-driven CPCU (Cost Per Converted User) business model.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Contracts with Customers",
+    "value": "₹747.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Contracts with Customers",
+    "value": "₹620.7 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Revenue from Contracts with Customers",
+    "value": "₹724.4 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹167.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹139.7 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹161.2 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹128.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹105.5 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹119.5 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Average CPCU",
+    "value": "₹60.2",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average CPCU",
+    "value": "₹58.0",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Average CPCU",
+    "value": "₹57.0",
+    "period": "Q1 FY25"
+   },
+   {
+    "metric": "Number of Conversions",
+    "value": "123.9 million",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Number of Conversions",
+    "value": "107.0 million",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Number of Conversions",
+    "value": "90.8 million",
+    "period": "Q1 FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India & Emerging Markets",
+    "comment": "Accounted for 72.2% of revenue in Q1 FY27 with a 20.2% Y-o-Y growth."
+   },
+   {
+    "name": "Developed Markets",
+    "comment": "Accounted for 27.8% of revenue in Q1 FY27 with a 20.7% Y-o-Y growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin at 22.4% and PAT margin at 16.6% for Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Forward-looking statements involve known and unknown risks and uncertainties that may cause actual results to differ materially"
+  ],
+  "themes": [
+   "Affle 3i Vision",
+   "CPCU Business Model",
+   "Artificial Intelligence and Machine Learning",
+   "Verticalized Focus on High Growth Categories"
+  ]
+ }
+}

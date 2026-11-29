@@ -1,0 +1,108 @@
+{
+ "v": 3,
+ "key": "seq:106628279",
+ "kind": "transcript",
+ "q": "Q4 FY26",
+ "filed": "2026-05-18",
+ "url": "https://nsearchives.nseindia.in/corporate/AFFLE_18052026200901_Earning_call_transcript_Q4_18052026.pdf",
+ "note": {
+  "summary": "Affle 3i Limited reported a strong FY2026 with consolidated revenue of ₹27,100 Cr (growing 19.5% y-o-y), EBITDA of ₹6,100 Cr (up 26.3% y-o-y with a 22.5% margin), and PAT of ₹4,550 Cr (up 19.1% y-o-y). For Q4 FY26, revenue reached ₹7,240 Cr (up 20.3% y-o-y) driven by its CPCU business, continuing its 13th consecutive quarter of sequential top-line growth despite macro challenges.",
+  "business": "Operates an AI-powered Consumer Platform Stack focused on mobile advertising, delivering consumer conversions through a CPCU (Cost Per Converted User) business model across verticals like e-commerce, entertainment, fintech, food tech, and health care.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q4 FY2026 Revenue",
+    "value": "₹7,240 Cr",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "Q4 FY2026 EBITDA",
+    "value": "₹1,610 Cr",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "Q4 FY2026 PAT",
+    "value": "₹1,200 Cr",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "FY2026 Revenue",
+    "value": "₹27,100 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "FY2026 EBITDA",
+    "value": "₹6,100 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "FY2026 PAT",
+    "value": "₹4,550 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Q4 FY2026 CPCU Conversions",
+    "value": "120.3 million",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "Q4 FY2026 CPCU Rate",
+    "value": "₹60.0",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "Q4 FY2026 CPCU Revenue",
+    "value": "₹7,210 Cr",
+    "period": "Q4 FY2026"
+   },
+   {
+    "metric": "Operating Cash Flows FY2026",
+    "value": "₹5,020 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Affle Holdings Warrants Investment",
+    "value": "₹11,000 Cr",
+    "period": "FY2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India and Global Emerging Markets",
+    "comment": "Contributed 71.6% of Q4 FY26 revenues, growing 21.2% year-on-year (Emerging Markets alone grew 22.3% y-o-y)"
+   },
+   {
+    "name": "Developed Markets",
+    "comment": "Contributed 28.4% of Q4 FY26 revenues, growing 18.0% year-on-year"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Medium-term growth CAGR",
+    "target": "20%"
+   },
+   {
+    "item": "EBITDA margin target over time",
+    "target": "23% to 25%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Broad-based demand across key industry verticals and geographies, sustained despite temporary softness in select markets/verticals due to geopolitical events.",
+  "margins": "FY2026 EBITDA margin improved by 120 basis points y-o-y to 22.5%; Q4 FY2026 EBITDA margin stood at 22.3%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Macro challenges and temporary softness due to geopolitical events in select markets and verticals"
+  ],
+  "themes": [
+   "AI-powered Consumer Platform Stack",
+   "CPCU monetization model",
+   "Inorganic growth via warrants and acquisitions"
+  ]
+ }
+}

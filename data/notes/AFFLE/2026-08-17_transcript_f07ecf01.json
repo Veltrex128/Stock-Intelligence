@@ -1,0 +1,117 @@
+{
+ "v": 3,
+ "key": "seq:106746951",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-17",
+ "url": "https://nsearchives.nseindia.in/corporate/AFFLE_17082026161942_Earnings_call_Transcript_17082026.pdf",
+ "note": {
+  "summary": "Affle reported its Q1 FY2027 financial performance with consecutive sequential top-line growth, achieving record revenue of ₹747 Cr and a 20.4% y-o-y increase. EBITDA stood at ₹168 Cr with a stable margin of 22.4%, and Profit After Tax reached ₹128 Cr, up 21.7% y-o-y, driven by strong execution in India, emerging, and developed markets.",
+  "business": "Provider of an AI-powered Consumer Platform Stack delivering consumer conversions on a CPCU business model across connected devices including mobile, CTV, and agentic autonomous intelligent connected devices.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹747 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹168 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹128 Cr",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Revenue y-o-y growth",
+    "value": "20.4%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "EBITDA y-o-y growth",
+    "value": "20.0%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "PAT y-o-y growth",
+    "value": "21.7%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "India and Emerging Markets revenue contribution",
+    "value": "72.2%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Developed Markets revenue contribution",
+    "value": "27.8%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "22.4%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "PAT margin",
+    "value": "16.6%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "India and Emerging Markets y-o-y growth",
+    "value": "20.2%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Developed Markets y-o-y growth",
+    "value": "20.7%",
+    "period": "Q1 FY2027"
+   },
+   {
+    "metric": "Direct customer revenue contribution",
+    "value": "79%",
+    "period": "Q1 FY2027"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India and Emerging Markets",
+    "comment": "Grew by 20.2% y-o-y and contributed 72.2% of total revenues in Q1 FY2027."
+   },
+   {
+    "name": "Developed Markets",
+    "comment": "Grew by 20.7% y-o-y and contributed 27.8% of total revenues in Q1 FY2027."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Medium-term growth",
+    "target": "20% growth modeled by analysts, with internal execution and momentum pegged at 25% growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong on-ground momentum with broad-based growth across industry verticals including Gaming, E-commerce, Entertainment, and Healthcare.",
+  "margins": "EBITDA margin stable at 22.4%; PAT margin improved to 16.6%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory headwinds",
+   "Macroeconomic headwinds",
+   "Currency-related headwinds affecting specific customer segments like RMG"
+  ],
+  "themes": [
+   "AI-powered Consumer Platform Stack",
+   "CPCU business model",
+   "Verticalization strategy",
+   "Decadal 10x growth vision"
+  ]
+ }
+}

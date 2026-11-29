@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27891_AFFLE_2024_2025_A_10642925_29082025174838.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27891_AFFLE_2024_2025_A_10642925_29082025174838.pdf",
+ "note": {
+  "summary": "Affle 3i Limited reported strong consolidated financial performance for FY2024-25, driven by robust growth in digital advertising, CPCU model adoption, and expansion across emerging smartphone and connected TV ecosystems. Revenue from contracts with customers reached ₹2,266.31 Cr, while EBITDA and Profit After Tax grew substantially year-on-year.",
+  "business": "Affle operates as a global technology company providing a consumer intelligence platform that delivers consumer acquisitions, engagements, and transactions through relevant mobile advertising leveraging the CPCU (Cost Per Converted User) business model.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹2,266.31 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹1,842.81 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹483.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹359.99 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹381.87 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹297.27 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CPCU (Cost Per Converted User)",
+    "comment": "Core performance-led advertising model contributing 99.6% to revenue from contracts with customers in FY2024-25."
+   },
+   {
+    "name": "Non-CPCU",
+    "comment": "Brand awareness campaigns and other services through the Consumer Platform contributing 0.4% to revenue in FY2024-25."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by expanding smartphone usage, mobile data affordability, app downloads, and rising adoption of Connected TV (CTV) and non-traditional devices in India and global emerging markets.",
+  "margins": "Consolidated EBITDA margin stood at 21.3% and PAT margin at 16.2% for FY2024-25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Revenue recognition complexity due to high volume of transactions and varied contract terms",
+   "Geopolitical uncertainties and macroeconomic volatilities"
+  ],
+  "themes": [
+   "Digitisation",
+   "5G Rollout",
+   "Connected TV (CTV)",
+   "Mobile Advertising"
+  ]
+ }
+}

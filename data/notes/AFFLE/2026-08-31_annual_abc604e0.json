@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30703_AFFLE_2025_2026_A_17022051_27082026133349.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30703_AFFLE_2025_2026_A_17022051_27082026133349.pdf",
+ "note": {
+  "summary": "Affle reported a consolidated revenue from contracts with customers of ₹2,709.31 Cr for FY26, representing a 19.5% increase year-on-year, driven by its consumer platform. EBITDA for the year reached ₹610.06 Cr with a profit after tax of ₹454.85 Cr.",
+  "business": "Consumer platform providing digital advertising services, connecting advertisers with users via mobile apps using a CPCU (Cost Per Converted User) business model.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Revenue from contracts with customers)",
+    "value": "₹2,709.31 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Revenue from contracts with customers)",
+    "value": "₹2,266.31 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹610.06 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹483.16 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹454.85 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹381.87 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer platform",
+    "comment": "Contributed 99.2% to revenue from contracts with customers via CPCU model, alongside 0.8% non-CPCU brand awareness advertising."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Jampp HQ S.A. (Struck off with effect from July 24, 2025)"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Global digital advertising market expected to reach approximately 1% of global GDP by 2029; India's digital advertising market expected to grow at approximately 15% per annum between 2024 and 2029.",
+  "margins": "FY26 EBITDA margin: 22.5%, PAT margin: 16.3%. FY25 EBITDA margin: 21.3%, PAT margin: 16.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital Advertising",
+   "Mobile Apps",
+   "Consumer Platform",
+   "CPCU Model"
+  ]
+ }
+}

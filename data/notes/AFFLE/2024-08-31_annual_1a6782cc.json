@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25342_AFFLE_2023_2024_30082024191334.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25342_AFFLE_2023_2024_30082024191334.pdf",
+ "note": {
+  "summary": "Affle reported consolidated revenue from contracts with customers of ₹1,842.81 Cr for FY24 compared to ₹1,433.96 Cr for FY23, driven by its ROI-linked CPCU model. EBITDA grew by 23.2% year-on-year to ₹361.05 Cr, and Profit After Tax increased by 21.5% to ₹297.27 Cr.",
+  "business": "Affle is a global technology company providing a consumer intelligence platform that delivers consumer acquisitions, engagements, transactions, and retargeting through its ROI-linked CPCU (Cost Per Converted User) business model.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Revenue from contracts with customers)",
+    "value": "₹1,842.81 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Revenue from contracts with customers)",
+    "value": "₹1,433.96 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹361.05 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹292.97 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹297.27 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹244.59 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Platform",
+    "comment": "Provides new consumer conversions, retargeting existing consumers, and online-to-offline engagements, along with brand awareness advertising."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Stronger advertisers' traction towards the ROI-linked CPCU business model and growing domestic demand in emerging markets like India.",
+  "margins": "Consolidated EBITDA margin stood at 19.6% in FY24 compared to 20.4% in FY23; PAT margin stood at 15.6% in FY24 compared to 16.4% in FY23.",
+  "customers": [
+   "Advertisers across E-commerce, Entertainment, EdTech, Fintech, Foodtech, FMCG, Gaming, Groceries, Government, Healthtech, Hospitality & Travel"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "OEMs",
+   "Mobile Operators"
+  ],
+  "risks": [
+   "High inflation",
+   "Fiscal consolidation",
+   "Geopolitical tensions"
+  ],
+  "themes": [
+   "Vernacular Deep Learning",
+   "Verticalization of AI Innovations",
+   "Market Leadership",
+   "OEM and Operator Partnerships"
+  ]
+ }
+}

@@ -1,45 +1,60 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106836561",
  "kind": "presentation",
  "q": "Q2 FY27",
  "filed": "2026-10-30",
  "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
  "note": {
-  "summary": "Dixon Technologies reported a consolidated revenue from operations of ₹21,862.37 crores for the quarter ended September 30, 2026, marking a 42% increase year-on-year. Net profit for the same period stood at ₹410.87 crores, reflecting a 45% decrease compared to the previous year.",
-  "business": "The company operates in the electronic goods manufacturing sector, encompassing IT hardware, mobile phones, consumer electronics, and home appliances through various subsidiaries and joint ventures.",
-  "plants": "A state-of-the-art facility has been established in Chennai for the IT hardware division.",
+  "summary": "Dixon Technologies reported a consolidated revenue from operations of ₹21,863 Cr for Q2 FY27, with a net profit of ₹411 Cr. The company operates in a single segment of electronic goods and is expanding its IT hardware division with a state-of-the-art facility in Chennai.",
+  "business": "Electronics goods manufacturing services provider operating through various subsidiaries and joint ventures.",
+  "plants": "State-of-the-art facility in Chennai.",
   "numbers": [
    {
-    "metric": "Revenue from Operations (Quarter ended 30.09.2026)",
-    "value": "₹21,863 crore",
+    "metric": "Revenue from Operations (including other income)",
+    "value": "₹21,863 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "EBIDTA (Quarter ended 30.09.2026)",
-    "value": "₹666 crore",
+    "metric": "EBIDTA",
+    "value": "₹666 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "PBT (Quarter ended 30.09.2026)",
-    "value": "₹532 crore",
+    "metric": "PBT",
+    "value": "₹532 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "PAT (Quarter ended 30.09.2026)",
-    "value": "₹411 crore",
+    "metric": "PAT",
+    "value": "₹411 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Revenue from Operations (Half year ended 30.09.2026)",
-    "value": "₹37,938 crore",
-    "period": "H1 FY27"
+    "metric": "Revenue from Operations (including other income)",
+    "value": "₹37,938 Cr",
+    "period": "Half year ended 30.09.2026"
+   },
+   {
+    "metric": "EBIDTA",
+    "value": "₹1,657 Cr",
+    "period": "Half year ended 30.09.2026"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹1,401 Cr",
+    "period": "Half year ended 30.09.2026"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹1,129 Cr",
+    "period": "Half year ended 30.09.2026"
    }
   ],
   "segments": [
    {
     "name": "Electronics Goods",
-    "comment": "Single operating segment evaluated by the Chief Operating Decision Maker."
+    "comment": "Single operating segment examined by the Chief Operating Decision Maker"
    }
   ],
   "guidance": [],
@@ -60,9 +75,8 @@
   ],
   "risks": [],
   "themes": [
-   "Consolidated financial results",
-   "Joint venture formation",
-   "Production Linked Incentive (PLI) scheme"
+   "IT Hardware Expansion",
+   "Joint Venture"
   ]
  }
 }

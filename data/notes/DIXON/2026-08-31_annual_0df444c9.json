@@ -1,15 +1,46 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_31329_DIXON_2025_2026_A_15487496_03092026220551.pdf",
  "kind": "annual",
  "q": "FY26",
  "filed": "2026-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_31329_DIXON_2025_2026_A_15487496_03092026220551.pdf",
  "note": {
-  "summary": "Dixon Technologies (India) Limited is an integrated electronic manufacturing services provider, operating across multiple subsidiaries and joint ventures. The company focuses on expanding its product portfolio, driving localization of critical components, and growing export opportunities within the electronics manufacturing ecosystem.",
-  "business": "Integrated electronic manufacturing services (EMS) including consumer durables, mobile phones, lighting, IT hardware, and telecom equipment through various subsidiaries and joint ventures.",
+  "summary": "Dixon Technologies (India) Limited is a leading Indian design-focused and solutions company in the electronic manufacturing services (EMS) space. The company reported consolidated revenue from operations of ₹48,873 Cr for FY26 compared to ₹38,860 Cr for FY25, with strong growth in profit after tax.",
+  "business": "Electronic manufacturing services (EMS) provider for consumer durables, home appliances, mobile phones, lighting products, televisions, IT hardware, and components.",
   "plants": "",
-  "numbers": [],
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹48,873 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹38,860 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA / Operating Profit (Profit before share of profit of JV and tax)",
+    "value": "₹2,049 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA / Operating Profit (Profit before share of profit of JV and tax)",
+    "value": "₹1,092 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,644 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,233 Cr",
+    "period": "FY25"
+   }
+  ],
   "segments": [],
   "guidance": [],
   "launches": [],
@@ -23,10 +54,6 @@
   "suppliers": [],
   "partners": [],
   "risks": [],
-  "themes": [
-   "Localization",
-   "Export Opportunities",
-   "Value Chain Integration"
-  ]
+  "themes": []
  }
 }

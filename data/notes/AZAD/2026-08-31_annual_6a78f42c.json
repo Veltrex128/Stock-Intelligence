@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31803_AZAD_2025_2026_A_5826219_07092026212653.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31803_AZAD_2025_2026_A_5826219_07092026212653.pdf",
+ "note": {
+  "summary": "Azad Engineering reported strong financial growth in FY26, driven by record capacity expansion, deepening global OEM relationships, and strong execution in energy and aerospace sectors. Consolidated revenue reached ₹602.98 Cr with a PAT of ₹133.56 Cr, while the order book stood at approximately ₹6,500 Cr.",
+  "business": "Manufactures and supplies highly engineered, complex, high-precision components and parts to global original equipment manufacturers (OEMs) in the energy, oil & gas, and aerospace & defence industries.",
+  "plants": "7 plants and offices",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹602.98 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹457.35 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹590.38 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹452.93 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated Reported Margin)",
+    "value": "37.4%",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Standalone Reported Margin)",
+    "value": "36.9%",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹133.56 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹86.53 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹132.16 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹88.53 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy and Oil & Gas",
+    "comment": "Revenue of ₹481.13 Cr in FY26, up 34.2% YoY; includes Oil & Gas contributing under ₹10 Cr."
+   },
+   {
+    "name": "Aerospace and Defence",
+    "comment": "Revenue of ₹101.26 Cr in FY26, up 25.4% YoY, crossing the ₹100 Cr mark for the first time."
+   },
+   {
+    "name": "Others",
+    "comment": "Revenue of ₹7.99 Cr in FY26."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "India's first indigenous jet-engine programme brought to the point of delivery"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹6,500 Cr",
+  "demand": "Strong multi-year visibility supported by global OEM relationships and participation in critical sectors",
+  "margins": "Consolidated reported EBITDA margin of 37.4% and standalone EBITDA margin of 36.9%",
+  "customers": [
+   "Global OEMs across Energy, Oil & Gas, and Aerospace & Defence"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Stranded capacity risk (mitigated by asset fungibility across customers and sectors)"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Backward integration",
+   "Indigenisation",
+   "Export-oriented"
+  ]
+ }
+}

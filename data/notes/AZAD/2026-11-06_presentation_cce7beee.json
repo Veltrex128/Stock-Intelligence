@@ -1,0 +1,110 @@
+{
+ "v": 3,
+ "key": "seq:106851345",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/AZAD2356_06112026183323_Covering.pdf",
+ "note": {
+  "summary": "Azad reported consolidated revenue of ₹363.53 Cr and standalone revenue of ₹358.32 Cr for H1FY27, growing 28.6% and 29.3% YoY respectively. The company expects revenue to ramp up from Q4 FY27 onwards, driven by customer-specific facilities and reiterates its long-term annual revenue growth guidance of over 25%.",
+  "business": "Manufacturer of aerospace, defence, energy, and oil & gas components, specializing in turbine components and critical engineering solutions.",
+  "plants": "Advanced manufacturing facilities with installed capacity targeting an annual revenue run-rate of over ₹1,300 Cr by the end of FY28.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue H1FY27",
+    "value": "₹363.53 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA H1FY27",
+    "value": "₹136.64 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Consolidated PAT H1FY27",
+    "value": "₹66.09 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Standalone Revenue H1FY27",
+    "value": "₹358.32 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Standalone EBITDA H1FY27",
+    "value": "₹134.51 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Standalone PAT H1FY27",
+    "value": "₹67.17 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Standalone Revenue Q2FY27",
+    "value": "₹187.80 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Standalone EBITDA Q2FY27",
+    "value": "₹70.44 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Standalone PAT Q2FY27",
+    "value": "₹30.82 Cr",
+    "period": "Q2FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy and Oil & Gas",
+    "comment": "Contributes 81.1% of standalone revenue in H1FY27; supported by strong global demand for power generation."
+   },
+   {
+    "name": "Aerospace & Defence",
+    "comment": "Grew 28.3% YoY and contributes 16.8% of standalone revenue in H1FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term annual revenue growth",
+    "target": "Over 25%"
+   },
+   {
+    "item": "Annual revenue run-rate by the end of FY28",
+    "target": "Over ₹1,300 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong global demand for power generation and gas power turbines, replacement market for turbines, and continued support of conventional energy.",
+  "margins": "Standalone EBITDA margin at 37.5% and PAT margin at 18.7% for H1FY27.",
+  "customers": [
+   "Honeywell International",
+   "MAN Energy Solutions",
+   "Siemens Energy",
+   "Mitsubishi Heavy Industries",
+   "GE Vernova",
+   "Eaton Aerospace",
+   "Baker Hughes",
+   "Rolls Royce",
+   "Godrej Aerospace",
+   "Tata Lockheed Martin",
+   "General Electric"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Foreign currency volatility",
+   "Disruptions"
+  ],
+  "themes": [
+   "Operating efficiencies",
+   "Capacity ramp-up"
+  ]
+ }
+}

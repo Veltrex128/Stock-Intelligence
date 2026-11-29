@@ -48,16 +48,12 @@
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",
-  "oneLiner": "Integrated electronics manufacturing services provider manufacturing mobile phones, consumer electronics, home appliances, lighting, and IT hardware.",
+  "oneLiner": "A leading Indian design-focused electronic manufacturing services provider for consumer durables, mobile phones, lighting, and IT hardware.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "PLI Scheme Participation",
-    "kind": "pos"
-   },
-   {
-    "t": "Component Backward Integration",
+    "t": "Export Ramp Up",
     "kind": "pos"
    },
    {
@@ -65,24 +61,28 @@
     "kind": "pos"
    },
    {
-    "t": "Export Ramp-up",
+    "t": "PLI Scheme Benefits",
     "kind": "pos"
    },
    {
-    "t": "Polymer Price Inflation",
+    "t": "Component Localization",
+    "kind": "pos"
+   },
+   {
+    "t": "Polymer Price Volatility",
     "kind": "neg"
    },
    {
-    "t": "Freight Cost Pressures",
+    "t": "Subdued Consumer Demand",
     "kind": "neg"
    },
    {
-    "t": "Subdued Lighting Demand",
+    "t": "Forex Movement Pressures",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795977722250,
-  "engine": "google:gemini-3.8-flash",
+  "savedAt": 1795978617360,
+  "engine": "google:gemini-3.5-flash-lite",
   "file": "DIXON"
  },
  {

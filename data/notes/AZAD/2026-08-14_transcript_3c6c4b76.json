@@ -1,0 +1,141 @@
+{
+ "v": 3,
+ "key": "seq:106743569",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AZAD2356_14082026103455_SEintimation.pdf",
+ "note": {
+  "summary": "Azad Engineering reported strong Q1 FY27 results with standalone revenue from operations growing 26.8% year-on-year to ₹170.5 Cr and consolidated revenue reaching ₹172.6 Cr. Standalone EBITDA expanded 32.1% year-on-year to ₹64 Cr with a robust EBITDA margin of 37.6%, driven by operating leverage and continuous shop floor improvements. Management reiterated its long-term annual revenue growth guidance of over 25% while maintaining conservative margin guidance of 32% to 35%.",
+  "business": "Global precision engineering platform manufacturing complex engine components for energy, oil and gas, and aerospace and defense sectors.",
+  "plants": "Tunikibollaram plant houses 8 dedicated factories for customers, each poised to generate ₹150 Cr to ₹180 Cr at full utilization.",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹170.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹134.5 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹157.4 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone Reported EBITDA",
+    "value": "₹64 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Reported EBITDA",
+    "value": "₹48.5 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Standalone Reported EBITDA",
+    "value": "₹57.8 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone EBITDA Margin",
+    "value": "37.6%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA Margin",
+    "value": "36.1%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Standalone EBITDA Margin",
+    "value": "36.7%",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone Profit After Tax (PAT)",
+    "value": "₹36.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Profit After Tax (PAT)",
+    "value": "₹30 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Standalone Profit After Tax (PAT)",
+    "value": "₹35.1 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Standalone PAT Margin",
+    "value": "21.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue from Operations",
+    "value": "₹172.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹64.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin",
+    "value": "37.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹35.2 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace and Defense",
+    "comment": "Registered growth acceleration of approximately 24.7% year-on-year, driven by increased share of wallet with global aviation majors and initial tailwinds from advanced propulsion and defense system deliveries."
+   },
+   {
+    "name": "Energy and Oil and Gas",
+    "comment": "Grew by 26.7% driven by healthy demand across gas turbine components and operational launch of a new customer dedicated production line."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term annual revenue growth",
+    "target": "Over 25%"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "32% to 35% window"
+   }
+  ],
+  "launches": [
+   "ATGG engine",
+   "Customer dedicated production lines for energy and oil and gas"
+  ],
+  "exits": [],
+  "capex": "Net block expected to end the year around ₹1,200-130 Cr, gross block around ₹1,500 Cr; capital deployment in current plant to bring balance plants up and ramp up existing operations.",
+  "orderBook": "",
+  "demand": "Seeing excellent tailwinds and steady acceleration in customer schedules and manufacturing delivery across energy, oil and gas, and aerospace and defense sectors.",
+  "margins": "Standalone EBITDA margin expanded to 37.6% (up from 36.1% in Q1 FY26 and 36.7% in Q4 FY26); PAT margin at 21.3%.",
+  "customers": [],
+  "competitors": [
+   "Howmet"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Operating leverage",
+   "Capacity expansion",
+   "Global precision engineering"
+  ]
+ }
+}

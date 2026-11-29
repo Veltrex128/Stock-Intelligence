@@ -1,98 +1,97 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf",
  "kind": "annual",
  "q": "FY24",
  "filed": "2024-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf",
  "note": {
-  "summary": "Dixon Technologies (India) Limited is a prominent Indian consumer durables and electronic manufacturing services (EMS) company. In FY24, the company reported strong financial performance with total income reaching ₹17,713 crore and PAT at ₹375 crore, driven significantly by high growth in its mobile and EMS division.",
-  "business": "The company engages in Electronic Manufacturing Services (EMS), manufacturing consumer electronics, home appliances, lighting products, mobile phones and feature phones, security surveillance systems, telecom products, and IT hardware.",
-  "plants": "Plants located at Govindavaram panchayat, Tirupati; Plot no. 122 & 265, Central Hope Town, Selaqui, Dehradun; Headquarters in Noida, U.P. Lighting LED battens capacity: 20 Million units p.a. Washing machines: FATL installed capacity 0.6 million units annually; Semi-Automatic Washing Machine capacity 2.4 million units annually. Mobile phones: feature phones capacity 40 million units annually, smartphones capacity 50 million units annually. Security surveillance: CCTV capacity 2.15 million units p.a., expanding security surveillance system capacity from 12.25 Million to 21.6 Million units p.a.",
+  "summary": "Dixon Technologies (India) Limited is a leading electronics manufacturing services (EMS) provider in India, offering products ranging from consumer electronics and home appliances to mobile phones, lighting, and security surveillance systems. For FY24, the company reported consolidated total income of ₹17,713 Cr, EBITDA of ₹720 Cr, and Profit After Tax (PAT) of ₹375 Cr, showing strong year-on-year growth driven primarily by its mobile and EMS division.",
+  "business": "Electronics manufacturing services (EMS) including design, manufacturing, and assembly of consumer durables, mobile phones, lighting, home appliances, security surveillance systems, IT hardware, and telecom products.",
+  "plants": "Manufacturing facilities across India for mobile phones (capacity of 50 million smartphones and 40 million feature phones annually), washing machines (2.4 million units annually for semi-automatic and FATL), LED battens (20 million units p.a.), security surveillance systems (21.6 million units p.a.), and CCTV cameras (2.15 million units p.a.).",
   "numbers": [
    {
-    "metric": "Total Income",
-    "value": "₹17,713 crore",
+    "metric": "Revenue from operations",
+    "value": "₹6,411 Cr",
     "period": "FY24"
    },
    {
-    "metric": "Total Income",
-    "value": "₹12,198 crore",
+    "metric": "Revenue from operations",
+    "value": "₹6,997 Cr",
     "period": "FY23"
    },
    {
-    "metric": "EBITDA",
-    "value": "₹720 crore",
+    "metric": "Profit after tax",
+    "value": "₹186 Cr",
     "period": "FY24"
    },
    {
-    "metric": "EBITDA",
-    "value": "₹518 crore",
+    "metric": "Profit after tax",
+    "value": "₹211 Cr",
     "period": "FY23"
    },
    {
-    "metric": "PAT",
-    "value": "₹375 crore",
+    "metric": "Total Income (Consolidated)",
+    "value": "₹17,713 Cr",
     "period": "FY24"
    },
    {
-    "metric": "PAT",
-    "value": "₹255 crore",
+    "metric": "Total Income (Consolidated)",
+    "value": "₹12,198 Cr",
     "period": "FY23"
    },
    {
-    "metric": "Mobile and EMS division revenue",
-    "value": "₹10,919 crore",
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹720 Cr",
     "period": "FY24"
    },
    {
-    "metric": "Mobile and EMS division operating profit",
-    "value": "₹355 crore",
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹518 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹375 Cr",
     "period": "FY24"
    },
    {
-    "metric": "Joint Venture revenue (Padget Electronics Private Limited)",
-    "value": "₹362 crore",
-    "period": "FY24"
-   },
-   {
-    "metric": "boAt partnership revenue",
-    "value": "₹747 crore",
-    "period": "FY24"
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹255 Cr",
+    "period": "FY23"
    }
   ],
   "segments": [
    {
+    "name": "Mobile Phones and EMS",
+    "comment": "Includes feature and smart phones, IT hardware, telecom products, hearables & wearables; revenue grew 109% to ₹10,919 Crores with operating profit of ₹355 Crores."
+   },
+   {
     "name": "Consumer Electronics",
-    "comment": "Includes LED TVs, AC PCB, Refrigerator"
+    "comment": "Includes LED TVs, AC PCBs, and refrigerators."
    },
    {
     "name": "Home Appliances",
-    "comment": "Includes washing machines (Semi-Automatic and Fully Automatic Top Load)"
+    "comment": "Includes semi-automatic and fully automatic top load washing machines."
    },
    {
     "name": "Lighting Products",
-    "comment": "Includes LED bulbs, battens, downlighters, professional lighting"
-   },
-   {
-    "name": "Mobile Phones and EMS",
-    "comment": "Includes feature and smartphones, IT hardware, telecom products, hearables & wearables"
+    "comment": "Includes LED bulbs, battens, downlighters, and professional lighting."
    },
    {
     "name": "Security Systems",
-    "comment": "Includes CCTV cameras and digital video recorders (DVRs)"
+    "comment": "Includes CCTV cameras and digital video recorders (DVR)."
    }
   ],
   "guidance": [],
   "launches": [
-   "Smartphones and feature phones production ramp-up",
-   "Expanded strip/rope lighting and professional lighting range"
+   "New brand launches in mobile EMS division"
   ],
   "exits": [],
-  "capex": "Incremental investments in mobile business and capacity enhancement in existing and new segments linked to core electronics business using available cash and absence of significant debt obligations.",
-  "orderBook": "Very strong order book for Telecom devices and healthy order book in hearables/wearables vertical.",
-  "demand": "Rising demand from exports and new brand launches.",
-  "margins": "Operating profit margin for mobile and EMS division is 3.3%; Operating profit margin overall is 3.9% in FY24; Net profit margin overall is 2.1% in FY24.",
+  "capex": "Incremental investments in mobile and EMS business and telecom division to enhance capacity and meet PLI commitments, funded through available cash.",
+  "orderBook": "Very strong order book for telecom devices.",
+  "demand": "Rising demand from exports and new brand launches in mobile phones and telecom devices.",
+  "margins": "Consolidated operating profit margin for FY24 was 3.9% and net profit margin was 2.1%.",
   "customers": [
    "Panasonic",
    "Lloyd",
@@ -103,19 +102,7 @@
   "competitors": [],
   "suppliers": [],
   "partners": [
-   "Bharti group",
-   "boAt",
-   "AIL Dixon Technologies Private Limited",
-   "Rexxam Dixon Electronics Private Limited",
-   "Califonix Tech and Manufacturing Private Limited",
-   "Dixon Global Private Limited",
-   "Dixon Technologies Solutions Private Limited",
-   "Dixon Electro Appliances Private Limited",
-   "Dixtel Communications Private Limited",
-   "Padget Electronics Private Limited",
-   "Dixon Infotech Private Limited",
-   "Dixon Electro Manufacturing Private Limited",
-   "Dixtel Infocom Private Limited"
+   "Bharti group (Joint venture for telecom products)"
   ],
   "risks": [
    "Geopolitical developments",
@@ -123,20 +110,12 @@
    "Technological developments",
    "Economic downturns",
    "Increased competition",
-   "Cybersecurity risks",
-   "Strategic risks",
-   "Sustainability risks",
-   "Operational risks",
-   "Sectoral risks",
-   "Compliance risk",
-   "Financial and reporting risks"
+   "Cybersecurity risks"
   ],
   "themes": [
-   "PLI Scheme",
-   "Backward Integration",
-   "Localization",
-   "Automation and Robotics",
-   "Research and Development"
+   "Backward Integration and Localisation",
+   "Robotics and Automation",
+   "Development of Smart factory"
   ]
  }
 }

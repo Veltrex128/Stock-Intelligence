@@ -1,99 +1,80 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_29048_DIXON_2024_2025_A_14468137_15092025224042.pdf",
  "kind": "annual",
  "q": "FY25",
  "filed": "2025-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_29048_DIXON_2024_2025_A_14468137_15092025224042.pdf",
  "note": {
-  "summary": "Dixon Technologies (India) Limited operates across multiple electronic manufacturing segments, delivering robust financial growth in FY25 with significant contributions from mobile phones, consumer electronics, and home appliances. The company continues to expand its manufacturing capabilities, deepen backward integration, and scale capacity to meet rising domestic and international demand.",
-  "business": "The company operates as an Electronic Manufacturing Services (EMS) and Original Design Manufacturing (ODM) provider, covering consumer electronics, home appliances, lighting products, mobile phones, IT hardware, telecom, and hearables & wearables.",
-  "plants": "Tirupati Factory (capacity being expanded from 0.6 million units to 1 million units p.a.). Production capacities include: LED TV (6.0 million units p.a.), LED lamps (200 million units p.a.), LED Battens (40 million units p.a.), LED Down lighters (24 million units p.a.), Fully Automatic Top Load Washing Machine installed capacity (0.6 million units annually), and Semi-Automatic Washing Machine installed capacity (2.4 million units annually).",
+  "summary": "Dixon Technologies (India) Limited is a prominent Indian multinational electronic manufacturing services (EMS) company providing design-focused solutions in consumer durables, lighting, and mobile phones. For FY25, the company reported consolidated revenue from operations of ₹38,860 Cr and a profit after tax of ₹1,233 Cr, driven by strong growth in the mobile phones and EMS segment.",
+  "business": "Electronic manufacturing services (EMS) provider manufacturing consumer electronics, home appliances, lighting products, mobile phones, IT hardware, telecom gear, and hearables/wearables on OEM/ODM basis.",
+  "plants": "Tirupati Factory (expanding from 0.6 million units to 1 million units p.a. capacity), total production capacity of LED lamps at 200 million units p.a., LED battens at 40 million units p.a., LED downlighters at 24 million units p.a., Fully Automatic Top Load washing machine capacity at 0.6 million units annually, and Semi-Automatic Washing Machine capacity at 2.4 million units annually.",
   "numbers": [
    {
-    "metric": "Total Income",
-    "value": "38880",
-    "period": "FY 24-25"
+    "metric": "Revenue from operations",
+    "value": "₹38,860 Cr",
+    "period": "FY25"
    },
    {
-    "metric": "Total Income",
-    "value": "17713",
-    "period": "FY 23-24"
-   },
-   {
-    "metric": "EBITDA",
-    "value": "1528",
-    "period": "FY 24-25"
+    "metric": "Revenue from operations",
+    "value": "₹17,691 Cr",
+    "period": "FY24"
    },
    {
     "metric": "EBITDA",
-    "value": "720",
-    "period": "FY 23-24"
+    "value": "₹1,528 Cr",
+    "period": "FY25"
    },
    {
-    "metric": "PAT (including exceptional items)",
-    "value": "1233",
-    "period": "FY 24-25"
+    "metric": "EBITDA",
+    "value": "₹720 Cr",
+    "period": "FY24"
    },
    {
-    "metric": "PAT (including exceptional items)",
-    "value": "375",
-    "period": "FY 23-24"
+    "metric": "Profit after tax",
+    "value": "₹1,233 Cr",
+    "period": "FY25"
    },
    {
-    "metric": "Mobile Phones and EMS Revenue",
-    "value": "28116",
-    "period": "FY 2024-25"
-   },
-   {
-    "metric": "Consumer Electronics Revenue",
-    "value": "3590",
-    "period": "FY 24-25"
-   },
-   {
-    "metric": "Home Appliances Revenue",
-    "value": "1366",
-    "period": "FY 24-25"
-   },
-   {
-    "metric": "Lighting Products Revenue",
-    "value": "861",
-    "period": "FY 24-25"
+    "metric": "Profit after tax",
+    "value": "₹375 Cr",
+    "period": "FY24"
    }
   ],
   "segments": [
    {
     "name": "Consumer Electronics",
-    "comment": "LED TV (32 inches to 98 inches), PCB & LCM panel assembly, LED Bar, Smart TVs, Monitors, IFPD Commercial displays, Digital signage."
+    "comment": "LED TVs, Refrigerator (Revenue ₹3,590 Cr)"
    },
    {
     "name": "Home Appliances",
-    "comment": "Semi-Automatic Washing Machine (SAWM) and Fully Automatic Top Load (FATL)."
+    "comment": "Washing machine (Revenue ₹1,366 Cr)"
    },
    {
     "name": "Lighting Products",
-    "comment": "LED bulbs, battens, downlighters, smart lighting (Bluetooth mesh, Wi-Fi), over 2000 variants of LED lights."
+    "comment": "LED bulbs, battens, downlighters, etc (Revenue ₹861 Cr)"
    },
    {
     "name": "Mobile Phones and EMS",
-    "comment": "Feature & smart phones, IT hardware, Telecom, hearables & wearables."
+    "comment": "Feature & smart phones, IT hardware, Telecom, hearables & wearables (Revenue ₹33,043 Cr)"
    }
   ],
   "guidance": [],
   "launches": [
-   "Smart lighting (Bluetooth mesh, Wi-Fi)",
    "Premium lighting",
    "Solar lights",
    "Flood lights",
    "Desk lights",
-   "Decorative range"
+   "Decorative lighting range"
   ],
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Potential growth in the Home Appliances market driven by urbanisation, ease of use, rising income, energy efficiency, and sustainability considerations.",
+  "demand": "Potential growth in the Home Appliances market in India due to urbanisation, ease of use, rising income, and increasing focus on energy efficiency and sustainability.",
   "margins": "",
-  "customers": [],
+  "customers": [
+   "Leading global smartphone brands"
+  ],
   "competitors": [],
   "suppliers": [],
   "partners": [],
@@ -103,10 +84,10 @@
    "Geopolitical uncertainties"
   ],
   "themes": [
-   "Backward Integration",
-   "Automation and digitisation of factories",
-   "Industry 4.0",
-   "PLI Scheme"
+   "Deepen backward integration in Mechanicals (Polymers/Metals)",
+   "Lead smart lighting (Bluetooth mesh, Wi-Fi)",
+   "Growing exports",
+   "Automation and digitisation of factories"
   ]
  }
 }

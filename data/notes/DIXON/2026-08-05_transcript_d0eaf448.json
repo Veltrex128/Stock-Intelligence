@@ -1,74 +1,69 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106727134",
  "kind": "transcript",
  "q": "Q1 FY27",
  "filed": "2026-08-05",
  "url": "https://nsearchives.nseindia.in/corporate/DIXON_05082026183904_EarningCallTranscriptQ1Intimation05082026F.pdf",
  "note": {
-  "summary": "Dixon reported revenues of INR 15,557 crores for the quarter ended June 30, 2026, with an EBITDA of INR 472 crores (excluding fair value gain). Operating margins experienced temporary compression due to the expiry of Mobile PLI 1 and pass-through of higher input costs, but the company anticipates profit growth and margin restoration driven by component backward integration and strong order books.",
-  "business": "Electronics manufacturing services (EMS) provider for consumer durables, lighting, mobile phones, home appliances, IT hardware, and telecom equipment.",
-  "plants": "New manufacturing facility in Chennai in a 60-40 JV with Inventec Corporation expected to be operational in Q4 FY27; expanded capacity in Noida facility for anchor customer; new facility in Chennai for Rexxam JV operational starting August 2026 with expanded capacity.",
+  "summary": "Dixon reported Q1 FY27 revenues of ₹15,557 Cr and an EBITDA of ₹472 Cr (excluding fair value gains). Operating margins faced temporary compression due to the expiry of Mobile PLI 1 and pass-through of higher input costs, but the company expects profit growth and margin restoration from FY27-28 onwards driven by backward integration and strong order books.",
+  "business": "Electronic Manufacturing Services (EMS) for consumer durables, mobile phones, lighting, home appliances, IT hardware, and telecom equipment.",
+  "plants": "New manufacturing facility in Chennai for a 60-40 joint venture with Inventec Corporation operational from Q4 FY27; expanded capacity in Noida facility for anchor customer; new facility in Chennai for Rexxam joint venture operational starting August 2026.",
   "numbers": [
    {
-    "metric": "Revenues",
-    "value": "INR 15,557 crores",
+    "metric": "Revenue",
+    "value": "₹15,557 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "EBITDA (excluding fair value gain)",
-    "value": "INR 472 crores",
+    "metric": "EBITDA",
+    "value": "₹472 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "PAT after minority interest (excluding fair value gain)",
-    "value": "INR 218 crores",
+    "metric": "PAT (after minority interest)",
+    "value": "₹218 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Mobile and other EMS business revenue",
-    "value": "INR 14,179 crores",
+    "metric": "Mobile and other EMS revenue",
+    "value": "₹14,179 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Mobile and other EMS operating profit",
-    "value": "INR 373 crores",
+    "value": "₹373 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Home appliances revenue",
-    "value": "INR 382 crores",
+    "value": "₹382 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Home appliances operating profit",
-    "value": "INR 32 crores",
+    "value": "₹32 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consumer electronics revenues",
-    "value": "INR 987 crores",
+    "metric": "Consumer electronics revenue",
+    "value": "₹987 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Consumer electronics operating profit",
-    "value": "INR 58 crores",
+    "value": "₹58 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Current quarter export number",
-    "value": "INR 1,100 crores",
+    "metric": "Export number",
+    "value": "₹1,100 Cr",
     "period": "Q1 FY27"
    },
    {
     "metric": "Smartphone shipment volumes",
     "value": "7.5 million",
     "period": "Q1 FY27"
-   },
-   {
-    "metric": "Telecom revenues expected for this fiscal",
-    "value": "INR 6,700 crores to INR 7,000 crores",
-    "period": "FY27"
    },
    {
     "metric": "Telecom operating margin",
@@ -78,63 +73,68 @@
   ],
   "segments": [
    {
-    "name": "Mobile and other EMS business",
-    "comment": "Experienced structured evolution from volume-led expansion to value-driven growth; strong revenue growth due to higher input cost realization."
+    "name": "Mobile and other EMS",
+    "comment": "Experienced structured evolution from volume-led expansion to value-driven growth with revenue of ₹14,179 Cr."
    },
    {
-    "name": "Home appliances",
-    "comment": "Delivered steady performance with INR 382 crores revenue."
+    "name": "Home Appliances",
+    "comment": "Generated revenue of ₹382 Cr and operating profit of ₹32 Cr."
    },
    {
     "name": "Lighting",
-    "comment": "JV with Signify delivers robust revenue growth backed by indoor lighting portfolio; export deliveries to start to largest retail chains in U.S. and Germany."
+    "comment": "Joint venture with Signify delivers robust revenue growth led by indoor lighting portfolio (bats and downlighters)."
    },
    {
-    "name": "Consumer electronics (LED TVs and refrigerators)",
-    "comment": "Industry demand remained soft in value and mid-range segments due to sharp input cost inflation and high memory prices."
+    "name": "Consumer Electronics",
+    "comment": "LED TVs and refrigerators revenue of ₹987 Cr with operating profit of ₹58 Cr; LED TV demand soft due to high memory prices."
    }
   ],
   "guidance": [
    {
-    "item": "Mobile volume growth quarter-on-quarter",
-    "target": "20% to 25%"
+    "item": "Mobile volume growth",
+    "target": "20% to 25% quarter-on-quarter growth"
    },
    {
-    "item": "Telecom revenue for the fiscal",
-    "target": "INR 6,700 crores to INR 7,000 crores"
+    "item": "Telecom vertical revenue",
+    "target": "₹6,700 Cr to ₹7,000 Cr for the current fiscal"
    }
   ],
   "launches": [
-   "Microwave backhaul radios for large global brand",
-   "Tablets in addition to laptops for existing customer in Noida facility",
-   "SSDs starting from Q3",
-   "Optical transceivers, small factor-form pluggable and BOSA via Gemtek JV",
-   "Launched almost 1,000 SKUs on the luminaire side"
+   "Microwave backhaul radios",
+   "Tablets for existing customer in Noida facility",
+   "Solid State Drives (SSD) starting Q3"
   ],
   "exits": [],
   "capex": "",
-  "orderBook": "Healthy order book in telecom and mobile verticals.",
-  "demand": "Temporary demand contraction seen across broader smartphone market by 10% to 12%; LED TV industry demand soft in value and mid-range segments due to high memory prices.",
-  "margins": "Temporary compression on account of expiry of Mobile PLI 1 and increased selling prices driven by elevated input costs and supply chain inflation; expected to restore from next fiscal '27, '28.",
-  "customers": [],
+  "orderBook": "Strong order book in telecom and mobile verticals.",
+  "demand": "Broad smartphone market saw a temporary demand contraction of 10% to 12%; LED TV industry demand remained soft in value and mid-range segments.",
+  "margins": "Temporary margin compression due to expiry of Mobile PLI 1 and higher input costs passed through selling prices; expect restoration from fiscal '27, '28.",
+  "customers": [
+   "Signify",
+   "Large global brand for microwave backhaul radios",
+   "High-end gaming notebook customer",
+   "Anchor customer in Noida"
+  ],
   "competitors": [],
   "suppliers": [],
   "partners": [
-   "Signify",
+   "Aditya Infotech Limited",
    "Gemtek",
    "Inventec Corporation",
+   "Signify",
    "Rexxam",
    "Longcheer"
   ],
   "risks": [
    "Elevated global memory and component prices",
    "Supply chain inflationary factors",
-   "Sunset of Mobile 1 incentives impacting short-term percentage profitability"
+   "Expiry of Mobile PLI 1"
   ],
   "themes": [
    "Component backward integration",
    "Export growth",
-   "PLI schemes"
+   "PLI schemes",
+   "China Plus One"
   ]
  }
 }

@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25993_AZAD_2023_2024_06092024164438.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25993_AZAD_2023_2024_06092024164438.pdf",
+ "note": {
+  "summary": "Azad Engineering Limited is a manufacturer of highly engineered, complex, life and mission-critical components for the global aerospace, defence, energy, and oil and gas sectors. For FY24, the company reported a standalone revenue from operations of ₹340.77 Cr and a profit after tax of ₹58.58 Cr, benefiting from operational efficiency and debt reduction through IPO proceeds.",
+  "business": "Specializing in highly engineered, complex, life and mission-critical components for the highly regulated global aerospace, defence, Oil & Gas and energy sectors.",
+  "plants": "Manufacturing competencies broadened by acquiring assets from Leo Primecomp Pvt.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹340.77 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹251.68 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹116.59 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹72.28 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹58.58 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8.47 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace & Defence",
+    "comment": "Components for business jet, commercial, defence, and training aircraft"
+   },
+   {
+    "name": "Energy, Oil & Gas",
+    "comment": "Upstream and midstream sub-systems including slips, flex shaft, drill bits, hatch cover, frame and bonnet"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Sold investment in Swastik Coaters Pvt Ltd and Rouland Chemicals Pvt Ltd, which ceased to be subsidiaries"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Adjusted EBITDA margin expanded to 34.2% in FY24; PAT margin improved to 17.19% in FY24",
+  "customers": [
+   "Business Jet Aircraft OEMs",
+   "Commercial aircraft OEMs",
+   "Defence aircraft OEMs",
+   "Training jet aircraft OEMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market Volatility: Fluctuations in global demand and supply chain disruptions can affect production schedules and revenue",
+   "Turnover rate for permanent employees and workers"
+  ],
+  "themes": [
+   "Capital Goods",
+   "Precision Manufacturing",
+   "Aerospace and Defence"
+  ]
+ }
+}

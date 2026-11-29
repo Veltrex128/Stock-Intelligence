@@ -10,7 +10,7 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_25619_DIXON_2023_2024_0309202420593.pdf": "2024-08-31_annual_4d32a5f9.json"
   },
   "fails": {},
-  "checked": "2026-11-29T18:36:24+00:00"
+  "checked": "2026-11-29T18:56:45+00:00"
  },
  "TRENT": {
   "seen": {
@@ -50,5 +50,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T18:48:29+00:00"
+ },
+ "AZAD": {
+  "seen": {
+   "seq:106860317": "2026-11-14_transcript_59d2b3ee.json",
+   "seq:106851345": "2026-11-06_presentation_cce7beee.json",
+   "seq:106743569": "2026-08-14_transcript_3c6c4b76.json",
+   "seq:106731995": "2026-08-07_presentation_86ae8ccb.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31803_AZAD_2025_2026_A_5826219_07092026212653.pdf": "2026-08-31_annual_6a78f42c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28933_AZAD_2024_2025_A_8907689_08092025182538.pdf": "2025-08-31_annual_c2a2d9bd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25993_AZAD_2023_2024_06092024164438.pdf": "2024-08-31_annual_100cf818.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T18:55:15+00:00"
  }
 }

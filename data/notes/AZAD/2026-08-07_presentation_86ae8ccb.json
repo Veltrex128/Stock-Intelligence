@@ -1,0 +1,95 @@
+{
+ "v": 3,
+ "key": "seq:106731995",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/AZAD2356_07082026183606_SEintimation.pdf",
+ "note": {
+  "summary": "Azad Engineering reported strong Q1 FY27 standalone results with revenue growing 26.8% YoY to ₹170.52 Cr and PAT increasing 21.2% YoY to ₹36.35 Cr. The company achieved a major milestone by delivering its first indigenous expandable turbojet engine to DRDO and the Ministry of Defence, marking its evolution into a propulsion systems player.",
+  "business": "Manufacturer of highly-engineered, complex, and mission- and life-critical components for global original equipment manufacturers in energy, oil & gas, and aerospace & defence industries.",
+  "plants": "Azad Centre of Excellence (CoE) in Tunki Bollaram, Hyderabad. Four dedicated lean manufacturing facilities inaugurated: GE Vernova (7,600 sq.m, April 2025), Mitsubishi Heavy Industries (7,200 sq.m, March 2025), Siemens Energy (7,200 sq.m, September 2025), and Baker Hughes (7,600 sq.m, April 2026).",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹170.52 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹64.07 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹36.35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹172.60 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹64.36 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹35.16 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy & Oil & Gas",
+    "comment": "Contributed ₹138.42 Cr (81.2% of revenue) in Q1 FY27, growing 26.7% YoY."
+   },
+   {
+    "name": "Aerospace & Defence",
+    "comment": "Contributed ₹28.69 Cr (16.8% of revenue) in Q1 FY27, growing 24.7% YoY."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term revenue growth",
+    "target": "Over 25%"
+   }
+  ],
+  "launches": [
+   "India's First Indigenous Expandable TurboJet Engine developed with GTRE, delivered to DRDO and Ministry of Defence"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand across energy, oil & gas, and aerospace & defence sectors supported by global long-term agreements.",
+  "margins": "Standalone EBITDA margin of 37.6% and PAT margin of 21.3% for Q1 FY27.",
+  "customers": [
+   "General Electric",
+   "GE Vernova",
+   "Mitsubishi Heavy Industries",
+   "Siemens Energy",
+   "Baker Hughes",
+   "Honeywell",
+   "MAN Energy Solutions",
+   "Eaton Aerospace",
+   "BHEL",
+   "Arabelle Solutions",
+   "GTRE",
+   "DRDO",
+   "Ministry of Defence"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Foreign currency volatility impacting other income"
+  ],
+  "themes": [
+   "Atmanirbhar Bharat / Indigenous Defense Manufacturing",
+   "Ascending the value chain to propulsion systems",
+   "Capacity expansion via dedicated lean manufacturing facilities"
+  ]
+ }
+}

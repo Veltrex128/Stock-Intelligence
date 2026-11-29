@@ -1,0 +1,126 @@
+{
+ "v": 3,
+ "key": "seq:106860317",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AZAD2356_14112026114039_Covering.pdf",
+ "note": {
+  "summary": "Azad reported its highest-ever quarterly standalone revenue of ₹187.8 Cr in Q2 FY27, up 31.6% YoY, driven by strong export demand and balanced growth across energy, oil and gas, and aerospace and defence segments. EBITDA grew 37.1% YoY to ₹70.4 Cr with margins expanding by 150 bps to 37.5%, while PAT stood at ₹30.8 Cr, impacted by lower treasury income, higher depreciation, and increased finance costs from recent capital investments.",
+  "business": "Manufacturer of highly engineered, critical precision forged and machined components for global OEMs in energy, oil and gas, and aerospace and defence industries.",
+  "plants": "GE Vernova facility inaugurated in September; total capital work in progress and fixed assets stand at ₹1,169 Cr.",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹187.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹70.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹30.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹358.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 EBITDA",
+    "value": "₹134.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹67.2 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹363.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹136.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹66.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Capitalized Assets",
+    "value": "₹251.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total Bank Borrowing",
+    "value": "₹536.4 Cr",
+    "period": "As of Sep 2026"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹423.8 Cr",
+    "period": "As of Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy, oil and gas",
+    "comment": "Grew 28.5% to ₹290 Cr for H1 (and ₹152 Cr in Q2), representing 81% of revenue, supported by global power generation demand."
+   },
+   {
+    "name": "Aerospace and defence",
+    "comment": "Grew 28.3% to ₹60.4 Cr for H1 (and ₹31.7 Cr in Q2), representing 17% of revenue."
+   },
+   {
+    "name": "Domestic",
+    "comment": "Grew over two and a half times to ₹43 Cr, representing 12% of business, helped by indigenization work with BHEL."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual revenue run rate by end of FY28",
+    "target": "Over ₹1,300 Cr"
+   },
+   {
+    "item": "Export share of sales",
+    "target": "About 85%"
+   },
+   {
+    "item": "Plant ramp-up timeline",
+    "target": "Fully ramped up by Q2 FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹139.3 Cr spent in H1 FY27, funded by QIP money and term loans/internal funds.",
+  "orderBook": "",
+  "demand": "Strong global demand for power generation and energy sectors, driving backlog and facility qualification.",
+  "margins": "Gross margin before depreciation at 45.2% in Q2 FY27; EBITDA margin expanded 150 bps YoY to 37.5%; PAT margin at 16.4%.",
+  "customers": [
+   "World-leading OEMs in energy, oil and gas, and aerospace",
+   "BHEL",
+   "GE Vernova"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Macroeconomic foreign exchange rate fluctuations",
+   "Lag between investment in capacity and revenue realization"
+  ],
+  "themes": [
+   "Export-led growth",
+   "Operating leverage",
+   "Capacity expansion"
+  ]
+ }
+}

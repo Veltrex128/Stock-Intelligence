@@ -1,128 +1,148 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106847469",
  "kind": "transcript",
  "q": "Q2 FY27",
  "filed": "2026-11-05",
  "url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
  "note": {
-  "summary": "Dixon reported strong growth in mobile and IT hardware verticals alongside capacity expansions, while home appliances faced temporary margin pressures from polymer prices and freight costs. The company is increasing its IT PLI capex commitment to INR 500 crores and planning significant investments in display and joint ventures.",
-  "business": "Electronics manufacturing services (EMS) provider for consumer durables, mobile phones, lighting, home appliances, and IT hardware in India.",
-  "plants": [
-   {
-    "plant": "Chennai facility",
-    "capacity": "Installed capacities for desktops and laptops (joint venture with Inventec)"
-   },
-   {
-    "plant": "Noida facility",
-    "capacity": "Tablets manufacturing under UP government scheme"
-   },
-   {
-    "plant": "Q Tech camera manufacturing plant",
-    "capacity": "Expanded from 80 million to 120 million units annually, targeting 180 to 190 million units annually by next fiscal"
-   }
-  ],
+  "summary": "Dixon reported robust growth driven by mobile manufacturing, IT hardware, and home appliances, despite margin pressures in washing machines and refrigerators due to polymer prices and forex movements. The company is ramping up export volumes for anchor customers and expanding capacities across mobile, camera, and IT hardware segments.",
+  "business": "Electronic manufacturing services (EMS) for consumer durables, lighting, mobile phones, home appliances, IT hardware, and components.",
+  "plants": "Q Tech camera manufacturing plant in India (capacity expanded to 120 million units annually, to be expanded to 180-190 million units by next fiscal); Chennai facility for IT hardware and desktops; Noida facility for tablets.",
   "numbers": [
    {
-    "metric": "Revenue",
-    "value": "20,093 crores",
-    "period": ""
-   },
-   {
     "metric": "Operating profit",
-    "value": "509 crores",
-    "period": ""
-   },
-   {
-    "metric": "Home Appliances Revenue",
-    "value": "586 crores",
+    "value": "₹509 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Home Appliances Operating Profit",
-    "value": "48 crores",
+    "metric": "Revenue",
+    "value": "₹20,093 Cr",
+    "period": "Not specified"
+   },
+   {
+    "metric": "Q Tech revenues",
+    "value": "₹2,160 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Home appliances revenue",
+    "value": "₹586 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Home appliances operating profit",
+    "value": "₹48 Cr",
     "period": "Q2 FY27"
    },
    {
     "metric": "Semi-automatic washing machine volume growth",
-    "value": "6.3 lakh units (27% growth)",
+    "value": "6.3 lakh units",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Fully automatic top loading washing machine volume",
-    "value": "1.3 lakh units (24% growth)",
+    "metric": "Semi-automatic washing machine volume H1 growth",
+    "value": "10.9 lakh units",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "FATL volume growth",
+    "value": "1.3 lakh units",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q Tech Revenue",
-    "value": "2,160 crores",
-    "period": "Q2"
+    "metric": "FATL volume H1 growth",
+    "value": "2.2 lakh units",
+    "period": "H1 FY27"
    },
    {
-    "metric": "FY volume target without Vivo",
+    "metric": "Washing machine EBITDA margin",
+    "value": "8.3%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash burn",
+    "value": "₹280 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Mobile volume target",
     "value": "33 to 34 million",
     "period": "FY27"
    },
    {
-    "metric": "Export numbers target",
+    "metric": "Export volume target",
     "value": "3.5 to 4 million",
     "period": "FY27"
    },
    {
-    "metric": "H1 Cash Burn",
-    "value": "INR 280 crores",
-    "period": "H1"
+    "metric": "Display business potential revenue",
+    "value": "₹6,000 Cr to ₹7,000 Cr",
+    "period": "Next couple of years"
    },
    {
     "metric": "H1 Capex",
-    "value": "INR 700 crores",
-    "period": "H1"
+    "value": "₹700 Cr",
+    "period": "H1 FY27"
    },
    {
-    "metric": "Full year Capex target",
-    "value": "INR 1,200 crores",
+    "metric": "H2 Capex expected",
+    "value": "₹500 Cr",
+    "period": "H2 FY27"
+   },
+   {
+    "metric": "Full year Capex expected",
+    "value": "₹1,200 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Display project investment",
+    "value": "₹300-350 Cr",
     "period": "FY27"
    }
   ],
   "segments": [
    {
-    "name": "Mobile Manufacturing",
-    "comment": "Key pillar of growth; scaling volumes and deepening relationships with global and Indian customers."
+    "name": "Mobile Phone Manufacturing",
+    "comment": "Key pillar of growth, scaling volumes and deepening relationships with global and Indian customers."
    },
    {
     "name": "Home Appliances",
-    "comment": "Profitability temporarily affected by polymer prices, freight costs, transit time, and forex movements; washing machine margins compressed to 8.3%."
+    "comment": "Revenue of ₹586 crore with ₹48 crore operating profit; margins temporarily impacted by polymer prices and forex."
    },
    {
     "name": "Lighting",
-    "comment": "Challenging operating environment with subdued demand and pricing pressures."
+    "comment": "Faced challenging operating environment with subdued demand and pricing pressures."
    },
    {
     "name": "IT Hardware",
-    "comment": "Witnessing significant growth; transitioning from hybrid category (INR 250 crore capex) to global category (INR 500 crore capex) under IT PLI 2."
+    "comment": "Significant growth driven by increasing volumes, strong order pipeline, and expansion into high-end gaming laptops."
    }
   ],
   "guidance": [
    {
-    "item": "Display business revenue potential",
-    "target": "INR 6,000 crores to INR 7,000 crores in next couple of years once ramped up"
+    "item": "IT hardware capex commitment",
+    "target": "₹500 Cr under IT PLI 2"
    },
    {
-    "item": "Full year capex",
-    "target": "INR 1,200 crores"
+    "item": "Display segment capex",
+    "target": "₹1,000 Cr"
+   },
+   {
+    "item": "Vivo JV expected capex",
+    "target": "₹300 Cr to ₹350 Cr"
    }
   ],
   "launches": [
-   "Exports of feature phones and smartphones for Transsion Group brands starting next fiscal",
-   "Production of desktops starting in Q3 in Chennai facility",
+   "Production of desktops starting in Q3 of current fiscal in Chennai facility",
    "Tablets under UP government scheme in Noida facility",
-   "High-end gaming laptops for a global brand"
+   "New manufacturing facility for 60/40 JV with Inventec Corporation"
   ],
   "exits": [],
-  "capex": "Transitioning from INR 250 crores to INR 500 crores under IT PLI 2; display segment capex of almost INR 1,000 crores; Vivo JV expected capex of INR 300 crores to INR 350 crores; total H1 capex INR 700 crores with full year expected at INR 1,200 crores.",
-  "orderBook": "Very healthy order book across categories, including a strong order pipeline in IT hardware and a large order for tablets under the UP government scheme.",
-  "demand": "Subdued demand and pricing pressures noted in the lighting industry and consumer demand weakness generally, though offset by strong volumes and outsourcing opportunities in home appliances and mobile segments.",
-  "margins": "Washing machine EBITDA margins compressed from 11% down to 8.3%. Overall margins expected to see an uptrend due to operating leverage and ECMS PLI benefits.",
+  "capex": "₹1,200 Cr expected for FY27 (₹700 Cr in H1 and ₹500 Cr expected in H2); ₹500 Cr for IT hardware under IT PLI 2; ₹1,000 Cr for display segment; ₹300-350 Cr for Vivo JV.",
+  "orderBook": "Very healthy order book in IT hardware category from all customers.",
+  "demand": "Subdued demand and pricing pressures in the lighting industry; consumer demand under pressure generally.",
+  "margins": "Washing machine and refrigerator margins compressed to 8.3% due to polymer prices, rising freight, and forex movement. Pressures expected to ease.",
   "customers": [
    "Transsion Group",
    "Vivo"
@@ -130,20 +150,21 @@
   "competitors": [],
   "suppliers": [],
   "partners": [
-   "Inventec Corporation"
+   "Inventec Corporation",
+   "Transsion Group"
   ],
   "risks": [
    "Fluctuations in polymer prices",
    "Rising freight costs and transit time",
    "Unfavorable foreign exchange movement",
    "Higher cost of key inputs",
-   "Weakness in consumer demand"
+   "Subdued consumer demand"
   ],
   "themes": [
-   "Exports ramp-up",
+   "Export ramp-up",
    "Capacity expansion",
-   "PLI scheme participation",
-   "Component localization"
+   "Component localization",
+   "PLI scheme benefits"
   ]
  }
 }

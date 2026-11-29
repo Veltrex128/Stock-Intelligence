@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28933_AZAD_2024_2025_A_8907689_08092025182538.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28933_AZAD_2024_2025_A_8907689_08092025182538.pdf",
+ "note": {
+  "summary": "Azad Engineering Limited reported a strong financial performance in FY25, with consolidated revenue reaching ₹457.35 Cr and robust growth driven by its Energy & Oil & Gas and Aerospace & Defence segments. The company expanded margins, strengthened its balance sheet, and raised long-term growth capital via a QIP to support ongoing capacity expansion.",
+  "business": "Critical precision supplier of compressor airfoils and specialized components to OEMs controlling roughly 75% of the global land-based turbine market, operating across Energy & Oil & Gas and Aerospace & Defence verticals.",
+  "plants": "7 plants and offices",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹457.35 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹340.77 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹164.57 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹88.53 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Energy & Oil & Gas",
+    "comment": "Accounted for ₹358.60 million (79% of total revenue), marking a 26% YoY increase."
+   },
+   {
+    "name": "Aerospace & Defence",
+    "comment": "Recorded revenues of ₹80.70 million, up 84.1% year-on-year, increasing its share to 17.9%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "~30%"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Swastik Coaters Pvt Ltd",
+   "Rouland Chemicals Pvt Ltd"
+  ],
+  "capex": "₹525 crore earmarked for capital expenditure on advanced machinery, equipment, and process automation from the capital raise.",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin of 36.3% in FY25",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market Volatility: Fluctuations in global demand and supply chain disruptions can affect production schedules and revenue."
+  ],
+  "themes": [
+   "Precision Engineering",
+   "Energy and Aerospace"
+  ]
+ }
+}

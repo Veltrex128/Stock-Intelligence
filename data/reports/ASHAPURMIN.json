@@ -1,0 +1,352 @@
+{
+ "symbol": "ASHAPURMIN",
+ "industry": "Metals & Mining",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991324716,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-16",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_16112026180838_TranscriptQ2FY27_SE.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_05112026201226_Revised_Outcome.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_32155_ASHAPURMIN_2025_2026_A_8250475_06102026125942.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-24",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_24082026131412_Transcript_FY_Q1_SE.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27868_ASHAPURMIN_2024_2025_A_4558448_29082025150341.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25861_ASHAPURMIN_2023_2024_0509202418115.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASHAPURMIN",
+  "name": "Ashapura Minechem Limited",
+  "sector": "Metals & Mining · Industrial Minerals",
+  "oneLiner": "Global multi-mineral solutions provider specializing in bauxite, bentonite, and specialty absorbent products for diverse industrial applications.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹1,063 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹138 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit Before Tax",
+    "value": "₹78 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹2,680 Cr",
+    "sub": "Consolidated"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹327 Cr",
+    "sub": "Consolidated"
+   }
+  ],
+  "model": {
+   "summary": "Ashapura Minechem operates as a global industrial mineral solutions provider with a dual focus on large-scale bauxite exports from Guinea and value-added mineral processing in India. The company leverages its proprietary port infrastructure to manage logistics, while diversifying into specialty chemicals and ceramics through JVs and associates. Profitability is currently sensitive to global freight rates, fuel costs, and geopolitical stability in mining regions.",
+   "howMoney": "Revenue is generated through the extraction and export of bauxite (Guinea), sale of processed bentonite and kaolin (India), and distribution of specialty absorbent and ceramic materials.",
+   "customers": "Global steel majors, oil refiners, foundry operators, automotive component manufacturers, and construction firms.",
+   "moat": "Integrated supply chain featuring captive mining operations in Guinea, proprietary port infrastructure (Boffa/GSM), and a diverse portfolio of industrial mineral derivatives."
+  },
+  "segments": [
+   {
+    "name": "Guinea Business",
+    "offerings": "Bauxite and Iron Ore",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Primary export-driven segment; impacted by monsoon and freight costs."
+   },
+   {
+    "name": "Bentonite and Allied Minerals",
+    "offerings": "Processed bentonite for foundry, iron ore pelletising, and pet litter",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "India-based business demonstrating steady operating performance."
+   },
+   {
+    "name": "Specialty Absorbent Solutions",
+    "offerings": "Bleaching clay",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Operated through 50% JV Ashapura Perfoclay Limited."
+   },
+   {
+    "name": "Advanced Ceramic Materials",
+    "offerings": "Calcined China Clay and Ground Calcium Carbonate",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Operated through 32% associate Orient Ceratech Limited."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Exploration",
+    "what": "Mineral identification",
+    "role": "in-house",
+    "players": "Ashapura Minechem"
+   },
+   {
+    "stage": "Mining",
+    "what": "Extraction of bauxite/bentonite",
+    "role": "in-house",
+    "players": "Ashapura Minechem (Guinea/India)"
+   },
+   {
+    "stage": "Processing",
+    "what": "Washing, refining, and value-addition",
+    "role": "in-house",
+    "players": "Ashapura Minechem"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Port handling and shipping",
+    "role": "in-house",
+    "players": "Boffa Port, GSM Jetty"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Global supply chain",
+    "role": "partner",
+    "players": "Global trading partners"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Industrial application",
+    "role": "not present",
+    "players": "Steel, Auto, Construction, Oil Refineries"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Local mining contractors",
+    "Fuel and energy providers"
+   ],
+   "customers": [
+    "ONGC",
+    "Global steel majors",
+    "Edible oil refiners",
+    "Foundries"
+   ],
+   "competitors": [
+    {
+     "name": "Global Bauxite Miners",
+     "note": "Competitors in Guinea and global markets"
+    },
+    {
+     "name": "Industrial Mineral Processors",
+     "note": "Regional bentonite and kaolin producers"
+    }
+   ],
+   "partners": [
+    "Ashapura Perfoclay Limited",
+    "Orient Ceratech Limited",
+    "Arkati Urja LLP"
+   ],
+   "regulators": [
+    "Government of Guinea",
+    "Ministry of Mines (India)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Logistics Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Guinea Infrastructure Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Value-Added Product Mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational Efficiency",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Volatility",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2556.0,
+    "ebitda": 664.6,
+    "pat": 281.7,
+    "ebitdaMargin": 26.0,
+    "highlights": [
+     "Significant turnaround from FY23",
+     "Driven by increased sales and operational efficiencies",
+     "Bauxite demand supported by EV and solar panel growth"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2739.0,
+    "ebitda": 445.0,
+    "pat": 296.0,
+    "ebitdaMargin": 16.2,
+    "highlights": [
+     "Commissioned ABB Boffa Port in Guinea",
+     "Expansion into renewable energy via solar power projects",
+     "Operating profit margin decline to 20% (as reported in FY25 notes)"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 5237.0,
+    "ebitda": 674.0,
+    "pat": 401.0,
+    "ebitdaMargin": 12.9,
+    "highlights": [
+     "Record financial performance",
+     "Massive scale-up in Guinea bauxite exports",
+     "Growth across domestic mineral verticals"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Domestic-focused mineral processing",
+    "to": "Global industrial mineral solutions provider with large-scale Guinea bauxite operations",
+    "why": "Strategic focus on securing and exporting bauxite to meet global demand, particularly from China."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "ABB Boffa Port",
+    "detail": "Infrastructure in Guinea to support mining activities with 25,000 tons daily loading capacity."
+   },
+   {
+    "fy": "FY27",
+    "item": "New products for coating industries",
+    "detail": "Expansion of value-added product portfolio in India."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Guinea Bauxite Operations",
+    "why": "Primary revenue driver and scale-up engine for the company."
+   },
+   {
+    "item": "Bentonite and Allied Minerals",
+    "why": "Steady operating performance in the India business."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Specialty Absorbent Solutions",
+    "why": "Lower EBITDA contribution relative to core mining operations."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Operational cost pressures",
+    "said": "Margins pressured by high freight, logistics, fuel, and raw material costs.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Infrastructure expansion",
+    "said": "Focus on GSM jetty completion and Boffa port capacity expansion.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Value-added product mix",
+    "said": "Increasing share of value-added products in India portfolio to drive future growth.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bauxite export volume (FY27)",
+    "target": "9 to 11 million tons",
+    "delivery": "pending"
+   },
+   {
+    "item": "Bauxite export volume (FY28)",
+    "target": "15 million tons",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹150 Cr to ₹170 Cr for India projects; ongoing port infrastructure investments.",
+   "balanceSheet": "Focus on working capital management and infrastructure funding.",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Ocean freight rates",
+    "why": "High impact on profitability and margin pressure."
+   },
+   {
+    "metric": "Guinea geopolitical stability",
+    "why": "Critical for continuity of bauxite mining and export operations."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical and country risk in Guinea",
+    "sev": "high"
+   },
+   {
+    "risk": "Freight rate and fuel cost volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Resource nationalism",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful scaling of Guinea infrastructure (GSM jetty) combined with a shift toward higher-margin value-added products in India could significantly expand EBITDA margins.",
+  "bear": "Persistent geopolitical instability in Guinea or a sharp downturn in Chinese bauxite demand could render the heavy investment in port infrastructure underutilized and erode profitability.",
+  "basis": "Built by an AI model from 6 filings (Q2 FY27 transcript, Q2 FY27 press release, Q1 FY27 transcript, FY26 annual report, FY25 annual report, FY24 annual report).",
+  "confidence": "high"
+ }
+}

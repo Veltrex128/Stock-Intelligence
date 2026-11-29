@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106848726",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_05112026201226_Revised_Outcome.pdf",
+ "note": {
+  "summary": "Ashapura Minechem reported a consolidated revenue of ₹1,063.4 Cr for Q2 FY27, representing an 11.6% increase year-on-year. Profitability was impacted by seasonal monsoon conditions in Guinea, elevated fuel costs, and higher freight expenses, leading to a 4.2% decline in Profit Before Tax.",
+  "business": "Multi-minerals solution provider engaged in the mining, processing, and distribution of minerals including bauxite, iron ore, bentonite, white performance materials, and specialty adsorbent solutions.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Income from Operations",
+    "value": "₹1,063.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹137.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹77.8 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Income from Operations",
+    "value": "₹2,679.5 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹326.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹207.8 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bauxite and Iron Ore (Guinea Business)",
+    "comment": "Performance impacted by seasonal monsoon conditions and higher freight costs."
+   },
+   {
+    "name": "Bentonite and Allied Minerals, White Performance Materials and Others",
+    "comment": "India-based business demonstrating steady operating performance."
+   },
+   {
+    "name": "Specialty Adsorbent Solutions",
+    "comment": "Operated through Ashapura Perfoclay Limited (50% JV)."
+   },
+   {
+    "name": "Advanced Ceramic Materials",
+    "comment": "Operated through Orient Ceratech Limited (32.07% Associate)."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "null",
+  "margins": "Margins pressured by elevated fuel costs, marine logistics, and input costs due to geopolitical situations.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ashapura Perfoclay Limited",
+   "Orient Ceratech Limited"
+  ],
+  "risks": [
+   "Seasonal monsoon conditions",
+   "Geopolitical situation affecting fuel and logistics costs",
+   "Fluctuations in ocean freight rates"
+  ],
+  "themes": [
+   "Multi-mineral solution provider",
+   "Guinea bauxite operations",
+   "Operational cost pressures"
+  ]
+ }
+}

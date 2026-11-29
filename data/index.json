@@ -2219,6 +2219,43 @@
   "file": "ASAHIINDIA"
  },
  {
+  "symbol": "ASHAPURMIN",
+  "industry": "Metals & Mining",
+  "name": "Ashapura Minechem Limited",
+  "oneLiner": "Global multi-mineral solutions provider specializing in bauxite, bentonite, and specialty absorbent products for diverse industrial applications.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Logistics Cost Pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Guinea Infrastructure Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Value-Added Product Mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational Efficiency",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity Price Volatility",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795991324716,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASHAPURMIN"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_32155_ASHAPURMIN_2025_2026_A_8250475_06102026125942.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_32155_ASHAPURMIN_2025_2026_A_8250475_06102026125942.pdf",
+ "note": {
+  "summary": "Ashapura Minechem Limited is a global industrial mineral solutions provider with significant operations in bentonite and bauxite. The company achieved record financial performance in FY2026, driven by a massive scale-up in bauxite exports from Guinea and growth across its domestic mineral verticals.",
+  "business": "The company is engaged in mining, processing, and marketing industrial minerals including bentonite, bauxite, kaolin, and specialty derivatives for sectors like foundry, steel, oil refining, and construction.",
+  "plants": "Kutch, Gujarat (Bentonite reserves 60+ million tonnes); Kaolin processing capacity of 108,000 TPA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,237 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,739 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹674 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹445 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹401 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹296 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Functional Minerals (IFM) - Bentonite",
+    "comment": "Full range of processed bentonite for foundry, iron ore pelletising, civil engineering, pet litter, and animal feed."
+   },
+   {
+    "name": "White Performance Minerals - Kaolin",
+    "comment": "Produces Calcined China Clay (CCC) and Ground Calcium Carbonate (GCC) for paint, coatings, inks, paper, and construction."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Investments towards port expansion, mining infrastructure, and working capital.",
+  "orderBook": "",
+  "demand": "Strong demand from India's auto component, cast iron/ductile iron pipe production, heavy engineering, and housing construction (PM Awas Yojana).",
+  "margins": "EBITDA margin 12.9% in FY26 vs 16.3% in FY25.",
+  "customers": [
+   "ONGC",
+   "Global steel majors",
+   "Edible oil refiners",
+   "Foundries",
+   "Construction companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ashapura Perfoclay Limited (Joint Venture)"
+  ],
+  "risks": [
+   "Commodity price volatility (bauxite/bentonite)",
+   "Geopolitical and country risk in Guinea",
+   "Resource nationalism",
+   "Elevated ocean freight and fuel costs"
+  ],
+  "themes": [
+   "Global mineral trade",
+   "ESG-related risks",
+   "Operational leverage",
+   "Supply chain resilience"
+  ]
+ }
+}

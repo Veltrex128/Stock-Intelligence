@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25861_ASHAPURMIN_2023_2024_0509202418115.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25861_ASHAPURMIN_2023_2024_0509202418115.pdf",
+ "note": {
+  "summary": "Ashapura Minechem is a mining and metals company focused on bauxite operations and mineral processing. The company reported a significant turnaround in FY24, driven by increased sales and operational efficiencies.",
+  "business": "The company is engaged in the mining, processing, and distribution of minerals, with a primary focus on bauxite operations and various industrial minerals.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,556 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,804.3 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹281.7 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹-56.8 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹664.6 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹-198.5 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bauxite",
+    "comment": "Operations benefit from the growing utilization of aluminium in electric vehicles and solar panels."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Driven by global initiatives to reduce carbon emissions and the use of aluminium in EVs and solar panels.",
+  "margins": "Operating Profit Margin of 26% in FY24 compared to -11% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Economic and geopolitical risks affecting resource demand and commodity prices",
+   "GHG emissions from mining and smelting",
+   "Air quality and environmental contamination risks"
+  ],
+  "themes": [
+   "Sustainability",
+   "ESG",
+   "Operational Efficiency"
+  ]
+ }
+}

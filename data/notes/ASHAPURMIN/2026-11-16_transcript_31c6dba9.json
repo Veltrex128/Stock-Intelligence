@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106862603",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-16",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_16112026180838_TranscriptQ2FY27_SE.pdf",
+ "note": {
+  "summary": "Ashapura Minechem reported a 12% year-on-year revenue growth for Q2 FY27, though profitability faced pressure from high freight and logistics costs. The company is focused on expanding its Guinea bauxite operations and increasing the share of value-added products in its India portfolio to drive future growth.",
+  "business": "Metals and mining company specializing in bauxite, bentonite, allied minerals, specialty absorbent solutions, and advanced ceramic materials.",
+  "plants": "Guinea operations (Boffa and Houda mines), GSM jetty (expected completion March 2027), total port capacity 18 MTPA.",
+  "numbers": [
+   {
+    "metric": "Consolidated Income from Operations (Q2 FY27)",
+    "value": "₹1,063 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA (Q2 FY27)",
+    "value": "₹138 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Profit Before Tax (Q2 FY27)",
+    "value": "₹78 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Income from Operations (H1 FY27)",
+    "value": "₹2,680 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA (H1 FY27)",
+    "value": "₹327 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Guinea Business",
+    "comment": "Turnover of ₹783 Cr, EBITDA of ₹109 Cr."
+   },
+   {
+    "name": "Bentonite and Allied Minerals / White Performance Material",
+    "comment": "Turnover of ₹280 Cr, EBITDA of ₹29 Cr."
+   },
+   {
+    "name": "Specialty Absorbent Solutions",
+    "comment": "Turnover of ₹115 Cr, EBITDA of ₹13 Cr (50% JV)."
+   },
+   {
+    "name": "Advanced Ceramic Materials",
+    "comment": "Turnover of ₹127 Cr, EBITDA of ₹13 Cr (32% associate)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bauxite exports (FY28)",
+    "target": "15 million tons"
+   }
+  ],
+  "launches": [
+   "New products for coating industries"
+  ],
+  "exits": [],
+  "capex": "₹150 Cr to ₹170 Cr across various India projects.",
+  "orderBook": null,
+  "demand": "Expects significant improvement in dispatch volume as monsoon impact eases; customer sentiment remains positive despite alumina industry headwinds.",
+  "margins": "Under pressure due to high freight, logistics, and raw material costs; company is attempting to pass on costs to customers.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical developments",
+   "Freight rate volatility",
+   "High logistics costs",
+   "Raw material cost inflation"
+  ],
+  "themes": [
+   "Operational efficiency",
+   "Value-added product mix",
+   "Infrastructure expansion",
+   "Cost optimization"
+  ]
+ }
+}

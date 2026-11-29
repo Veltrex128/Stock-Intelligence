@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27868_ASHAPURMIN_2024_2025_A_4558448_29082025150341.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27868_ASHAPURMIN_2024_2025_A_4558448_29082025150341.pdf",
+ "note": {
+  "summary": "Ashapura Minechem is a mining and minerals company focused on bauxite operations and renewable energy initiatives. The company has expanded its export capabilities by commissioning the ABB Boffa Port in Guinea to support its mining activities.",
+  "business": "The company is engaged in mining, processing, and distribution of minerals, specifically bauxite, and is expanding into renewable energy through solar power projects.",
+  "plants": "ABB Boffa Port in Guinea (daily loading capacity 25,000 tons); Boffa Mines (Guinea); 9 MW solar power plant (via Arkati Urja LLP).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bauxite",
+    "comment": "Driven by demand from China and global carbon reduction initiatives."
+   },
+   {
+    "name": "Renewable Energy",
+    "comment": "Generation, sale, and distribution of solar and wind power."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Company growth",
+    "target": "Growth across all business verticals"
+   }
+  ],
+  "launches": [
+   "ABB Boffa Port in Guinea"
+  ],
+  "exits": [],
+  "capex": "Commissioned the ABB Boffa Port in Guinea.",
+  "orderBook": "",
+  "demand": "Steady and rising demand from China for bauxite; demand from infrastructure, renewable energy, and automobile sectors.",
+  "margins": "Operating Profit Margin: 20% (FY25) vs 26% (FY24); Net Profit Margin: 23% (FY25) vs 28% (FY24).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Arkati Urja LLP"
+  ],
+  "risks": [
+   "Global economic slowdown",
+   "Geopolitical tensions",
+   "Trade policies and tariffs",
+   "GHG emissions from mining",
+   "Air quality impacts"
+  ],
+  "themes": [
+   "Renewable Energy",
+   "Export Infrastructure",
+   "Global Trade Uncertainty"
+  ]
+ }
+}

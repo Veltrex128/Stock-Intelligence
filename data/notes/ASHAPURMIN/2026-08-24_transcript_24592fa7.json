@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106754085",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-24",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHAPURMIN_24082026131412_Transcript_FY_Q1_SE.pdf",
+ "note": {
+  "summary": "Ashapura Minechem reported a 19.2% year-on-year revenue growth in Q1 FY27, though EBITDA margins were pressured by elevated fuel, freight, and raw material costs. The company is focusing on operational efficiency and infrastructure expansion in Guinea to support long-term growth while navigating geopolitical headwinds.",
+  "business": "Metals and mining company specializing in bauxite, bentonite, white performance minerals, bleaching clay, and advanced ceramic materials.",
+  "plants": "Boffa port (8 million tons/annum), GSM port (6 million tons/annum, expanding to 10 million tons/annum by Q4 FY27), bauxite washing plant (20,000 tons/day).",
+  "numbers": [
+   {
+    "metric": "Consolidated income from operations",
+    "value": "₹1,616 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹188.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "11.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹130.03 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Earnings per share",
+    "value": "₹12.07",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Guinea business turnover",
+    "value": "₹1,360 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Guinea business EBITDA",
+    "value": "₹163 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bentonite and allied minerals",
+    "comment": "Wholly owned business performing well in India."
+   },
+   {
+    "name": "White performance minerals",
+    "comment": "Wholly owned business performing well in India."
+   },
+   {
+    "name": "Specialty absorbent solutions",
+    "comment": "Bleaching clay business operated through 50% joint venture Ashapura Perfoclay Limited."
+   },
+   {
+    "name": "Advanced ceramic materials",
+    "comment": "Operated through 32% investment in Orient Ceratech Limited."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bauxite export volume",
+    "target": "9 to 11 million tons"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹200 Cr",
+  "orderBook": "",
+  "demand": "Stable underlying demand with potential for improvement as geopolitical conditions stabilize; China inventory normalization expected to improve market prices.",
+  "margins": "Short-term pressure due to higher fuel, marine logistics, and input costs; margins expected to remain near current levels in the near term.",
+  "customers": [
+   "Middle East",
+   "Europe"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ashapura Perfoclay Limited",
+   "Orient Ceratech Limited"
+  ],
+  "risks": [
+   "Geopolitical environment",
+   "High fuel and freight costs",
+   "Raw material price volatility",
+   "Potential bauxite export quota system in Guinea"
+  ],
+  "themes": [
+   "Logistics optimization",
+   "Infrastructure expansion",
+   "Sustainability",
+   "Value-added product development"
+  ]
+ }
+}

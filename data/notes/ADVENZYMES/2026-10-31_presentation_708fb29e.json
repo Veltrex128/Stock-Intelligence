@@ -1,0 +1,155 @@
+{
+ "v": 3,
+ "key": "seq:106838118",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/AETL_31102026153231_IntimationIP.pdf",
+ "note": {
+  "summary": "Advanced Enzymes reported a consolidated revenue of ₹406.2 Cr for H1 FY27, representing a 10% growth year-on-year compared to ₹370.4 Cr in H1 FY26. Consolidated PAT for H1 FY27 stood at ₹89.7 Cr, while Q2 FY27 revenue from operations reached ₹214.5 Cr with a PAT of ₹51.2 Cr.",
+  "business": "Advanced Enzymes is a research-driven company with global leadership in the manufacturing of enzymes and probiotics, providing eco-safe solutions to industries such as human healthcare and nutrition, animal nutrition, baking, fruit & vegetable processing, brewing & malting, grain processing, protein modification, dairy processing, speciality applications, and textile processing.",
+  "plants": "Nashik - 422 113, Maharashtra, India",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹406.2 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Revenue",
+    "value": "₹370.4 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹125 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBITDA",
+    "value": "₹116.5 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹89.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 PAT",
+    "value": "₹85.2 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹214.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Revenue",
+    "value": "₹184.5 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹51.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 PAT",
+    "value": "₹44.7 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "FY26 Revenue",
+    "value": "₹745.8 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 Revenue",
+    "value": "₹636.9 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY26 EBITDA",
+    "value": "₹229.1 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 EBITDA",
+    "value": "₹194.4 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY26 PAT",
+    "value": "₹173.6 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 PAT",
+    "value": "₹134.0 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Human Healthcare",
+    "comment": "Grew by 15% in FY26"
+   },
+   {
+    "name": "Animal Healthcare",
+    "comment": "Grew by 25% in FY26"
+   },
+   {
+    "name": "Bio Processing",
+    "comment": "Grew by 16% in FY26"
+   },
+   {
+    "name": "Specialized Manufacturing",
+    "comment": "Grew by 23% in FY26; contributed about 11% to total revenue in Q2 FY27, growing 25% y-o-y to ₹23.1 Cr"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [
+   "Anthem Biosciences",
+   "Novonesis",
+   "DSM",
+   "Archer Daniel Midland",
+   "Danone",
+   "Yakult",
+   "Sabinsa",
+   "Kerry",
+   "Lallemand",
+   "Unique Biotech",
+   "Codexis",
+   "Cambrex",
+   "Sigma-Aldrich",
+   "Lonza",
+   "Biosyntia",
+   "BASF SE",
+   "Amano Enzymes",
+   "Kemin",
+   "Novus",
+   "Alltech",
+   "Cargill",
+   "Biomin",
+   "DuPont"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Enzymes",
+   "Probiotics",
+   "Healthcare",
+   "Nutrition"
+  ]
+ }
+}

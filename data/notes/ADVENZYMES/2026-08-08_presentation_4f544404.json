@@ -1,0 +1,121 @@
+{
+ "v": 3,
+ "key": "seq:106733335",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-08",
+ "url": "https://nsearchives.nseindia.in/corporate/AETL_08082026172256_IntimationIP.pdf",
+ "note": {
+  "summary": "Advanced Enzymes reported a consolidated revenue of ₹189.8 Cr for Q1 FY27, representing a 2% growth year-on-year. EBITDA for the quarter stood at ₹51.0 Cr with an EBITDA margin of 27%, while PAT was ₹38.6 Cr with a PAT margin of 20%.",
+  "business": "Advanced Enzymes is a research-driven company with global leadership in the manufacturing of enzymes and probiotics, providing eco-safe solutions to industries such as human healthcare and nutrition, animal nutrition, baking, fruit & vegetable processing, brewing & malting, grain processing, protein modification, dairy processing, speciality applications, and textile processing.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue",
+    "value": "₹189.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Revenue",
+    "value": "₹185.9 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹51.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 EBITDA",
+    "value": "₹56.4 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 PAT",
+    "value": "₹38.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 PAT",
+    "value": "₹40.4 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Human Nutrition Revenue",
+    "value": "₹113.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Human Nutrition Revenue",
+    "value": "₹122.1 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Animal Nutrition Revenue",
+    "value": "₹25.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Animal Nutrition Revenue",
+    "value": "₹26.0 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Industrial Bio-Processing Revenue",
+    "value": "₹30.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Industrial Bio-Processing Revenue",
+    "value": "₹23.6 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Specialized Manufacturing Revenue",
+    "value": "₹20.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Specialized Manufacturing Revenue",
+    "value": "₹14.2 Cr",
+    "period": "Q1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Human Nutrition",
+    "comment": "Contributed around 60% of total revenue from operations; de-grew by 7% y-o-y to ₹113.9 Cr in Q1 FY27."
+   },
+   {
+    "name": "Animal Nutrition",
+    "comment": "Contributed around 13% of total revenue from operations; de-grew by 3% y-o-y to ₹25.2 Cr in Q1 FY27."
+   },
+   {
+    "name": "Industrial Bio-Processing",
+    "comment": "Contributed around 16% of total revenue from operations; grew by 30% y-o-y to ₹30.6 Cr in Q1 FY27. Food business grew 51% to ₹26.3 Cr, non-food business de-grew 30% to ₹4.3 Cr."
+   },
+   {
+    "name": "Specialized Manufacturing",
+    "comment": "Contributed about 11% of total revenue from operations; grew by 41% y-o-y to ₹20.0 Cr in Q1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin 27% and PAT margin 20% in Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Enzymes and Probiotics",
+   "Human Healthcare and Nutrition",
+   "Animal Nutrition",
+   "Industrial Bio-Processing"
+  ]
+ }
+}

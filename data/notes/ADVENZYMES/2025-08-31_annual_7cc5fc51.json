@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26711_ADVENZYMES_2024_2025_A_03072025193303.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26711_ADVENZYMES_2024_2025_A_03072025193303.pdf",
+ "note": {
+  "summary": "Advanced Enzyme Technologies Limited reported a consolidated revenue from operations of ₹637 Cr for FY25, alongside an EBITDA of ₹194 Cr and a profit after tax of ₹134 Cr. The company focuses on building its business in Human Nutrition, Animal Nutrition, and Bio-Processing through enzyme and probiotic portfolios.",
+  "business": "The company engages in the research, development, manufacturing, and marketing of enzymes and probiotics used across Human Nutrition, Animal Nutrition, and Bio-Processing sectors.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹637 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹624 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹194 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹205 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹134 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹137 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Human Nutrition",
+    "comment": "Focus on building business via enzymes and probiotics portfolio"
+   },
+   {
+    "name": "Animal Nutrition",
+    "comment": "Focus on building business via enzymes and probiotics portfolio"
+   },
+   {
+    "name": "Bio-Processing",
+    "comment": "Focus on building business via enzymes and probiotics portfolio"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "potential risks and uncertainties in a rapidly evolving business environment"
+  ],
+  "themes": [
+   "Enzyme technology",
+   "Human Nutrition",
+   "Animal Nutrition",
+   "Bio-Processing"
+  ]
+ }
+}

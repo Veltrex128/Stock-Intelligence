@@ -1,0 +1,357 @@
+{
+ "symbol": "ADVENZYMES",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982471332,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/AETL_05112026183507_Intimation.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/AETL_31102026153231_IntimationIP.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29655_ADVENZYMES_2025_2026_A_17554597_08072026162711.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-18",
+   "url": "https://nsearchives.nseindia.in/corporate/AETL_18082026175926_Intimation18082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-08",
+   "url": "https://nsearchives.nseindia.in/corporate/AETL_08082026172256_IntimationIP.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26711_ADVENZYMES_2024_2025_A_03072025193303.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24250_ADVENZYMES_2023_2024_0107202416276.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ADVENZYMES",
+  "name": "Advanced Enzyme Technologies Limited",
+  "sector": "Healthcare · Specialty Chemicals / Enzymes",
+  "oneLiner": "Global leader in research, development, and manufacturing of enzymes and probiotics, offering eco-safe and green chemistry solutions across diverse industries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹214.5 Cr",
+    "sub": "16% YoY growth"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹72.1 Cr",
+    "sub": "20% YoY growth"
+   },
+   {
+    "label": "Q2 FY27 EBITDA Margin",
+    "value": "34%",
+    "sub": "Driven by operational efficiencies"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹51.2 Cr",
+    "sub": "Net profit for the quarter"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹406.2 Cr",
+    "sub": "10% YoY growth"
+   }
+  ],
+  "model": {
+   "summary": "Advanced Enzyme Technologies specializes in the research, development, and manufacturing of eco-safe enzymes and probiotics as alternatives to conventional chemistry. The company operates robust manufacturing facilities in India and the United States, servicing diverse sectors including human healthcare, animal nutrition, bio-processing, and specialized manufacturing. Revenue is generated through direct sales of proprietary enzyme formulations and specialized products globally.",
+   "howMoney": "By manufacturing and selling enzymes, probiotics, and specialized bioprocessing products across four key operating segments: Human Healthcare, Animal Healthcare, Bio-Processing, and Specialized Manufacturing.",
+   "customers": "Global pharmaceutical companies, human nutrition and B2C brands, animal feed manufacturers, food and beverage processors, and industrial bio-processing companies across domestic and international markets including the USA.",
+   "moat": "Global leadership in enzyme manufacturing with deep research-driven capabilities, proprietary technology, specialized manufacturing infrastructure across India and the US, and a diverse eco-safe product portfolio serving niche applications."
+  },
+  "segments": [
+   {
+    "name": "Human Healthcare",
+    "offerings": "Enzymes and probiotics for human healthcare, nutrition, pharma APIs, and B2C wellness products",
+    "sharePct": 60,
+    "trend": "up",
+    "note": "Revenues stood at ₹128.5 Cr in Q2 FY27, reflecting 6% YoY growth."
+   },
+   {
+    "name": "Animal Healthcare",
+    "offerings": "Enzymes and probiotics for animal nutrition and feed applications",
+    "sharePct": 12,
+    "trend": "up",
+    "note": "Revenues stood at ₹26.5 Cr in Q2 FY27, registering 37% YoY growth."
+   },
+   {
+    "name": "Bio-Processing",
+    "offerings": "Enzymes for baking, fruit & vegetable processing, brewing & malting, grain processing, protein modification, dairy processing, and textile processing",
+    "sharePct": 17,
+    "trend": "up",
+    "note": "Revenues reported at ₹36.5 Cr in Q2 FY27, delivering 43% YoY growth."
+   },
+   {
+    "name": "Specialized Manufacturing",
+    "offerings": "Specialized manufacturing products and bioprocessing applications",
+    "sharePct": 11,
+    "trend": "up",
+    "note": "Revenues reported at ₹23.1 Cr in Q2 FY27, registering 25% YoY growth."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procurement of raw materials for fermentation and enzyme production",
+    "role": "in-house",
+    "players": "Global and domestic raw material suppliers"
+   },
+   {
+    "stage": "Research & Development",
+    "what": "Strain discovery, enzyme engineering, and formulation development",
+    "role": "in-house",
+    "players": "Advanced Enzymes R&D teams and subsidiaries like Evoxx"
+   },
+   {
+    "stage": "Fermentation & Manufacturing",
+    "what": "Production of enzymes and probiotics across specialized facilities",
+    "role": "in-house",
+    "players": "MIDC Malegaon Sinnar (Nashik) plant, SciTech facility, JC Biotech, and US facilities"
+   },
+   {
+    "stage": "Formulation & Quality Control",
+    "what": "Blending, standardizing, and testing enzyme activity and safety",
+    "role": "in-house",
+    "players": "Advanced Enzyme Technologies quality control labs"
+   },
+   {
+    "stage": "Distribution & Marketing",
+    "what": "Global supply chain management and marketing of finished products",
+    "role": "in-house",
+    "players": "Company distribution network across India, USA, and international markets"
+   },
+   {
+    "stage": "End Customer Application",
+    "what": "Formulating enzymes into final consumer goods, pharmaceuticals, and industrial processes",
+    "role": "outsourced",
+    "players": "Pharma companies, food/beverage processors, animal feed producers, and B2C brands"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Power and fuel providers",
+    "Raw material providers"
+   ],
+   "customers": [
+    "Pharma API and formulation companies",
+    "Human nutrition and B2C brands in USA",
+    "Animal feed manufacturers",
+    "Food and beverage processors"
+   ],
+   "competitors": [
+    {
+     "name": "Novonesis",
+     "note": "Global enzyme and microbial biosolutions leader"
+    },
+    {
+     "name": "Anthem Biosciences",
+     "note": "Contract research and manufacturing"
+    },
+    {
+     "name": "Amano Enzymes",
+     "note": "Specialty enzyme manufacturer"
+    },
+    {
+     "name": "Sabinsa",
+     "note": "Nutraceutical and probiotic producer"
+    },
+    {
+     "name": "Unique Biotech",
+     "note": "Probiotic strain manufacturer"
+    }
+   ],
+   "partners": [
+    "Subsidiaries including JC Biotech, SciTech, and Evoxx"
+   ],
+   "regulators": [
+    "National and international food and pharma regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Green Chemistry",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational Efficiencies",
+    "kind": "pos"
+   },
+   {
+    "t": "Elevated Input Costs",
+    "kind": "neg"
+   },
+   {
+    "t": "Global Energy Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Enzymes and Probiotics",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Trade Exposure",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 624.0,
+    "ebitda": 205.0,
+    "pat": 137.0,
+    "ebitdaMargin": 32.9,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹623.87 Cr compared to ₹540.64 Cr in FY23",
+     "EBITDA stood at ₹204.50 Cr",
+     "Profit after tax recorded at ₹137.00 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 636.9,
+    "ebitda": 194.4,
+    "pat": 134.0,
+    "ebitdaMargin": 30.5,
+    "highlights": [
+     "Consolidated revenue from operations grew to ₹636.9 Cr",
+     "EBITDA moderated to ₹194.4 Cr",
+     "Profit after tax was ₹134.0 Cr"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 745.8,
+    "ebitda": 229.1,
+    "pat": 173.6,
+    "ebitdaMargin": 30.7,
+    "highlights": [
+     "Consolidated revenue from operations accelerated to ₹745.8 Cr driven by domestic and international markets",
+     "Consolidated EBITDA reached ₹229.1 Cr",
+     "PAT rose to ₹173.6 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Lower revenue scale in FY24 (₹623.87 Cr)",
+    "to": "Higher revenue scale in FY26 (₹745.8 Cr)",
+    "why": "Driven by growth across human healthcare, animal healthcare, bio-processing, and specialized manufacturing sectors in both domestic and international markets."
+   }
+  ],
+  "launched": [],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Specialized Manufacturing & Bio-Processing",
+    "why": "Delivered robust year-on-year growth rates such as 43% Y-o-Y in Bio-Processing and 25% Y-o-Y in Specialized Manufacturing during Q2 FY27."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Pharma API business in Human Healthcare",
+    "why": "Experienced lower sales contributing to a 7% YoY decline in Human Healthcare revenue during Q1 FY27."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Operational efficiencies",
+    "said": "Driven EBITDA margin up to 34% in Q2 FY27 despite elevated input costs.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Subsidiary acquisition and buyback",
+    "said": "Board approved a share buyback of ₹69.7 Cr and the acquisition of the remaining 4.28% stake in subsidiary JC Biotech for ₹8.0 Cr.",
+    "status": "new"
+   },
+   {
+    "theme": "Elevated input costs",
+    "said": "Global energy disruption drove elevated power, fuel, and raw material costs affecting margins temporarily.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Sales growth",
+    "target": "10% to 13%",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "30% to 32%",
+    "delivery": "pending"
+   },
+   {
+    "item": "U.S. growth",
+    "target": "8-10%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹123 crores including R&D and maintenance capex for Q2 FY27; ₹20 Cr earmarked for normal capex in Q1 FY27",
+   "balanceSheet": "Maintained robust operations with subsidiary buyback and share buyback allocations",
+   "dividends": "",
+   "mna": "Acquisition of remaining 4.28% stake in subsidiary JC Biotech for ₹8.0 Cr"
+  },
+  "watch": [
+   {
+    "metric": "EBITDA margin trajectory",
+    "why": "To monitor recovery back to normal 30-32% levels amid fluctuating energy and input costs."
+   },
+   {
+    "metric": "Human Healthcare segment performance",
+    "why": "To track recovery in the Pharma API business alongside U.S. B2C growth."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Elevated input costs like power, fuel, and raw materials due to global energy disruption",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical & Trade Exposure to shifting global trade policies, tariffs, and uncertainties",
+    "sev": "med"
+   },
+   {
+    "risk": "Intensifying competition and pricing pressures across key markets and product categories",
+    "sev": "med"
+   }
+  ],
+  "bull": "Advanced Enzymes has demonstrated solid revenue and profit expansion over the past three fiscal years (reaching ₹745.8 Cr revenue and ₹173.6 Cr PAT in FY26), supported by global leadership in enzymes and probiotics. Diversification across Human Healthcare, Animal Healthcare, Bio-Processing, and Specialized Manufacturing provides multiple growth engines, while capacity utilization around 70-75% leaves room for operational leverage.",
+  "bear": "Margins remain vulnerable to global energy disruptions, driving up power, fuel, and raw material costs. Certain segments like Pharma API within Human Healthcare face periodic headwinds and lower realizations, while intense global competition from players like Novonesis could exert pricing pressure.",
+  "basis": "This report was built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "v": 3,
+ "key": "seq:106748581",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-18",
+ "url": "https://nsearchives.nseindia.in/corporate/AETL_18082026175926_Intimation18082026.pdf",
+ "note": {
+  "summary": "Advenzymes reported Q1 FY27 revenue of ₹189.8 Cr, registering a 2% YoY growth, while EBITDA came in at ₹51.0 Cr with a margin of 27%. Management highlighted that margins moderated due to lower top-line realization, elevated power and fuel costs from global energy disruption, and a temporary sales mix shift. The board approved a share buyback of ₹69.7 Cr and the acquisition of the remaining 4.28% stake in subsidiary JC Biotech for ₹8.0 Cr to make it a wholly-owned subsidiary.",
+  "business": "Manufacturer of enzymes, probiotics, and bioprocessing products operating across Human Healthcare, Animal Healthcare, Bioprocessing, and Specialized Manufacturing segments.",
+  "plants": "Capacity utilization is close to 70-75%.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹189.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹51.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "27%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹38.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "20%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Human Healthcare Revenue",
+    "value": "₹113.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Animal Healthcare Revenue",
+    "value": "₹25.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bioprocessing Revenue",
+    "value": "₹30.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Specialized Manufacturing Revenue",
+    "value": "₹20.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "JC Biotech Revenue",
+    "value": "₹19.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "JC Biotech EBITDA",
+    "value": "₹2.6 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "JC Biotech PAT",
+    "value": "₹1.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Evoxx Sales",
+    "value": "₹7.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Evoxx EBITDA",
+    "value": "-₹1.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Evoxx PAT",
+    "value": "-₹1.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SciTech Revenue",
+    "value": "₹20.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SciTech EBITDA",
+    "value": "₹3.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "SciTech PAT",
+    "value": "₹1.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Buyback size",
+    "value": "₹69.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "JC Biotech stake acquisition consideration",
+    "value": "₹8.0 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Human Healthcare",
+    "comment": "Revenues stood at ₹113.9 Cr, down 7% YoY, contributing 60% of total revenue. Decline attributed to lower sales in the Pharma API business, though B2C revenue improved in USA."
+   },
+   {
+    "name": "Animal Healthcare",
+    "comment": "Revenue stood at ₹25.2 Cr, down 3% YoY, contributing 13% to overall revenue."
+   },
+   {
+    "name": "Bioprocessing",
+    "comment": "Reported revenues of ₹30.6 Cr, up 30% YoY driven by healthy growth in the Food business, contributing 16% to total revenue."
+   },
+   {
+    "name": "Specialized Manufacturing",
+    "comment": "Reported revenues of ₹20.0 Cr, up 41% YoY, accounting for 11% of overall revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin",
+    "target": "30% to 32%"
+   },
+   {
+    "item": "U.S. growth",
+    "target": "8-10%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹20 Cr earmarked for normal capital expenditure.",
+  "orderBook": "",
+  "demand": "U.S. growth expected around 8-10%; high-growth expected from specific segments in the second half.",
+  "margins": "EBITDA margin moderated to 27% due to lower top-line realization, elevated power and fuel costs from global energy disruption, and a temporary sales mix shift; expected to return to normal level of about 30%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global energy disruption driving elevated power and fuel costs",
+   "Competitive intensity in key products"
+  ],
+  "themes": [
+   "Buyback",
+   "Subsidiary acquisition"
+  ]
+ }
+}

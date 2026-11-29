@@ -1,0 +1,63 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24250_ADVENZYMES_2023_2024_0107202416276.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24250_ADVENZYMES_2023_2024_0107202416276.pdf",
+ "note": {
+  "summary": "Advanced Enzyme Technologies Limited reported consolidated revenue from operations of ₹623.87 Cr for FY24 compared to ₹540.64 Cr for FY23. The company specializes in the research, development, and manufacturing of enzymes and probiotics, serving diverse industry segments globally.",
+  "business": "Research, development, manufacturing and marketing of enzymes and probiotics.",
+  "plants": "Specialised manufacturing facilities equipped with machinery for enzyme production.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹623.87 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹540.64 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹204.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹156.40 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹137.00 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹103.90 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹2.40 Cr",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Innovation",
+   "Sustainability",
+   "Manufacturing"
+  ]
+ }
+}

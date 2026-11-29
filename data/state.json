@@ -439,5 +439,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:59:40+00:00"
+ },
+ "ADVENZYMES": {
+  "seen": {
+   "seq:106848281": "2026-11-05_transcript_e1ee6e9a.json",
+   "seq:106838118": "2026-10-31_presentation_708fb29e.json",
+   "seq:106748581": "2026-08-18_transcript_faacf18f.json",
+   "seq:106733335": "2026-08-08_presentation_4f544404.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29655_ADVENZYMES_2025_2026_A_17554597_08072026162711.pdf": "2026-08-31_annual_0542ddc4.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26711_ADVENZYMES_2024_2025_A_03072025193303.pdf": "2025-08-31_annual_7cc5fc51.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24250_ADVENZYMES_2023_2024_0107202416276.pdf": "2024-08-31_annual_b66d60b0.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:01:03+00:00"
  }
 }

@@ -1,0 +1,65 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29655_ADVENZYMES_2025_2026_A_17554597_08072026162711.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29655_ADVENZYMES_2025_2026_A_17554597_08072026162711.pdf",
+ "note": {
+  "summary": "Advanced Enzyme Technologies Limited reported consolidated revenue from operations of ₹745.8 Cr for FY26 compared to ₹636.9 Cr for FY25, driven by growth in both domestic and international markets. Consolidated EBITDA reached ₹229.1 Cr in FY26 up from ₹194.4 Cr in FY25, while Profit After Tax (including minority interest) rose to ₹173.6 Cr from ₹134.0 Cr.",
+  "business": "The company manufactures enzymes and probiotics, offering enzyme-led alternatives to conventional chemistry for applications across various sectors including agriculture, polymers, human health care, and industrial uses.",
+  "plants": "Robust and flexible manufacturing network across India and the United States, with a primary manufacturing facility at MIDC Malegaon, Sinnar (Nashik), complemented by specialised and subsidiary units.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹745.8 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹636.9 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹229.1 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹194.4 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹173.6 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹134.0 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1.2 Cr",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical & Trade Exposure to shifting global trade policies, tariffs and geopolitical uncertainties",
+   "Market & Competitive Intensifying competition and pricing pressures across key markets and product categories"
+  ],
+  "themes": [
+   "Green Chemistry",
+   "Sustainable Manufacturing"
+  ]
+ }
+}

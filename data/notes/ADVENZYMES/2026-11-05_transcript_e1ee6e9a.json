@@ -1,0 +1,119 @@
+{
+ "v": 3,
+ "key": "seq:106848281",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AETL_05112026183507_Intimation.pdf",
+ "note": {
+  "summary": "Advanced Enzyme Technologies reported robust Q2 FY27 numbers with top-line revenue growing 16% year-on-year to ₹214.5 Cr and EBITDA increasing 20% year-on-year to ₹72.1 Cr. The EBITDA margin stood at 34%, driven by operational efficiencies despite elevated input costs like power, fuel, and raw materials. Growth was witnessed across all business segments including Human Healthcare, Animal Healthcare, Bio-Processing, and Specialized Manufacturing.",
+  "business": "Manufacture and sale of enzymes, probiotics, and specialized manufacturing products across human healthcare, animal healthcare, bio-processing, and specialized manufacturing sectors.",
+  "plants": "SciTech manufacturing facility",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹214.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹72.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹51.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹406.2 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹125.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹89.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Human Healthcare Revenue",
+    "value": "₹128.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Animal Healthcare Revenue",
+    "value": "₹26.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bio-Processing Revenue",
+    "value": "₹36.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Specialized Manufacturing Revenue",
+    "value": "₹23.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "JC Biotech Revenue",
+    "value": "₹20.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "SciTech Revenue",
+    "value": "₹23.4 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Human Healthcare",
+    "comment": "Revenues stood at ₹128.5 Cr, reflecting 6% Y-o-Y growth and 11% sequential increase."
+   },
+   {
+    "name": "Animal Healthcare",
+    "comment": "Revenues stood at ₹26.5 Cr, registering 37% Y-o-Y growth and 5% sequential increase, contributing 12% to overall revenues."
+   },
+   {
+    "name": "Bio-Processing",
+    "comment": "Revenues reported at ₹36.5 Cr, delivering 43% Y-o-Y growth and 19% sequential increase, contributing 17% to total revenues."
+   },
+   {
+    "name": "Specialized Manufacturing",
+    "comment": "Revenues reported at ₹23.1 Cr, registering 25% Y-o-Y growth and 15% sequential increase, accounting for 11% of overall revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Sales growth",
+    "target": "10% to 13%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹123 crores including R&D and maintenance capex",
+  "orderBook": "",
+  "demand": "Sustainable growth and stronger performance anticipated throughout the rest of the year.",
+  "margins": "EBITDA margin stood at 34% in Q2 FY27 compared to 33% in Q2 FY26 and 28% in Q1 FY27; PAT margin was 24%.",
+  "customers": [],
+  "competitors": [
+   "Novonesis"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated input costs like power, fuel, and raw materials"
+  ],
+  "themes": [
+   "Operational efficiencies",
+   "Prudent cost management",
+   "Disciplined execution"
+  ]
+ }
+}

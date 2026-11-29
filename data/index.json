@@ -1068,6 +1068,43 @@
   "file": "AVL"
  },
  {
+  "symbol": "ADVENZYMES",
+  "industry": "Healthcare",
+  "name": "Advanced Enzyme Technologies Limited",
+  "oneLiner": "Global leader in research, development, and manufacturing of enzymes and probiotics, offering eco-safe and green chemistry solutions across diverse industries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Green Chemistry",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational Efficiencies",
+    "kind": "pos"
+   },
+   {
+    "t": "Elevated Input Costs",
+    "kind": "neg"
+   },
+   {
+    "t": "Global Energy Disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Enzymes and Probiotics",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical Trade Exposure",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795982471332,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADVENZYMES"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

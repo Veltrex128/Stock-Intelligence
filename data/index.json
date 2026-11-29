@@ -3222,6 +3222,43 @@
   "file": "BAJAJHFL"
  },
  {
+  "symbol": "BALAMINES",
+  "industry": "Chemicals",
+  "name": "Balaji Amines Limited",
+  "oneLiner": "Manufacturer of aliphatic amines, amine derivatives, and specialty chemicals serving pharmaceutical, agrochemical, and industrial sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity utilization",
+    "kind": "pos"
+   },
+   {
+    "t": "Import substitution",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Supply chain delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Specialty chemicals expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Zero debt standalone",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795994599941,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BALAMINES"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

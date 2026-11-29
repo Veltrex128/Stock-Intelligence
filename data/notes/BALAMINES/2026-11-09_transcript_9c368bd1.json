@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106853547",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-09",
+ "url": "https://nsearchives.nseindia.in/corporate/BALAMINES_09112026173718_Transcript_Signed.pdf",
+ "note": {
+  "summary": "Balaji Amines reported a strong H1 FY27 with significant growth in profitability despite challenging sales volumes. The company is focusing on capacity utilization of new plants, including DME and Acetonitrile, and expects to reach a top-line of ₹3,500 Cr to ₹4,000 Cr by FY28-29.",
+  "business": "Manufacturer of aliphatic amines and specialty chemicals.",
+  "plants": "Unit-3 (operating at ~80% capacity), Unit-4 (operating at ~15-20% capacity), Acetonitrile facility, and DME plant.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹472 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹106 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹67 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹933 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹227 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹146 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerosol",
+    "comment": "Targeting DME usage for health care and personal care sectors; currently exporting via ISO tanks."
+   },
+   {
+    "name": "Acetonitrile",
+    "comment": "New facility commissioned to expand presence in value-added products."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Top-line FY28-29",
+    "target": "₹3,500 Cr to ₹4,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹99.38 Cr spent in H1 FY27 on expansion projects.",
+  "orderBook": "",
+  "demand": "Volume moderation noted in aggregate, but sequential improvement of 13.5% in Q2 FY27; demand for DME in aerosol applications is a key focus.",
+  "margins": "EBITDA margin at 22% for Q2 FY27 (down from 26% in Q1 FY27, up from 19% in Q2 FY26).",
+  "customers": [
+   "Battery electrolyte manufacturer (for DMC)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situation causing raw material price volatility",
+   "Anti-dumping duty on EDA not implemented by Finance Ministry",
+   "Methanol price levels affecting competitiveness against LPG"
+  ],
+  "themes": [
+   "Capacity utilization",
+   "Import substitution",
+   "Value addition",
+   "Zero debt at standalone level"
+  ]
+ }
+}

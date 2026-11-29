@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "seq:106715536",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/BALAMINES_29072026170657_Investor_Presentation_Signed.pdf",
+ "note": {
+  "summary": "Balaji Amines is a leading Indian manufacturer of aliphatic amines and specialty chemicals with over 35 years of expertise. The company operates through a multi-location manufacturing base in Maharashtra and Telangana, serving diverse industries including pharmaceuticals, agrochemicals, and EV batteries.",
+  "business": "Manufacturer of aliphatic amines, amine derivatives, and specialty chemicals, with a subsidiary (BSCL) focusing on high-value specialty chemicals and a hospitality division.",
+  "plants": "Manufacturing units located in Solapur (Units I, III, IV) and Telangana (Unit II). BSCL operates two units in Solapur. Total installed capacity is 3,93,600+ MTPA for Balaji Amines and 45,330 MTPA for BSCL.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹461 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹121 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹78 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EPS",
+    "value": "₹23.13",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharma",
+    "comment": "61% of revenue"
+   },
+   {
+    "name": "Agro",
+    "comment": "30% of revenue"
+   },
+   {
+    "name": "Paints & Resins",
+    "comment": "2% of revenue"
+   },
+   {
+    "name": "Animal Feed",
+    "comment": "1% of revenue"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "2% of revenue"
+   },
+   {
+    "name": "Rubber",
+    "comment": "3% of revenue"
+   },
+   {
+    "name": "Water Treatment",
+    "comment": "1% of revenue"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "90-95% of domestic demand met for select key products.",
+  "margins": "EBITDA margin 26%, PAT margin 17% for Q1 FY27.",
+  "customers": [
+   "65+ International clients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sarovar Group"
+  ],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Industry competition",
+   "Technological implementation",
+   "Market preferences",
+   "Exposure to market risks"
+  ],
+  "themes": [
+   "Import substitution",
+   "Vertical integration",
+   "Innovation",
+   "Specialty chemicals expansion"
+  ]
+ }
+}

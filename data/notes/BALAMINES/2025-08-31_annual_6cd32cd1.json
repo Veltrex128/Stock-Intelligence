@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26940_BALAMINES_2024_2025_A_15072025161335.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26940_BALAMINES_2024_2025_A_15072025161335.pdf",
+ "note": {
+  "summary": "Balaji Amines Limited is a chemical company primarily engaged in the manufacturing of aliphatic amines and speciality chemicals. The company faced a challenging FY25, marked by a decline in revenue and profitability due to increased input costs, pricing pressure, and global economic uncertainty.",
+  "business": "The company manufactures nitrogen-based organic compounds (amines) used as intermediates in various end-user industries, and also operates in the hotel segment.",
+  "plants": "Not explicitly detailed in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,428 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,669 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹265 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹353 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹159 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹230 Cr",
+    "period": "FY24 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Chemicals",
+    "comment": "Primary business segment involving aliphatic amines, speciality chemicals, and derivatives."
+   },
+   {
+    "name": "Hotel",
+    "comment": "Secondary business segment."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹157 Cr (Standalone, property, plant and equipment including capital work-in-progress)",
+  "orderBook": null,
+  "demand": "The industry faces raw material supply challenges and price volatility.",
+  "margins": "Consolidated EBITDA margin was 19% in FY25 (down from 21% in FY24); PAT margin was 11% (down from 14%).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material supply challenges",
+   "Price volatility",
+   "Global uncertainty",
+   "Pricing pressure"
+  ],
+  "themes": [
+   "Speciality chemicals",
+   "Nitrogen-based organic compounds",
+   "Input cost inflation"
+  ]
+ }
+}

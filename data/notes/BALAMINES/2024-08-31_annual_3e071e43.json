@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24145_BALAMINES_2023_2024_18062024192035.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24145_BALAMINES_2023_2024_18062024192035.pdf",
+ "note": {
+  "summary": "Balaji Amines is a leading chemical manufacturer specializing in aliphatic amines, derivatives, and specialty chemicals. The company serves diverse industries including pharmaceuticals, agrochemicals, and personal care, with a strong focus on expanding its captive solar power capacity.",
+  "business": "The company manufactures aliphatic amines, specialty chemicals, and amine derivatives, primarily serving the pharmaceutical, agrochemical, water treatment, and personal care industries.",
+  "plants": "The company operates manufacturing facilities and is setting up a captive solar power plant adjacent to MIDC with an initial capacity of 8 MW, to be scaled to 20 MW.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,669 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,368 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹353.37 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹624.36 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹232.30 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹405.68 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Chemicals",
+    "comment": "Primary segment covering aliphatic amines, specialty chemicals, and derivatives."
+   },
+   {
+    "name": "Hotel",
+    "comment": "Hospitality operations contributing a smaller portion of total revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹3,000 Cr to ₹4,000 Cr in the next 2-3 years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹250 Cr for Phase-2 expansion, primarily funded through internal accruals.",
+  "orderBook": null,
+  "demand": "Driven by pharmaceutical, agrochemical, construction, water treatment, and personal care industries.",
+  "margins": "EBITDA margin was 21.15% in FY24 compared to 26.34% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainties",
+   "Market risk (currency, interest rate, and price risk)",
+   "Stringent emission regulations"
+  ],
+  "themes": [
+   "Sustainability",
+   "Captive Solar Power",
+   "Pharma sector growth",
+   "Specialty Chemicals"
+  ]
+ }
+}

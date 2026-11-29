@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29398_BALAMINES_2025_2026_A_25159877_16062026160022.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29398_BALAMINES_2025_2026_A_25159877_16062026160022.pdf",
+ "note": {
+  "summary": "Balaji Amines is a chemical manufacturer with a diversified portfolio serving industries like pharmaceuticals, agrochemicals, and water treatment. In FY26, the company navigated a challenging global chemical environment while maintaining a debt-free balance sheet and investing in expansion projects.",
+  "business": "The company manufactures aliphatic amines, ethylamines, and downstream derivatives such as Dimethyl Amine Hydrochloride (DMA-HCl), choline chloride, and morpholine, alongside operating a hotel segment.",
+  "plants": "The company operates manufacturing infrastructure for chemicals; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,454 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,430 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹294 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹265 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹169 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹159 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Chemicals",
+    "comment": "Includes aliphatic amines, speciality chemicals, and derivatives of amines."
+   },
+   {
+    "name": "Hotel",
+    "comment": "Hospitality operations."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company is investing in expansion projects for BSCL, which has led to an increase in debt.",
+  "orderBook": null,
+  "demand": "Demand resilience is supported by a broad spectrum of end-use industries including pharmaceuticals, agrochemicals, water treatment, personal care, rubber chemicals, and coatings.",
+  "margins": "EBITDA margin was 20% in FY26 (19% in FY25); PAT margin was 12% in FY26 (11% in FY25).",
+  "customers": [
+   "Pharmaceuticals industry",
+   "Agrochemicals industry",
+   "Water treatment industry",
+   "Personal care industry",
+   "Rubber chemicals industry",
+   "Coatings industry"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Challenging global chemical environment"
+  ],
+  "themes": [
+   "Sustainability",
+   "Debt-free balance sheet",
+   "Global export presence"
+  ]
+ }
+}

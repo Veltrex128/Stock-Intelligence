@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "seq:106637995",
+ "kind": "transcript",
+ "q": "Q4 FY26",
+ "filed": "2026-05-23",
+ "url": "https://nsearchives.nseindia.in/corporate/BALAMINES_23052026173348_Transcript_Signed.pdf",
+ "note": {
+  "summary": "Balaji Amines reported steady performance in FY26 with consolidated revenue of ₹1,454 Cr and EBITDA margins improving to 20%. The company is focused on commissioning three new projects—DME, NMM, and Acetonitrile—in FY27 to drive future volume growth, while maintaining a strong balance sheet.",
+  "business": "Manufacturer of aliphatic amines, amine derivatives, and specialty chemicals serving industries like pharmaceuticals, agrochemicals, and solvents.",
+  "plants": "Total capacity of 2,93,000 MT at standalone level; Unit 4 houses the upcoming DME plant.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue Q4 FY26",
+    "value": "₹403 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA Q4 FY26",
+    "value": "₹102 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Consolidated PAT Q4 FY26",
+    "value": "₹65 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Consolidated Revenue FY26",
+    "value": "₹1,454 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA FY26",
+    "value": "₹294 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated PAT FY26",
+    "value": "₹169 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Amines",
+    "comment": "Volume of 7,746 MT in Q4 FY26."
+   },
+   {
+    "name": "Amine Derivatives",
+    "comment": "Volume of 8,935 MT in Q4 FY26."
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "Volume of 10,660 MT in Q4 FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume Growth FY27",
+    "target": "25% to 30%"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "22% to 23%"
+   },
+   {
+    "item": "Volume Growth FY26 (Current Year)",
+    "target": "10% to 15%"
+   }
+  ],
+  "launches": [
+   "Dimethyl Ether (DME)",
+   "N-Methyl Morpholine (NMM)",
+   "Acetonitrile (ACN)"
+  ],
+  "exits": [],
+  "capex": "Consolidated capex for FY27 estimated between ₹275 Cr to ₹290 Cr.",
+  "orderBook": "",
+  "demand": "Stable demand across pharmaceuticals, agrochemicals, solvents, and specialty chemical applications.",
+  "margins": "EBITDA margin improved to 25% in Q4 FY26 due to operating leverage and favorable product mix.",
+  "customers": [
+   "Metformin manufacturers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situations impacting production",
+   "Raw material price volatility",
+   "Global demand conditions",
+   "Backward integration by customers"
+  ],
+  "themes": [
+   "Integrated manufacturing model",
+   "Capacity expansion",
+   "Operational efficiency"
+  ]
+ }
+}

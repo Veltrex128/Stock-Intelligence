@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "seq:106841414",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/BALAMINES_03112026123348_Press_Release_Signed.pdf",
+ "note": {
+  "summary": "Balaji Amines reported a consolidated revenue of ₹472 Cr for Q2 FY27, reflecting stable operational performance despite external volume pressures. The company is actively expanding its specialty chemicals portfolio through the commissioning of a new Acetonitrile facility and India's first commercial-scale Dimethyl Ether (DME) plant.",
+  "business": "Manufacturer of Aliphatic Amines, Methyl Amines, Ethyl Amines, derivatives, and specialty chemicals catering to pharma, agrochemicals, paints, and rubber industries.",
+  "plants": "Four manufacturing sites: three near Solapur and one near Hyderabad. Acetonitrile capacity increased to 1,440 TPM. New 100,000 TPA Dimethyl Ether (DME) plant commissioned.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹472 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹106 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹67 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Amines",
+    "comment": "6,525 MT volume in Q2 FY27"
+   },
+   {
+    "name": "Amines Derivatives",
+    "comment": "8,974 MT volume in Q2 FY27"
+   },
+   {
+    "name": "Specialty Chemicals",
+    "comment": "8,992 MT volume in Q2 FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Unit-I brownfield expansion (EDA derivatives)",
+    "target": "End of FY27"
+   },
+   {
+    "item": "Unit-II greenfield project (HCN, NaCN, EDTA, EDTA-2Na)",
+    "target": "Q4 FY27"
+   }
+  ],
+  "launches": [
+   "Dimethyl Ether (DME)",
+   "N-Methyl Morpholine (NMM) (planned)"
+  ],
+  "exits": [],
+  "capex": "Ongoing investments in Unit-I brownfield expansion and Unit-II greenfield project at MIDC, Chincholi.",
+  "orderBook": "",
+  "demand": "Consistent demand across key segments; exploring export opportunities for DME.",
+  "margins": "Consolidated EBITDA margin 22% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sarovar group (hotel management)"
+  ],
+  "risks": [
+   "External factors impacting volumes",
+   "Forward-looking statement uncertainties"
+  ],
+  "themes": [
+   "Import substitution",
+   "Backward integration",
+   "Capacity expansion"
+  ]
+ }
+}

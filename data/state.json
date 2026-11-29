@@ -1174,5 +1174,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:21:57+00:00"
+ },
+ "BALAMINES": {
+  "seen": {
+   "seq:106853547": "2026-11-09_transcript_9c368bd1.json",
+   "seq:106843775": "2026-11-04_presentation_f32d4e49.json",
+   "seq:106841414": "2026-11-03_press_5fbc8c3b.json",
+   "seq:106715536": "2026-07-29_presentation_c11ac3cf.json",
+   "seq:106637995": "2026-05-23_transcript_5f166c62.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29398_BALAMINES_2025_2026_A_25159877_16062026160022.pdf": "2026-08-31_annual_78cef349.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26940_BALAMINES_2024_2025_A_15072025161335.pdf": "2025-08-31_annual_6cd32cd1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24145_BALAMINES_2023_2024_18062024192035.pdf": "2024-08-31_annual_3e071e43.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:23:13+00:00"
  }
 }

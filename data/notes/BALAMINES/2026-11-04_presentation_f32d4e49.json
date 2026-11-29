@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106843775",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/BALAMINES_04112026123312_Investor_Presentation_Signed.pdf",
+ "note": {
+  "summary": "Balaji Amines reported resilient Q2 FY27 performance with consolidated revenue growing 36% YoY to ₹472 Cr and PAT rising 82% to ₹67 Cr. The company successfully commercialized its upgraded Acetonitrile facility and is progressing with the N-Methyl Morpholine (NMM) project while expanding its DME customer network.",
+  "business": "Manufacturer of high-value specialty amines, amine derivatives, and specialty chemicals serving diverse industries including pharma, agro, and oil & gas.",
+  "plants": "45,330 MTPA installed manufacturing capacity; 100,000 TPA DME plant (operational); Acetonitrile (ACN) facility (operational); N-Methyl Morpholine (NMM) 5,000 TPA plant (under development).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹472 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹106 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹67 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Consolidated PAT",
+    "value": "₹146 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pharma",
+    "comment": "63% of revenue"
+   },
+   {
+    "name": "Agro",
+    "comment": "28% of revenue"
+   },
+   {
+    "name": "Oil & Gas",
+    "comment": "3% of revenue"
+   },
+   {
+    "name": "Others",
+    "comment": "6% of revenue"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "NMM Plant Commissioning",
+    "target": "FY27"
+   }
+  ],
+  "launches": [
+   "Acetonitrile (ACN) upgraded facility",
+   "100,000 TPA DME plant"
+  ],
+  "exits": [],
+  "capex": "NMM plant under development with ₹78.54 Cr investment",
+  "orderBook": "",
+  "demand": "Volumes impacted by raw material availability and delayed supply chains",
+  "margins": "22% EBITDA margin (Consolidated)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sarovar Group (Hotel management)"
+  ],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Raw material availability",
+   "Supply chain delays",
+   "Market competition"
+  ],
+  "themes": [
+   "Import Substitution",
+   "Clean Fuel",
+   "Specialty Chemicals"
+  ]
+ }
+}

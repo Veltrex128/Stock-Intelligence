@@ -283,7 +283,7 @@ class AI:
     comes back to it after a cool-down, instead of waiting minutes on one model."""
     def __init__(self, key, model=None, tpm=14000):
         self.key, self.tpm = key, tpm
-        self.models = self.pick(model)
+        self.models, self.report_models = self.pick(model)
         self.model = self.models[0]
         self.cool = {}      # model -> time until which it is skipped
         self.dead = set()   # models out of daily quota for this run
@@ -308,6 +308,17 @@ class AI:
         def lite(n):
             m = re.match(r"gemini-(\d+(?:\.\d+)?)-flash-lite(?:-latest)?$", n)
             return float(m.group(1)) if m else None
+        def flash(n):
+            m = re.match(r"gemini-(\d+(?:\.\d+)?)-flash(?:-latest)?$", n)
+            return float(m.group(1)) if m else None
+        rw = os.environ.get("LENS_REPORT_MODEL", "").strip()
+        report = []
+        if rw == "auto":
+            report = sorted((n for n in models if flash(n) is not None), key=flash, reverse=True)[:2]
+        elif rw:
+            report = [rw] if rw in models else []
+        if report:
+            log("Report-writing models: " + ", ".join(report))
         order = sorted((n for n in models if gemma(n)), key=gemma, reverse=True)
         order += sorted((n for n in models if lite(n) is not None), key=lite, reverse=True)
         if wanted:
@@ -315,7 +326,7 @@ class AI:
         if not order:
             sys.exit("No suitable free model is available to this API key. Set GEMINI_MODEL to a model from AI Studio.")
         log("Models, in order of use: " + ", ".join(order))
-        return order
+        return order, report
 
     def _limit(self, m):
         return self.tpm if m.startswith("gemma") else 200000
@@ -327,9 +338,9 @@ class AI:
             w.popleft()
         return sum(k for _, k in w) + est <= self._limit(m) and len(w) < 25
 
-    def _choose(self, est):
+    def _choose(self, est, prefer=()):
         while True:
-            live = [m for m in self.models if m not in self.dead]
+            live = [m for m in list(prefer) + [x for x in self.models if x not in prefer] if m not in self.dead]
             if not live:
                 raise DailyLimit("every model is out of today's free quota")
             t = time.time()
@@ -338,11 +349,14 @@ class AI:
                     return m
             time.sleep(3)
 
-    def json(self, prompt, max_out=4096):
+    def json(self, prompt, max_out=4096, report=False):
+        prefer = self.report_models if report else ()
+        if prefer:
+            max_out = max(max_out, 8192)  # leave room for the model's thinking
         est = len(prompt) // 3 + max_out // 2
         last = None
         for attempt in range(8):
-            m = self._choose(est)
+            m = self._choose(est, prefer)
             gemini = m.startswith("gemini")
             body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                     "generationConfig": {"temperature": 0.2, "maxOutputTokens": max_out, **({"responseMimeType": "application/json"} if gemini else {})}}
@@ -501,15 +515,15 @@ def process(sym, ind, nse, ai, state, today, force=False):
     if old and old.get("engine") == "claude" and qnum(q) <= qnum(old.get("quarter", "")) and not force:
         return "kept the Claude-written report (no newer quarter yet)"
     pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
-    a = ai.json(pa, 4096)
-    b = ai.json(pb, 4096)
+    a = ai.json(pa, 4096, report=True)
+    b = ai.json(pb, 4096, report=True)
     a["symbol"] = sym
     for y in b.get("years") or []:
         for k in ("revenue", "ebitda", "pat", "ebitdaMargin"):
             if not isinstance(y.get(k), (int, float)) or y.get(k) == 0:
                 y[k] = None
     a["asOfQuarter"] = b["asOfQuarter"] = q or a.get("asOfQuarter", "")
-    rep = {"symbol": sym, "industry": ind, "engine": "google:" + ai.model, "recipe": RECIPE, "savedAt": int(time.time() * 1000),
+    rep = {"symbol": sym, "industry": ind, "engine": "google:" + ai.model, "notesModel": "google", "recipe": RECIPE, "savedAt": int(time.time() * 1000),
            "quarter": q, "docsUsed": [{"kind": c["kind"], "q": c.get("q", ""), "filed": c.get("filed", ""), "url": c.get("url", "")} for c in use],
            "a": a, "b": b}
     dump(rpath, rep)

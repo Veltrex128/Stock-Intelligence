@@ -19,6 +19,10 @@ on:
         description: "Rebuild reports even when there are no new filings"
         type: boolean
         default: false
+      report_model:
+        description: "Model for writing reports: blank = same free models, auto = best Gemini Flash, or a model name"
+        required: false
+        default: ""
       minutes:
         description: "Time budget in minutes"
         required: false
@@ -53,6 +57,7 @@ jobs:
           IN_SECTOR: ${{ github.event.inputs.sector }}
           IN_FORCE: ${{ github.event.inputs.force }}
           IN_MINUTES: ${{ github.event.inputs.minutes }}
+          LENS_REPORT_MODEL: ${{ github.event.inputs.report_model || vars.LENS_REPORT_MODEL }}
         run: |
           args=(--minutes "${IN_MINUTES:-320}")
           [ -n "$IN_SYMBOLS" ] && args+=(--symbols "$IN_SYMBOLS")

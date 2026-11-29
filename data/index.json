@@ -3148,6 +3148,43 @@
   "file": "BAJAJFINSV"
  },
  {
+  "symbol": "BAJAJHLDNG",
+  "industry": "Financial Services",
+  "name": "Bajaj Holdings & Investment Ltd.",
+  "oneLiner": "A core investment company primarily focused on holding strategic stakes in Bajaj Group companies and managing financial investments.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Investment holding",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic group stakes",
+    "kind": "pos"
+   },
+   {
+    "t": "Dividend income",
+    "kind": "pos"
+   },
+   {
+    "t": "Market risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Governance risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Liquidity risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795994451093,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJAJHLDNG"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

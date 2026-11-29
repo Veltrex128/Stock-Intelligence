@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24209_BAJAJHLDNG_2023_2024_270620242008.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24209_BAJAJHLDNG_2023_2024_270620242008.pdf",
+ "note": {
+  "summary": "Bajaj Holdings & Investment Ltd. (BHIL) is an investment company primarily focused on earning income through dividends, interest, and capital gains from its strategic shareholdings. The company reported significant growth in FY2024, driven by its investments in Bajaj Auto Ltd. and Bajaj Finserv Ltd., as well as a profit from the buyback of equity shares.",
+  "business": "BHIL is a core investment company that holds strategic stakes in Bajaj group companies, including Bajaj Auto Ltd. and Bajaj Finserv Ltd., and manages a portfolio of financial investments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,649 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹464 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹7,267 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,851 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investments",
+    "comment": "Income generated through dividends, interest, and capital gains from strategic and financial investments."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Dividend pay-out",
+    "target": "Minimum 50% of distributable profits on standalone basis"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Operating profit margin was 95.1% in FY24 compared to 91.8% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk",
+   "Reputational risk"
+  ],
+  "themes": [
+   "Strategic investment holding",
+   "Dividend distribution",
+   "Financial services"
+  ]
+ }
+}

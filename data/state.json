@@ -1153,5 +1153,14 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:18:34+00:00"
+ },
+ "BAJAJHLDNG": {
+  "seen": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_29627_BAJAJHLDNG_2025_2026_A_8290169_07072026172845.pdf": "2026-08-31_annual_15f2caf6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24209_BAJAJHLDNG_2023_2024_270620242008.pdf": "2024-08-31_annual_1cc4985a.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_22151_BAJAJHLDNG_2022_2023_03072023192110_07032023200003.zip": "2023-08-31_annual_3e82311b.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:20:45+00:00"
  }
 }

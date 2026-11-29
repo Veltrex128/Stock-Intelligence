@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29627_BAJAJHLDNG_2025_2026_A_8290169_07072026172845.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29627_BAJAJHLDNG_2025_2026_A_8290169_07072026172845.pdf",
+ "note": {
+  "summary": "Bajaj Holdings & Investment Ltd. (BHIL) is a core investment company primarily focused on holding strategic and financial investments in the Bajaj Group. The company reported a significant increase in consolidated profit after tax for FY26, driven by dividend income, fair value gains, and a substantial exceptional gain from the sale of Bajaj Finserv Ltd. shares.",
+  "business": "BHIL is a core investment company engaged in investment activities, holding strategic stakes in group companies including Bajaj Auto Ltd. and Bajaj Finserv Ltd.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,131 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,513 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,708 Cr",
+    "period": "FY26 Standalone"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,292 Cr",
+    "period": "FY25 Standalone"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,070 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹684 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹9,637 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,521 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investment Activities",
+    "comment": "Primary business segment involving strategic and financial investments."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Manufacturing operations of Maharashtra Scooters Ltd. (closed in FY25)"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": "Operating profit margin 96.3% (Standalone FY26)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk",
+   "Credit risk",
+   "Governance risk",
+   "Reputation risk",
+   "Compliance risk",
+   "Liquidity risk"
+  ],
+  "themes": [
+   "Investment holding",
+   "Strategic group stakes",
+   "Dividend income"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_22151_BAJAJHLDNG_2022_2023_03072023192110_07032023200003.zip",
+ "kind": "annual",
+ "q": "FY23",
+ "filed": "2023-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22151_BAJAJHLDNG_2022_2023_03072023192110_07032023200003.zip",
+ "note": {
+  "summary": "Bajaj Holdings & Investment Limited (BHIL) is a core investment company primarily engaged in earning income through dividends, interest, and gains on investments. The company holds significant strategic stakes in Bajaj Auto Ltd. and Bajaj Finserv Ltd., which contribute substantially to its consolidated financial performance.",
+  "business": "Holding and investment company focusing on earning income through dividends, interest, and gains on investments held in subsidiaries and associates.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹464 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹430 Cr",
+    "period": "FY22"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,946 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,126 Cr",
+    "period": "FY22"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Investment and Holding",
+    "comment": "Primary business activity involving deployment of surplus funds in equity, debt, and money market instruments."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk (price and volatility risk on investments)",
+   "Reputational risk"
+  ],
+  "themes": [
+   "Investment holding",
+   "Dividend distribution",
+   "Strategic asset allocation"
+  ]
+ }
+}

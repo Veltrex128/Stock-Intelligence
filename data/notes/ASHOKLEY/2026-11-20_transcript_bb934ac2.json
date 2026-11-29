@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106867342",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-20",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_20112026143258_47CONCALLTRANSCRIPT16112026.pdf",
+ "note": {
+  "summary": "Ashok Leyland reported a record Q2 FY27 with a 39% revenue increase, driven by strong domestic M&HCV and LCV volume growth. Despite commodity price inflation impacting margins, the company maintained a 10.1% EBITDA margin through operating leverage and price recovery.",
+  "business": "Manufacturer of commercial vehicles including M&HCV trucks, buses, and LCVs, with diversified interests in Defence, Power Solutions, and e-mobility.",
+  "plants": "Ras Al Khaimah facility (international), Pillaipakkam (new battery pack facility under construction), and existing manufacturing facilities operating at 90% capacity.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹13,364 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,350 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹869 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Domestic M&HCV Market Share",
+    "value": "32.1%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Domestic LCV Market Share",
+    "value": "13.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Cash Position",
+    "value": "₹3,546 Cr",
+    "period": "End of Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "M&HCV",
+    "comment": "Domestic volumes grew 44% YoY; market share increased by 120 bps."
+   },
+   {
+    "name": "LCV",
+    "comment": "Volumes grew 21% YoY to 21,371 units; market share increased by 30 bps."
+   },
+   {
+    "name": "Defence",
+    "comment": "Quarterly revenue of ₹4 Cr; strong order book and tender pipeline."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Export growth",
+    "target": "Expected to post very good growth in Q3 and better in Q4"
+   }
+  ],
+  "launches": [
+   "India's first air suspension multi-axle trucks",
+   "360 horsepower tippers and tractors",
+   "GARUD 15-meter front-engine multi-axle coach"
+  ],
+  "exits": [],
+  "capex": "₹240 Cr in Q2 FY27 (Cumulative H1: ₹393 Cr)",
+  "orderBook": "Strong Defence order book and tender pipeline",
+  "demand": "Strong underlying demand driven by replacement, infrastructure activity, and fleet utilization.",
+  "margins": "10.1% EBITDA margin, impacted by 340 bps increase in material costs due to steel, rubber, and fuel prices.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia crisis causing logistics and shipping challenges",
+   "Commodity price inflation (steel, natural rubber, fuel)",
+   "Forex volatility"
+  ],
+  "themes": [
+   "Premiumization",
+   "Operating leverage",
+   "Capacity debottlenecking",
+   "E-mobility investment"
+  ]
+ }
+}

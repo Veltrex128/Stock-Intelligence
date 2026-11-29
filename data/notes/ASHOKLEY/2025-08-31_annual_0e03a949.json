@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27004_ASHOKLEY_2024_2025_A_18072025123305.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27004_ASHOKLEY_2024_2025_A_18072025123305.pdf",
+ "note": {
+  "summary": "Ashok Leyland reported record consolidated revenues of ₹42,333 Cr for FY25, driven by growth in MHCV and bus segments. The company achieved a significant turnaround, moving from net debt to a net cash position of ₹4,242 Cr, while maintaining strong operational margins.",
+  "business": "Ashok Leyland is a major Indian commercial vehicle manufacturer producing MHCVs, LCVs, and buses, with additional operations in financing and defence vehicles.",
+  "plants": "Not explicitly detailed by capacity, but the company operates manufacturing facilities for MHCVs, LCVs, and defence vehicles.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹42,333 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹40,956 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,931 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,383 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,696 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "M&HCV",
+    "comment": "Includes buses and trucks; domestic sales of 114,793 units."
+   },
+   {
+    "name": "LCV",
+    "comment": "Light commercial vehicles; sales of 65,049 units."
+   },
+   {
+    "name": "Financing",
+    "comment": "Operations conducted through subsidiaries."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹925 Cr",
+  "orderBook": "",
+  "demand": "MHCV and bus demand showed growth, while LCV demand remained flat.",
+  "margins": "EBITDA margin of 12.72%",
+  "customers": [
+   "Defence sector"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price volatility",
+   "Economic growth in export markets",
+   "Interest rate fluctuations"
+  ],
+  "themes": [
+   "Net cash position",
+   "Export growth",
+   "Operational excellence"
+  ]
+ }
+}

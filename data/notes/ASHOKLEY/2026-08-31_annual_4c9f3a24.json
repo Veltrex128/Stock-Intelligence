@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29905_ASHOKLEY_2025_2026_A_9772138_20072026172851.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29905_ASHOKLEY_2025_2026_A_9772138_20072026172851.pdf",
+ "note": {
+  "summary": "Ashok Leyland is a leading Indian commercial vehicle manufacturer that achieved record performance in FY26 with double-digit growth in both M&HCV and LCV segments. The company expanded its market share to 12.7% and successfully met its 13% EBITDA margin target while continuing to invest in infrastructure and product innovation.",
+  "business": "Ashok Leyland manufactures commercial vehicles including M&HCV trucks, buses, and LCVs, as well as power solutions (engines) and defence vehicles.",
+  "plants": "Not stated",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹48,314 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹42,333 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,732 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,721 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,383 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "M&HCV",
+    "comment": "Includes trucks and buses; domestic sales grew 12.9%."
+   },
+   {
+    "name": "LCV",
+    "comment": "Includes LCV trucks and buses; domestic sales grew 12.5%."
+   },
+   {
+    "name": "Power Solutions",
+    "comment": "Engine sales reached 36,351 units."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "BADA DOST XL series"
+  ],
+  "exits": [
+   "Ashok Leyland John Deere Construction Equipment Company Private Limited (under liquidation)"
+  ],
+  "capex": "₹978 Cr",
+  "orderBook": "Not stated",
+  "demand": "Strong demand driven by government infrastructure spending, mining, real-estate projects, and e-commerce logistics.",
+  "margins": "13.03% EBITDA margin",
+  "customers": [
+   "Government infrastructure projects",
+   "Mining sector",
+   "Real-estate sector",
+   "E-commerce companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ashok Leyland Defence Systems Limited",
+   "Lanka Ashok Leyland PLC",
+   "Ashley Alteams India Limited",
+   "TVS Trucks and Buses Private Limited"
+  ],
+  "risks": [
+   "Global economic uncertainty",
+   "Shifting trade patterns",
+   "Hardening commodity costs",
+   "Weak freight sentiment"
+  ],
+  "themes": [
+   "Infrastructure-led growth",
+   "Electric bus transition",
+   "Export hub expansion",
+   "Financial services integration"
+  ]
+ }
+}

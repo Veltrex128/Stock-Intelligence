@@ -2256,6 +2256,43 @@
   "file": "ASHAPURMIN"
  },
  {
+  "symbol": "ASHOKLEY",
+  "industry": "Capital Goods",
+  "name": "Ashok Leyland Limited",
+  "oneLiner": "Manufacturer of commercial vehicles, including M&HCVs, LCVs, buses, and defense vehicles, with interests in power solutions and e-mobility.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical logistics risk",
+    "kind": "neg"
+   },
+   {
+    "t": "E-mobility investment",
+    "kind": "pos"
+   },
+   {
+    "t": "Infrastructure-led demand",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795991392001,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASHOKLEY"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

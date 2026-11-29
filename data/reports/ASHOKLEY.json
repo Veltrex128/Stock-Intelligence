@@ -1,0 +1,372 @@
+{
+ "symbol": "ASHOKLEY",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991392001,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-20",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_20112026143258_47CONCALLTRANSCRIPT16112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29905_ASHOKLEY_2025_2026_A_9772138_20072026172851.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_21082026103347_SEINTIMATIONTRANSCRIPTPDF.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27004_ASHOKLEY_2024_2025_A_18072025123305.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24264_ASHOKLEY_2023_2024_0207202416357.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASHOKLEY",
+  "name": "Ashok Leyland Limited",
+  "sector": "Capital Goods · Commercial Vehicles",
+  "oneLiner": "Manufacturer of commercial vehicles, including M&HCVs, LCVs, buses, and defense vehicles, with interests in power solutions and e-mobility.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹13,364 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "10.1%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹869 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Domestic M&HCV Market Share",
+    "value": "32.1%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Cash Position",
+    "value": "₹3,546 Cr",
+    "sub": "End of Sep 2026"
+   }
+  ],
+  "model": {
+   "summary": "Ashok Leyland is a leading commercial vehicle manufacturer in India, benefiting from strong domestic demand in the M&HCV and LCV segments. The company maintains a robust financial position with a net cash surplus and focuses on premiumization, product innovation, and operational leverage. It is actively expanding its footprint in defense, power solutions, and the e-mobility ecosystem.",
+   "howMoney": "Revenue is primarily generated through the sale of M&HCV and LCV trucks and buses, supplemented by defense contracts, power solution engines, aftermarket services, and vehicle financing.",
+   "customers": "Government infrastructure projects, mining and real-estate sectors, e-commerce logistics companies, State Transport Undertakings (STUs), school/staff transport operators, and the defense sector.",
+   "moat": "Strong market leadership in the bus segment, extensive domestic distribution network, and a diversified product portfolio that includes high-barrier defense and power solution segments."
+  },
+  "segments": [
+   {
+    "name": "M&HCV",
+    "offerings": "Trucks, buses, multi-axle vehicles, tippers, and tractors",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Includes premium launches like air suspension multi-axle trucks and 360hp tippers."
+   },
+   {
+    "name": "LCV",
+    "offerings": "Light commercial vehicles including BADA DOST and Saathi series",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Focus on expanding portfolio to cover 70-80% of the segment."
+   },
+   {
+    "name": "Defence",
+    "offerings": "FAT 4x4, GTV 6x6, and specialized defense vehicles",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Strong order book and tender pipeline."
+   },
+   {
+    "name": "Power Solutions",
+    "offerings": "Industrial and genset engines",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Significant revenue growth observed in recent quarters."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel, rubber, fuel, and components",
+    "role": "partner",
+    "players": "Global and domestic commodity suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Vehicle assembly, engine production, battery packs",
+    "role": "in-house",
+    "players": "Pillaipakkam facility, RAK facility"
+   },
+   {
+    "stage": "Product Development",
+    "what": "R&D for EVs, air suspension, and new platforms",
+    "role": "in-house",
+    "players": "Internal R&D teams"
+   },
+   {
+    "stage": "Financing",
+    "what": "Vehicle financing for customers",
+    "role": "in-house",
+    "players": "Ashok Leyland subsidiaries"
+   },
+   {
+    "stage": "Distribution & Sales",
+    "what": "Dealership network and direct sales",
+    "role": "partner",
+    "players": "Authorized dealer network"
+   },
+   {
+    "stage": "Aftermarket",
+    "what": "Spare parts and maintenance services",
+    "role": "in-house",
+    "players": "Service centers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Steel manufacturers",
+    "Rubber suppliers",
+    "Fuel providers"
+   ],
+   "customers": [
+    "Government infrastructure projects",
+    "Mining sector",
+    "Real-estate sector",
+    "E-commerce companies",
+    "Defense sector"
+   ],
+   "competitors": [
+    {
+     "name": "Tata Motors",
+     "note": "Primary competitor in M&HCV and LCV segments"
+    },
+    {
+     "name": "VE Commercial Vehicles",
+     "note": "Competitor in commercial vehicle space"
+    }
+   ],
+   "partners": [
+    "Ashok Leyland Defence Systems Limited",
+    "Lanka Ashok Leyland PLC",
+    "Ashley Alteams India Limited",
+    "TVS Trucks and Buses Private Limited",
+    "OHM Mobility"
+   ],
+   "regulators": [
+    "Ministry of Road Transport and Highways",
+    "Ministry of Defence"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization strategy",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Geopolitical logistics risk",
+    "kind": "neg"
+   },
+   {
+    "t": "E-mobility investment",
+    "kind": "pos"
+   },
+   {
+    "t": "Infrastructure-led demand",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 40956.0,
+    "ebitda": 5499.0,
+    "pat": 2696.0,
+    "ebitdaMargin": 13.4,
+    "highlights": [
+     "Regained market leadership in bus segment",
+     "Net debt near zero",
+     "LCV market share in 2-3.5T segment crossed 20%"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 42333.0,
+    "ebitda": 4931.0,
+    "pat": 3383.0,
+    "ebitdaMargin": 11.6,
+    "highlights": [
+     "Achieved net cash position of ₹4,242 Cr",
+     "Growth in MHCV and bus segments",
+     "LCV demand remained flat"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 48314.0,
+    "ebitda": 5732.0,
+    "pat": 3721.0,
+    "ebitdaMargin": 11.9,
+    "highlights": [
+     "Record performance",
+     "Double-digit growth in M&HCV and LCV",
+     "Market share expanded to 12.7%"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Debt-heavy balance sheet",
+    "to": "Net cash position",
+    "why": "Operational excellence and improved price realization"
+   },
+   {
+    "from": "Core CV focus",
+    "to": "Diversified portfolio including Defence, Power Solutions, and E-mobility",
+    "why": "Strategic expansion into high-growth non-CV segments"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "New LCV products",
+    "detail": "Planned one new LCV product every alternate month"
+   },
+   {
+    "fy": "FY26",
+    "item": "BADA DOST XL series",
+    "detail": "Expansion of LCV portfolio"
+   },
+   {
+    "fy": "FY27",
+    "item": "Air suspension multi-axle trucks",
+    "detail": "India's first air suspension multi-axle trucks"
+   },
+   {
+    "fy": "FY27",
+    "item": "GARUD 15-meter coach",
+    "detail": "Front-engine multi-axle coach"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY24",
+    "item": "Hinduja Energy (India) Limited",
+    "detail": "Impairment of equity investment"
+   },
+   {
+    "fy": "FY24",
+    "item": "Ashley Aviation",
+    "detail": "Impairment of equity investment"
+   },
+   {
+    "fy": "FY26",
+    "item": "Ashok Leyland John Deere Construction Equipment",
+    "detail": "Company under liquidation"
+   }
+  ],
+  "winners": [
+   {
+    "item": "M&HCV Segment",
+    "why": "Strong domestic volume growth and consistent market share gains"
+   },
+   {
+    "item": "Defence",
+    "why": "Strong order book and tender pipeline"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "RAK Plant (UAE)",
+    "why": "Impacted by logistics and regional geopolitical challenges"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Premiumization",
+    "said": "Focus on high-margin products and technology",
+    "status": "recurring"
+   },
+   {
+    "theme": "E-mobility",
+    "said": "Investment via OHM Mobility and new battery facility",
+    "status": "new"
+   },
+   {
+    "theme": "Operating leverage",
+    "said": "Maintaining margins despite commodity inflation",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Export growth",
+    "target": "Very good growth in Q3 and better in Q4",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹393 Cr in H1 FY27",
+   "balanceSheet": "Net cash position of ₹3,546 Cr as of Sep 2026",
+   "dividends": "",
+   "mna": "Focus on organic growth and debottlenecking"
+  },
+  "watch": [
+   {
+    "metric": "Material costs",
+    "why": "Impacted by steel, rubber, and fuel price volatility"
+   },
+   {
+    "metric": "Domestic Market Share",
+    "why": "Key indicator of competitive strength in M&HCV and LCV"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity price inflation",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical tensions (West Asia)",
+    "sev": "high"
+   }
+  ],
+  "bull": "Strong infrastructure-led demand, market share gains in M&HCV, and a robust net cash position provide a solid foundation for growth.",
+  "bear": "High sensitivity to commodity price cycles and geopolitical risks in export markets could compress margins and volume growth.",
+  "basis": "Built by an AI model from 5 filings (Q2 FY27, Q1 FY27, FY26 Annual, FY25 Annual, FY24 Annual).",
+  "confidence": "high"
+ }
+}

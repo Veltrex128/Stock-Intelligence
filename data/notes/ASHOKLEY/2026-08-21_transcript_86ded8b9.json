@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106752040",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ASHOKLEYLAND_21082026103347_SEINTIMATIONTRANSCRIPTPDF.pdf",
+ "note": {
+  "summary": "Ashok Leyland reported record Q1 FY27 financial performance with revenue of ₹9,634 Cr, driven by strong growth in domestic MHCV and LCV segments. Despite global headwinds and logistical challenges in the UAE, the company maintained profitability and continues to focus on premiumization, new product launches, and expanding its EV and non-CV businesses.",
+  "business": "Manufacturer of commercial vehicles including trucks, buses, and defense vehicles, with additional interests in vehicle financing and e-mobility services.",
+  "plants": "RAK-based plant in UAE (impacted by logistics), Tamil Nadu plants (91% RE status).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹9,634 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹970 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹609 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹153 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic MHCV Truck Volume",
+    "value": "22,998 units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic LCV Volume",
+    "value": "18,874 units",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "MHCV",
+    "comment": "Domestic volume grew 15% Y-o-Y; market share at 29%."
+   },
+   {
+    "name": "LCV",
+    "comment": "Volume grew 21% Y-o-Y; market share at 13.2%."
+   },
+   {
+    "name": "Aftermarket",
+    "comment": "Revenue up 12.7% Y-o-Y."
+   },
+   {
+    "name": "Power Solutions",
+    "comment": "Revenue up 51% Y-o-Y."
+   },
+   {
+    "name": "Defense",
+    "comment": "Revenue up 64% Y-o-Y."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume growth",
+    "target": "Better than Q1 FY27"
+   }
+  ],
+  "launches": [
+   "Air suspension technology in multi-axle trucks",
+   "HIPPO tractors",
+   "TAURUS tippers",
+   "Saathi (LCV)"
+  ],
+  "exits": [],
+  "capex": "₹153 Cr in Q1 FY27; focus on new technology, alternate powertrains, and EVs.",
+  "orderBook": "Defense order book and tender pipeline described as strong.",
+  "demand": "Positive demand drivers for commercial vehicles; Q2 sentiment is positive.",
+  "margins": "EBITDA margin at 10.1% (100 bps lower Y-o-Y); material cost at 71.5%.",
+  "customers": [
+   "STU segment",
+   "School and staff transport operators"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fuel supply and pricing issues",
+   "Logistical challenges in UAE (RAK plant)",
+   "War situation impacting GCC volumes",
+   "Commodity price pressure"
+  ],
+  "themes": [
+   "Premiumization",
+   "Operational discipline",
+   "E-mobility expansion via OHM Mobility",
+   "ESG (RE100 commitment)"
+  ]
+ }
+}

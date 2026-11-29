@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24264_ASHOKLEY_2023_2024_0207202416357.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24264_ASHOKLEY_2023_2024_0207202416357.pdf",
+ "note": {
+  "summary": "Ashok Leyland is a major Indian commercial vehicle manufacturer specializing in M&HCV and LCV trucks and buses, as well as defense vehicles. The company achieved record financial performance in FY24, driven by improved price realization, favorable product mix, and operational efficiencies.",
+  "business": "Ashok Leyland manufactures commercial vehicles including M&HCV and LCV trucks and buses, defense vehicles, and provides financing services. It also operates in power solutions and spare parts.",
+  "plants": "Not explicitly listed by name or capacity in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹45,791 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹41,673 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,499 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,378 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,696 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,359 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "M&HCV",
+    "comment": "Includes buses and trucks; company regained market leadership in the bus segment."
+   },
+   {
+    "name": "LCV",
+    "comment": "Includes trucks and buses; market share in 2-3.5T segment crossed 20%."
+   },
+   {
+    "name": "Defense",
+    "comment": "Supplies CBUs and kits; includes FAT 4x4 and GTV 6x6 vehicles."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "LCV market share",
+    "target": "Expansion of product portfolio to cover 70-80% of segment in next few years"
+   }
+  ],
+  "launches": [
+   "Plans to launch one new LCV product every alternate month in FY25"
+  ],
+  "exits": [
+   "Impairment of equity investment in Hinduja Energy (India) Limited",
+   "Impairment of equity investment in Ashley Aviation"
+  ],
+  "capex": "₹481 Cr",
+  "orderBook": "",
+  "demand": "Domestic demand expected to lag steel mill production; urban demand remained robust in FY24.",
+  "margins": "EBITDA margin reached 12.0% in FY24 compared to 8.1% in FY23.",
+  "customers": [
+   "Defense sector"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Prolonged property slump in China",
+   "Currency weakness in key export markets",
+   "Steel price volatility",
+   "Geopolitical tensions"
+  ],
+  "themes": [
+   "Market leadership in bus segment",
+   "Focus on high-margin businesses",
+   "Net debt near zero",
+   "Expansion of LCV portfolio"
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24631_ABCAPITAL_2023_2024_2307202416422.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24631_ABCAPITAL_2023_2024_2307202416422.pdf",
+ "note": {
+  "summary": "Aditya Birla Capital Limited (ABCL) reported strong financial performance for FY24, with consolidated revenue growing by 30% year-on-year to ₹39,050 Cr and Profit After Tax increasing by 41% year-on-year to ₹2,902 Cr. The company's key lending books, mutual fund assets, and gross premiums experienced robust double-digit growth across segments including NBFC, housing finance, asset management, and life/health insurance.",
+  "business": "Financial services holding company offering lending (NBFC and housing finance), asset management, life insurance, health insurance, and other financial solutions.",
+  "plants": "Not applicable",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹34,505.54 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹27,415.65 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Consolidated segment revenue",
+    "value": "₹39,050 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Consolidated segment revenue",
+    "value": "₹29,999 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit After Tax (Consolidated statutory)",
+    "value": "₹3,438.89 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax (Consolidated statutory)",
+    "value": "₹4,824.07 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit After Tax (Consolidated segment basis)",
+    "value": "₹2,902 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax (Consolidated segment basis)",
+    "value": "₹2,057 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹859.57 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹218.56 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹714.28 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹141.29 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "NBFC (ABFL)",
+    "comment": "Lending book grew by 31% year-on-year to ₹1,05,639 Cr"
+   },
+   {
+    "name": "Housing Finance (ABHFL)",
+    "comment": "Portfolio grew by 33% year-on-year to ₹18,420 Cr"
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Mutual fund quarterly average AUM grew by 21% year-on-year to ₹3,31,709 Cr"
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "AUM grew to ₹86,161 Cr"
+   },
+   {
+    "name": "Health Insurance",
+    "comment": "Gross premium grew; combined ratio at 110%"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Expanded existing product suite in passive assets to include 43 products"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Business owners",
+   "Self-employed professionals",
+   "Salaried Professionals",
+   "Pedigreed Group Corporates",
+   "Mid-market Cos",
+   "Cat A/A+ developers"
+  ],
+  "competitors": [
+   "SBI Life Insurance"
+  ],
+  "suppliers": [],
+  "partners": [
+   "BlackRock",
+   "Capital Group",
+   "Norges Bank",
+   "Royal Bank of Canada",
+   "M&G Investments",
+   "Abu Dhabi Investment Authority (ADIA)",
+   "Massachusetts Institute of Technology (MIT)",
+   "Public Sector Pension Investment Board (PSP)"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital Transformation",
+   "Branch Expansion",
+   "Asset Liability Management"
+  ]
+ }
+}

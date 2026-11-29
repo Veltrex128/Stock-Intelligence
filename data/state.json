@@ -351,5 +351,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:47:26+00:00"
+ },
+ "ABCAPITAL": {
+  "seen": {
+   "seq:106845180": "2026-11-04_transcript_42c841f5.json",
+   "seq:106836244": "2026-10-30_presentation_2aecf329.json",
+   "seq:106729571": "2026-08-06_transcript_6e8e081c.json",
+   "seq:106718989": "2026-07-31_presentation_464c8900.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf": "2026-08-31_annual_0929873f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24631_ABCAPITAL_2023_2024_2307202416422.pdf": "2024-08-31_annual_eeca17f8.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_22518_ABCAPITAL_2022_2023_26072023183514.zip": "2023-08-31_annual_bc52d0af.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:49:16+00:00"
  }
 }

@@ -1,0 +1,97 @@
+{
+ "v": 3,
+ "key": "seq:106836244",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_30102026135949_Investor_presentation_FinalSigned.pdf",
+ "note": {
+  "summary": "Aditya Birla Capital reported strong financial performance for Q2 FY27, with consolidated revenue reaching ₹16,545 Cr (up 31% y-o-y) and profit after tax growing 38% y-o-y to ₹1,288 Cr. The total lending portfolio expanded by 32% y-o-y to ₹2,33,930 crore, while total assets under management reached ₹12,33,906 Cr.",
+  "business": "Financial services including lending (NBFC and housing finance), asset management, life insurance, and health insurance.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total lending portfolio",
+    "value": "₹2,33,930 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total AUM",
+    "value": "₹12,33,906 Cr",
+    "period": "September 2026"
+   },
+   {
+    "metric": "Life insurance first year individual premium",
+    "value": "₹2,342 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹16,545 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,288 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Health insurance gross written premium",
+    "value": "₹4,543 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Housing Finance PAT",
+    "value": "₹260 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Housing Finance Net Worth",
+    "value": "₹9,188 Cr",
+    "period": "September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending (excluding HFC)",
+    "comment": "Q2 FY27 PBT of ₹1,352 Cr"
+   },
+   {
+    "name": "HFC (Housing Finance)",
+    "comment": "Q2 FY27 PBT of ₹335 Cr"
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Q2 FY27 PBT of ₹296 Cr"
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Q2 FY27 PBT of ₹85 Cr"
+   },
+   {
+    "name": "Health Insurance",
+    "comment": "Q2 FY27 PBT of ₹27 Cr"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "CAMS portal",
+   "Indian Overseas Bank"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital Transformation",
+   "Asset Quality Improvement",
+   "Retail Distribution Expansion"
+  ]
+ }
+}

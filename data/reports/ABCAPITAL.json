@@ -1,0 +1,366 @@
+{
+ "symbol": "ABCAPITAL",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795981842901,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_04112026181904_Transcript_call_30Oct2026_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_30102026135949_Investor_presentation_FinalSigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_06082026191250_Transcript_31July2026_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_31072026142244_Investor_presentation_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24631_ABCAPITAL_2023_2024_2307202416422.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY23",
+   "filed": "2023-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_22518_ABCAPITAL_2022_2023_26072023183514.zip"
+  }
+ ],
+ "a": {
+  "symbol": "ABCAPITAL",
+  "name": "Aditya Birla Capital Limited",
+  "sector": "Financial Services · Diversified Financials",
+  "oneLiner": "Aditya Birla Capital provides comprehensive financial services including lending, housing finance, asset management, life insurance, and health insurance.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹16,545 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹1,288 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total Lending Portfolio",
+    "value": "₹2,33,930 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total AUM",
+    "value": "₹12,33,906 Cr",
+    "sub": "September 2026"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Birla Capital Limited operates as a major financial services holding company through its subsidiaries, offering a diverse portfolio of lending, housing finance, asset management, life insurance, and health insurance products. The company generates revenue through net interest income from loans, fee income from asset management, and premium collections from insurance operations, capitalizing on strong retail and corporate demand.",
+   "howMoney": "Earns interest income and spreads from NBFC and housing finance loans, investment management fees from mutual funds, and underwriting margins and premiums from life and health insurance businesses.",
+   "customers": "Salaried professionals, business owners, self-employed professionals, HNIs, family offices, and pedigreed group corporates and mid-market companies.",
+   "moat": "Strong brand equity of the Aditya Birla Group, diversified multi-line financial services ecosystem, extensive pan-India branch and digital distribution network, and robust asset quality management."
+  },
+  "segments": [
+   {
+    "name": "Lending (NBFC)",
+    "offerings": "Personal loans, consumer loans, business loans, supply chain finance, LAP, LRD, project finance, structured finance, and term loans.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Total lending portfolio reached ₹2,33,930 Cr in Q2 FY27."
+   },
+   {
+    "name": "Housing Finance (ABHFL)",
+    "offerings": "Home loans, affordable housing finance, and construction finance.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Reported a PAT of ₹260 Cr in Q2 FY27 with a net worth of ₹9,188 Cr."
+   },
+   {
+    "name": "Asset Management",
+    "offerings": "Mutual funds, alternative investment funds (AIF), portfolio management services (PMS), and advisory services.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Total AUM reached ₹12,33,906 Cr as of September 2026."
+   },
+   {
+    "name": "Life Insurance (ABSLI)",
+    "offerings": "Protection, annuity, participating (PAR), non-PAR, and unit-linked insurance products (ULIP).",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "First year individual premium reached ₹2,342 Cr in H1 FY27."
+   },
+   {
+    "name": "Health Insurance (ABHI)",
+    "offerings": "Retail health insurance, indemnity policies, and group health covers.",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Gross written premium reached ₹4,543 Cr in H1 FY27 with a net VNB margin of 20.6%."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Raising funds via debt instruments, bank borrowings, and equity capital to fund lending and operations.",
+    "role": "in-house",
+    "players": "Banks, capital markets, institutional investors"
+   },
+   {
+    "stage": "Product Development & Underwriting",
+    "what": "Designing financial products, assessing credit risk, pricing loans, and structuring insurance and mutual fund schemes.",
+    "role": "in-house",
+    "players": "Internal risk and product teams"
+   },
+   {
+    "stage": "Distribution & Customer Acquisition",
+    "what": "Sourcing retail and corporate customers through proprietary branches, digital platforms, and banking partners.",
+    "role": "in-house",
+    "players": "Direct sales force, CAMS portal, 19 Bank Partners, Indian Overseas Bank"
+   },
+   {
+    "stage": "Servicing & Portfolio Management",
+    "what": "Managing loan repayments, customer service queries, insurance claims processing, and mutual fund portfolio rebalancing.",
+    "role": "in-house",
+    "players": "Customer service teams, third-party technology vendors"
+   },
+   {
+    "stage": "Asset Quality & Risk Management",
+    "what": "Monitoring asset performance, collections, NPAs, and maintaining appropriate asset-liability management (ALM).",
+    "role": "in-house",
+    "players": "Internal risk management committees"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Debt Capital Providers",
+    "Commercial Banks",
+    "Institutional Investors"
+   ],
+   "customers": [
+    "Salaried Professionals",
+    "Business Owners",
+    "Self-employed Professionals",
+    "HNIs and Family Offices",
+    "Pedigreed Group Corporates",
+    "1,32,600+ Housing Finance Customers"
+   ],
+   "competitors": [
+    {
+     "name": "SBI Life Insurance",
+     "note": "Competes in the life insurance segment."
+    },
+    {
+     "name": "Standalone Health Insurers (SAHI 1-4)",
+     "note": "Competes in the health insurance space."
+    }
+   ],
+   "partners": [
+    "CAMS portal",
+    "Indian Overseas Bank",
+    "19 Bank Partners",
+    "BlackRock",
+    "Capital Group",
+    "Norges Bank",
+    "Royal Bank of Canada",
+    "M&G Investments",
+    "Abu Dhabi Investment Authority (ADIA)",
+    "Massachusetts Institute of Technology (MIT)",
+    "Public Sector Pension Investment Board (PSP)"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "Securities and Exchange Board of India (SEBI)",
+    "Insurance Regulatory and Development Authority of India (IRDAI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "Retail Distribution Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Interest Rate Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Credit Impairment Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Portfolio Diversification",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 34505.5,
+    "ebitda": null,
+    "pat": 2902.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated revenue grew by 30% year-on-year to ₹39,050 Cr.",
+     "Consolidated Profit After Tax (segment basis) increased by 41% year-on-year to ₹2,902 Cr.",
+     "NBFC lending book grew by 31% year-on-year to ₹1,05,639 Cr.",
+     "Housing Finance portfolio grew by 33% year-on-year to ₹18,420 Cr."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 15418.7,
+    "ebitda": null,
+    "pat": 3142.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated revenue reached ₹40,360 Cr.",
+     "Consolidated Net Profit (after Minority Interest) rose to ₹3,142 Cr.",
+     "Continued expansion in asset base and core lending portfolios."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 17473.0,
+    "ebitda": null,
+    "pat": 3764.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Consolidated revenue grew to ₹45,509 Cr.",
+     "Consolidated Net Profit (after Minority Interest) increased to ₹3,764 Cr.",
+     "Total lending portfolio AUM reached ₹2,07,368 Cr.",
+     "ABHFL operating revenue reached ₹1,845 Cr with a PAT of ₹975 Cr."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional physical and bank-partner dependent distribution",
+    "to": "Digital-first approach leveraging platforms like CAMS portal and extensive bank partnerships",
+    "why": "To drive customer acquisition, lower cost of origination, and expand retail distribution."
+   },
+   {
+    "from": "Concentrated product suite",
+    "to": "Diversified portfolio including passive assets, specialized PMS/AIF offerings, and comprehensive health/life insurance",
+    "why": "To capture high-margin retail segments, HNIs, and family offices."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Expanded passive assets product suite",
+    "detail": "Expanded existing product suite in passive assets to include 43 products."
+   },
+   {
+    "fy": "FY26",
+    "item": "ABSL India Special Opportunities Fund Series II",
+    "detail": "Launched under PMS/AIF offering targeting HNIs and family offices."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Secured Business and Housing Finance",
+    "why": "Robust credit metrics, strong portfolio growth, and consistent profit contributions like ABHFL generating ₹975 Cr PAT in FY26 and strong Q2 FY27 performance."
+   },
+   {
+    "item": "Asset Management",
+    "why": "Consistent growth in mutual fund average AUM and alternative assets serving retail and HNI investors."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Health Insurance Combined Ratio",
+    "why": "Elevated combined ratio at 110% in FY24 indicating high claims and operational overheads relative to premium earned."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital Transformation",
+    "said": "Focus on scaling digital platforms and integration with partners like CAMS and multiple bank networks.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset Quality Improvement",
+    "said": "Maintaining strong credit metrics and robust risk management across NBFC and housing finance portfolios.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Retail Distribution Expansion",
+    "said": "Aggressive branch expansion and deeper penetration into tier-2/3 cities for lending and insurance.",
+    "status": "new"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "Not applicable for financial services holding company; capital deployed towards technology infrastructure and branch network expansion.",
+   "balanceSheet": "Strengthened net worth across subsidiaries, with Housing Finance net worth reaching ₹9,188 Cr as of September 2026.",
+   "dividends": "Not specified",
+   "mna": "Not specified"
+  },
+  "watch": [
+   {
+    "metric": "Total Lending Portfolio AUM Growth",
+    "why": "Indicates core momentum in NBFC and housing finance segments."
+   },
+   {
+    "metric": "Asset Quality (Gross and Net NPA)",
+    "why": "Critical for assessing credit risk in unsecured and secured retail books."
+   },
+   {
+    "metric": "Health Insurance Combined Ratio and VNB Margins",
+    "why": "Measures underwriting profitability and long-term viability of the health insurance business."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Interest Rate Risk",
+    "sev": "high"
+   },
+   {
+    "risk": "Credit quality and impairment risks on financial instruments",
+    "sev": "high"
+   },
+   {
+    "risk": "Manual input and contractual complexity risks in asset management",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong multi-engine financial services model with leading positions in NBFC, housing finance, asset management, and life/health insurance, backed by robust digital transformation and strong retail demand.",
+  "bear": "Vulnerability to macro interest rate shocks, potential asset quality degradation in unsecured retail lending books, and high combined ratios in health insurance.",
+  "basis": "This company report was built by an AI model from 7 filings including annual reports (FY23, FY24, FY26) and quarterly investor presentations and transcripts (Q1 FY27, Q2 FY27).",
+  "confidence": "high"
+ }
+}

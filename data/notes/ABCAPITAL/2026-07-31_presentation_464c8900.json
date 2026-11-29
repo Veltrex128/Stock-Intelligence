@@ -1,0 +1,114 @@
+{
+ "v": 3,
+ "key": "seq:106718989",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/ABCAPITAL_31072026142244_Investor_presentation_Signed.pdf",
+ "note": {
+  "summary": "Aditya Birla Capital reported a strong financial performance for Q1 FY27, with consolidated revenue reaching ₹14,731 Cr and profit after tax rising 40% year-on-year to ₹1,175 Cr. The total lending portfolio expanded by 32% year-on-year to ₹2,19,289 Cr, while total AUM reached ₹7,52,745 Cr.",
+  "business": "Financial services including NBFC, housing finance, asset management, life insurance, and health insurance businesses.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total lending portfolio",
+    "value": "₹2,19,289 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total AUM",
+    "value": "₹7,52,745 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹14,731 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹1,175 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Life insurance first year individual premium",
+    "value": "₹952 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Health insurance gross written premium",
+    "value": "₹2,196 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NBFC Profit After Tax",
+    "value": "₹927 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Housing Finance AUM",
+    "value": "₹51,833 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Housing Finance Profit After Tax",
+    "value": "₹300 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Housing Finance Disbursement",
+    "value": "₹7,515 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lending (excluding HFC)",
+    "comment": "Revenue of ₹1,222 Cr in Q1 FY27"
+   },
+   {
+    "name": "HFC",
+    "comment": "Revenue of ₹300 Cr in Q1 FY27"
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Revenue of ₹406 Cr in Q1 FY27"
+   },
+   {
+    "name": "Life Insurance",
+    "comment": "Revenue of ₹61 Cr in Q1 FY27"
+   },
+   {
+    "name": "Health Insurance",
+    "comment": "Revenue of ₹18 Cr in Q1 FY27"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "1,32,600 Housing Finance customers"
+  ],
+  "competitors": [
+   "SAHI 1",
+   "SAHI 2",
+   "SAHI 3",
+   "SAHI 4"
+  ],
+  "suppliers": [],
+  "partners": [
+   "CAMS portal",
+   "19 Bank Partners"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital Transformation",
+   "Asset Quality Improvement",
+   "Strong Retail Growth"
+  ]
+ }
+}

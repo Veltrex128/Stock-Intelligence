@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29849_ABCAPITAL_2025_2026_A_30650082_17072026140516.pdf",
+ "note": {
+  "summary": "Aditya Birla Capital Limited provides financial services including lending, asset management, life insurance, housing finance, health insurance, and alternative assets. In FY26, the company reported consolidated revenue of ₹45,509 Cr and a net profit after minority interest of ₹3,764 Cr. The firm expanded its asset base and maintained strong credit metrics across its core lending and housing finance portfolios.",
+  "business": "Financial services holding company offering lending, housing finance, asset management, life insurance, health insurance, and alternative investments (PMS/AIF) through its subsidiaries.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹17,473 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹15,418.68 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹3,109.32 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax (Standalone)",
+    "value": "₹2,957.22 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹45,509 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹40,360 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Consolidated Net Profit (after Minority Interest)",
+    "value": "₹3,764 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Consolidated Net Profit (after Minority Interest)",
+    "value": "₹3,142 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Total Lending Portfolio AUM",
+    "value": "₹2,07,368 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "ABHFL Operating Revenue",
+    "value": "₹1,845 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "ABHFL Profit After Tax",
+    "value": "₹975 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Personal & Consumer Unsecured Business",
+    "comment": "Includes personal loans, consumer loans, check-out financing, co-branded credit cards targeted at salaried professionals and emerging income segments."
+   },
+   {
+    "name": "Secured Business",
+    "comment": "Includes business loans, supply chain finance, LAP, LRD, and small ticket secured loans for business owners and self-employed professionals."
+   },
+   {
+    "name": "Corporate / Mid-Market",
+    "comment": "Includes project finance, construction finance, structured finance, and term loans for pedigreed group corporates and mid-market companies."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Managed via Aditya Birla Sun Life AMC, offering mutual funds and advisory services."
+   },
+   {
+    "name": "Life Insurance & Health Insurance",
+    "comment": "Offering protection, annuity, PAR, non-PAR, and ULIP products through ABSLI and ABHI."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "ABSL India Special Opportunities Fund Series II under PMS/AIF offering"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand in secured retail segments, participating (PAR) insurance products, and alternative assets from HNIs and family offices.",
+  "margins": "Net VNB margin at 20.6% for health insurance.",
+  "customers": [
+   "Salaried Professionals",
+   "Business Owners",
+   "Self-employed Professionals",
+   "HNIs and Family Offices",
+   "Pedigreed Group Corporates"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Interest Rate Risk",
+   "Credit quality and impairment risks on financial instruments",
+   "Manual input and contractual complexity risks in asset management"
+  ],
+  "themes": [
+   "Digital Platforms",
+   "Branch Expansion",
+   "Asset Quality Improvement",
+   "Portfolio Diversification"
+  ]
+ }
+}

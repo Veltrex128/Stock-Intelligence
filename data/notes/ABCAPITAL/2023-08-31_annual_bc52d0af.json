@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_22518_ABCAPITAL_2022_2023_26072023183514.zip",
+ "kind": "annual",
+ "q": "FY23",
+ "filed": "2023-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_22518_ABCAPITAL_2022_2023_26072023183514.zip",
+ "note": {
+  "summary": "Aditya Birla Capital Limited is a financial services holding company operating through its subsidiaries in NBFC, housing finance, life insurance, health insurance, asset management, and other financial services. During FY23, the company reported consolidated revenue from operations of ₹27,415.65 Cr and a profit after tax of ₹4,824.07 Cr. The active customer base grew to 5.7 million with strong momentum across business segments.",
+  "business": "Financial services including lending, housing finance, life and health insurance, asset management, stock and securities broking, and other financial services",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹27,415.65 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹22,229.91 Cr",
+    "period": "FY22"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": ""
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,824.07 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,660.07 Cr",
+    "period": "FY22"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Life Insurance",
+    "comment": "Segment revenue share 27%, PBT share 9%"
+   },
+   {
+    "name": "General Insurance",
+    "comment": "Segment revenue share 5%"
+   },
+   {
+    "name": "Broking",
+    "comment": "Segment revenue share 4%"
+   },
+   {
+    "name": "NBFC",
+    "comment": "Segment revenue share 51%"
+   },
+   {
+    "name": "Stock and Securities Broking",
+    "comment": "Segment revenue share 2%"
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "Segment revenue share 1%"
+   },
+   {
+    "name": "Health Insurance",
+    "comment": "Segment revenue share 9%"
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Segment revenue share 1%"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sustained demand for retail health insurance policies and increased government spending on health insurance.",
+  "margins": "Net interest margin of 5.08% for the lending business in FY23 (up 76 bps y-o-y).",
+  "customers": [
+   "Retail, HNI & SME customers",
+   "Salaried professionals",
+   "Business owners and self-employed professionals",
+   "Pedigreed Group Corporates / Mid-Market Cos"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "8 banks for bank branches",
+   "Distribution partners",
+   "17 Banca Partners for Health Insurance"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital-first approach",
+   "Asset quality improvement",
+   "Portfolio diversification"
+  ]
+ }
+}

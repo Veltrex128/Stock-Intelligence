@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "seq:106467217",
+ "kind": "presentation",
+ "q": "Q2 FY26",
+ "filed": "2025-12-12",
+ "url": "https://nsearchives.nseindia.in/corporate/BEML_12122025172308_InvestorMeetOutcomeSigned.pdf",
+ "note": {
+  "summary": "BEML is a Schedule 'A' Public Sector Undertaking under the Ministry of Defence, specializing in mining, construction, rail, metro, and defence equipment. The company reported a record order book of ₹16,342 Cr for H1 FY26 and is actively expanding its manufacturing footprint with new facilities in Bhopal and Bengaluru.",
+  "business": "BEML manufactures a diverse range of products including mining and construction equipment, rail and metro coaches, defence vehicles, aerospace components, and engines.",
+  "plants": "Palakkad Complex, Truck Division (Mysuru), Bangalore Complex, R&D Centre (KGF), Engine Division (Mysuru), Earth Moving Division (KGF), New Bhopal Plant (BRAHMA), and a new warehousing facility at KIADB Aerospace SEZ (Bengaluru).",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,473 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "-₹9 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹16,342 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Gross Margin (EBITDA)",
+    "value": "2.68%",
+    "period": "H1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence & Aerospace",
+    "comment": "Contributed 40% of revenue in H1 FY26."
+   },
+   {
+    "name": "Mining & Construction",
+    "comment": "Contributed 43% of revenue in H1 FY26."
+   },
+   {
+    "name": "Rail & Metro",
+    "comment": "Contributed 17% of revenue in H1 FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "",
+    "target": ""
+   }
+  ],
+  "launches": [
+   "21 Cum Electric rope shovel (BRS-21)",
+   "550hp Motor Grader",
+   "Light Armoured Multipurpose Vehicle (LAMV)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹16,342 Cr",
+  "demand": "",
+  "margins": "2.68% (EBITDA)",
+  "customers": [
+   "Coal India Limited",
+   "SECL",
+   "Indian Army"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Economic conditions affecting demand/supply",
+   "Price fluctuations in domestic and overseas markets",
+   "Changes in Government regulations and laws"
+  ],
+  "themes": [
+   "Indigenization",
+   "Export growth",
+   "Infrastructure expansion"
+  ]
+ }
+}

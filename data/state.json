@@ -1055,5 +1055,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:57:15+00:00"
+ },
+ "BEML": {
+  "seen": {
+   "seq:106749404": "2026-08-19_transcript_b31978dc.json",
+   "seq:106664573": "2026-06-16_transcript_bb3d2bf2.json",
+   "seq:106659424": "2026-06-10_presentation_b93a2c6a.json",
+   "seq:106467217": "2025-12-12_presentation_f7db9459.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31229_BEML_2025_2026_A_25109824_03092026164123.pdf": "2026-08-31_annual_88a6dc42.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28492_BEML_2024_2025_A_24044356_04092025204422.pdf": "2025-08-31_annual_b0f3b22b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25287_BEML_2023_2024_29082024173713.pdf": "2024-08-31_annual_d5d6df25.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:58:25+00:00"
  }
 }

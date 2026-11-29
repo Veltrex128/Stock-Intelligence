@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31229_BEML_2025_2026_A_25109824_03092026164123.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31229_BEML_2025_2026_A_25109824_03092026164123.pdf",
+ "note": {
+  "summary": "BEML is a capital goods company operating across Defence, Rail & Metro, and Mining & Construction segments. The company reported a revenue of ₹4,351 Cr for FY26, with a record order book of ₹15,896 Cr providing strong growth visibility.",
+  "business": "BEML operates in three business verticals: Defence, Rail & Metro, and Mining & Construction, focusing on manufacturing and supplying heavy equipment for infrastructure and strategic sectors.",
+  "plants": "The company operates various facilities including warehouses in Pune, Panjim, and Likabali.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,351 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,022 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹328 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹531 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹147 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹294 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Revenue increased by 38% over the previous year."
+   },
+   {
+    "name": "Mining & Construction",
+    "comment": "Revenue decreased by 19% over the previous year."
+   },
+   {
+    "name": "Rail & Metro",
+    "comment": "Strategic focus area driven by modernization and urban expansion."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "At least 25% growth over the previous year"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹15,896 Cr as of 01.04.2026",
+  "demand": "Strong demand in Rail & Metro segment due to infrastructure priorities.",
+  "margins": "Operating Profit Margin decreased to 5% in FY26 from 11% in FY25.",
+  "customers": [
+   "Middle East countries"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High dependence on project execution",
+   "Fixed cost structure impacting margins during revenue fluctuations"
+  ],
+  "themes": [
+   "Modernization",
+   "Urban expansion",
+   "Strategic infrastructure"
+  ]
+ }
+}

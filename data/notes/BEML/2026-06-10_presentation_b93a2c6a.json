@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "seq:106659424",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-06-10",
+ "url": "https://nsearchives.nseindia.in/corporate/BEML_10062026085922_NSEBSEPPT_Investor_meet.pdf",
+ "note": {
+  "summary": "BEML is a Schedule 'A' Public Sector Undertaking under the Ministry of Defence, specializing in mining, construction, rail, metro, and defence equipment. In FY26, the company achieved a record export order book of $107M and inaugurated new facilities including the 'ADITYA' plant for high-speed rail and the BRAHMA project in Bhopal.",
+  "business": "Manufacturing and supply of mining and construction equipment, rail and metro rolling stock, defence products, engines, and heavy mobility vehicles.",
+  "plants": "Bangalore Complex (High Speed Rail components), Kolar Gold Fields (KGF) Complex (LAMV assembly, Earth Moving Division, R&D Centre), Palakkad Complex, Truck Division (Mysuru), Engine Division (Mysuru), and new Bhopal Plant (BRAHMA project).",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹4,351 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹148 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Order Book",
+    "value": "₹15,896 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mining & Construction (M&C)",
+    "comment": "Revenue of ₹1,789 Cr (41% of total)"
+   },
+   {
+    "name": "Defence (Def)",
+    "comment": "Revenue of ₹1,522 Cr (35% of total)"
+   },
+   {
+    "name": "Rail & Metro (R&M)",
+    "comment": "Revenue of ₹1,040 Cr (24% of total)"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Vande Bharat Sleeper train",
+   "21 Cubic Meter Electric Rope Shovel",
+   "550hp Motor Grader",
+   "MMME Mk-II",
+   "Light Armoured Multipurpose Vehicle (LAMV)",
+   "Driverless Metro Trainset for BMRCL"
+  ],
+  "exits": [],
+  "capex": "₹379 Cr",
+  "orderBook": "₹15,896 Cr",
+  "demand": "Strong demand in mining equipment and rail/metro infrastructure, with significant export opportunities in West Asia, Africa, and CIS countries.",
+  "margins": "Gross Margin (EBITDA) 7.54%",
+  "customers": [
+   "Coal India Limited",
+   "SECL",
+   "Indian Army",
+   "BMRCL",
+   "Ministry of Defence"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "SMH Rail (Malaysia)",
+   "DMRC",
+   "BrahMos Aerospace (BAPL)"
+  ],
+  "risks": [
+   "Economic conditions affecting demand/supply",
+   "Price fluctuations in domestic and overseas markets",
+   "Changes in Government regulations and laws"
+  ],
+  "themes": [
+   "Aatmanirbhar Bharat",
+   "Indigenous Engineering",
+   "Export Growth",
+   "Infrastructure Development"
+  ]
+ }
+}

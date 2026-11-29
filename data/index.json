@@ -2889,6 +2889,43 @@
   "file": "AZAD"
  },
  {
+  "symbol": "BEML",
+  "industry": "Capital Goods",
+  "name": "BEML Limited",
+  "oneLiner": "Manufacturer of heavy equipment for defense, rail, metro, mining, and construction sectors with a focus on indigenization.",
+  "quarter": "Q1 FY27",
+  "qn": 8109,
+  "tags": [
+   {
+    "t": "Aatmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "Export Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Project Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Margin Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Infrastructure Development",
+    "kind": "pos"
+   },
+   {
+    "t": "Legacy Balance Sheet",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795993112253,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BEML"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

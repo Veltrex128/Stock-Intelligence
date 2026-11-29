@@ -1,0 +1,348 @@
+{
+ "symbol": "BEML",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795993112253,
+ "quarter": "Q1 FY27",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31229_BEML_2025_2026_A_25109824_03092026164123.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/BEML_19082026114401_Transcript_signed.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q4 FY26",
+   "filed": "2026-06-16",
+   "url": "https://nsearchives.nseindia.in/corporate/BEML_16062026163902_TRANSC.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-06-10",
+   "url": "https://nsearchives.nseindia.in/corporate/BEML_10062026085922_NSEBSEPPT_Investor_meet.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY26",
+   "filed": "2025-12-12",
+   "url": "https://nsearchives.nseindia.in/corporate/BEML_12122025172308_InvestorMeetOutcomeSigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28492_BEML_2024_2025_A_24044356_04092025204422.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25287_BEML_2023_2024_29082024173713.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BEML",
+  "name": "BEML Limited",
+  "sector": "Capital Goods · Heavy Engineering",
+  "oneLiner": "Manufacturer of heavy equipment for defense, rail, metro, mining, and construction sectors with a focus on indigenization.",
+  "asOfQuarter": "Q1 FY27",
+  "kpis": [
+   {
+    "label": "Revenue FY26",
+    "value": "₹4,351 Cr",
+    "sub": "Annual"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹16,700 Cr",
+    "sub": "As of Q1 FY27"
+   },
+   {
+    "label": "EBITDA FY26",
+    "value": "₹328 Cr",
+    "sub": "Annual"
+   },
+   {
+    "label": "PAT FY26",
+    "value": "₹147 Cr",
+    "sub": "Annual"
+   }
+  ],
+  "model": {
+   "summary": "BEML operates as a Schedule A Public Sector Undertaking under the Ministry of Defence, specializing in heavy engineering across three core verticals. The company leverages its extensive manufacturing footprint in Bangalore, KGF, Mysore, and Bhopal to deliver indigenous solutions for strategic infrastructure and defense. Growth is currently anchored by a record order book and a strategic pivot toward high-speed rail and defense modernization.",
+   "howMoney": "Revenue is generated through the design, manufacture, and supply of heavy machinery, rolling stock, and defense vehicles, supported by long-term service and maintenance contracts.",
+   "customers": "Primary customers include the Indian Ministry of Defence, Coal India Limited, and various metro rail corporations like BMRCL.",
+   "moat": "Strong government backing as a Schedule A PSU, deep-rooted indigenization capabilities, and specialized manufacturing facilities for high-barrier-to-entry defense and rail projects."
+  },
+  "segments": [
+   {
+    "name": "Mining & Construction",
+    "offerings": "Electric dump trucks, rope shovels, motor graders, tunnel boring machines, ship-to-shore cranes, Goliath cranes",
+    "sharePct": 41,
+    "trend": "down",
+    "note": "Core segment with cyclical demand linked to coal production."
+   },
+   {
+    "name": "Defence & Aerospace",
+    "offerings": "Light Armoured Multipurpose Vehicle (LAMV), heavy mobility vehicles, engines, aerospace components",
+    "sharePct": 35,
+    "trend": "up",
+    "note": "Strategic growth area with 38% YoY revenue increase in FY26."
+   },
+   {
+    "name": "Rail & Metro",
+    "offerings": "Vande Bharat sleeper trainsets, driverless metro trainsets, rolling stock",
+    "sharePct": 24,
+    "trend": "up",
+    "note": "Focus area driven by modernization and urban infrastructure expansion."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Design",
+    "what": "Product engineering and indigenization",
+    "role": "in-house",
+    "players": "BEML R&D Centre (KGF)"
+   },
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Steel, electronics, and specialized components",
+    "role": "partner",
+    "players": "Domestic and international vendors"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Fabrication, assembly, and testing",
+    "role": "in-house",
+    "players": "Bangalore, KGF, Mysore, Palakkad, Bhopal plants"
+   },
+   {
+    "stage": "Quality Testing",
+    "what": "Performance and safety validation",
+    "role": "in-house",
+    "players": "Puttaparthi testing facility"
+   },
+   {
+    "stage": "Logistics & Distribution",
+    "what": "Warehousing and delivery",
+    "role": "in-house",
+    "players": "Pune, Panjim, Likabali, Bengaluru SEZ"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Deployment of equipment",
+    "role": "not present",
+    "players": "Indian Army, Coal India, Metro Corporations"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Domestic steel manufacturers",
+    "Electronic component vendors"
+   ],
+   "customers": [
+    "Ministry of Defence",
+    "Coal India Limited",
+    "BMRCL",
+    "SECL"
+   ],
+   "competitors": [
+    {
+     "name": "BEML Competitors",
+     "note": "Various domestic and international heavy equipment manufacturers"
+    }
+   ],
+   "partners": [
+    "SMH Rail (Malaysia)",
+    "DMRC",
+    "BrahMos Aerospace (BAPL)",
+    "Elara Capital"
+   ],
+   "regulators": [
+    "Ministry of Defence",
+    "Stock Exchanges (NSE/BSE)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Aatmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "Export Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Project Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Margin Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Infrastructure Development",
+    "kind": "pos"
+   },
+   {
+    "t": "Legacy Balance Sheet",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q1 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4054.0,
+    "ebitda": 486.0,
+    "pat": 282.0,
+    "ebitdaMargin": 12.0,
+    "highlights": [
+     "Strong growth in Rail & Metro segment",
+     "Indigenization focus",
+     "Order book at ₹11,872 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4022.0,
+    "ebitda": 531.0,
+    "pat": 294.0,
+    "ebitdaMargin": 13.2,
+    "highlights": [
+     "Stable revenue performance",
+     "Improved EBITDA margins",
+     "Continued focus on core segments"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 4351.0,
+    "ebitda": 328.0,
+    "pat": 147.0,
+    "ebitdaMargin": 7.5,
+    "highlights": [
+     "Record order book of ₹15,896 Cr",
+     "Margins impacted by legacy balance sheet adjustments",
+     "High R&D and capex spending"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Domestic-focused manufacturing",
+    "to": "Export-oriented growth",
+    "why": "Strategic push to capture markets in West Asia, Africa, and CIS countries."
+   },
+   {
+    "from": "Standard equipment focus",
+    "to": "High-tech R&D-led products",
+    "why": "Investment in high-speed rail facilities and specialized defence vehicles like LAMV."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "High-capacity Motor Graders, Tyre Handlers, Loaders",
+    "detail": "Expansion of mining and construction portfolio."
+   },
+   {
+    "fy": "FY26",
+    "item": "Vande Bharat Sleeper train, 21 Cum Electric Rope Shovel, LAMV, Driverless Metro",
+    "detail": "Major product launches across Rail, Mining, and Defence."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Defence & Aerospace",
+    "why": "38% revenue growth in FY26 and strong order inflow from Ministry of Defence."
+   },
+   {
+    "item": "Rail & Metro",
+    "why": "Strategic focus on modernization and urban expansion projects like Vande Bharat."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Mining & Construction",
+    "why": "19% revenue decline in FY26; cyclical demand dependent on Coal India."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Legacy balance sheet correction",
+    "said": "One-time adjustments impacted FY26 profitability.",
+    "status": "new"
+   },
+   {
+    "theme": "Indigenization",
+    "said": "Focus on Aatmanirbhar Bharat and indigenous engineering.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Export growth",
+    "said": "Targeting international markets for heavy equipment.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "16%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Working Capital",
+    "target": "20% reduction",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "All-time high in FY26 (₹379 Cr)",
+   "balanceSheet": "Legacy adjustments in FY26; focus on reducing working capital",
+   "dividends": null,
+   "mna": null
+  },
+  "watch": [
+   {
+    "metric": "Order Book Execution",
+    "why": "High order book of ₹15,896 Cr requires efficient execution to convert to revenue."
+   },
+   {
+    "metric": "EBITDA Margin",
+    "why": "Management target of 16% is a significant recovery from FY26 levels."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Project execution delays",
+    "sev": "high"
+   },
+   {
+    "risk": "Cyclicality in Mining sector",
+    "sev": "med"
+   },
+   {
+    "risk": "Raw material price sensitivity",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book visibility of ~₹16,000 Cr and potential margin expansion as legacy issues clear and high-tech products scale.",
+  "bear": "High dependence on government-led project execution and cyclical mining demand, coupled with margin volatility.",
+  "basis": "Built by an AI model from 7 filings including annual reports, investor presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

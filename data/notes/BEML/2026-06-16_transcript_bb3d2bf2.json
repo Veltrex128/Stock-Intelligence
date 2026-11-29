@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "seq:106664573",
+ "kind": "transcript",
+ "q": "Q4 FY26",
+ "filed": "2026-06-16",
+ "url": "https://nsearchives.nseindia.in/corporate/BEML_16062026163902_TRANSC.pdf",
+ "note": {
+  "summary": "BEML reported record-high order book of ₹15,900 Cr for FY26, driven by strong performance in Defense and Rail & Metro segments. Despite revenue growth, profitability was impacted by one-time legacy balance sheet adjustments and high R&D/capex spending, though management expects margin expansion and a 20% reduction in working capital in the coming year.",
+  "business": "BEML is a Schedule A company under the Ministry of Defence, operating in three major verticals: Defense & Aerospace (D&A), Mining & Construction (M&C), and Rail & Metro (R&M).",
+  "plants": "Bangalore complex (high-speed rail facility), Bhopal (rolling stock facility), Puttaparthi (testing facility).",
+  "numbers": [
+   {
+    "metric": "Order Book",
+    "value": "₹15,900 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,800 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹200 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹148 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹328 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense & Aerospace",
+    "comment": "Contributed 35% to revenue; growth observed from ₹1,000 Cr to ₹1,500 Cr."
+   },
+   {
+    "name": "Mining & Construction",
+    "comment": "Contributed 41% to revenue; core segment with consistent performance."
+   },
+   {
+    "name": "Rail & Metro",
+    "comment": "Contributed 24% to revenue; expected to see a big revenue jump."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "16%"
+   },
+   {
+    "item": "Working Capital",
+    "target": "20% reduction"
+   },
+   {
+    "item": "R&D Spend",
+    "target": "7% of revenue"
+   }
+  ],
+  "launches": [
+   "35-ton electric dump truck",
+   "Tunnel boring machine",
+   "Ship-to-shore cranes",
+   "Goliath cranes (400-1,200 tons)"
+  ],
+  "exits": [],
+  "capex": "All-time high in FY26.",
+  "orderBook": "₹15,900 Cr (as of FY26 close), currently ₹16,700 Cr.",
+  "demand": "Strong demand in Defense and Rail & Metro; mining demand is cyclical and dependent on Coal India ordering.",
+  "margins": "Impacted in FY26 due to one-time legacy balance sheet adjustments; management targets 16% EBITDA margin going forward.",
+  "customers": [
+   "Coal India",
+   "Ministry of Defence (MOD)",
+   "Unnamed African Metro Corporation"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Over-dependence on mining sector",
+   "Skewed sales in Q4 impacting working capital",
+   "Long and shifted monsoons affecting order execution",
+   "Raw material price sensitivity"
+  ],
+  "themes": [
+   "Export growth",
+   "Capacity expansion",
+   "Legacy balance sheet correction",
+   "High R&D investment"
+  ]
+ }
+}

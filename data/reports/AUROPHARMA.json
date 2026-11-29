@@ -1,0 +1,345 @@
+{
+ "symbol": "AUROPHARMA",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992530233,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_11112026130442_LtrToSEsTranscriptEarningCall11112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_04112026201054_LtrToSEsInvestorPresentation04112026.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_04112026200852_LtrToSEsPressRelease04112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30156_AUROPHARMA_2025_2026_A_21808072_03082026185719.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_13082026180326_LtrToSEsTranscriptEarningCall13082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_05082026195712_LtrToSEsInvestorPresentation05082026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27436_AUROPHARMA_2024_2025_A_14082025153650.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24816_AUROPHARMA_2023_2024_05082024175242.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AUROPHARMA",
+  "name": "Aurobindo Pharma Limited",
+  "sector": "Healthcare · Pharmaceuticals",
+  "oneLiner": "A global vertically integrated pharmaceutical company developing and manufacturing generic formulations, APIs, and complex biosimilars for over 150 countries.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹10,263 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating EBITDA",
+    "value": "₹2,156 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹1,124 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "21.0%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "R&D Expenditure",
+    "value": "₹376 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aurobindo Pharma is a vertically integrated global pharmaceutical player with a strong footprint in the US and Europe. The company leverages its extensive manufacturing network and R&D capabilities to produce generic formulations, APIs, and increasingly, complex biosimilars. Growth is driven by strategic acquisitions like Lannett and A1 Biochem, alongside a focus on high-value respiratory and dermatology segments.",
+   "howMoney": "Revenue is generated through the sale of generic formulations (89% of revenue) and APIs (11% of revenue) across US, Europe, Growth Markets, and ARV segments.",
+   "customers": "Global healthcare providers, distributors, and institutional partners including MSD.",
+   "moat": "Extensive vertical integration from API to finished dosage forms, a massive global manufacturing footprint with multiple regulatory approvals, and a robust pipeline of complex products like inhalation and biosimilars."
+  },
+  "segments": [
+   {
+    "name": "Formulations",
+    "offerings": "Generic pharmaceuticals, respiratory drugs, dermatology products, injectables, and biosimilars.",
+    "sharePct": 89,
+    "trend": "up",
+    "note": "Primary growth driver with 24% YoY growth."
+   },
+   {
+    "name": "API",
+    "offerings": "Betalactam and Non-Betalactam active pharmaceutical ingredients.",
+    "sharePct": 11,
+    "trend": "up",
+    "note": "Supported by backward integration; 21% YoY growth."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D",
+    "what": "Development of complex generics and biosimilars",
+    "role": "in-house",
+    "players": "Aurobindo R&D"
+   },
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Chemicals and intermediates",
+    "role": "in-house",
+    "players": "Aurobindo API division"
+   },
+   {
+    "stage": "API Manufacturing",
+    "what": "Active Pharmaceutical Ingredients",
+    "role": "in-house",
+    "players": "Aurobindo API plants"
+   },
+   {
+    "stage": "Formulation Manufacturing",
+    "what": "Finished dosage forms (tablets, injectables, inhalers)",
+    "role": "in-house",
+    "players": "Raleigh unit, China OSD facility, CuraTeQ"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Global supply chain to markets",
+    "role": "in-house",
+    "players": "Aurobindo subsidiaries"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Hospitals, pharmacies, and patients",
+    "role": "not present",
+    "players": "MSD, global healthcare providers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Lannett"
+   ],
+   "customers": [
+    "MSD"
+   ],
+   "competitors": [
+    {
+     "name": "STADA",
+     "note": "Competitor in European and global markets."
+    }
+   ],
+   "partners": [
+    "MSD",
+    "STADA",
+    "Orion"
+   ],
+   "regulators": [
+    "USFDA",
+    "UK MHRA",
+    "EDQM",
+    "Japan PMDA",
+    "WHO",
+    "Health Canada",
+    "South Africa MCC",
+    "Brazil ANVISA"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Complex product expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Lannett integration success",
+    "kind": "pos"
+   },
+   {
+    "t": "Biosimilar pipeline growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Input cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Freight rate increases",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory compliance risks",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY23",
+    "highlights": [],
+    "revenue": 24855.0,
+    "ebitda": null,
+    "pat": null,
+    "ebitdaMargin": null
+   },
+   {
+    "fy": "FY24",
+    "revenue": 29002.0,
+    "ebitda": 5843.0,
+    "pat": 3169.0,
+    "ebitdaMargin": 20.1,
+    "highlights": [
+     "Strong volume gains in US and Europe",
+     "62 new product launches",
+     "Net capex of US$422 million"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 31724.0,
+    "ebitda": 6605.0,
+    "pat": 3484.0,
+    "ebitdaMargin": 20.8,
+    "highlights": [
+     "Broad-based growth across all geographies",
+     "Improved operational efficiency",
+     "Focus on in-house manufacturing capacity"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Generic-heavy portfolio",
+    "to": "Complex and differentiated products",
+    "why": "To improve margins and reduce reliance on commoditized generics"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "ADQUEY",
+    "detail": "Atopic dermatitis treatment"
+   },
+   {
+    "fy": "FY27",
+    "item": "gAdvair",
+    "detail": "Respiratory product"
+   },
+   {
+    "fy": "FY27",
+    "item": "Generic QVAR",
+    "detail": "Respiratory product"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "US Injectables",
+    "why": "Strong volume gains and market share expansion"
+   },
+   {
+    "item": "European Formulations",
+    "why": "Consistent 18-27% YoY growth across key markets"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "ARV Business",
+    "why": "Pricing pressures and tender-based volatility"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Lannett Integration",
+    "said": "Successful integration contributing to US revenue growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Biosimilars/Biologics",
+    "said": "Expanding CuraTeQ capacity and TheraNym CMO strategy",
+    "status": "new"
+   },
+   {
+    "theme": "Working Capital",
+    "said": "Focus on discipline to manage cash flows",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "North of 21%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "₹750 Cr in Q2 FY27; focus on TheraNym and development",
+   "balanceSheet": "Net cash position of ₹1,805 Cr as of 30-Sep-26",
+   "dividends": "",
+   "mna": "Integration of Lannett and A1 Biochem"
+  },
+  "watch": [
+   {
+    "metric": "Unit 3 Remediation",
+    "why": "Regulatory compliance is critical for US market access"
+   },
+   {
+    "metric": "TheraNym CMO Revenue",
+    "why": "Key driver for long-term biologics strategy"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Input cost and freight rate inflation",
+    "sev": "med"
+   },
+   {
+    "risk": "Regulatory compliance at manufacturing units",
+    "sev": "high"
+   }
+  ],
+  "bull": "Successful transition to complex generics and biologics CMO, coupled with strong US/EU volume growth, provides a sustainable path to margin expansion.",
+  "bear": "High reliance on US regulatory approvals and potential pricing pressure in the generic segment could compress margins if input costs remain volatile.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

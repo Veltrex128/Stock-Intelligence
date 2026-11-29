@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106854988",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-11",
+ "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_11112026130442_LtrToSEsTranscriptEarningCall11112026.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma reported record quarterly revenue of ₹10,263 Cr, driven by strong growth in its formulation business and successful integration of recent acquisitions like A1 Biochem and Lannett. The company is focusing on expanding its high-value respiratory and dermatology segments while improving manufacturing efficiencies and capacity utilization.",
+  "business": "Pharmaceutical company engaged in the development, manufacturing, and commercialization of generic formulations, APIs, and complex products including respiratory and dermatology drugs.",
+  "plants": "Raleigh unit (inhalation/transdermal/dermal products, VAI classification received); China oral solid dosage facility; Pen-G plant.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹10,263 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹2,156 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Formulation Revenue",
+    "value": "₹9,102 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "API Revenue",
+    "value": "₹1,162 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹1,124 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Formulation",
+    "comment": "Accounts for 89% of consolidated revenue; grew 24% YoY."
+   },
+   {
+    "name": "API",
+    "comment": "Accounts for 11% of consolidated revenue; grew 21% YoY."
+   },
+   {
+    "name": "US Business",
+    "comment": "Revenue of ₹4,555 Cr; focus on complex and differentiated products."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "North of 21% for FY27; upwards of 22% in coming years"
+   },
+   {
+    "item": "Absolute EBITDA",
+    "target": "In excess of ₹8,000 Cr"
+   }
+  ],
+  "launches": [
+   "ADQUEY (atopic dermatitis)",
+   "Generic Advair",
+   "Generic QVAR"
+  ],
+  "exits": [],
+  "capex": "₹750 Cr (Total expenditure of 89 million USD, with 47 million USD for development and 42 million USD for strategic priorities)",
+  "orderBook": "",
+  "demand": "Strong demand across core markets with growth in complex inhalation and dermatology segments.",
+  "margins": "Gross margin 61.2%; EBITDA margin 21%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Increase in input costs",
+   "Freight rate increases"
+  ],
+  "themes": [
+   "Small molecule CRDMO integration",
+   "Complex inhalation product expansion",
+   "Capacity utilization improvement",
+   "Working capital discipline"
+  ]
+ }
+}

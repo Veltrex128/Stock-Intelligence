@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27436_AUROPHARMA_2024_2025_A_14082025153650.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27436_AUROPHARMA_2024_2025_A_14082025153650.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma is a global pharmaceutical company focused on formulations and APIs. In FY25, the company achieved broad-based growth across all geographies, driven by volume expansion and new product launches, while maintaining a strong focus on operational efficiency and cost discipline.",
+  "business": "Aurobindo Pharma is engaged in the development, manufacturing, and marketing of generic pharmaceuticals, including finished dosage forms (FDF) and active pharmaceutical ingredients (APIs).",
+  "plants": "The company operates multiple manufacturing facilities globally, with recent efforts focused on expanding in-house manufacturing capacities in Europe and India.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹31,724 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹29,002 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,605 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,843 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,484 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,169 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Formulations",
+    "comment": "Contributes ~86% of total revenue; includes US, Europe, Growth Markets, and ARV."
+   },
+   {
+    "name": "APIs",
+    "comment": "Contributes ~14% of total revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Targeted investments in infrastructure, integration, and pipeline development.",
+  "orderBook": null,
+  "demand": "Consistent demand across key therapeutic areas in the US and sustained demand in ARV markets.",
+  "margins": "EBITDA margin improved to 20.8% in FY25 from 20.1% in FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic risks",
+   "Operational risk",
+   "Project risk",
+   "Compliance risks",
+   "Financial risks",
+   "Information Technology (IT) risks"
+  ],
+  "themes": [
+   "Sustainability",
+   "Operational Efficiency",
+   "Global Expansion",
+   "Digital Transformation"
+  ]
+ }
+}

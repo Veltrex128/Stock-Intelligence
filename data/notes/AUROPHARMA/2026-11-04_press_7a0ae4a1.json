@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106845686",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_04112026200852_LtrToSEsPressRelease04112026.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma reported its highest ever quarterly revenue of ₹10,263 Cr for Q2 FY27, marking a 24% YoY increase. The company achieved a net profit of ₹1,124 Cr, supported by strong growth across US and European markets and successful integration of inorganic opportunities.",
+  "business": "Aurobindo Pharma is an integrated global pharmaceutical company that develops, manufactures, and commercializes generic pharmaceuticals, branded specialty pharmaceuticals, and active pharmaceutical ingredients (API) across over 150 countries.",
+  "plants": "The company operates 30+ manufacturing and packaging facilities approved by regulatory agencies including USFDA, UK MHRA, EDQM, Japan PMDA, WHO, Health Canada, South Africa MCC, and Brazil ANVISA.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹10,263 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,156 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹1,124 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "R&D Expenditure",
+    "value": "₹376 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "US Formulations",
+    "comment": "Revenue increased 25% YoY to ₹4,555 Cr."
+   },
+   {
+    "name": "Europe Formulations",
+    "comment": "Revenue increased 27% YoY to ₹3,161 Cr."
+   },
+   {
+    "name": "Growth Markets",
+    "comment": "Revenue increased 16% YoY to ₹1,026 Cr."
+   },
+   {
+    "name": "API",
+    "comment": "Revenue increased 21% YoY to ₹1,162 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Sacubitril and Valsartan Tablets",
+   "Etodolac Tablets",
+   "Bupropion Hydrochloride Extended-Release Tablets",
+   "Vancomycin Hydrochloride for Oral Solution",
+   "Triamcinolone Acetonide Nasal Spray",
+   "Metronidazole Vaginal Gel",
+   "Adapalene and Benzoyl Peroxide Topical Gel",
+   "Cyclosporine Capsules",
+   "Isotretinoin Capsules",
+   "Brivaracetam Oral Solution",
+   "Beclomethasone Dipropionate HFA Inhalation Aerosol",
+   "Eslicarbazepine Acetate Tablets",
+   "gAdvair",
+   "ADQUEY"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Strong organic momentum across key businesses.",
+  "margins": "EBITDA margin stood at 21.0% for Q2 FY27, an improvement of 75 bps YoY.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Global expansion",
+   "R&D investment",
+   "Generic drug manufacturing",
+   "USFDA approvals"
+  ]
+ }
+}

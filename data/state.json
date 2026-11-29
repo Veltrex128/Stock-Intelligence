@@ -980,5 +980,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:46:41+00:00"
+ },
+ "AUROPHARMA": {
+  "seen": {
+   "seq:106854988": "2026-11-11_transcript_0d5a8b37.json",
+   "seq:106845693": "2026-11-04_presentation_3ddceafe.json",
+   "seq:106845686": "2026-11-04_press_7a0ae4a1.json",
+   "seq:106742343": "2026-08-13_transcript_aa5d691b.json",
+   "seq:106727355": "2026-08-05_presentation_d3fe1e68.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30156_AUROPHARMA_2025_2026_A_21808072_03082026185719.pdf": "2026-08-31_annual_56d9f061.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27436_AUROPHARMA_2024_2025_A_14082025153650.pdf": "2025-08-31_annual_bf2b5ab6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24816_AUROPHARMA_2023_2024_05082024175242.pdf": "2024-08-31_annual_68ef4bb1.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:48:43+00:00"
  }
 }

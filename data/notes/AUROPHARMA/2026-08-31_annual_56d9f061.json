@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30156_AUROPHARMA_2025_2026_A_21808072_03082026185719.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30156_AUROPHARMA_2025_2026_A_21808072_03082026185719.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma is a global pharmaceutical company with a significant presence in North America and other international markets. The company focuses on generic pharmaceuticals, biologics, and specialized healthcare products, operating through a vast network of subsidiaries.",
+  "business": "The company is engaged in the development, manufacturing, and marketing of generic pharmaceuticals, active pharmaceutical ingredients (APIs), and biologics.",
+  "plants": "The company operates a global network of manufacturing facilities through various subsidiaries, including Aurobindo Pharma USA, Eugia US Manufacturing, and others across Europe, North America, and Asia.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": null,
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": null,
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": null,
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": null,
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Generics",
+    "comment": "Core business involving generic pharmaceutical products."
+   },
+   {
+    "name": "Biologics",
+    "comment": "Operated through entities like CuraTeQ Biologics."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Global pharmaceutical spending is forecasted to grow at a CAGR of 5-8% through 2029, with North America remaining the leading market.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Regulatory changes in key markets",
+   "Healthcare expenditure fluctuations",
+   "Market-specific growth variations (e.g., Japan's negative growth)"
+  ],
+  "themes": [
+   "Global pharmaceutical market growth",
+   "Expansion in biologics",
+   "Personalized medicine"
+  ]
+ }
+}

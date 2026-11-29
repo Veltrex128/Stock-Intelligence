@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24816_AUROPHARMA_2023_2024_05082024175242.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24816_AUROPHARMA_2023_2024_05082024175242.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma is a global pharmaceutical company focused on generic formulations and Active Pharmaceutical Ingredients (APIs). The company reported strong growth in FY24, driven by volume gains in US and European markets and successful new product launches.",
+  "business": "Aurobindo Pharma is a vertically integrated pharmaceutical company engaged in the development, manufacturing, and marketing of generic formulations and Active Pharmaceutical Ingredients (APIs) across various therapeutic segments including CNS, ARVs, CVS, and anti-infectives.",
+  "plants": "29 commercialised manufacturing units globally, including 26 in India, 1 in Portugal, 1 in Brazil, and 1 in the US, approved by agencies like US FDA, UK MHRA, and EMA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹29,002 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹24,855 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹5,843 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,169 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "US Formulations",
+    "comment": "Largest segment contributing 48% of total revenue, focused on oral generics and injectables."
+   },
+   {
+    "name": "European Formulations",
+    "comment": "Contributes 25% of total revenue, showing steady growth."
+   },
+   {
+    "name": "Growth Markets",
+    "comment": "Contributes 9% of total revenue, expanded via acquisition of Viatris brands in Indonesia."
+   },
+   {
+    "name": "ARV Business",
+    "comment": "Contributes 3% of total revenue, facing pricing pressures."
+   },
+   {
+    "name": "API",
+    "comment": "Contributes 15% of total revenue, including Betalactam and Non-Betalactam products."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "62 new products launched in FY24"
+  ],
+  "exits": [],
+  "capex": "Net capex of US$422 million, including investments in the Pen-G project.",
+  "orderBook": "",
+  "demand": "Stable demand in US and European markets; volume gains observed.",
+  "margins": "EBITDA margin improved to 20.1% in FY24 from 15.1% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Pricing pressures in ARV segment",
+   "Regulatory compliance risks",
+   "Raw material price volatility"
+  ],
+  "themes": [
+   "Vertical integration",
+   "Biosimilars expansion",
+   "Supply chain resilience",
+   "Sustainable growth"
+  ]
+ }
+}

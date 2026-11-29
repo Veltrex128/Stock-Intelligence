@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106727355",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_05082026195712_LtrToSEsInvestorPresentation05082026.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma reported a strong Q1 FY27 with revenue of ₹9,150 Cr, reflecting 16.3% Y-o-Y growth driven by volume gains and new product launches in the US. The company maintains a robust financial position with a net cash balance of approximately ₹397 Cr (US$ 42 million) despite significant investments in the Lannett acquisition and share buybacks.",
+  "business": "Aurobindo Pharma is a global pharmaceutical company engaged in the development, manufacturing, and commercialization of generic pharmaceuticals, APIs, and biosimilars across various therapeutic segments.",
+  "plants": "CuraTeQ Biologics is expanding with 10,000 L of additional mammalian cell-culture bioreactor capacity. A new greenfield Drug Substance facility (Unit 2) is under development, which will add 60 kL of capacity by 2030.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹9,150 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,924 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹1,032 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "USA",
+    "comment": "Revenue of ₹3,770 Cr; growth driven by volume gains and 10 new product launches."
+   },
+   {
+    "name": "Europe",
+    "comment": "Revenue of ₹2,937 Cr; 25.6% Y-o-Y growth with strong performance across key markets."
+   },
+   {
+    "name": "Growth Markets",
+    "comment": "Revenue of ₹1,063 Cr; 37.7% Y-o-Y growth."
+   },
+   {
+    "name": "ARV",
+    "comment": "Revenue of ₹330 Cr; performance driven by tender opportunities."
+   },
+   {
+    "name": "API",
+    "comment": "Revenue of ₹1,049 Cr; 14.6% Y-o-Y growth, impacted by seasonal softness in antibiotics."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "10 products in the US market"
+  ],
+  "exits": [],
+  "capex": "US$ 78 million (Net Capex for Q1 FY27)",
+  "orderBook": "",
+  "demand": "Strong volume gains in US base business and growth in European markets.",
+  "margins": "Operating EBITDA margin of 21.0%",
+  "customers": [
+   "MSD"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "STADA",
+   "Orion"
+  ],
+  "risks": [],
+  "themes": [
+   "Biosimilars",
+   "Biologics Contract Manufacturing",
+   "Capacity Expansion",
+   "Global Commercialization"
+  ]
+ }
+}

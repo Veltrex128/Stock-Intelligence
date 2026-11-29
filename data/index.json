@@ -2622,6 +2622,43 @@
   "file": "AURIONPRO"
  },
  {
+  "symbol": "AUROPHARMA",
+  "industry": "Healthcare",
+  "name": "Aurobindo Pharma Limited",
+  "oneLiner": "A global vertically integrated pharmaceutical company developing and manufacturing generic formulations, APIs, and complex biosimilars for over 150 countries.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Complex product expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Lannett integration success",
+    "kind": "pos"
+   },
+   {
+    "t": "Biosimilar pipeline growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Input cost volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Freight rate increases",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory compliance risks",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795992530233,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AUROPHARMA"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "seq:106742343",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_13082026180326_LtrToSEsTranscriptEarningCall13082026.pdf",
+ "note": {
+  "summary": "Aurobindo Pharma reported strong Q1 FY27 performance with consolidated revenue of ₹9,150 Cr, driven by growth in U.S. and European markets. The company successfully completed the Lannett acquisition and continues to ramp up its China OSD facility while maintaining focus on biosimilar and biological CMO strategies.",
+  "business": "Aurobindo Pharma is a global pharmaceutical company engaged in the development, manufacturing, and marketing of generic pharmaceuticals, APIs, and biosimilars.",
+  "plants": "China OSD facility (capacity >2 billion tablets); TheraNym Biologics (Unit 1 and Unit 2 under development); Unit 3 (under remediation).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹9,150 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,924 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Formulation Revenue",
+    "value": "₹8,101 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "API Revenue",
+    "value": "₹1,049 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "U.S. Revenue",
+    "value": "₹3,770 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "R&D Expenses",
+    "value": "₹350 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Formulations",
+    "comment": "Primary growth driver, 17% YoY growth, 89% of consolidated revenue."
+   },
+   {
+    "name": "API",
+    "comment": "11% of consolidated revenue, supported by backward integration."
+   },
+   {
+    "name": "U.S. Business",
+    "comment": "8.1% YoY growth, resilient base business."
+   },
+   {
+    "name": "European Business",
+    "comment": "11% YoY growth in constant currency."
+   },
+   {
+    "name": "Growth Markets",
+    "comment": "38% YoY growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "North of 21%"
+   },
+   {
+    "item": "Absolute EBITDA",
+    "target": "In excess of ₹8,000 Cr"
+   },
+   {
+    "item": "Tax Rate",
+    "target": "28-29% by year-end"
+   }
+  ],
+  "launches": [
+   "10 new products in Q1 FY27"
+  ],
+  "exits": [],
+  "capex": "Net CapEx for the quarter was $78 million, primarily focused on TheraNym Biologics.",
+  "orderBook": "",
+  "demand": "Broad-based performance across business areas; stable volume in ARV formulations.",
+  "margins": "Gross margin at 60.4%; EBITDA margin at 21%.",
+  "customers": [
+   "Lannett"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Lannett"
+  ],
+  "partners": [],
+  "risks": [
+   "Loss on derecognition of leased residuals",
+   "Tax credit issues on loss-making subsidiaries",
+   "Regulatory remediation at Unit 3"
+  ],
+  "themes": [
+   "Lannett acquisition integration",
+   "China OSD facility ramp-up",
+   "Biosimilar and biological CMO strategy",
+   "Backward integration"
+  ]
+ }
+}

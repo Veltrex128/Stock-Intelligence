@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106842350",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_03112026180049_Investors_Presentation.pdf",
+ "note": {
+  "summary": "Anthem Biosciences reported a robust performance for Q2 FY27 with consolidated revenue of ₹594 Cr and a record EBITDA margin of 50.6%. The company continues to focus on CRDMO growth, yield optimization, and cost efficiencies to sustain long-term value.",
+  "business": "Anthem Biosciences is a CRDMO (Contract Research, Development, and Manufacturing Organization) providing services from discovery to commercialization, alongside a specialty ingredients segment.",
+  "plants": "Unit I (Bommasandra Industrial Area, Bangalore), Unit II (Harohalli Industrial Area, Phase II, Karnataka), and Unit III (Harohalli Industrial Area, Phase II, Karnataka). Total capacity includes 425KL Custom Synthesis and 142KL Fermentation.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹594 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹330.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹211.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Cash",
+    "value": "₹1,538 Cr",
+    "period": "As of Sept 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "Contributed 85.7% to Q2 FY27 revenue; includes discovery to commercialization services."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "Contributed 14.3% to Q2 FY27 revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Performance sustainability",
+    "target": "Confident in ability to sustain growth and performance for the full year."
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Underlying demand continues to remain strong.",
+  "margins": "EBITDA margin at 50.6% and PAT margin at 32.4% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Ability to successfully implement strategy",
+   "Growth and expansion plans",
+   "Regulatory approvals",
+   "Technological changes",
+   "Market risks"
+  ],
+  "themes": [
+   "CRDMO",
+   "Yield optimization",
+   "Cost efficiency",
+   "Workforce productivity"
+  ]
+ }
+}

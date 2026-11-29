@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106850634",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_06112026161829_Earnings_Call_Transcript_Signed.pdf",
+ "note": {
+  "summary": "Anthem Biosciences reported a strong Q2 FY27 with EBITDA margins reaching 50.6%, driven by cost efficiencies and operating leverage. The company is focused on its CRDMO business and is currently investing in a large-scale Unit 4 facility to support future growth.",
+  "business": "Anthem Biosciences is a CRDMO (Contract Research, Development, and Manufacturing Organization) and Specialty Ingredients provider, focusing on complex molecules and novel solutions for global pharmaceutical companies.",
+  "plants": "Unit 4 is a large-scale facility under construction across 30 acres.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹594 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹330 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹211 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹1,012 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Cash Position",
+    "value": "₹1,534 Cr",
+    "period": "As of Sep 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "Contributes approximately 85% of revenue, with 65% from commercial manufacturing and 20% from R&D/development."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "Contributes approximately 15% of revenue; expected to maintain around 20% share by year-end."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capex (Unit 4)",
+    "target": "₹1,200 Cr over two years"
+   },
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit growth"
+   },
+   {
+    "item": "Asset Turns",
+    "target": "1.5x"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,200 Cr for Unit 4 over the next two years.",
+  "orderBook": "",
+  "demand": "Strong demand for complex molecules and solution-oriented partnerships from big pharma customers.",
+  "margins": "EBITDA margins at 50.6% for Q2 FY27; PAT margins at 32.04%.",
+  "customers": [
+   "Big pharma companies"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Domestic suppliers (75%-78%)",
+   "Chinese suppliers (20%-21%)"
+  ],
+  "partners": [],
+  "risks": [
+   "Supply chain reliance on China",
+   "Lumpy nature of CDMO revenues"
+  ],
+  "themes": [
+   "Operating leverage",
+   "Shift from contract manufacturer to solution provider",
+   "Geographic diversification",
+   "Focus on complex molecules"
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "seq:106705568",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_21072026192806_Investor_Presentation_Revised_Signed.pdf",
+ "note": {
+  "summary": "Anthem Biosciences reported Q1FY27 revenue from operations of ₹418.2 Cr with a PAT of ₹119.9 Cr. The company noted timing shifts in deliveries to key customers but expects stronger momentum in the latter half of the year.",
+  "business": "Healthcare company providing CRDMO and Specialty Ingredients services.",
+  "plants": "Unit I (Bommasandra, Bangalore), Unit II (Harohalli, Karnataka), Unit III (Harohalli, Karnataka); Custom Synthesis Capacity: 425KL, Fermentation Capacity: 142KL",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹418.2 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "CRDMO Revenue",
+    "value": "₹340.8 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Specialty Ingredients Revenue",
+    "value": "₹77.4 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹175.5 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹119.9 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Net Cash",
+    "value": "₹1,719.7 Cr",
+    "period": "June 30, 2026"
+   },
+   {
+    "metric": "ROE",
+    "value": "15.4%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Post Tax ROCE",
+    "value": "23.3%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Gross Fixed Assets Turnover",
+    "value": "1.10x",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Net Cash / EBITDA",
+    "value": "2.45x",
+    "period": "Q1FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "81.5% revenue split in Q1FY27"
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "18.5% revenue split in Q1FY27"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Deliveries",
+    "target": "Higher concentration of scheduled deliveries in the latter half of the year"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Underlying demand remains strong",
+  "margins": "EBITDA margins at 39.6% and PAT margins at 27.1% for Q1FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "ability to successfully implement strategy",
+   "growth and expansion plans",
+   "obtain regulatory approvals",
+   "provisioning policies",
+   "technological changes",
+   "investment and business income",
+   "cash flow projections",
+   "exposure to market risks"
+  ],
+  "themes": [
+   "Strong Business Performance",
+   "Robust Technology and Infrastructure",
+   "Strong Returns and Balance Sheet"
+  ]
+ }
+}

@@ -694,5 +694,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T21:47:34+00:00"
+ },
+ "ANTHEM": {
+  "seen": {
+   "seq:106850634": "2026-11-06_transcript_33eae0e5.json",
+   "seq:106842350": "2026-11-03_presentation_4a0e1942.json",
+   "seq:106842333": "2026-11-03_press_cdb9308e.json",
+   "seq:106711416": "2026-07-27_transcript_ee1b15bc.json",
+   "seq:106705568": "2026-07-21_presentation_fb7842a0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29508_ANTHEM_2025_2026_U_10673688_30062026224833.pdf": "2026-08-31_annual_ad7d83ab.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T21:54:21+00:00"
  }
 }

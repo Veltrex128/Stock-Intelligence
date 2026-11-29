@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29508_ANTHEM_2025_2026_U_10673688_30062026224833.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29508_ANTHEM_2025_2026_U_10673688_30062026224833.pdf",
+ "note": {
+  "summary": "Anthem Biosciences is a healthcare company specializing in CRDMO and Specialty Ingredients. The company experienced strong growth in FY26, with its CRDMO business serving as the primary revenue driver.",
+  "business": "The company operates in the healthcare sector, providing Contract Manufacturing, Development & Discovery Services (CRDMO) and Specialty Ingredients (product business).",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,124.33 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,844.55 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹989.6 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹756.57 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹591.79 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹451.26 Cr",
+    "period": "FY25 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "Primary growth driver, contributing 83.4% of overall revenues in FY26."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "Accounted for 16.6% of revenues in FY26."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust customer demand, increasing commercialisation of key molecules and continued expansion of customer programmes across the CRDMO value chain.",
+  "margins": "EBITDA margins improved significantly, supported by operating efficiencies, disciplined execution and a favourable business mix.",
+  "customers": [
+   "Customer A",
+   "Customer B",
+   "Customer C"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "MSMEs/small producers",
+   "Indian suppliers"
+  ],
+  "partners": [],
+  "risks": [
+   "Foreign Exchange",
+   "Geopolitical uncertainties",
+   "Supply chain disruptions"
+  ],
+  "themes": [
+   "Growth of small pharmaceutical and biotechnology companies",
+   "Supportive FDI policies in India"
+  ]
+ }
+}

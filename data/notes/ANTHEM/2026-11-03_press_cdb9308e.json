@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106842333",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_03112026175741_Press_Release_Q2FY27.pdf",
+ "note": {
+  "summary": "Anthem Biosciences reported a robust Q2 FY27 performance driven by its CRDMO segment, achieving a 7.9% year-on-year revenue growth. The company expanded its EBITDA and PAT margins through cost efficiencies, yield optimization, and workforce productivity.",
+  "business": "Innovation-driven and technology-focused Contract Research, Development and Manufacturing Organization (CRDMO) with integrated operations in drug discovery, development, and manufacturing for NCE and NBE.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹594 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹330.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹211.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹1,012.3 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹505.9 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹331.4 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "Delivered ₹509.3 Cr revenue in Q2 FY27 and ₹850.1 Cr in H1 FY27."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "Delivered ₹84.8 Cr revenue in Q2 FY27 and ₹162.2 Cr in H1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Underlying demand continues to remain strong.",
+  "margins": "Q2 FY27 EBITDA margin at 50.6% and PAT margin at 32.4%. H1 FY27 EBITDA margin at 46.2% and PAT margin at 30.2%.",
+  "customers": [
+   "Innovator-focused emerging biotech companies",
+   "Large pharmaceutical companies globally"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "General economic and business conditions in India",
+   "Ability to successfully implement strategy",
+   "Research and development efforts",
+   "Growth and expansion plans",
+   "Technological changes",
+   "Change in laws and regulations",
+   "Increasing competition",
+   "Changes in political conditions in India"
+  ],
+  "themes": [
+   "CRDMO",
+   "NCE",
+   "NBE",
+   "Cost efficiency",
+   "Yield optimization"
+  ]
+ }
+}

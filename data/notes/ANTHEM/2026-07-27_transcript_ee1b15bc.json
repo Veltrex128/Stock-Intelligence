@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106711416",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_27072026105731_Earnings_Call_Transcript_Q1_Signed.pdf",
+ "note": {
+  "summary": "Anthem reported a muted Q1 FY27 with revenue of ₹418 Cr, citing timing shifts in customer deliveries. Management remains confident in achieving full-year growth targets, supported by a strong order book that covers 60% of annual requirements.",
+  "business": "CRDMO (Contract Research, Development, and Manufacturing Organization) and Specialty Ingredients provider for the healthcare industry.",
+  "plants": "Unit 1 (78% utilization), Unit 2 (50% utilization, 130 KL expansion, 140 KL fermentation), Unit 3 (30-35% utilization), Unit 4 (30-acre property, Phase 1 under construction).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹418 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹176 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹120 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Cash",
+    "value": "₹1,720 Cr",
+    "period": "As of June 30, 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "CRDMO",
+    "comment": "Contributed 81.5% of revenue (₹341 Cr)."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "comment": "Contributed 18.5% of revenue (₹78 Cr)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full Year Revenue Growth",
+    "target": "Consistent with historical double-digit performance"
+   },
+   {
+    "item": "Tax Rate",
+    "target": "25% to 25.5%"
+   }
+  ],
+  "launches": [
+   "Semaglutide (pending CDSCO approval)"
+  ],
+  "exits": [],
+  "capex": "₹700 Cr for FY27; ₹1,200 Cr total outlay for Unit 4 Phase 1.",
+  "orderBook": "60% of full-year requirements.",
+  "demand": "Strong underlying demand; Q1 softness due to timing shifts in deliveries; recovery expected in Q2, Q3, and Q4.",
+  "margins": "EBITDA margin at 39.6%; PAT margin at 27.1%.",
+  "customers": [
+   "Big Pharma (acquirer of a biotech customer)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "M&A activity among customers",
+   "Regulatory compliance requirements",
+   "Quarterly delivery timing shifts"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Order book visibility",
+   "Operational efficiency",
+   "Subsidiary turnaround (Neo Anthem)"
+  ]
+ }
+}

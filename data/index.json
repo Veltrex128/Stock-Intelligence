@@ -1812,6 +1812,43 @@
   "file": "ANGELONE"
  },
  {
+  "symbol": "ANTHEM",
+  "industry": "Healthcare",
+  "name": "Anthem Biosciences",
+  "oneLiner": "Integrated CRDMO and specialty ingredients provider supporting global pharmaceutical companies from drug discovery to commercial manufacturing.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Complex molecule focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain reliance",
+    "kind": "neg"
+   },
+   {
+    "t": "Lumpy revenue risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Yield optimization",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795989270076,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ANTHEM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

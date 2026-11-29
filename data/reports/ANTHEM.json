@@ -1,0 +1,289 @@
+{
+ "symbol": "ANTHEM",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795989270076,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_06112026161829_Earnings_Call_Transcript_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_03112026180049_Investors_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_03112026175741_Press_Release_Q2FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29508_ANTHEM_2025_2026_U_10673688_30062026224833.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_27072026105731_Earnings_Call_Transcript_Q1_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/COMPLIANCE_ABL1_21072026192806_Investor_Presentation_Revised_Signed.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ANTHEM",
+  "name": "Anthem Biosciences",
+  "sector": "Healthcare · CRDMO & Specialty Ingredients",
+  "oneLiner": "Integrated CRDMO and specialty ingredients provider supporting global pharmaceutical companies from drug discovery to commercial manufacturing.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹594 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "50.6%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹211 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Cash",
+    "value": "₹1,534 Cr",
+    "sub": "As of Sep 30, 2026"
+   }
+  ],
+  "model": {
+   "summary": "Anthem Biosciences operates as an integrated CRDMO providing end-to-end services from discovery to commercial-scale manufacturing. The company leverages its proprietary infrastructure and yield optimization to maintain high EBITDA margins. Future growth is anchored by the construction of the large-scale Unit 4 facility and sustained demand for complex molecules.",
+   "howMoney": "Revenue is generated primarily through CRDMO service contracts (85% share) and the sale of specialty ingredients (15% share).",
+   "customers": "Global big pharma companies and innovator-focused emerging biotech firms.",
+   "moat": "Integrated capabilities across the drug lifecycle, high-barrier complex molecule expertise, and significant operational leverage from owned manufacturing units."
+  },
+  "segments": [
+   {
+    "name": "CRDMO",
+    "offerings": "Drug discovery, development, and commercial manufacturing for NCE and NBE",
+    "sharePct": 85,
+    "trend": "up",
+    "note": "Includes 65% commercial manufacturing and 20% R&D/development."
+   },
+   {
+    "name": "Specialty Ingredients",
+    "offerings": "Specialty chemical and ingredient manufacturing",
+    "sharePct": 15,
+    "trend": "flat",
+    "note": "Expected to maintain approximately 20% share by year-end."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D/Discovery",
+    "what": "Early stage drug development",
+    "role": "in-house",
+    "players": "Anthem R&D team"
+   },
+   {
+    "stage": "Sourcing",
+    "what": "Raw material procurement",
+    "role": "partner",
+    "players": "Domestic suppliers (75-78%), Chinese suppliers (20-21%)"
+   },
+   {
+    "stage": "Development",
+    "what": "Process optimization and scale-up",
+    "role": "in-house",
+    "players": "Anthem Units I, II, III"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Commercial production",
+    "role": "in-house",
+    "players": "Anthem Units I, II, III, and upcoming Unit 4"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Delivery to end customers",
+    "role": "partner",
+    "players": "Global logistics providers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Domestic suppliers",
+    "Chinese suppliers",
+    "MSMEs/small producers"
+   ],
+   "customers": [
+    "Big pharma companies",
+    "Emerging biotech companies"
+   ],
+   "competitors": [
+    {
+     "name": "Not specified",
+     "note": "General industry competition noted"
+    }
+   ],
+   "partners": [],
+   "regulators": [
+    "CDSCO"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Complex molecule focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain reliance",
+    "kind": "neg"
+   },
+   {
+    "t": "Lumpy revenue risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Yield optimization",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 1844.5,
+    "ebitda": 756.6,
+    "pat": 451.3,
+    "ebitdaMargin": 41.0,
+    "highlights": [
+     "Strong growth in CRDMO segment"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2124.3,
+    "ebitda": 989.6,
+    "pat": 591.8,
+    "ebitdaMargin": 46.6,
+    "highlights": [
+     "CRDMO contributed 83.4% of revenue",
+     "Improved EBITDA margins via operating efficiencies"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Contract manufacturer",
+    "to": "Solution provider",
+    "why": "Strategic focus on complex molecules and integrated partnerships"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Semaglutide",
+    "detail": "Pending CDSCO approval"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "CRDMO Segment",
+    "why": "Primary revenue driver (85%+ of revenue) with strong demand for complex molecules"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Specialty Ingredients",
+    "why": "Lower growth contribution compared to CRDMO segment"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Operating leverage",
+    "said": "Driving margin expansion through efficiency",
+    "status": "recurring"
+   },
+   {
+    "theme": "Unit 4 Expansion",
+    "said": "Large-scale facility under construction to support future growth",
+    "status": "new"
+   },
+   {
+    "theme": "Delivery timing",
+    "said": "Quarterly shifts impacting revenue recognition",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit",
+    "delivery": "pending"
+   },
+   {
+    "item": "Capex (Unit 4)",
+    "target": "₹1,200 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,200 Cr for Unit 4 over two years",
+   "balanceSheet": "Net cash position of ₹1,534 Cr as of Sep 30, 2026",
+   "dividends": "",
+   "mna": "Impact of M&A activity among customers noted as risk"
+  },
+  "watch": [
+   {
+    "metric": "Asset Turns",
+    "why": "Targeting 1.5x"
+   },
+   {
+    "metric": "Unit 4 Utilization",
+    "why": "Critical for future capacity and growth"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Supply chain reliance on China",
+    "sev": "high"
+   },
+   {
+    "risk": "Lumpy nature of CDMO revenues",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book visibility and high-margin CRDMO business with significant cash reserves for expansion.",
+  "bear": "High reliance on a few large customers and potential for quarterly volatility due to delivery timing.",
+  "basis": "Built by an AI model from 6 filings (Q2 FY27 transcript, Q2 FY27 presentation, Q2 FY27 press, Q1 FY27 transcript, Q1 FY27 presentation, FY26 annual report).",
+  "confidence": "high"
+ }
+}

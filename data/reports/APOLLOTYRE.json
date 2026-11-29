@@ -1,0 +1,339 @@
+{
+ "symbol": "APOLLOTYRE",
+ "industry": "Automobile and Auto Components",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990583783,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_06112026181043_intimationtranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_05112026104143_InvestorPPT05112026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-11",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_11082026171517_intimationtranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_07082026121911_INTIMATIONPRESENTATION.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26787_APOLLOTYRE_2024_2025_A_08072025151529.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24258_APOLLOTYRE_2023_2024_0207202415412.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APOLLOTYRE",
+  "name": "Apollo Tyres Limited",
+  "sector": "Automobile and Auto Components · Tyres",
+  "oneLiner": "Global manufacturer of automotive tyres for passenger, commercial, and farm vehicles under the Apollo and Vredestein brands.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹7,970 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹860 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "India Operations Revenue",
+    "value": "₹5,920 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Net Debt to EBITDA",
+    "value": "0.9x",
+    "sub": "As of 30-Sep-2026"
+   },
+   {
+    "label": "Capacity Utilization (India)",
+    "value": "92%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Apollo Tyres manufactures and distributes a diverse range of tyres for passenger, commercial, and farm segments. The company operates through a global manufacturing footprint, balancing high-growth Indian operations with a premium European portfolio. It focuses on volume-led growth, premiumisation, and disciplined capital allocation to manage raw material volatility.",
+   "howMoney": "Revenue is generated through the sale of tyres across OEM and replacement channels in India and Europe, with significant revenue concentration in Truck & Bus and Passenger Vehicle segments.",
+   "customers": "Original Equipment Manufacturers (OEMs) and replacement market customers.",
+   "moat": "Strong brand presence (Apollo and Vredestein), leadership in the Indian commercial vehicle segment, and highly automated manufacturing facilities."
+  },
+  "segments": [
+   {
+    "name": "Truck & Bus",
+    "offerings": "Commercial vehicle tyres",
+    "sharePct": 52,
+    "trend": "up",
+    "note": "Accounts for 52% of standalone revenue."
+   },
+   {
+    "name": "Passenger Vehicle",
+    "offerings": "Passenger car radial tyres",
+    "sharePct": 23,
+    "trend": "up",
+    "note": "Driven by premiumisation and SUV segment growth."
+   },
+   {
+    "name": "Light Truck",
+    "offerings": "Light commercial vehicle tyres",
+    "sharePct": 9,
+    "trend": "flat",
+    "note": ""
+   },
+   {
+    "name": "Farm",
+    "offerings": "Agricultural and farm equipment tyres",
+    "sharePct": 6,
+    "trend": "down",
+    "note": "Currently facing weakness in Europe."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Natural rubber, crude derivatives, steel cord",
+    "role": "partner",
+    "players": "Global and local suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Tyre production",
+    "role": "in-house",
+    "players": "Plants in India and Hungary"
+   },
+   {
+    "stage": "Quality Control",
+    "what": "Testing and automation",
+    "role": "in-house",
+    "players": "Internal R&D"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Logistics and dealer network",
+    "role": "partner",
+    "players": "Distributors and dealers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "OEMs and Replacement market",
+    "role": "not present",
+    "players": "Automotive manufacturers and retail consumers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Natural rubber suppliers",
+    "Steel cord manufacturers",
+    "Petrochemical suppliers"
+   ],
+   "customers": [
+    "Original Equipment Manufacturers (OEMs)",
+    "Replacement market retail customers"
+   ],
+   "competitors": [
+    {
+     "name": "Chinese tyre manufacturers",
+     "note": "Global competitive pressure"
+    }
+   ],
+   "partners": [
+    "BCCI"
+   ],
+   "regulators": [
+    "Government of India",
+    "European regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Pricing discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain realignment",
+    "kind": "neu"
+   },
+   {
+    "t": "Deleveraging cycle",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 25378.0,
+    "ebitda": 4447.0,
+    "pat": 1722.0,
+    "ebitdaMargin": 17.5,
+    "highlights": [
+     "Strong financial growth",
+     "Improved operating margins",
+     "Strategic cost management",
+     "Reduced net debt"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 26123.0,
+    "ebitda": 3572.0,
+    "pat": 1121.0,
+    "ebitdaMargin": 13.7,
+    "highlights": [
+     "Navigated higher raw material costs",
+     "Commitment to net-zero emissions by 2050",
+     "Global growth challenges"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 28471.0,
+    "ebitda": 4143.0,
+    "pat": 1372.0,
+    "ebitdaMargin": 14.6,
+    "highlights": [
+     "Strong growth in commercial, 2W, and 3W segments",
+     "Debt reduction",
+     "GST rationalization benefits"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Global expansion focus",
+    "to": "Operational restructuring and plant optimization",
+    "why": "To manage supply chain disruptions and improve profitability in challenging European markets"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Truck tyres",
+    "detail": "Launched in Europe and US markets"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Enschede plant",
+    "detail": "Closed operations in Netherlands to reorganize supply chain"
+   }
+  ],
+  "winners": [
+   {
+    "item": "India Operations",
+    "why": "Strong volume growth and broad-based demand across replacement and OEM channels"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Europe Operations",
+    "why": "Weakness in truck and agriculture segments and supply disruptions"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Pricing discipline",
+    "said": "Implementing strategic pricing to offset raw material inflation",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity expansion",
+    "said": "Ongoing investments in India and Hungary plants",
+    "status": "recurring"
+   },
+   {
+    "theme": "BCCI sponsorship",
+    "said": "Marketing initiative to boost brand visibility",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume Growth",
+    "target": "Mid to high single digits",
+    "delivery": "pending"
+   },
+   {
+    "item": "Annual CapEx",
+    "target": "Over ₹3,000 Cr",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Over ₹3,000 Cr annual target",
+   "balanceSheet": "Net debt to EBITDA at 0.9x as of Sep-2026",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Raw material costs",
+    "why": "Significant impact on EBITDA margins (natural rubber, crude derivatives)"
+   },
+   {
+    "metric": "Capacity utilization",
+    "why": "Currently 85-92% in India; critical for operating leverage"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical developments",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong domestic demand in India and successful premiumisation strategy driving long-term margin expansion.",
+  "bear": "Persistent raw material inflation and structural weakness in European truck/agriculture segments impacting consolidated profitability.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

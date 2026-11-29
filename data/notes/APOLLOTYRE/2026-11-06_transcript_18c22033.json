@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106851228",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_06112026181043_intimationtranscript.pdf",
+ "note": {
+  "summary": "Apollo Tyres reported strong revenue growth in Q2 FY27, driven by robust performance in India, despite significant raw material cost inflation. The company is implementing strategic pricing actions to offset these costs and expects to maintain long-term profitability through disciplined execution and capacity expansion.",
+  "business": "Automobile and Auto Components, specifically manufacturing and selling tyres for various vehicle segments including PCR, Truck, and two-wheelers.",
+  "plants": "Enschede (closed), Hungary, and India (various locations). Capacity utilization is currently between 85% and 90% across plants.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,970 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹860 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "India Operations Revenue",
+    "value": "₹5,920 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "India EBITDA",
+    "value": "₹660 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Europe Revenue",
+    "value": "₹1,420 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Net Debt to EBITDA",
+    "value": "0.9x",
+    "period": "As of 30-Sep-2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Operations",
+    "comment": "Revenue increased 26% YoY; growth broad-based across Replacement and OEM channels."
+   },
+   {
+    "name": "Europe Operations",
+    "comment": "Revenue declined 12% YoY due to supply disruptions from Enschede plant closure and weakness in truck/agriculture segments."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume Growth",
+    "target": "Mid to high single digits compared to last year"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Enschede plant"
+  ],
+  "capex": "Ongoing investment plans for capacity expansion, digital transformation, and technology.",
+  "orderBook": "",
+  "demand": "Supportive in India; Europe remains challenging with weakness in truck and agriculture segments.",
+  "margins": "Consolidated EBITDA margin 10.7%; India EBITDA margin 11.1%; Europe EBITDA margin 10.3%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated raw material costs (natural rubber, crude derivatives, steel cord)",
+   "Geopolitical developments",
+   "Supply chain reorganization",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Pricing discipline",
+   "Capacity expansion",
+   "Deleveraging cycle",
+   "Digital transformation"
+  ]
+ }
+}

@@ -761,5 +761,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:14:38+00:00"
+ },
+ "APOLLOTYRE": {
+  "seen": {
+   "seq:106851228": "2026-11-06_transcript_18c22033.json",
+   "seq:106846336": "2026-11-05_presentation_ec2a2eae.json",
+   "seq:106736944": "2026-08-11_transcript_5491ba7d.json",
+   "seq:106730625": "2026-08-07_presentation_e4beb5d1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf": "2026-08-31_annual_b0bf8509.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26787_APOLLOTYRE_2024_2025_A_08072025151529.pdf": "2025-08-31_annual_d770b5f8.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24258_APOLLOTYRE_2023_2024_0207202415412.pdf": "2024-08-31_annual_65402586.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:16:09+00:00"
  }
 }

@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106736944",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-11",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_11082026171517_intimationtranscript.pdf",
+ "note": {
+  "summary": "Apollo Tyres delivered strong consolidated revenue growth of 12.8% YoY in Q1 FY27, driven primarily by volume growth in India. Despite sharp raw material cost inflation of 17%, the company maintained margins through calibrated price increases and expects continued demand momentum into Q2.",
+  "business": "Manufacturer of automotive tyres, operating across India and Europe with brands including Apollo and Vredestein.",
+  "plants": "Enschede plant (Netherlands) closed in June 2026; Hungary plant expanding by 4,000 passenger car tyres/day; Andhra Pradesh (AP) plant expanding capacity.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,400 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "India Operations Revenue",
+    "value": "₹5,460 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin",
+    "value": "11.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "India Operations EBITDA Margin",
+    "value": "12%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated CapEx",
+    "value": "₹650 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Net Debt",
+    "value": "₹1,700 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Operations",
+    "comment": "Strongest YoY quarterly growth in 14 quarters; 15.6% revenue growth YoY."
+   },
+   {
+    "name": "Europe Operations",
+    "comment": "Revenue of EUR 147 million (approx. ₹1,338 Cr); impacted by Enschede plant closure and transition."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Raw Material Inflation",
+    "target": "8% sequential increase in Q2"
+   },
+   {
+    "item": "Annual CapEx",
+    "target": "Over ₹3,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Enschede plant (Netherlands)"
+  ],
+  "capex": "₹650 Cr in Q1; annual target >₹3,000 Cr.",
+  "orderBook": "",
+  "demand": "Healthy across all categories and channels; July showed strong start.",
+  "margins": "Consolidated EBITDA margin 11.7% (down 150 bps YoY); impacted by 17% raw material cost escalation.",
+  "customers": [],
+  "competitors": [
+   "Chinese tyre manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situation in West Asia",
+   "Raw material price volatility",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Volume-led growth",
+   "Capacity expansion",
+   "Restructuring",
+   "Pricing discipline"
+  ]
+ }
+}

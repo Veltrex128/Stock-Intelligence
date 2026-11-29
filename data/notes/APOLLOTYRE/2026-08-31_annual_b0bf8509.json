@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29578_APOLLOTYRE_2025_2026_A_11077364_06072026125039.pdf",
+ "note": {
+  "summary": "Apollo Tyres Ltd is a major tyre manufacturer that reported strong growth in commercial, two-wheeler, and three-wheeler segments during FY26. The company improved its financial position through debt reduction and higher profitability, supported by favorable market conditions and GST rationalization.",
+  "business": "Apollo Tyres Ltd is engaged in the manufacturing and sale of automotive tyres and related products for various vehicle segments including passenger vehicles, commercial vehicles, and two-wheelers.",
+  "plants": "The company operates manufacturing plants; specific capacity figures are not disclosed in the provided report.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹28,471 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹26,123 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,143 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,572 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,372 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,121 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Commercial Vehicle",
+    "comment": "Recorded 12.6% growth driven by freight movement and infrastructure development."
+   },
+   {
+    "name": "Two-Wheeler",
+    "comment": "Witnessed 10.7% growth with sales reaching 21.7 million units."
+   },
+   {
+    "name": "Three-Wheeler",
+    "comment": "Recorded 12.8% growth driven by last-mile connectivity demand."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Domestic tyre demand is expected to grow by 6–8% driven by rural demand and affordability.",
+  "margins": "Net profit margin improved to 9.34% in FY26 from 3.46% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Sustainability",
+   "Debt reduction",
+   "Rural demand growth",
+   "GST rationalization"
+  ]
+ }
+}

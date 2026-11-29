@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106730625",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_07082026121911_INTIMATIONPRESENTATION.pdf",
+ "note": {
+  "summary": "Apollo Tyres reported a consolidated revenue of ₹7,398 Cr for Q1 FY27, representing a 12.8% year-on-year growth. Despite strong volume growth, EBITDA margins were pressured by raw material costs, resulting in a consolidated EBITDA of ₹868 Cr.",
+  "business": "Apollo Tyres is an automobile and auto component manufacturer specializing in the production and distribution of various tire categories including Truck & Bus, Passenger Vehicle, Farm, and Light Truck tires.",
+  "plants": "The company operates manufacturing facilities in India and Europe, with capacity utilization rates of 91% in India and 94% in Europe as of Q1 FY27.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,398 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹868 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹5,462 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹655 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Truck & Bus",
+    "comment": "Accounts for 53% of standalone revenue."
+   },
+   {
+    "name": "Passenger Vehicle",
+    "comment": "Accounts for 22% of standalone revenue."
+   },
+   {
+    "name": "Farm",
+    "comment": "Accounts for 7% of standalone revenue."
+   },
+   {
+    "name": "Light Truck",
+    "comment": "Accounts for 9% of standalone revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Demand remains strong across categories and channels, with healthy growth in the Passenger Car Radial (PCR) replacement segment.",
+  "margins": "Consolidated EBITDA margin was 11.7% in Q1 FY27, down 149 bps YoY due to raw material cost pressures.",
+  "customers": [
+   "OEMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "BCCI"
+  ],
+  "risks": [
+   "Raw material cost pressures",
+   "Forward-looking statement uncertainties"
+  ],
+  "themes": [
+   "BCCI sponsorship",
+   "Pricing actions",
+   "Volume growth"
+  ]
+ }
+}

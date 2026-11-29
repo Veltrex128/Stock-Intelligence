@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24258_APOLLOTYRE_2023_2024_0207202415412.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24258_APOLLOTYRE_2023_2024_0207202415412.pdf",
+ "note": {
+  "summary": "Apollo Tyres is a global tyre manufacturer that achieved strong financial growth in FY24, driven by improved operating margins and strategic cost management. The company successfully reduced its net debt and outperformed several long-term financial targets, including EBITDA margin and ROCE, despite global economic uncertainties.",
+  "business": "Apollo Tyres is engaged in the manufacturing and sale of automotive tyres for various vehicle segments, including passenger cars, commercial vehicles, and two-wheelers, operating through highly automated plants in India and Europe.",
+  "plants": "The company operates highly automated state-of-the-art manufacturing plants in India and Europe.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹25,378 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹24,568 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,447 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,314 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,722 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,046 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Passenger Car Tyres",
+    "comment": "The company holds a leadership position in this segment with healthy growth prospects."
+   },
+   {
+    "name": "Commercial Vehicle Tyres",
+    "comment": "Experienced significant traction with 5% growth in the commercial segment."
+   },
+   {
+    "name": "Two-Wheeler Tyres",
+    "comment": "Product widely accepted in the Indian market with prospects for scaling up market share."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Net Debt to EBITDA ratio",
+    "target": "less than 2x"
+   },
+   {
+    "item": "Renewable/recycled input materials",
+    "target": "40% by 2030"
+   }
+  ],
+  "launches": [
+   "Truck tyres in Europe",
+   "Truck tyres in the US"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Driven by the SUV segment in India, which grew over 25%, and increasing radialisation in the commercial segment.",
+  "margins": "EBITDA margin of 17.66% in FY24 compared to 12.20% in FY23.",
+  "customers": [
+   "Original Equipment Manufacturers (OEMs)",
+   "Replacement market customers"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Natural rubber suppliers",
+   "Local suppliers (64.8% in APMEA and 60.9% in Europe)"
+  ],
+  "partners": [],
+  "risks": [
+   "Economic downturn or slowdown in India and Europe",
+   "Raw material price volatility (natural rubber and crude oil)",
+   "Geopolitical conflicts (Russia-Ukraine and Middle East)",
+   "Supply chain risks",
+   "Cyber attacks",
+   "Rapidly changing market trends and regulatory environment"
+  ],
+  "themes": [
+   "Net zero commitment by 2050",
+   "Digitalisation and automation of plants",
+   "Sustainable procurement policy",
+   "Debt reduction"
+  ]
+ }
+}

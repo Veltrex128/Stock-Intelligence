@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "seq:106846336",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOTYRE1_05112026104143_InvestorPPT05112026.pdf",
+ "note": {
+  "summary": "Apollo Tyres reported a consolidated revenue of ₹7,968 Cr for Q2 FY27, representing a 16.6% year-on-year growth. Despite healthy demand and premiumisation momentum, EBITDA margins were impacted by raw material inflation, leading to a consolidated EBITDA of ₹855 Cr.",
+  "business": "Apollo Tyres is an automobile component manufacturer specializing in the production and distribution of tyres for passenger vehicles, truck and bus, light trucks, and farm equipment.",
+  "plants": "The company operates manufacturing facilities in India and Europe, with capacity utilization reported at 92% in India and 83% in Europe.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,968 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹855 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹5,922 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹3,300 Cr",
+    "period": "Sep-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Truck & Bus",
+    "comment": "Accounts for 52% of standalone revenue."
+   },
+   {
+    "name": "Passenger Vehicle",
+    "comment": "Accounts for 23% of standalone revenue."
+   },
+   {
+    "name": "Light Truck",
+    "comment": "Accounts for 9% of standalone revenue."
+   },
+   {
+    "name": "Farm",
+    "comment": "Accounts for 6% of standalone revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Pricing",
+    "target": "Calibrated pricing actions to manage raw material inflation"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,500 Cr",
+  "orderBook": null,
+  "demand": "Healthy demand environment across replacement and OEM channels.",
+  "margins": "Consolidated EBITDA margin of 10.7% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material inflation",
+   "Supply chain realignment"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Operational stabilisation",
+   "Cost management"
+  ]
+ }
+}

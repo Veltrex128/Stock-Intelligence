@@ -1997,6 +1997,43 @@
   "file": "APOLLO"
  },
  {
+  "symbol": "APOLLOTYRE",
+  "industry": "Automobile and Auto Components",
+  "name": "Apollo Tyres Limited",
+  "oneLiner": "Global manufacturer of automotive tyres for passenger, commercial, and farm vehicles under the Apollo and Vredestein brands.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Raw material inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Pricing discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain realignment",
+    "kind": "neu"
+   },
+   {
+    "t": "Deleveraging cycle",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795990583783,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "APOLLOTYRE"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

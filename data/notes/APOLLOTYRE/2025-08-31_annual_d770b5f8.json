@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26787_APOLLOTYRE_2024_2025_A_08072025151529.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26787_APOLLOTYRE_2024_2025_A_08072025151529.pdf",
+ "note": {
+  "summary": "Apollo Tyres is a global tyre manufacturer focused on sustainable and profitable growth, maintaining a commitment to net-zero emissions by 2050. In FY25, the company navigated higher raw material costs, resulting in a decline in net profit despite a 3% growth in consolidated revenue.",
+  "business": "Apollo Tyres manufactures and sells a wide range of automotive tyres for various vehicle segments, operating globally with a focus on sustainable raw material integration and climate action.",
+  "plants": "The company operates manufacturing plants globally; specific capacity figures are not disclosed in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹26,123 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹25,378 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,572 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,447 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,121 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,722 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Automobile and Auto Components",
+    "comment": "The company focuses on the manufacturing and distribution of tyres for various vehicle categories."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Global growth for CY24 is estimated at 3.3%; India remains a growth leader at 6.5%, while the battery-electric vehicle (BEV) segment saw a decline in market share to 13.6%.",
+  "margins": "Operating profit margin declined to 3.46% in FY25 from 6.58% in FY24, primarily due to higher raw material costs.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Higher raw material costs",
+   "Market volatility in major regions like Germany and France",
+   "Declining market share in the BEV segment"
+  ],
+  "themes": [
+   "Sustainability",
+   "Net Zero 2050",
+   "Renewable energy integration",
+   "Local sourcing"
+  ]
+ }
+}

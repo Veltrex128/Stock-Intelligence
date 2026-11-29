@@ -903,5 +903,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:38:58+00:00"
+ },
+ "ASTRAMICRO": {
+  "seen": {
+   "seq:106866167": "2026-11-19_transcript_b76d99a5.json",
+   "seq:106856838": "2026-11-12_press_673d0169.json",
+   "seq:106856696": "2026-11-12_presentation_d90e330d.json",
+   "seq:106746681": "2026-08-17_transcript_c37b757a.json",
+   "seq:106734445": "2026-08-10_presentation_60c5f4ee.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30516_ASTRAMICRO_2025_2026_A_8389931_22082026143020.pdf": "2026-08-31_annual_1698ea48.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27518_ASTRAMICRO_2024_2025_A_20082025122235.pdf": "2025-08-31_annual_b28aece0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24775_ASTRAMICRO_2023_2024_02082024145112.pdf": "2024-08-31_annual_1153f3be.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:40:29+00:00"
  }
 }

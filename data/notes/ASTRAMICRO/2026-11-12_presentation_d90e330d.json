@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106856696",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_12112026153153_Letter.pdf",
+ "note": {
+  "summary": "Astra Microwave Products Limited is a defence and space sector company with over 30 years of experience in Radar, Electronic Warfare (EW), and strategic electronics. The company reported strong financial growth in Q2 FY27, with a 22.6% increase in consolidated revenue and a robust standalone order book of ₹3,937 Cr.",
+  "business": "The company specializes in the indigenous development, production, and integration of high-end strategic electronics, including Radar, EW, and communication systems for defence, space, and meteorological applications.",
+  "plants": "Astra Refael Comsys (Joint Venture) operates a 48,000 sq. ft. military-grade Software Defined Radio (SDR) manufacturing facility in Hardware Tech-Park, Hyderabad.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹263 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹89 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹52 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Order Book",
+    "value": "₹3,937 Cr",
+    "period": "30-09-2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Primary segment contributing 82.7% of revenue in Q2 FY27."
+   },
+   {
+    "name": "Space",
+    "comment": "Contributed 4.8% of revenue in Q2 FY27."
+   },
+   {
+    "name": "Meteorological",
+    "comment": "Contributed 5.8% of revenue in Q2 FY27."
+   },
+   {
+    "name": "Exports",
+    "comment": "Contributed 6.2% of revenue in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "15% to 20% annual growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹3,937 Cr",
+  "demand": "Driven by defence and space sector requirements for Radar, EW, and communication systems.",
+  "margins": "Consolidated EBITDA margin of 33.8% and PAT margin of 19.8% for Q2 FY27.",
+  "customers": [
+   "DRDO",
+   "BEL",
+   "IMD",
+   "ISRO",
+   "SAC",
+   "BSF",
+   "HAL",
+   "RCI",
+   "Coreel Technologies",
+   "DERL",
+   "ARC"
+  ],
+  "competitors": [
+   "Domestic and international defence electronics manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Astra Refael Comsys (Joint Venture)"
+  ],
+  "risks": [
+   "Fluctuations in earnings",
+   "Competition",
+   "Economic growth",
+   "Retention of skilled professionals",
+   "Time and cost overruns on contracts",
+   "Government policies and regulations"
+  ],
+  "themes": [
+   "Indigenization",
+   "Defence and Space electronics",
+   "Strategic growth in complex system fabrication"
+  ]
+ }
+}

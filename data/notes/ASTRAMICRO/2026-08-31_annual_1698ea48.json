@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30516_ASTRAMICRO_2025_2026_A_8389931_22082026143020.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30516_ASTRAMICRO_2025_2026_A_8389931_22082026143020.pdf",
+ "note": {
+  "summary": "Astra Microwave Products Limited is a defence and space technology company specializing in high-end RF and microwave sub-systems. The company reported strong growth in FY26, driven by indigenous radar programmes and increased export momentum.",
+  "business": "The company designs, develops, and manufactures sub-systems for defence, space, and meteorology sectors, including AESA radars, electronic warfare systems, and communication solutions.",
+  "plants": "Not explicitly stated by capacity, but operates in India with a focus on indigenous manufacturing of radar and communication systems.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,163 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,051 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹343 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹266 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹193 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹154 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Primary revenue contributor, focusing on radars and electronic warfare."
+   },
+   {
+    "name": "Space",
+    "comment": "Focuses on satellite and strategic space programmes."
+   },
+   {
+    "name": "Hydro-Met",
+    "comment": "Focuses on weather radar and civil applications."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue pipeline",
+    "target": "FY2026–FY2028 growth supported by AESA radar and electronic warfare systems."
+   }
+  ],
+  "launches": [
+   "Next-generation Gallium Nitride-based radar systems",
+   "Uttam AESA radar (scaling production)"
+  ],
+  "exits": [],
+  "capex": "Not explicitly stated as a total figure, but focused on operational adjustments and working capital management.",
+  "orderBook": "₹2,141 Cr",
+  "demand": "Strong demand across indigenous AESA radar programmes, airborne electronic warfare, naval sub-systems, and counter-drone solutions.",
+  "margins": "EBITDA margin of 29.7% and PAT margin of 15.39% for FY26.",
+  "customers": [
+   "Indian Air Force (IAF)",
+   "Indian Navy"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Astra Rafael Comsys (ARC)"
+  ],
+  "risks": [
+   "Product design and innovation challenges",
+   "Working capital dynamics",
+   "Cost pressures"
+  ],
+  "themes": [
+   "Indigenisation",
+   "Defence exports",
+   "Modernisation of armed forces"
+  ]
+ }
+}

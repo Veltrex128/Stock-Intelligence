@@ -1,0 +1,109 @@
+{
+ "v": 3,
+ "key": "seq:106734445",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-10",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_10082026151639_InvestorPresentationlet.pdf",
+ "note": {
+  "summary": "Astra Microwave Products is a defence and space sector company specializing in high-value RF and microwave systems. For Q1 FY27, the company reported a standalone revenue of ₹176 Cr and a standalone PAT of ₹10 Cr, with a robust order book of ₹2,156 Cr.",
+  "business": "Design, development, and production of high-value-added systems, RF and microwave super components, and sub-systems for defence, space, and meteorological applications.",
+  "plants": "Four manufacturing facilities in Hyderabad, one R&D facility in Hyderabad, one R&D facility in Bengaluru, and one Astra Refael Comsys facility (48,000 sq. ft) in Hardware Tech-Park, Hyderabad.",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹176 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹33 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹10 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹177 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹12 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Primary segment accounting for 80.4% of revenue in Q1 FY27."
+   },
+   {
+    "name": "Space",
+    "comment": "Segment accounting for 7.7% of revenue in Q1 FY27."
+   },
+   {
+    "name": "Exports",
+    "comment": "Includes deemed exports, accounting for 5.0% of revenue in Q1 FY27."
+   },
+   {
+    "name": "Meteorological",
+    "comment": "Segment accounting for 4.9% of revenue in Q1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "15% to 20% annual growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹2,156 Cr",
+  "demand": "Strong demand from defence and space sectors, specifically for radar systems, satellite components, and meteorological equipment.",
+  "margins": "Standalone EBITDA margin of 18.8% and PAT margin of 5.6% for Q1 FY27.",
+  "customers": [
+   "DRDO",
+   "MOD",
+   "IAF",
+   "Army",
+   "Navy",
+   "HAL",
+   "BEL",
+   "ISRO",
+   "SAC",
+   "IMD",
+   "BSF",
+   "ARC",
+   "Aelius",
+   "BDL"
+  ],
+  "competitors": [
+   "Domestic and international defence and aerospace companies"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Astra Refael Comsys (Joint Venture)"
+  ],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth",
+   "Competition",
+   "Economic growth",
+   "Retention of skilled professionals",
+   "Time and cost overruns on contracts",
+   "Government policies and regulations",
+   "Fiscal costs"
+  ],
+  "themes": [
+   "Indigenization",
+   "Defence modernization",
+   "Space exploration",
+   "High-end technology adoption (GaN & GaAs MMIC)"
+  ]
+ }
+}

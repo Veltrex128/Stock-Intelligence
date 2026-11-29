@@ -1,0 +1,362 @@
+{
+ "symbol": "ASTRAMICRO",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992038337,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_19112026152840_ConcalltranscriptF.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_12112026153153_Letter.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_12112026163447_Pressrelease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30516_ASTRAMICRO_2025_2026_A_8389931_22082026143020.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-17",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_17082026122010_Concalltranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-10",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_10082026151639_InvestorPresentationlet.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27518_ASTRAMICRO_2024_2025_A_20082025122235.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24775_ASTRAMICRO_2023_2024_02082024145112.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASTRAMICRO",
+  "name": "Astra Microwave Products Limited",
+  "sector": "Capital Goods · Aerospace & Defense",
+  "oneLiner": "Designs, develops, and manufactures high-end sub-systems for defense, space, and meteorological applications, including radars and electronic warfare systems.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹263 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹89 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹52 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Order Book",
+    "value": "₹4,708 Cr",
+    "sub": "As of 30-Sep-2026"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "33.8%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Astra Microwave is transitioning from a component-focused manufacturer to a complete value-added systems provider for defense and space. The company leverages indigenous R&D to produce critical sub-systems like AESA radars and electronic warfare platforms. Growth is underpinned by strong domestic defense spending and government indigenization mandates.",
+   "howMoney": "Revenue is generated through the design, development, and supply of strategic electronics, radar systems, and communication equipment to defense and space agencies.",
+   "customers": "Indian defense entities including HAL, BEL, DRDO, ISRO, and the Indian Armed Forces.",
+   "moat": "Deep technical expertise in RF and microwave technology, extensive R&D infrastructure, and long-standing relationships with strategic government defense agencies."
+  },
+  "segments": [
+   {
+    "name": "Defense",
+    "offerings": "Radars, Electronic Warfare (EW) systems, missile electronics, and software-defined radios.",
+    "sharePct": 82.7,
+    "trend": "up",
+    "note": "Primary growth driver focusing on indigenous radar and warfare platforms."
+   },
+   {
+    "name": "Space",
+    "offerings": "Satellite sub-systems and strategic space program components.",
+    "sharePct": 4.8,
+    "trend": "flat",
+    "note": "Subject to future demerger; includes specific order book of ₹220 Cr."
+   },
+   {
+    "name": "Meteorological",
+    "offerings": "Weather radar and hydrology equipment.",
+    "sharePct": 5.8,
+    "trend": "flat",
+    "note": "Focuses on civil and meteorological applications."
+   },
+   {
+    "name": "Exports",
+    "offerings": "Defense and strategic electronics exports.",
+    "sharePct": 6.2,
+    "trend": "up",
+    "note": "Includes deemed exports and international defense contracts."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Design",
+    "what": "High-frequency RF and microwave circuit design",
+    "role": "in-house",
+    "players": "Astra R&D centers in Bangalore and Hyderabad"
+   },
+   {
+    "stage": "Component Sourcing",
+    "what": "Semiconductors and raw materials",
+    "role": "partner",
+    "players": "Global and domestic electronic component suppliers"
+   },
+   {
+    "stage": "PCB Assembly",
+    "what": "Automated PCB assembly lines",
+    "role": "in-house",
+    "players": "Astra manufacturing units in Telangana"
+   },
+   {
+    "stage": "System Integration",
+    "what": "Assembly of radar and EW sub-systems",
+    "role": "in-house",
+    "players": "Astra manufacturing facilities"
+   },
+   {
+    "stage": "Testing and Validation",
+    "what": "Environmental, EMI/EMC, and antenna testing",
+    "role": "in-house",
+    "players": "Astra in-house test facilities"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Defense and space platform deployment",
+    "role": "not present",
+    "players": "HAL, BEL, ISRO, DRDO"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global semiconductor manufacturers",
+    "Domestic electronic component vendors"
+   ],
+   "customers": [
+    "HAL",
+    "BEL",
+    "ISRO",
+    "DRDO",
+    "Indian Armed Forces",
+    "IMD"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic Defense Electronics Manufacturers",
+     "note": "Various public and private sector players"
+    },
+    {
+     "name": "International Defense Electronics Firms",
+     "note": "Global competitors in RF and microwave systems"
+    }
+   ],
+   "partners": [
+    "Astra Rafael Comsys (JV)"
+   ],
+   "regulators": [
+    "Ministry of Defence (MoD)",
+    "Department of Space"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Indigenization focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong order book",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Working capital intensive",
+    "kind": "neg"
+   },
+   {
+    "t": "Defense exports",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 908.8,
+    "ebitda": 194.0,
+    "pat": 121.1,
+    "ebitdaMargin": 21.3,
+    "highlights": [
+     "Transitioning from component-focused to complete value-added systems provider",
+     "Strong demand in radar, EW, and missile electronics"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1051.0,
+    "ebitda": 266.0,
+    "pat": 154.0,
+    "ebitdaMargin": 25.3,
+    "highlights": [
+     "Record financial performance",
+     "Exports accounted for 19% of order backlog"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1163.0,
+    "ebitda": 343.0,
+    "pat": 193.0,
+    "ebitdaMargin": 29.5,
+    "highlights": [
+     "Strong growth driven by indigenous radar programs",
+     "Scaling production of Uttam AESA radar"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Component-focused supplier",
+    "to": "Complete value-added systems provider",
+    "why": "Strategic transition to capture higher margins and deeper integration in defense platforms"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Air-borne AESA AAAU",
+    "detail": "Advanced Active Antenna Array Unit for defense platforms"
+   },
+   {
+    "fy": "FY25",
+    "item": "SDR back pack radio",
+    "detail": "Under development for tactical communication"
+   },
+   {
+    "fy": "FY26",
+    "item": "Gallium Nitride-based radar systems",
+    "detail": "Next-generation radar technology"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Indigenous Radar Programs",
+    "why": "Primary growth driver and high-margin contributor"
+   },
+   {
+    "item": "Electronic Warfare (EW) Platforms",
+    "why": "Strong domestic demand and government indigenization mandates"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Space Segment",
+    "why": "Lower revenue contribution (4.8% in Q2 FY27) compared to defense"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Indigenization",
+    "said": "Core driver of order book and revenue growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt reduction",
+    "said": "Aiming to be debt-free within 12-18 months",
+    "status": "new"
+   },
+   {
+    "theme": "Defense exports",
+    "said": "Increasing focus on global markets",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Revenue",
+    "target": "₹1,300 Cr - ₹1,350 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "26% - 28%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "Continued investment in R&D, automated process engineering, and production capabilities",
+   "balanceSheet": "Focus on debt reduction to become debt-free in 12-18 months",
+   "dividends": "null",
+   "mna": "Joint Venture with Rafael (ARC Limited)"
+  },
+  "watch": [
+   {
+    "metric": "Order Book Execution",
+    "why": "Critical to meet FY27/FY29 revenue targets"
+   },
+   {
+    "metric": "Working Capital",
+    "why": "High reliance on government payment cycles and inventory management"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Execution delays in major programs like QRSAM",
+    "sev": "high"
+   },
+   {
+    "risk": "Working capital management",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book of ₹4,708 Cr and government push for indigenous defense electronics provide high revenue visibility and margin expansion.",
+  "bear": "High dependency on government approvals and potential cost/time overruns in complex defense projects could impact earnings volatility.",
+  "basis": "Built by an AI model from 8 filings (Q2 FY27 transcripts/presentations, Q1 FY27 transcripts/presentations, FY26, FY25, and FY24 Annual Reports).",
+  "confidence": "high"
+ }
+}

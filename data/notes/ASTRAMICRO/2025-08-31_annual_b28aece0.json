@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27518_ASTRAMICRO_2024_2025_A_20082025122235.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27518_ASTRAMICRO_2024_2025_A_20082025122235.pdf",
+ "note": {
+  "summary": "Astra Microwave Products Limited is a capital goods company specializing in high-frequency electronics and telemetry systems for defense and space sectors. The company reported record financial performance in FY25, driven by strong domestic demand and improved system integration capabilities.",
+  "business": "The company designs, develops, and manufactures sub-systems for defense, space, and meteorology applications, including telemetry components, high-frequency PCBs, and sensors.",
+  "plants": "Not explicitly stated by capacity, but the company operates in India with a focus on indigenous production to reduce import dependency.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,051.18 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹908.82 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹266 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹194 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹153.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹121.07 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense and Space Electronics",
+    "comment": "Focuses on telemetry, radar, and electronic warfare systems."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "10% to 15% year-on-year"
+   },
+   {
+    "item": "Top line",
+    "target": "₹1,200+ Cr"
+   },
+   {
+    "item": "Order book",
+    "target": "₹1,400 Cr"
+   }
+  ],
+  "launches": [
+   "SDR back pack radio (under development)"
+  ],
+  "exits": [],
+  "capex": "Not explicitly stated",
+  "orderBook": "₹1,952 Cr",
+  "demand": "Strong international demand with exports accounting for 19% of the order backlog.",
+  "margins": "Reported margin expansion driven by improved sales mix.",
+  "customers": [
+   "Three major external customers contributing >10% of revenue each"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Joint Ventures and Associates"
+  ],
+  "risks": [
+   "Interest rate risk related to defined benefit obligations",
+   "Dependency on imported components (mitigated by PLI scheme)",
+   "Market competition"
+  ],
+  "themes": [
+   "Indigenization",
+   "Defense manufacturing",
+   "System integration",
+   "Telemetry"
+  ]
+ }
+}

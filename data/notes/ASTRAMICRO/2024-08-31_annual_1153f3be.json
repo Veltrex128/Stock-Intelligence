@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24775_ASTRAMICRO_2023_2024_02082024145112.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24775_ASTRAMICRO_2023_2024_02082024145112.pdf",
+ "note": {
+  "summary": "Astra Microwave Products Limited is a technology-driven company specializing in the design, development, and manufacture of sub-systems for the defence and space sectors. The company has demonstrated strong financial growth, reporting a 47.41% increase in net profit for FY24, and is strategically shifting its focus toward complete value-added systems.",
+  "business": "The company manufactures critical electronic products for the armed forces, including radars, electronic warfare (EW) systems, missile electronics, metrology, and hydrology equipment. It is transitioning from a component-focused business to a complete value-added systems provider.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹908.82 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹815.52 Cr",
+    "period": "FY23 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "null"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹121.07 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹69.83 Cr",
+    "period": "FY23 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Single product segment",
+    "comment": "The group operates in a single product segment focused on defence and space electronics."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹1,000 Cr to ₹1,100 Cr"
+   },
+   {
+    "item": "Order book",
+    "target": "₹1,200 Cr to ₹1,300 Cr"
+   }
+  ],
+  "launches": [
+   "Air-borne AESA AAAU"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹1,956.19 Cr",
+  "demand": "Strong demand from domestic defence segment, particularly in radars, EW, and missile electronics.",
+  "margins": "EBIT margin of 18.68% for FY24.",
+  "customers": [
+   "Indian Armed Forces"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Interest rate risk related to defined benefit plans",
+   "Product design and innovation risks"
+  ],
+  "themes": [
+   "AtmaNirbhar Bharat Abhiyan",
+   "Space sector FDI liberalization",
+   "Value-added systems transition"
+  ]
+ }
+}

@@ -2404,6 +2404,43 @@
   "file": "ASTERDM"
  },
  {
+  "symbol": "ASTRAMICRO",
+  "industry": "Capital Goods",
+  "name": "Astra Microwave Products Limited",
+  "oneLiner": "Designs, develops, and manufactures high-end sub-systems for defense, space, and meteorological applications, including radars and electronic warfare systems.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Indigenization focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong order book",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Working capital intensive",
+    "kind": "neg"
+   },
+   {
+    "t": "Defense exports",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795992038337,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASTRAMICRO"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

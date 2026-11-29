@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106866167",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-19",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_19112026152840_ConcalltranscriptF.pdf",
+ "note": {
+  "summary": "Astra Microwave reported strong H1 FY27 performance with record EBITDA and PAT margins, driven by domestic defense production execution. The company secured a landmark ₹1,844 Cr order for Uttam AAAU and maintains a robust consolidated order book of ₹4,708 Cr. Management expects steady-state EBITDA margins of 26%-28% and aims to become debt-free within 12-18 months.",
+  "business": "Astra Microwave Products Limited designs, develops, and manufactures sub-systems for defense, space, and civil communication applications, including radars, electronic warfare, and telemetry systems.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹437 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹120 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹57 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Order Book",
+    "value": "₹3,937 Cr",
+    "period": "As of 30-Sep-2026"
+   },
+   {
+    "metric": "Consolidated Order Book",
+    "value": "₹4,708 Cr",
+    "period": "As of 30-Sep-2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "Primary growth driver with focus on indigenous radar and warfare platforms."
+   },
+   {
+    "name": "Space",
+    "comment": "Includes specific order book of ₹220 Cr; subject to future demerger."
+   },
+   {
+    "name": "Joint Venture (ARC)",
+    "comment": "Focuses on strategic and tactical communication; order book of ₹913 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Top-line growth",
+    "target": "15% (approx. ₹1,300 Cr - ₹1,350 Cr)"
+   },
+   {
+    "item": "Steady-state EBITDA margin",
+    "target": "26% - 28%"
+   },
+   {
+    "item": "FY29 Turnover",
+    "target": "₹2,000 Cr (+/- 100)"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Continued investment in R&D and production capabilities.",
+  "orderBook": "₹4,708 Cr (Consolidated)",
+  "demand": "Strong demand driven by government defense reforms, local content mandates, and export targets.",
+  "margins": "EBITDA margin of 27.4% in H1 FY27; targeting 26%-28% steady state.",
+  "customers": [
+   "HAL",
+   "BEL",
+   "ISRO"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Rafael (Israel) - JV ARC Limited"
+  ],
+  "risks": [
+   "Execution delays in programs like QRSAM",
+   "Working capital management"
+  ],
+  "themes": [
+   "Indigenization",
+   "Operating leverage",
+   "Debt reduction",
+   "Defense exports"
+  ]
+ }
+}

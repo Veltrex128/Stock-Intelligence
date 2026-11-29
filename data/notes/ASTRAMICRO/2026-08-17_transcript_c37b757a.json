@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106746681",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-17",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_17082026122010_Concalltranscript.pdf",
+ "note": {
+  "summary": "Astra Microwave reported moderate Q1 FY27 performance due to temporary customer approval delays, but remains optimistic with a strong consolidated order book of ₹4,300 Cr. The company is targeting 15-20% revenue growth for the year, reaching approximately ₹1,350 Cr, and expects a significant shift in its growth trajectory from FY29 onwards.",
+  "business": "Design, development, and manufacture of sub-systems for radio frequency and microwave systems for defense, space, and meteorology sectors.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Consolidated Order Book",
+    "value": "₹4,300 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Order Book",
+    "value": "₹2,849 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ARC Order Book",
+    "value": "₹836 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue",
+    "value": "₹182 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Revenue Guidance",
+    "value": "₹1,350 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "FY28 Revenue Guidance",
+    "value": "₹1,600 Cr",
+    "period": "FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "66% of the order book."
+   },
+   {
+    "name": "Space, Metrology and Hydrology",
+    "comment": "34% of the order book."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "15% to 20%"
+   },
+   {
+    "item": "Order Intake (3-4 years)",
+    "target": "₹8,000 Cr to ₹10,000 Cr"
+   }
+  ],
+  "launches": [
+   "New products in metrology and hydrology segments",
+   "Constellation of satellites"
+  ],
+  "exits": [],
+  "capex": "Invested in automated process engineering workflows and advanced infrastructure.",
+  "orderBook": "₹4,300 Cr (Consolidated)",
+  "demand": "Steady demand for advanced technology; expects normalization of delayed approvals in coming quarters.",
+  "margins": "Expects margins to be similar to last year with a positive delta increase.",
+  "customers": [
+   "Hindustan Aeronautics Limited (HAL)",
+   "BEL"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Astra Rafael Comsys (Joint Venture)"
+  ],
+  "risks": [
+   "Temporary delays in customer approvals",
+   "Technical issues in last-stage development"
+  ],
+  "themes": [
+   "Defense indigenization",
+   "Space sector expansion",
+   "Multi-year growth trajectory"
+  ]
+ }
+}

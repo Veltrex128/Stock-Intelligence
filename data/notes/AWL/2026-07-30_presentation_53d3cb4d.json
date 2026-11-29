@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106717514",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AWL_30072026173534_SE_Investor_presentation.pdf",
+ "note": {
+  "summary": "AWL reported a strong Q1FY27 with revenue from operations at ₹20,048 Cr, representing an 18% YoY growth, driven by continued scale-up in the Food & FMCG segment and leadership in edible oils. Normalised EBITDA for the quarter stood at ₹693 Cr, up 34% YoY, with an underlying volume growth (UVG) of 18%.",
+  "business": "AWL builds India's trusted food platform, operating in Edible Oils, Food & FMCG, and Industry Essentials, with branded products including Fortune and Kohinoor, as well as Tops sauces and condiments via GD Foods.",
+  "plants": "Includes integrated plant in Gohana",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹20,048 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Normalised EBITDA",
+    "value": "₹693 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Underlying Volume Growth (UVG)",
+    "value": "18%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Food & FMCG Revenue",
+    "value": "₹1,726 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Food & FMCG EBITDA",
+    "value": "₹104 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Edible Oil Revenue",
+    "value": "₹15,465 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Edible Oil Volume",
+    "value": "0.98 MMT",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Industry Essentials Revenue",
+    "value": "₹2,857 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹351 Cr",
+    "period": "Q1FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "comment": "Revenue of ₹15,465 Cr, up 15% YoY; volume of 0.98 MMT. Growth led by palm and mustard oils."
+   },
+   {
+    "name": "Food & FMCG",
+    "comment": "Revenue of ₹1,726 Cr, up 22% YoY; EBITDA of ₹104 Cr. Driven by rice, pulses, sugar, poha, and home & personal-care products."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Revenue of ₹2,857 Cr, up 28% YoY; volume of 0.41 MMT."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food business ROCE",
+    "target": "25%+"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand for palm and mustard oils; robust growth in Pickles, Noodles and Sauces portfolio for Tops.",
+  "margins": "Food & FMCG EBITDA margin at 6%; Edible Oil EBITDA margin at 14%; Industry Essentials EBITDA margin at 15%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global edible oil price volatility"
+  ],
+  "themes": [
+   "Food & FMCG scale-up",
+   "Premiumization",
+   "Cost optimization"
+  ]
+ }
+}

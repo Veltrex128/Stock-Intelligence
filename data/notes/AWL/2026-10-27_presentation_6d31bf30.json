@@ -1,0 +1,130 @@
+{
+ "v": 3,
+ "key": "seq:106830469",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AWL_27102026170828_SE_Investor_Presentation.pdf",
+ "note": {
+  "summary": "AWL Agri Business Limited (formerly Adani Wilmar Limited) reported a consolidated revenue of ₹22,202 Cr for Q2 FY27, up 26% YoY, driven by strong underlying volume growth across its segments. Food & FMCG revenue reached ₹2,216 Cr with a 32% YoY growth, while Edible Oil and Industry Essentials grew by 23% and 39% respectively.",
+  "business": "Fast Moving Consumer Goods (FMCG) company operating in edible oils, food products (including pulses, rice, wheat flour, sauces, condiments), and industry essentials.",
+  "plants": "Integrated plant in Gohana",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹22,202 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹623 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Underlying Volume Growth (UVG)",
+    "value": "14%",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Food & FMCG Revenue",
+    "value": "₹2,216 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Food & FMCG EBITDA",
+    "value": "₹71 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Edible Oil Revenue",
+    "value": "₹17,067 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Edible Oil Volume",
+    "value": "1.1 MMT",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Industry Essentials Revenue",
+    "value": "₹2,918 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Industry Essentials Volume",
+    "value": "0.44 MMT",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "H1FY27 Revenue from Operations",
+    "value": "₹42,250 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "H1FY27 EBITDA",
+    "value": "₹1,347 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "H1FY27 Food & FMCG Revenue",
+    "value": "₹3,943 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "H1FY27 Food & FMCG EBITDA",
+    "value": "₹175 Cr",
+    "period": "H1FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "comment": "Revenue of ₹17,067 Cr, up 23% YoY; volume of 1.1 MMT; growth driven by domestic oils like mustard, groundnut, and cottonseed."
+   },
+   {
+    "name": "Food & FMCG",
+    "comment": "Revenue of ₹2,216 Cr, up 32% YoY; EBITDA of ₹71 Cr; driven by Fortune and Kohinoor brands, Fortune Pulses growing 40%+ YoY."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Revenue of ₹2,918 Cr, up 39% YoY; volume of 0.44 MMT; Oleochemicals & Specialty Chemicals business contributes ~45% of segment revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food business ROCE",
+    "target": "25%+"
+   }
+  ],
+  "launches": [
+   "Chilly Oil",
+   "Multigrain Choco",
+   "No Onion-No Garlic Tomato Ketchup"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust demand across Pickles, Noodles, Sauces, and domestic edible oils like mustard, groundnut, and cottonseed.",
+  "margins": "Food & FMCG EBITDA margin at 3% for Q2FY27, with long-term average margins of 3-4%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings",
+   "Market growth and intense competition",
+   "Pricing environment in the market",
+   "Consumption level",
+   "Ability to maintain and manage key customer relationship and supply chain sources",
+   "Changes in regulatory environments",
+   "Political instability",
+   "Change in international oil prices and input costs",
+   "New or changed priorities of the trade"
+  ],
+  "themes": [
+   "Broad-based growth across brands and categories",
+   "Channel expansion in General Trade and Alternate Channels",
+   "Value-added portfolio expansion"
+  ]
+ }
+}

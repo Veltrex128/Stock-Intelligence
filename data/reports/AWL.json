@@ -1,0 +1,431 @@
+{
+ "symbol": "AWL",
+ "industry": "Fast Moving Consumer Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980330548,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/AWL_03112026182329_AWL_SE_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AWL_27102026170828_SE_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AWL_27102026165657_SE_Press_Release.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29388_AWL_2025_2026_A_19656253_13062026144340.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AWL_04082026151929_SE_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AWL_30072026173534_SE_Investor_presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26494_AWL_2024_2025_A_03062025193015.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24070_AWL_2023_2024_01062024171022.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AWL",
+  "name": "AWL Agri Business Limited",
+  "sector": "Fast Moving Consumer Goods · Packaged Foods & Edible Oils",
+  "oneLiner": "A leading fast-moving consumer goods company in India operating in edible oils, packaged food products, and industry essentials.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹22,202 Cr",
+    "sub": "Q2 FY27, up 26% YoY"
+   },
+   {
+    "label": "Underlying Volume Growth",
+    "value": "14%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Normalized Operating EBITDA",
+    "value": "₹623 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Food and FMCG Revenue",
+    "value": "₹2,216 Cr",
+    "sub": "Q2 FY27, up 32% YoY"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹239 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹42,250 Cr",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "AWL Agri Business Limited is a major Indian FMCG company specializing in kitchen staples, edible oils, packaged food items, and industrial chemicals. The company operates an extensive manufacturing network across India including port-based refineries and integrated complexes, selling products under flagship brands like Fortune, Kohinoor, Madhur, and Tops. Growth is anchored by the aggressive scaling of its Food and FMCG segment alongside a steady core in edible oils and industry essentials.",
+   "howMoney": "Revenue is generated through the sale of branded and unbranded edible oils, wheat flour, rice, pulses, sugar, besan, soya nuggets, sauces, condiments, and oleochemicals to retail consumers through general trade and alternate channels, as well as institutional and industrial buyers.",
+   "customers": "Retail consumers across urban and rural markets in India, institutional buyers, HoReCa (Hotels, Restaurants, and Catering), and industrial customers requiring oleochemicals and specialty chemicals.",
+   "moat": "Scale advantages via India's largest single-location refinery in Mundra, an extensive supply chain with 24 manufacturing facilities across 11 states, a deep rural distribution reach, and powerful household brands like Fortune and Kohinoor."
+  },
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "offerings": "Edible oils including palm, mustard, groundnut, cottonseed, olive oil, cold-pressed oils, and specialty fats.",
+    "sharePct": 77,
+    "trend": "up",
+    "note": "Delivered strong performance with revenue reaching ₹17,067 Cr in Q2 FY27, up 23% YoY, driven by domestic oils."
+   },
+   {
+    "name": "Food & FMCG",
+    "offerings": "Wheat flour (atta), rice, pulses, sugar (Madhur), besan, soya nugget, poha, pickles, noodles, sauces, condiments, chilly oil, multigrain choco, and no onion-no garlic tomato ketchup.",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Rapidly scaling segment crossing ₹2,216 Cr in quarterly revenue in Q2 FY27, growing 32% YoY."
+   },
+   {
+    "name": "Industry Essentials",
+    "offerings": "Oleochemicals and specialty chemicals.",
+    "sharePct": 13,
+    "trend": "up",
+    "note": "Generated ₹2,918 Cr in Q2 FY27, up 39% YoY, supported by oleochemicals and specialty chemicals accounting for 45% of segment revenue."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procuring crude edible oils, oilseeds, wheat, paddy, pulses, and chemicals globally and domestically.",
+    "role": "in-house",
+    "players": "Global commodity suppliers, domestic farmers"
+   },
+   {
+    "stage": "Refining & Processing",
+    "what": "Refining edible oils and processing grains, pulses, and chemicals across port-based and inland facilities.",
+    "role": "in-house",
+    "players": "AWL (Mundra refinery, Gohana integrated facility, etc.)"
+   },
+   {
+    "stage": "Manufacturing & Packaging",
+    "what": "Converting processed commodities into branded consumer packages (Fortune, Kohinoor, Tops, Madhur) and industrial items.",
+    "role": "in-house",
+    "players": "AWL (24 manufacturing facilities, leased units)"
+   },
+   {
+    "stage": "Logistics & Distribution",
+    "what": "Transporting goods from manufacturing locations to regional hubs, general trade stockists, and alternate channels.",
+    "role": "in-house",
+    "players": "Third-party logistics providers, distribution network"
+   },
+   {
+    "stage": "Retail & End Customer Sales",
+    "what": "Selling packaged goods to end consumers via general trade, modern retail, e-commerce, and HoReCa partners.",
+    "role": "partner",
+    "players": "General trade retailers, modern trade chains, e-commerce platforms, HoReCa customers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global commodity traders",
+    "Domestic agricultural producers",
+    "Chemical raw material providers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "HoReCa (Hotels, Restaurants, and Catering)",
+    "Industrial manufacturing clients"
+   ],
+   "competitors": [
+    {
+     "name": "Patanjali Foods",
+     "note": "Competes in edible oils and packaged foods."
+    },
+    {
+     "name": "Emami Agrotech",
+     "note": "Competes in edible oils and branded food staples."
+    },
+    {
+     "name": "Marico",
+     "note": "Competes in edible oils and branded foods."
+    },
+    {
+     "name": "ITC",
+     "note": "Competes in packaged foods and staples."
+    },
+    {
+     "name": "Nestle India",
+     "note": "Competes in processed foods and condiments."
+    }
+   ],
+   "partners": [
+    "Wilmar Group",
+    "Shree Renuka Sugars",
+    "GD Foods (Tops brand)"
+   ],
+   "regulators": [
+    "Ministry of Consumer Affairs, Food and Public Distribution",
+    "Food Safety and Standards Authority of India (FSSAI)",
+    "Securities and Exchange Board of India (SEBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Food FMCG Scaling Up",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong Volume Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Rural Demand Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "High Food Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Oleochemicals Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Edible Oil Volatility",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 51262.0,
+    "ebitda": 1135.0,
+    "pat": 148.0,
+    "ebitdaMargin": 2.2,
+    "highlights": [
+     "Overall volume growth of 10% YoY across segments",
+     "Revenues declined due to lower commodity prices",
+     "Subdued H1 profitability due to high-cost inventory and hedge dis-alignment",
+     "Rural reach expanded to over 30,000 villages"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 63672.0,
+    "ebitda": 2482.0,
+    "pat": 1226.0,
+    "ebitdaMargin": 3.9,
+    "highlights": [
+     "Surpassed ₹60,000 crore revenue milestone",
+     "Record operating EBITDA of ₹2,482 Cr",
+     "Edible oil volume growth of 10%",
+     "Invested ₹1,300 crore in integrated food facility in Gohana, Haryana"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 74731.0,
+    "ebitda": 2343.0,
+    "pat": 1045.0,
+    "ebitdaMargin": 3.1,
+    "highlights": [
+     "Highest-ever annual revenue of ₹74,731 crore",
+     "Strong operating cash flow of ₹3,928 crore",
+     "Edible oil revenue reached ₹59,788 crore with 6% volume growth",
+     "Discontinued one-time G2G rice business"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Edible oil dependent business",
+    "to": "Diversified Food and FMCG company",
+    "why": "Rapid scaling of the Food and FMCG segment, crossing ₹2,200 Cr in quarterly revenue by Q2 FY27."
+   },
+   {
+    "from": "Contractual and tolling operations in food",
+    "to": "Own manufacturing operations",
+    "why": "Establishing large-scale integrated complexes such as the Gohana plant."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Castor oil segment entry",
+    "detail": "Expanded industry essentials portfolio"
+   },
+   {
+    "fy": "FY25",
+    "item": "Smaller packs and festive kits",
+    "detail": "Targeted value-seeking and festive consumers"
+   },
+   {
+    "fy": "FY27",
+    "item": "Fortune Pulses",
+    "detail": "Scaled rapidly, growing over 40% YoY"
+   },
+   {
+    "fy": "FY27",
+    "item": "Madhur (sugar portfolio addition)",
+    "detail": "Expanded sweetener footprint through partnership with Shree Renuka Sugars"
+   },
+   {
+    "fy": "FY27",
+    "item": "Tops range of sauces and convenience food",
+    "detail": "Added via GD Foods acquisition/integration"
+   },
+   {
+    "fy": "FY27",
+    "item": "Chilly Oil, Multigrain Choco, No Onion-No Garlic Tomato Ketchup",
+    "detail": "New additions to health and convenience portfolio"
+   },
+   {
+    "fy": "FY27",
+    "item": "Fortune Yellow Mustard Oil, Olive Oil, Cold-Pressed Mustard Oil, Multigrain Atta",
+    "detail": "Expanded premium and healthy kitchen staples"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "G2G rice business",
+    "detail": "Discontinued one-time government-to-government rice export business to focus on branded consumer portfolios"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Food & FMCG Segment",
+    "why": "Consistent 30%+ quarterly revenue growth driven by brands like Fortune, Kohinoor, and Tops."
+   },
+   {
+    "item": "Industry Essentials (Oleochemicals & Specialty Chemicals)",
+    "why": "Delivered robust volume growth and steady EBITDA per MT contributions, accounting for ~45% of segment revenue."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Edible Oil Volume Growth",
+    "why": "Operating in low single-digit volume growth periods due to maturity and volatile international commodity prices."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Food and FMCG scaling up",
+    "said": "Food and FMCG is crossing ₹2,200 Cr in quarterly revenue with targeted 3% to 4% EBITDA margins.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Oleochemicals and specialty chemicals growth",
+    "said": "Segment is scaling up nicely, contributing significantly to Industry Essentials profitability.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Branded exports expansion",
+    "said": "Expanding international reach and branded offerings across global markets.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food and FMCG EBITDA margin",
+    "target": "3% to 4% for FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Edible oil volume growth",
+    "target": "Mid-single-digit",
+    "delivery": "pending"
+   },
+   {
+    "item": "Full year volume growth",
+    "target": "8% to 9%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Food business ROCE",
+    "target": "25%+",
+    "delivery": "pending"
+   },
+   {
+    "item": "Madhur Brand Full Year Revenue Target",
+    "target": "₹700 Cr - ₹800 Cr for FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹833 Cr in FY26; steady-state annual capex modeled around ₹700 Cr; major prior investment includes ₹1,300 Cr in the Gohana integrated food facility.",
+   "balanceSheet": "Strong operating cash flow generation (₹3,928 Cr in FY26); trade receivables at ₹8,500 Cr.",
+   "dividends": "Not explicitly stated in details.",
+   "mna": "Leveraged strategic acquisitions and partnerships like GD Foods (Tops) and Shree Renuka Sugars (Madhur)."
+  },
+  "watch": [
+   {
+    "metric": "Food and FMCG Segment Margin",
+    "why": "Ensuring scale translates into sustained 3%-4% EBITDA margins."
+   },
+   {
+    "metric": "Rural Demand & Rainfall Deficits",
+    "why": "Rural pressures in regions like Rajasthan, Punjab, and Haryana could impact volume uptake."
+   },
+   {
+    "metric": "Edible Oil EBITDA per MT",
+    "why": "Tracking real-time stability around the ₹4,000-₹4,500 target range."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Rainfall deficit impacting rural demand and wheat growing areas",
+    "sev": "high"
+   },
+   {
+    "risk": "High headline CPI and food inflation touching 7% to 7.5%",
+    "sev": "high"
+   },
+   {
+    "risk": "Minimum corporate tax on revenue of Bangladesh subsidiary impacting consolidated tax expense",
+    "sev": "med"
+   },
+   {
+    "risk": "Global edible oil price volatility and hedge dis-alignment",
+    "sev": "high"
+   }
+  ],
+  "bull": "AWL is successfully transforming from a low-margin edible oil refiner into a diversified, high-growth Food & FMCG powerhouse. Backed by powerhouse brands like Fortune, Kohinoor, and Tops, the company continues to deliver double-digit underlying volume growth (14% in Q2 FY27) while expanding its high-margin value-added portfolio and industry essentials.",
+  "bear": "The company remains vulnerable to volatile international edible oil prices, commodity cycles, and input cost swings. Furthermore, persistent rural demand pressures, rainfall deficits in key agricultural states, and high food inflation could constrain urban-rural volume traction and compress operating margins.",
+  "basis": "This report was built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

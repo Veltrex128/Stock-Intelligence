@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "seq:106723955",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AWL_04082026151929_SE_Transcript.pdf",
+ "note": {
+  "summary": "AWL reported strong Q1 FY27 results with consolidated revenue growing 18% year-on-year to ₹20,048 Cr and operating EBITDA increasing 34% to ₹693 Cr. Growth was broad-based, led by a 22% increase in the Food and FMCG segment and continued recovery in Edible Oils and Industry Essentials.",
+  "business": "Diversified Food and FMCG company operating in Edible Oils, packaged Food, and Industry Essentials (including Oleochemicals and Specialty Chemicals).",
+  "plants": [
+   {
+    "plant": "Southern manufacturing facility",
+    "capacity": "Expanding capacity for higher value-added specialty products"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹20,048 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹693 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Food and FMCG Revenue",
+    "value": "₹1,726 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Food and FMCG Segment EBITDA",
+    "value": "₹104 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Madhur Brand Full Year Revenue Target",
+    "value": "₹700 Cr - ₹800 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Annual Capex assumption",
+    "value": "₹700 Cr",
+    "period": "Steady state"
+   },
+   {
+    "metric": "2030 Revenue Target",
+    "value": "₹100,000 Cr",
+    "period": "2030"
+   },
+   {
+    "metric": "2030 EBITDA Target",
+    "value": "₹4,000 Cr",
+    "period": "2030"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Food and FMCG",
+    "comment": "Grew 22% YoY to ₹1,726 Cr; segment EBITDA margin at 6% for the quarter."
+   },
+   {
+    "name": "Edible Oil",
+    "comment": "Delivered low single-digit volume growth of 2% YoY; revenue up 15%; EBITDA per metric ton up 33% YoY."
+   },
+   {
+    "name": "Industry Essential",
+    "comment": "Delivered 13% volume growth and 28% revenue growth; Oleochemical and Specialty Chemical business contributes over 40% of segment revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food and FMCG revenue growth",
+    "target": "18%-20% (mid-teen revenue growth)"
+   },
+   {
+    "item": "Food and FMCG EBITDA margin",
+    "target": "3%-4% range (average of last four quarters)"
+   },
+   {
+    "item": "Edible Oil volume growth",
+    "target": "5%-6%"
+   },
+   {
+    "item": "Edible Oil EBITDA per metric ton",
+    "target": "₹4,000-₹4,500"
+   },
+   {
+    "item": "Industry Essentials volume growth",
+    "target": "8%-9%"
+   },
+   {
+    "item": "Industry Essentials EBITDA per metric ton",
+    "target": "₹3,000-₹3,500"
+   }
+  ],
+  "launches": [
+   "Madhur (sugar portfolio addition)",
+   "Tops range of sauces and convenience food"
+  ],
+  "exits": [],
+  "capex": "₹700 Cr annually for steady state modeling",
+  "orderBook": "",
+  "demand": "Resilient demand in Edible Oils with festive mode approaching from Q2; strong momentum in Tops sauces and convenience food.",
+  "margins": "Consolidated and segment profitability improved due to favorable Food-led product mix, disciplined pricing, and operating efficiencies.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Shree Renuka Sugars"
+  ],
+  "risks": [
+   "Volatile commodity environment in Edible Oil"
+  ],
+  "themes": [
+   "Transformation from Edible Oil to diversified Food and FMCG company",
+   "Transition from contractual/tolling operations to own operations in Food"
+  ]
+ }
+}

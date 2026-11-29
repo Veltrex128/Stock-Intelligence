@@ -1,0 +1,65 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24070_AWL_2023_2024_01062024171022.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24070_AWL_2023_2024_01062024171022.pdf",
+ "note": {
+  "summary": "Adani Wilmar Limited (AWL) delivered strong overall volume growth of 10% YoY in FY24 across its business segments, despite lower revenues due to lower commodity prices. The company expanded its rural reach to over 30,000 villages and experienced subdued profitability in the first half of the year due to high-cost inventory and hedge dis-alignment.",
+  "business": "Offering packaged staple foods, edible oils, and key industry ingredients.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹51,262 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹58,185 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "comment": "Recorded revenue of ₹38,788 Cr in FY24, down 16% YoY due to lower commodity prices, with volume growth of 9% YoY."
+   },
+   {
+    "name": "Food & FMCG",
+    "comment": "Recorded revenue of ₹4,994 Cr in FY24, up 23% YoY, with volume growth of 16% YoY."
+   },
+   {
+    "name": "Industry essentials",
+    "comment": "Recorded revenue of ₹7,479 Cr in FY24, down 7% YoY, with volume growth of 7% YoY."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Rural town coverage",
+    "target": "Reach 50,000 smaller towns (rural towns) by FY25"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growing demand for premium and healthier food products, bakery items, confectionery, processed foods, and plant-based protein sources like soya chunks.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High-cost inventory",
+   "Hedge dis-alignment",
+   "Export restrictions"
+  ],
+  "themes": [
+   "Rural expansion",
+   "Branded sales growth",
+   "HORECA channel growth"
+  ]
+ }
+}

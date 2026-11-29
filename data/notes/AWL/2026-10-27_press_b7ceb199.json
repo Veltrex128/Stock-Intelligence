@@ -1,0 +1,111 @@
+{
+ "v": 3,
+ "key": "seq:106830432",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AWL_27102026165657_SE_Press_Release.pdf",
+ "note": {
+  "summary": "AWL Agri Business Limited delivered a strong Q2 FY27 with consolidated revenue growing 26% YoY to ₹22,202 Cr and underlying volume growth of 14%. Food & FMCG was a key growth driver, crossing ₹2,200 Cr in quarterly revenue (up 32% YoY), while normalized operating EBITDA reached ₹623 Cr for the quarter and ₹1,347 Cr for H1 FY27.",
+  "business": "One of India's largest Food & FMCG companies, engaged in edible oils, food & FMCG, and industry essentials (including oleochemicals & specialty chemicals).",
+  "plants": "24 manufacturing facilities across 11 states, including India's largest single-location refinery in Mundra (5,000 tons per day capacity).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹22,202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalized Operating EBITDA",
+    "value": "₹623 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹239 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Food & FMCG Revenue",
+    "value": "₹2,216 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹42,250 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Normalized Operating EBITDA",
+    "value": "₹1,347 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹822 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹591 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Fortune Pulses Revenue",
+    "value": "₹100 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Food & FMCG",
+    "comment": "Recorded 32% YoY revenue growth to ₹2,216 Cr with an EBITDA margin of 3.2%."
+   },
+   {
+    "name": "Edible Oils",
+    "comment": "Recorded 5% YoY volume growth, with EBITDA of around ₹4,100 per MT."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Recorded 26% YoY volume growth, with EBITDA of approximately ₹4,300/MT."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food & FMCG EBITDA margin",
+    "target": "3% to 4% for FY27"
+   },
+   {
+    "item": "Edible Oils EBITDA",
+    "target": "₹4,000–4,500/MT"
+   }
+  ],
+  "launches": [
+   "Fortune Yellow Mustard Oil",
+   "Olive Oil",
+   "Cold-Pressed Mustard Oil",
+   "Multigrain Atta",
+   "TOPS Chilli Oil",
+   "TOPS Multigrain Chocos"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong underlying volume growth of 14% in Q2 FY27, supported by shift towards branded and packaged foods.",
+  "margins": "Food & FMCG EBITDA margin of 3.2%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Wilmar Group"
+  ],
+  "risks": [
+   "Minimum corporate tax computed on revenue of Bangladesh subsidiary under local regulations impacting consolidated tax expenses"
+  ],
+  "themes": [
+   "Food & FMCG growth",
+   "Health & Convenience portfolio expansion",
+   "Oleochemicals & Specialty Chemicals scaling"
+  ]
+ }
+}

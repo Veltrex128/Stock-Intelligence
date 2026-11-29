@@ -1,0 +1,101 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29388_AWL_2025_2026_A_19656253_13062026144340.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29388_AWL_2025_2026_A_19656253_13062026144340.pdf",
+ "note": {
+  "summary": "AWL Agri Business Limited (formerly Adani Wilmar Limited) reported its highest-ever annual revenue of ₹74,731 crore for FY26, driven by growth across its Edible Oils, Food & FMCG, and Industry Essentials segments. The company demonstrated robust operational performance with an operational EBITDA of ₹2,343 crore and a net profit of ₹1,045 crore, alongside strong cash generation.",
+  "business": "AWL operates as a fast-moving consumer goods (FMCG) and agribusiness company offering kitchen staples including edible oils, wheat flour, rice, pulses, besan, sugar, and value-added products, as well as industry essentials like oleochemicals.",
+  "plants": "24 manufacturing facilities, 10+ integrated complexes, 50+ leased units, and 10+ port-based refineries with over 6.0 million tonnes of refining capacity and ~60% capacity utilisation.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹74,731 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹63,672 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operational EBITDA",
+    "value": "₹2,343 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operational EBITDA",
+    "value": "₹2,482 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹1,045 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹1,226 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "value": "₹3,928 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating Cash Flow",
+    "value": "₹2,150 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "comment": "Delivered ₹59,788 crore in revenue with 6% volume growth (4.3 MMT) and maintained leadership with an 18.1% market share."
+   },
+   {
+    "name": "Food & FMCG",
+    "comment": "Recorded ₹6,473 crore in revenue with 3% y-o-y growth (9% growth excluding the discontinued G2G rice business)."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Delivered ₹8,470 crore in revenue, supported by strong performance in oleochemicals and a 7% volume growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Discontinued one-time G2G rice business"
+  ],
+  "capex": "₹833 crore",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Retail Consumers",
+   "HORECA",
+   "Institutional Buyers",
+   "Exports"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Wilmar Europe Trading B.V.",
+   "H. Bögel GmbH & Co."
+  ],
+  "risks": [
+   "Market risk",
+   "Interest rate risk",
+   "Currency risk",
+   "Commodity price risk"
+  ],
+  "themes": [
+   "Volume Growth",
+   "Integrated Manufacturing",
+   "Portfolio Diversification"
+  ]
+ }
+}

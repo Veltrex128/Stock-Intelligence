@@ -1,0 +1,158 @@
+{
+ "v": 3,
+ "key": "seq:106842471",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/AWL_03112026182329_AWL_SE_Transcript.pdf",
+ "note": {
+  "summary": "AWL reported a strong Q2 FY27 with consolidated revenue growing 26% year-on-year to ₹22,202 Cr, supported by 14% underlying volume growth and normalized operating EBITDA of ₹623 Cr. Food and FMCG continued to be a key growth driver with 32% revenue growth crossing ₹2,200 Cr, while management noted potential risks from rural demand pressures, rainfall deficits, and high food inflation.",
+  "business": "Fast Moving Consumer Goods (FMCG), edible oils, food products (rice, flour, pulses), Industry Essentials (oleochemicals and specialty chemicals).",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹22,202 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Underlying Volume Growth",
+    "value": "14%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Food and FMCG Quarterly Revenue",
+    "value": "₹2,216 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Fortune Pulses Quarterly Revenue",
+    "value": "₹100 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalized Operating EBITDA",
+    "value": "₹623 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹344 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹239 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹42,250 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Underlying Volume Growth",
+    "value": "11%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Normalized Operating EBITDA",
+    "value": "₹1,378 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹822 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹591 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Food and FMCG EBITDA Margin",
+    "value": "3.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Industry Essentials EBITDA per metric ton",
+    "value": "₹4,300 per MT",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Full Year Revenue Expectation",
+    "value": "₹85,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Full Year EBITDA Expectation",
+    "value": "₹2,600 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Trade Receivable",
+    "value": "₹8,500 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Food and FMCG",
+    "comment": "Delivered 32% revenue growth crossing ₹2,200 crores with an EBITDA margin of 3.2%."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Delivered volume growth of 25% and EBITDA of ₹4,300 per metric ton, supported by oleochemicals and specialty chemicals accounting for 45% of segment revenue."
+   },
+   {
+    "name": "HoReCa",
+    "comment": "Grew 22% with LTM revenue crossing ₹800 crores."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food and FMCG EBITDA margin",
+    "target": "3% to 4% for FY27"
+   },
+   {
+    "item": "Edible oil volume growth",
+    "target": "Mid-single-digit"
+   },
+   {
+    "item": "Edible oil EBITDA per ton",
+    "target": "₹4,000 to ₹4,500 per metric ton"
+   },
+   {
+    "item": "Industry Essentials EBITDA per MT",
+    "target": "₹3,000 to ₹3,500 per MT"
+   },
+   {
+    "item": "Full year volume growth",
+    "target": "8% to 9%"
+   }
+  ],
+  "launches": [
+   "Fortune pulses"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Rural demand is facing pressure due to rainfall deficits (12% to 13% overall, over 30% in some territories like Rajasthan, Haryana, and Punjab) and high food inflation.",
+  "margins": "Normalized operating EBITDA grew 11% year-on-year to ₹623 crores in Q2 FY27. Food and FMCG EBITDA margin is at 3.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Rainfall deficit impacting rural demand and wheat growing areas",
+   "High headline CPI inflation touching close to 6% with food inflation at 7% to 7.5%",
+   "Minimum corporate tax on revenue of the Bangladesh subsidiary impacting consolidated tax expense"
+  ],
+  "themes": [
+   "Food and FMCG scaling up",
+   "Oleochemicals and specialty chemicals growth",
+   "Branded exports expansion"
+  ]
+ }
+}

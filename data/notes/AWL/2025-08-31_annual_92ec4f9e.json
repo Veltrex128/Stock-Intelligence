@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26494_AWL_2024_2025_A_03062025193015.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26494_AWL_2024_2025_A_03062025193015.pdf",
+ "note": {
+  "summary": "AWL Agri Business Limited (formerly Adani Wilmar Limited) reported robust financial performance for FY25, driven by strong volume and value growth in its Edible Oils and Food and FMCG segments. The company surpassed the ₹60,000 crore revenue milestone, reaching ₹63,672 Cr, and recorded a record operating EBITDA of ₹2,482 Cr.",
+  "business": "Fast Moving Consumer Goods (FMCG) company operating in edible oils, food and FMCG products, and industry essentials.",
+  "plants": "Integrated food facility in Gohana, Haryana (₹1,300 crore facility equipped with production lines for rice, wheat flour, mustard oil, and other products).",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹63,672 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹51,262 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,482 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,135 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,226 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹148 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Edible Oil",
+    "comment": "Includes edible oils and specialty fats business, generating ₹49,736 Cr in FY25 with 10% volume growth."
+   },
+   {
+    "name": "Food and FMCG",
+    "comment": "Includes wheat flour, rice, pulses, besan, soya nugget, sugar and other value added products, generating ₹6,273 Cr in FY25."
+   },
+   {
+    "name": "Industry Essentials",
+    "comment": "Generated ₹7,663 Cr in revenue in FY25 with a 2% YoY growth, though volumes declined by 5%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Food and FMCG revenue target",
+    "target": "₹10,000 crore by FY27"
+   }
+  ],
+  "launches": [
+   "Castor oil segment entry",
+   "Smaller packs and festive kits"
+  ],
+  "exits": [],
+  "capex": "₹1,300 crore invested in integrated food facility in Gohana, Haryana predominantly funded by IPO proceeds.",
+  "orderBook": "",
+  "demand": "Robust demand for palm oil driven by Indonesia's biodiesel blending hike from B35 to B40.",
+  "margins": "",
+  "customers": [
+   "HoReCa division"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Blinkit",
+   "Zepto",
+   "Instamart"
+  ],
+  "risks": [
+   "Raw material price volatility"
+  ],
+  "themes": [
+   "Edible Oils",
+   "Food and FMCG",
+   "Industry Essentials",
+   "Quick Commerce"
+  ]
+ }
+}

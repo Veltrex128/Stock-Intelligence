@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106719270",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/AHFL2021_31072026162001_SEIntimationFinal.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited reported a strong Q1 FY27 with an AUM growth of 18% YoY to reach ₹31,400 Cr (INR 314 bn) and Profit After Tax (PAT) increasing by 19% YoY to ₹282.4 Cr (INR 2,823.6 Mn). The company maintained stable asset quality and spreads while expanding its pan-India presence to 628 branches.",
+  "business": "Housing Finance Company (HFC) focused on the low-income housing segment with ticket sizes less than ₹0.15 Cr, offering 100% secured retail loans with an average ticket size of ₹0.11 Cr.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹31,400 Cr",
+    "period": "June-26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹282.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹997.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Interest Margin",
+    "value": "₹620.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Return on Equity (annualized)",
+    "value": "17.1%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Return on Total Assets (annualized)",
+    "value": "4.3%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GNPA to AUM",
+    "value": "1.31%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NNPA to AUM",
+    "value": "0.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cost to Income",
+    "value": "34.1%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Low Income Housing (LIH) / EWS / LIG",
+    "comment": "63% of Gross AUM is focused on EWS / LIG customers"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Salaried and self-employed low-income retail customers",
+   "c.340k live accounts"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Financial Services",
+   "Housing Finance",
+   "Low-Income Housing",
+   "Retail Lending"
+  ]
+ }
+}

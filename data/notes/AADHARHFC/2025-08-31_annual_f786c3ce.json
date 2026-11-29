@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26737_AADHARHFC_2024_2025_A_04072025183312.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26737_AADHARHFC_2024_2025_A_04072025183312.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited reported strong growth in FY25, with consolidated assets under management reaching ₹25,531 Cr and profit after tax rising significantly. The company operates extensively across 21 states and union territories, focusing on low-income housing and mortgage loans.",
+  "business": "Provides housing finance and mortgage loans, including home loans, loans against property, property renovation and extension loans, and commercial property purchase loans primarily targeting the low-income segment.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,108 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,587 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,199 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹981 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹912 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹750 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Major part of the product portfolio focusing on self-occupied residential properties"
+   },
+   {
+    "name": "Loans against property and other mortgages",
+    "comment": "Includes property renovation, extension, and commercial property purchase"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Salaried individuals (56% of AUM)",
+   "Self-employed individuals (44% of AUM)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Operational risk",
+   "Interest & Liquidity risk"
+  ],
+  "themes": [
+   "Low-income housing segment",
+   "Priority Sector Lending"
+  ]
+ }
+}

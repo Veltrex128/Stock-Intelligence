@@ -1,0 +1,66 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29710_AADHARHFC_2025_2026_A_23422508_10072026160505.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29710_AADHARHFC_2025_2026_A_23422508_10072026160505.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited provides low-income housing mortgage loans and other mortgage products targeting economically weaker and low-to-middle income segments in urban and semi-urban areas. For FY26, the company reported consolidated revenue from operations of ₹3,673 Cr and a profit after tax of ₹1,096 Cr.",
+  "business": "Provides retail home loans, loans against property, loans for renovation and property extension, and loans for purchase of commercial property to low-income and economically weaker segments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,673 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,108 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,096 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹912 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Home Loans",
+    "comment": "Retail home loan segment holding significant share of AUM and disbursements"
+   },
+   {
+    "name": "Retail Other Mortgage Loans",
+    "comment": "Includes loans against property, renovation, extension, and commercial property purchase"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand supported by policy momentum and affordable housing initiatives under PMAY-U 2.0",
+  "margins": "",
+  "customers": [
+   "Salaried customers",
+   "Self-employed customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical uncertainty and shifting market conditions"
+  ],
+  "themes": [
+   "Financial Inclusion",
+   "Affordable Housing"
+  ]
+ }
+}

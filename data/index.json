@@ -345,6 +345,43 @@
   "file": "AXISCADES"
  },
  {
+  "symbol": "AADHARHFC",
+  "industry": "Financial Services",
+  "name": "Aadhar Housing Finance Limited",
+  "oneLiner": "A retail-focused housing finance company providing small ticket mortgage loans to low-income and economically weaker segments in India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Affordable Housing",
+    "kind": "pos"
+   },
+   {
+    "t": "Disciplined Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Calibrated Risk Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Increasing Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "El Niño Weather Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Financial Inclusion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795980555636,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AADHARHFC"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

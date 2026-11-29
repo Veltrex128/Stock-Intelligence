@@ -1,0 +1,69 @@
+{
+ "v": 3,
+ "key": "seq:106847534",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AHFL2021_05112026164916_Investor_presentation-combinedsd.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited reported strong growth for H1 FY27, with AUM reaching ₹32,643 Cr and disbursements at ₹4,613 Cr. Profit After Tax (PAT) stood at ₹591 Cr, reflecting solid performance across low-income housing segments.",
+  "business": "Housing Finance Company (HFC) focused on the low-income housing segment with ticket sizes less than ₹1.5 million, offering 100% secured retail loans.",
+  "plants": "Pan-India presence with 632 branches covering 555 districts across 23 states and union territories.",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹32,643 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Disbursements",
+    "value": "₹4,613 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹591 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹8,200 Cr",
+    "period": "September 30, 2026"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.3%",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Home Loans",
+    "comment": "Major component of the AUM portfolio"
+   },
+   {
+    "name": "Retail Other Mortgage Loans",
+    "comment": "Includes loans against property and other mortgage products"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Salaried customers (c.55% of AUM)",
+   "Self-employed customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Low Income Housing",
+   "Retail Mortgage"
+  ]
+ }
+}

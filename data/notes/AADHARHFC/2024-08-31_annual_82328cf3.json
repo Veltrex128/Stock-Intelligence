@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25058_AADHARHFC_2023_2024_21082024212824.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25058_AADHARHFC_2023_2024_21082024212824.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited is a retail-focused housing finance company catering to low-income and economically weaker segments. In FY24, the company reported strong financial performance with revenue from operations of ₹2,524 Cr and a profit after tax of ₹749 Cr.",
+  "business": "Retail-focused housing finance company providing small ticket mortgage loans including home loans, loans against property, renovation/extension loans, and commercial property purchase loans primarily to economically weaker and low-to-middle income customers.",
+  "plants": "Operates out of 534 branches and offices across India as of FY24 end.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,524 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,994 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹95,923 Lakh",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹72,055 Lakh",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹749 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹545 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Accounted for 75% of Gross AUM as of March 31, 2024."
+   },
+   {
+    "name": "Non-Home Loans",
+    "comment": "Accounted for 25% of Gross AUM as of March 31, 2024 (includes loans against property, renovation, and commercial property)."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by government schemes like PMAY, affordable housing focus, and strong domestic consumption.",
+  "margins": "",
+  "customers": [
+   "Salaried customers (57% of Gross AUM)",
+   "Self-employed customers (43% of Gross AUM)",
+   "Economically weaker sections (EWS)",
+   "Low-to-middle income (LIG) customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical tensions resulting in price spikes and persistent core inflation",
+   "Interest rate expectations and financial stress",
+   "Actuarial risks related to the gratuity plan including investment risk, interest risk, longevity risk, and salary risk"
+  ],
+  "themes": [
+   "Affordable Housing",
+   "Low-Income Housing Finance",
+   "Government Schemes (PMAY)"
+  ]
+ }
+}

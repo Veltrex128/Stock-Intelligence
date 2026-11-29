@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106856244",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/AHFL2021_12112026113147_SEIntimation_Transcript_SD.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance reported a strong performance in Q2 FY27, with AUM growing 18% year-on-year to ₹32,643 Cr and disbursements increasing 22% to ₹2,577 Cr. Management reiterated its medium-term guidance of 18% to 20% disbursement growth and 20% AUM and PAT growth for the full year, supported by disciplined underwriting and steady asset quality.",
+  "business": "Affordable housing finance company focusing on Tier 2, Tier 3, and emerging markets, catering to first-time home buyers and customers with informal income profiles.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹32,643 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Disbursement",
+    "value": "₹2,577 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Overall Borrowings",
+    "value": "₹20,400 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Incremental Borrowings",
+    "value": "₹1,550 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Liquidity",
+    "value": "₹2,040 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹308 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT (H1)",
+    "value": "₹591 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "1.34%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Accounts for 73% of AUM"
+   },
+   {
+    "name": "Non-Home Loans (Loan Against Property)",
+    "comment": "Accounts for 27% of AUM"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Disbursement growth",
+    "target": "18% to 20%"
+   },
+   {
+    "item": "AUM growth",
+    "target": "20%"
+   },
+   {
+    "item": "PAT growth",
+    "target": "20%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong underlying demand for affordable housing finance in Tier 2, Tier 3, and emerging markets.",
+  "margins": "Exit spread stood at 5.73%, portfolio yield exit at 13.4%, and cost of funds at 7.7%.",
+  "customers": [
+   "First-time home buyers",
+   "Customers with informal income profiles"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical developments",
+   "Strengthening El Niño conditions impacting borrower cash flows in semi-urban markets",
+   "Increasing competition"
+  ],
+  "themes": [
+   "Disciplined growth",
+   "Calibrated risk management",
+   "Productivity improvement"
+  ]
+ }
+}

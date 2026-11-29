@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106724382",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AHFL2021_04082026171410_SEIntimationFinal.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance reported an AUM of ₹31,364 Cr for Q1 FY27, representing an 18% year-on-year growth. Q1 PAT reached ₹282 Cr, growing 19% year-on-year, while management reaffirmed its medium-term guidance of 20% AUM and profit growth.",
+  "business": "Housing finance company providing affordable retail home loans and non-home loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹31,364 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Disbursement (check clearance basis)",
+    "value": "₹2,036 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Disbursement (check handover basis)",
+    "value": "₹2,359 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Overall Borrowings",
+    "value": "₹20,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Liquidity",
+    "value": "₹2,371 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.31%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capital Adequacy Ratio (Tier 1)",
+    "value": "42.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹282 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "14.7%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Comprises 73% of AUM"
+   },
+   {
+    "name": "Non-Home Loans",
+    "comment": "Comprises 27% of AUM"
+   },
+   {
+    "name": "Salaried Segment",
+    "comment": "Comprises 55% of AUM"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM growth",
+    "target": "20% medium-term"
+   },
+   {
+    "item": "Profit growth",
+    "target": "20% medium-term"
+   },
+   {
+    "item": "Disbursement growth for full year",
+    "target": "17% to 18%"
+   },
+   {
+    "item": "Disbursement growth for next 3 quarters",
+    "target": "Upward of 20%"
+   },
+   {
+    "item": "Spread",
+    "target": "Upward of 5.5%"
+   }
+  ],
+  "launches": [
+   "5 proprietary reusable platforms spanning document intelligence, voice intelligence, decisioning intelligence, enterprise access layer, and management intelligence"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Stable demand with disciplined execution and calibrated risk.",
+  "margins": "Exit spread stood at 5.8% as of 30th June 2026.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Potential future changes in balance sheet risk weights impacting capital adequacy"
+  ],
+  "themes": [
+   "Transition to cheque clearance basis for disbursement recognition",
+   "Strong capital adequacy"
+  ]
+ }
+}

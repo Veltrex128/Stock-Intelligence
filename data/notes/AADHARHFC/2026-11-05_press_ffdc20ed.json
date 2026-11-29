@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106847457",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AHFL2021_05112026163226_Combined_press_release-finalsd.pdf",
+ "note": {
+  "summary": "Aadhar Housing Finance Limited reported its unaudited financial results for Q2 and H1 FY27, delivering an 18% YoY growth in Assets Under Management (AUM) to ₹32,643 Cr and a 22% quarterly growth in loan disbursements. Profit after Tax (PAT) for Q2 FY27 stood at ₹308 Cr (or ₹319 Cr adjusted for ESOP cost), marking a 16% YoY increase.",
+  "business": "Aadhar Housing Finance Ltd is a low-income housing finance company providing affordable housing solutions to EWS (Economically Weaker Section) and LIG (Low Income Group) segments in semi-urban and rural areas, offering residential property loans, home improvement and extension loans, and micro loans against property.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Assets Under Management (AUM) H1 FY27",
+    "value": "₹32,643 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Assets Under Management (AUM) Q2 FY27",
+    "value": "₹32,643 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Disbursements H1 FY27",
+    "value": "₹4,613 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Disbursements Q2 FY27",
+    "value": "₹2,577 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit after Tax (PAT) H1 FY27",
+    "value": "₹591 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit after Tax (PAT) Q2 FY27",
+    "value": "₹308 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net worth H1 FY27",
+    "value": "₹8,201 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net worth Q2 FY27",
+    "value": "₹8,201 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Structural demand for affordable housing finance remains strong.",
+  "margins": "ROA stood at 4.2% and ROE at 15.0% for H1 FY27 (4.3% and 15.5% respectively, adjusted for ESOP cost). GNPA on AUM stood at 1.34% as of September 30, 2026.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "fluctuations in earnings",
+   "ability to manage growth",
+   "competition",
+   "economic growth in India and abroad",
+   "ability to attract and retain highly skilled professionals",
+   "time and cost over runs on contracts",
+   "government policies and actions regulations",
+   "interest and other fiscal costs generally prevailing in the economy"
+  ],
+  "themes": [
+   "Financial Results",
+   "Credit Rating Upgrade"
+  ]
+ }
+}

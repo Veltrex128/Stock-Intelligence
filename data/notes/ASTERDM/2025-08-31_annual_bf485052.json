@@ -1,0 +1,99 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27383_ASTERDM_2024_2025_A_12082025001358.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27383_ASTERDM_2024_2025_A_12082025001358.pdf",
+ "note": {
+  "summary": "Aster DM Healthcare is a leading hospital chain in India that provides comprehensive medical services across multiple specialties. The company has recently focused on strategic growth through mergers and operational efficiency, achieving significant improvements in EBITDA margins and revenue.",
+  "business": "Aster DM Healthcare operates a network of hospitals, clinics, and laboratories, providing multi-specialty healthcare services including cardiac sciences, neurosciences, oncology, and women's health.",
+  "plants": "The company operates a network of hospitals across India, with a total bed capacity of 10,301 as of 31 March 2025 (merged entity).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,138 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,699 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹806 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹620 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹357 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hospitals and Clinics",
+    "comment": "Core business contributing 94% of total revenue."
+   },
+   {
+    "name": "Aster Labs",
+    "comment": "Diagnostic services segment."
+   },
+   {
+    "name": "Pharmacy",
+    "comment": "Wholesale pharmacy business."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Planned capacity addition at Aster CMI and greenfield project at Hyderabad (Women & Child).",
+  "orderBook": "null",
+  "demand": "Driven by 7% YoY growth in in-patient volume and 12% YoY growth in ARPOB.",
+  "margins": "Operating EBITDA margin improved to 19.5% in FY25 from 16.8% in FY24.",
+  "customers": [
+   "General public",
+   "Medical Value Travel (MVT) patients",
+   "TPA patients",
+   "ESI beneficiaries",
+   "ECHS beneficiaries",
+   "CGHS beneficiaries"
+  ],
+  "competitors": [
+   "QCIL (Quality Care India Limited)"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic risks",
+   "Statutory compliance risks",
+   "Financial risks",
+   "Health and Safety Risks",
+   "Healthcare Quality risks",
+   "Information and Cyber security risks",
+   "Data Privacy risks",
+   "Reputational risks",
+   "Human Capital risks",
+   "ESG risks",
+   "Operational risks",
+   "Catastrophic risks"
+  ],
+  "themes": [
+   "Healthcare consolidation",
+   "Operational efficiency",
+   "Digital transformation",
+   "Sustainability"
+  ]
+ }
+}

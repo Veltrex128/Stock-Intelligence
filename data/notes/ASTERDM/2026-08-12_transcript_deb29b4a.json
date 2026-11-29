@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106738863",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_12082026144124_SE_transcript-s.pdf",
+ "note": {
+  "summary": "Aster DM Quality Care Limited reported strong Q1 FY27 performance with a 20% YoY revenue increase to ₹2,597 Cr and a 30% EBITDA growth to ₹576 Cr. The company is focused on scaling its clinical platform, particularly in high-acuity specialties like robotics, oncology, and neurology, while targeting 24-25% EBITDA margins within two to three years.",
+  "business": "Healthcare provider operating a network of hospitals with a focus on high-acuity care, robotic surgeries, and specialty programs.",
+  "plants": "Kasargod facility (newly commissioned), Medcity hospital (Kerala).",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,597 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹576 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "22.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Debt (Combined)",
+    "value": "₹1,162 Cr",
+    "period": "As of 30 June 2026"
+   },
+   {
+    "metric": "ARPP IP",
+    "value": "₹1.44 Lakh",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mature Units",
+    "comment": "Contributes 73% of revenue; 19% YoY revenue growth; 30% EBITDA margin."
+   },
+   {
+    "name": "Focus Units",
+    "comment": "Contributes 15% of revenue; 16% YoY revenue growth."
+   },
+   {
+    "name": "Emerging Segment",
+    "comment": "63% YoY revenue growth; 12.4% EBITDA margin."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "24%-25% within 2-3 years"
+   },
+   {
+    "item": "Synergy EBITDA",
+    "target": "₹150 Cr - ₹200 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by higher patient volumes (up 13% YoY), complex case mix, and 62% YoY growth in Medical Value Travel (MVT).",
+  "margins": "EBITDA margin expanded 170 bps YoY to 22.2%, driven by operating leverage and cost savings.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Merger integration",
+   "Robotic surgery growth",
+   "Maturity-based asset management",
+   "Volume-led growth"
+  ]
+ }
+}

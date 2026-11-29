@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106726826",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_05082026173402_Investor_Presentation_Intimation_-_Final-s.pdf",
+ "note": {
+  "summary": "Aster DM Healthcare reported strong Q1 FY27 performance with a 20% YoY revenue growth to ₹2,597 Cr for the merged entity, driven by a 13% increase in patient volumes. The company achieved an EBITDA of ₹576 Cr with a margin of 22.2%, supported by operational efficiencies and the successful commissioning of new facilities.",
+  "business": "Aster DM Healthcare is a healthcare provider operating hospitals, clinics, labs, and pharmacies, focusing on tertiary and quaternary care including neurosciences, oncology, orthopedics, and gastroenterology.",
+  "plants": "The company operates a network of hospitals including Aster Medcity (Kochi), Aster RV (Bengaluru), Aster Whitefield (Bengaluru), KIMSHEALTH (Nagercoil, Trivandrum), and CARE (Vizag). A new unit was launched in Kasargod. Total operational beds for the merged entity reached 10,559 as of June 2026. A 159-bed 'Aster Women & Child' block was commissioned at Aster Whitefield in April 2026.",
+  "numbers": [
+   {
+    "metric": "Revenue (Merged Entity)",
+    "value": "₹2,597 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA (Merged Entity)",
+    "value": "₹576 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA Margin (Merged Entity)",
+    "value": "22.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "RoCE (Merged Entity)",
+    "value": "22.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Patient Volume (Merged Entity)",
+    "value": "2.01 Mn",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ARPP IP (Merged Entity)",
+    "value": "₹1.37 Lakh",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hospitals & Clinics",
+    "comment": "Primary revenue driver, accounting for 95% of segment revenue."
+   },
+   {
+    "name": "Labs",
+    "comment": "Contributes 3% to segment revenue."
+   },
+   {
+    "name": "Pharmacy",
+    "comment": "Contributes 2% to segment revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Kasargod Hospital unit",
+   "Aster Women & Child block (159 beds) at Aster Whitefield"
+  ],
+  "exits": [],
+  "capex": "₹96 Cr investment for the Aster Women & Child block expansion.",
+  "orderBook": null,
+  "demand": "Strong demand for high-end tertiary procedures like robotic surgeries, transplants, and joint replacements; increasing demand for maternal and pediatric care.",
+  "margins": "Operating EBITDA margin for the merged entity improved by 170 bps to 22.2%.",
+  "customers": [
+   "Walk-in patients",
+   "Corporate & Insurance",
+   "Government Health Schemes",
+   "Medical Value Travel (MVT) patients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Clinical Excellence",
+   "Operational Leverage",
+   "Asset Utilization",
+   "Medical Value Travel"
+  ]
+ }
+}

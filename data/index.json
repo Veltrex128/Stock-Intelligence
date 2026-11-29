@@ -2367,6 +2367,43 @@
   "file": "ASIANPAINT"
  },
  {
+  "symbol": "ASTERDM",
+  "industry": "Healthcare",
+  "name": "Aster DM Quality Care Limited",
+  "oneLiner": "Integrated healthcare provider operating a network of hospitals, clinics, and labs, focusing on high-acuity tertiary and quaternary medical services.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Merger synergies",
+    "kind": "pos"
+   },
+   {
+    "t": "Clinical complexity",
+    "kind": "pos"
+   },
+   {
+    "t": "Bed capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Seasonality risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Medical Value Travel",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational efficiency",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795991947800,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ASTERDM"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

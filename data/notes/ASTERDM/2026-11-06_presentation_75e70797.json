@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106851154",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026175922_Presentation_1.pdf",
+ "note": {
+  "summary": "Aster DM Healthcare reported strong Q2 FY27 performance with a 19% YoY revenue growth to ₹2,829 Cr and a 25% YoY increase in operating EBITDA to ₹678 Cr. Growth was driven by a 12% rise in patient volumes, improved occupancy to 68%, and robust performance in emerging units and medical value travel.",
+  "business": "Aster DM Healthcare is a hospital chain providing comprehensive medical services including cardiac sciences, oncology, neurosciences, gastroenterology, orthopaedics, and nephrology.",
+  "plants": "The company operates 10,611 operational beds across various geographies, including Kerala, Tamil Nadu, Karnataka, Maharashtra, Madhya Pradesh, Chhattisgarh, Andhra Pradesh, Telangana, Odisha, and Bangladesh.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,829 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹678 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalised PAT",
+    "value": "₹281 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operational Beds",
+    "value": "10,611",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Occupancy",
+    "value": "68%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mature units",
+    "comment": "Contributes ~73% of revenue and ~83% of operating EBITDA."
+   },
+   {
+    "name": "Emerging units",
+    "comment": "Includes Kasargod and Nagercoil; grew 62% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Robotic Spine Institute (ARISE) at Aster CMI, Bengaluru",
+   "32-bed CARE Cancer Institute in Raipur"
+  ],
+  "exits": [],
+  "capex": "Invested ₹600+ Cr in medical technology in the last 18 months.",
+  "orderBook": "",
+  "demand": "Driven by 12% growth in patient volumes and 36% YoY growth in Medical Value Travel (MVT).",
+  "margins": "Operating EBITDA margin at 24.0% for Q2 FY27.",
+  "customers": [
+   "Walk-in patients",
+   "TPA/Corporate",
+   "Government Health Schemes",
+   "Medical Value Travel (MVT) patients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Clinical Excellence",
+   "Operational Leverage",
+   "Synergy Realisation",
+   "Digital Transformation"
+  ]
+ }
+}

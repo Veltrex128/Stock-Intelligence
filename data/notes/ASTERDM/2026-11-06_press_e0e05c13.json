@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106850939",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026172136_PressRealease.pdf",
+ "note": {
+  "summary": "Aster DM Quality Care Limited reported a robust performance in its first quarter as a combined entity, achieving a 19% revenue growth to ₹2,829 Cr and a 34% increase in normalised PAT to ₹281 Cr. The company saw improved operational metrics, including a 335 bps increase in occupancy to 68% and a 12% growth in total patient volume.",
+  "business": "Integrated healthcare service provider operating a network of 38 hospitals across 27 cities in India, offering primary, secondary, tertiary, and quaternary care under brands including Aster DM, CARE Hospitals, Evercare, and KIMSHEALTH.",
+  "plants": "Network of 38 hospitals with over 10,840 beds across 27 cities in India.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,829 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalised PAT",
+    "value": "₹281 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ROCE",
+    "value": "23%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Occupancy",
+    "value": "68%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mature hospitals",
+    "comment": "Contributed approximately 73% of hospital revenue in H1 FY27, registering 18% YoY growth."
+   },
+   {
+    "name": "Emerging hospitals",
+    "comment": "Includes Kasargod and Nagarcoil units; recorded 61% growth in Q2 FY27 and 62% YoY ramp-up in H1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Network expansion",
+    "target": "Progressing Aster Trivandrum project towards commissioning"
+   }
+  ],
+  "launches": [
+   "ARISE Robotic Spine Institute at Aster CMI, Bengaluru",
+   "CARE Cancer Institute at Ramkrishna CARE, Raipur",
+   "Fetal Medicine Centre of Excellence at Aster Medcity, Kochi"
+  ],
+  "exits": [],
+  "capex": "Ongoing investment in clinical talent, advanced infrastructure, and technology.",
+  "orderBook": "",
+  "demand": "Strong demand in complex clinical procedures including robotic surgeries (up 39%), kidney transplants (up 31%), and joint replacements (up 29%).",
+  "margins": "Normalised PAT margin of 10%.",
+  "customers": [
+   "International patients (Medical Value Travel)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Government actions",
+   "Local, political or economic developments",
+   "Technological risks",
+   "Harmonization of accounting policies and practices"
+  ],
+  "themes": [
+   "Merger integration",
+   "Clinical excellence",
+   "ESG and sustainability",
+   "Medical Value Travel growth"
+  ]
+ }
+}

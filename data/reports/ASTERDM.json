@@ -1,0 +1,359 @@
+{
+ "symbol": "ASTERDM",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795991947800,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_13112026182415_SEintimationTranscriptsigned.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026175922_Presentation_1.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026172136_PressRealease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31473_ASTERDM_2025_2026_A_786030_05092026000613.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_12082026144124_SE_transcript-s.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_05082026173402_Investor_Presentation_Intimation_-_Final-s.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27383_ASTERDM_2024_2025_A_12082025001358.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24846_ASTERDM_2023_2024_0608202423326.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ASTERDM",
+  "name": "Aster DM Quality Care Limited",
+  "sector": "Healthcare · Hospital Chain",
+  "oneLiner": "Integrated healthcare provider operating a network of hospitals, clinics, and labs, focusing on high-acuity tertiary and quaternary medical services.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹2,829 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating EBITDA",
+    "value": "₹678 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Normalised PAT",
+    "value": "₹281 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operational Beds",
+    "value": "10,611",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Occupancy Rate",
+    "value": "68%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aster DM Quality Care operates a large-scale hospital network across India, focusing on complex clinical treatments like oncology, neurosciences, and robotic surgery. The company is currently in a post-merger integration phase, driving operational leverage and synergy realization across its mature and emerging hospital units. Growth is supported by significant investments in medical technology and expansion of bed capacity to reach a 15,000-bed target.",
+   "howMoney": "Revenue is primarily generated from hospital services (in-patient and out-patient), diagnostic services through Aster Labs, and wholesale pharmacy operations.",
+   "customers": "Walk-in patients, TPA/Corporate insurance holders, government health scheme beneficiaries (CGHS, ESI, ECHS), and international Medical Value Travel (MVT) patients.",
+   "moat": "Strong clinical reputation in high-acuity specialties, extensive geographic footprint across 27 cities, and significant operational leverage gained through recent merger synergies."
+  },
+  "segments": [
+   {
+    "name": "Mature Hospitals",
+    "offerings": "Tertiary and quaternary care services",
+    "sharePct": 73,
+    "trend": "up",
+    "note": "Primary revenue and EBITDA driver for the group."
+   },
+   {
+    "name": "Focus Hospitals",
+    "offerings": "Specialty medical services",
+    "sharePct": 15,
+    "trend": "up",
+    "note": "Includes units undergoing ramp-up."
+   },
+   {
+    "name": "Emerging Hospitals",
+    "offerings": "Primary and secondary care services",
+    "sharePct": 6,
+    "trend": "up",
+    "note": "Includes Kasargod and Nagercoil units."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Clinical Talent Acquisition",
+    "what": "Recruitment of doctors and specialists",
+    "role": "in-house",
+    "players": "Internal HR and Medical Boards"
+   },
+   {
+    "stage": "Medical Infrastructure",
+    "what": "Hospital construction and technology",
+    "role": "in-house",
+    "players": "Internal project teams"
+   },
+   {
+    "stage": "Diagnostic Services",
+    "what": "Laboratory testing and pathology",
+    "role": "in-house",
+    "players": "Aster Labs"
+   },
+   {
+    "stage": "Pharmacy Services",
+    "what": "Procurement and supply of medicines",
+    "role": "in-house",
+    "players": "Wholesale Pharmacy division"
+   },
+   {
+    "stage": "Patient Care Delivery",
+    "what": "Hospitalization and surgical procedures",
+    "role": "in-house",
+    "players": "Aster DM, CARE Hospitals, Evercare, KIMSHEALTH"
+   },
+   {
+    "stage": "Patient Billing & Insurance",
+    "what": "TPA and government scheme processing",
+    "role": "partner",
+    "players": "TPAs, Insurance companies, Government agencies"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Medical equipment manufacturers",
+    "Pharmaceutical distributors"
+   ],
+   "customers": [
+    "Walk-in patients",
+    "Medical Value Travel (MVT) patients",
+    "Corporate clients",
+    "Government health schemes"
+   ],
+   "competitors": [
+    {
+     "name": "QCIL (Quality Care India Limited)",
+     "note": "Direct competitor in the hospital space"
+    }
+   ],
+   "partners": [
+    "Insurance providers",
+    "Third-party administrators (TPAs)"
+   ],
+   "regulators": [
+    "Ministry of Health and Family Welfare",
+    "State Health Departments"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Merger synergies",
+    "kind": "pos"
+   },
+   {
+    "t": "Clinical complexity",
+    "kind": "pos"
+   },
+   {
+    "t": "Bed capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Seasonality risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Medical Value Travel",
+    "kind": "pos"
+   },
+   {
+    "t": "Operational efficiency",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY23",
+    "highlights": [],
+    "revenue": 2983.0,
+    "ebitda": 477.0,
+    "pat": 173.0,
+    "ebitdaMargin": 16.0
+   },
+   {
+    "fy": "FY24",
+    "revenue": 3699.0,
+    "ebitda": 620.0,
+    "pat": 188.0,
+    "ebitdaMargin": 16.8,
+    "highlights": [
+     "24% revenue growth",
+     "550+ bed capacity expansion",
+     "Lab business became EBITDA-positive in Q4"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 4138.0,
+    "ebitda": 806.0,
+    "pat": 357.0,
+    "ebitdaMargin": 19.5,
+    "highlights": [
+     "Strategic merger integration",
+     "12% YoY growth in ARPOB",
+     "Focus on operational efficiency"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Standalone entity",
+    "to": "Merged entity with CARE Hospitals and KIMSHEALTH",
+    "why": "Strategic consolidation to scale clinical platform and expand geographic footprint"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Whitefield hospital",
+    "detail": "New hospital unit in Bangalore"
+   },
+   {
+    "fy": "FY27",
+    "item": "ARISE Robotic Spine Institute",
+    "detail": "Launched at Aster CMI, Bengaluru"
+   },
+   {
+    "fy": "FY27",
+    "item": "CARE Cancer Institute",
+    "detail": "32-bed facility at Ramkrishna CARE, Raipur"
+   },
+   {
+    "fy": "FY27",
+    "item": "Fetal Medicine Centre of Excellence",
+    "detail": "Launched at Aster Medcity, Kochi"
+   },
+   {
+    "fy": "FY27",
+    "item": "Aster Women & Child block",
+    "detail": "159-bed expansion at Aster Whitefield"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Medical Value Travel (MVT)",
+    "why": "36% YoY growth in Q2 FY27, driven by high-acuity clinical demand"
+   },
+   {
+    "item": "Emerging Hospitals",
+    "why": "62% YoY growth in H1 FY27, showing rapid ramp-up"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Emerging Hospitals segment",
+    "why": "Lower EBITDA margin (12.4%) compared to mature units"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Merger synergies",
+    "said": "Targeting ₹150 Cr - ₹200 Cr in synergy EBITDA",
+    "status": "recurring"
+   },
+   {
+    "theme": "Clinical complexity",
+    "said": "Focus on high-acuity specialties like robotics and oncology",
+    "status": "recurring"
+   },
+   {
+    "theme": "Digital transformation",
+    "said": "Ongoing investment in digital health infrastructure",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Operating EBITDA Margin",
+    "target": "24%-25% within 2-3 years",
+    "delivery": "pending"
+   },
+   {
+    "item": "Bed capacity",
+    "target": "15,000 beds",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,200 Cr over last 18 months; ₹600 Cr in medical technology",
+   "balanceSheet": "Gross Debt ₹3,959 Cr as of 30 Sep 2026",
+   "dividends": "null",
+   "mna": "Integration of CARE Hospitals and KIMSHEALTH"
+  },
+  "watch": [
+   {
+    "metric": "Occupancy levels",
+    "why": "Currently 68%; key driver for operating leverage"
+   },
+   {
+    "metric": "Synergy realization",
+    "why": "Critical to achieving 24-25% EBITDA margin target"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Seasonality in Q3/Q4",
+    "sev": "med"
+   },
+   {
+    "risk": "Integration and harmonization of accounting policies",
+    "sev": "high"
+   }
+  ],
+  "bull": "Successful integration of the merged entity leading to significant margin expansion and market leadership in high-acuity care.",
+  "bear": "Execution risks in merging diverse hospital brands and potential margin dilution from aggressive capacity expansion.",
+  "basis": "Built by an AI model from 8 filings including transcripts, presentations, and annual reports.",
+  "confidence": "high"
+ }
+}

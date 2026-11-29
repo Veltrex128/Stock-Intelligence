@@ -889,5 +889,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:37:40+00:00"
+ },
+ "ASTERDM": {
+  "seen": {
+   "seq:106859429": "2026-11-13_transcript_aa256c7c.json",
+   "seq:106851154": "2026-11-06_presentation_75e70797.json",
+   "seq:106850939": "2026-11-06_press_e0e05c13.json",
+   "seq:106738863": "2026-08-12_transcript_deb29b4a.json",
+   "seq:106726826": "2026-08-05_presentation_d79d1695.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31473_ASTERDM_2025_2026_A_786030_05092026000613.pdf": "2026-08-31_annual_792f5dff.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27383_ASTERDM_2024_2025_A_12082025001358.pdf": "2025-08-31_annual_bf485052.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24846_ASTERDM_2023_2024_0608202423326.pdf": "2024-08-31_annual_dfea69aa.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:38:58+00:00"
  }
 }

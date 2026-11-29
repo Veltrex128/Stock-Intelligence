@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106859429",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/ASTERDM2_13112026182415_SEintimationTranscriptsigned.pdf",
+ "note": {
+  "summary": "Aster DM Quality Care reported strong Q2 FY27 results with record revenue and operating EBITDA, driven by increased patient volumes and clinical complexity. The company is successfully integrating its network post-merger, achieving a 19% revenue growth and expanding its operational bed base.",
+  "business": "Healthcare provider operating a network of hospitals with a focus on complex treatments across specialties like Orthopaedics, Gastroenterology, Nephro-Urology, and Oncology.",
+  "plants": "Current bed capacity is 10,840 with a pipeline of 4,230 additional beds, targeting a total of 15,000 beds. Key recent additions include Kasaragod and Whitefield Block D.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹2,829 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹678 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Normalised PAT",
+    "value": "₹281 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹5,429 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 Operating EBITDA",
+    "value": "₹1,255 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Gross Debt",
+    "value": "₹3,959 Cr",
+    "period": "As of 30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mature Hospitals",
+    "comment": "64% of operational beds, 73% of revenue, 83% of operating EBITDA."
+   },
+   {
+    "name": "Focus Hospitals",
+    "comment": "15% of operational beds, 15% of revenue."
+   },
+   {
+    "name": "Emerging Hospitals",
+    "comment": "10% of operational beds, 6% of revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Operating EBITDA Margin",
+    "target": "24%-25% on a full-year basis within 2-3 years post-merger"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Over ₹1,200 Cr invested in project, growth, and refresh capex over the last 18 months; over ₹600 Cr specifically in medical technology.",
+  "orderBook": "",
+  "demand": "Strong demand across the network with a 12% increase in patients served and 8% growth in occupied beds.",
+  "margins": "Operating EBITDA margin at 24% for Q2 FY27; normalised PAT margin at 9.9%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Seasonality in Q3 and Q4 due to festive periods impacting margins"
+  ],
+  "themes": [
+   "Merger synergies",
+   "Clinical complexity",
+   "Bed capacity expansion",
+   "Operational efficiency"
+  ]
+ }
+}

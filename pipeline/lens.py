@@ -407,7 +407,7 @@ PART_B = ('{"asOfQuarter":"","years":[{"fy":"FY24","revenue":0,"ebitda":0,"pat":
           '"winners":[{"item":"","why":""}],"laggards":[{"item":"","why":""}],"concall":[{"theme":"","said":"","status":"new|recurring|faded"}],'
           '"guidance":[{"item":"","target":"","delivery":"met|missed|pending|n/a"}],"capital":{"capex":"","balanceSheet":"","dividends":"","mna":""},'
           '"watch":[{"metric":"","why":""}],"risks":[{"risk":"","sev":"high|med|low"}],"bull":"","bear":"","basis":"","confidence":"high|medium|low"}')
-RULES = ("Use ONLY the information given. Indian fiscal years (Apr-Mar), money in ₹ crore. Be specific: name products, plants, customers, "
+RULES = ("Use ONLY the information given. Indian fiscal years (Apr-Mar). Express ALL money in ₹ crore (Cr): convert ₹ million by dividing by 10, ₹ lakh by dividing by 100, ₹ billion by multiplying by 100; write values like '₹1,256 Cr'. Be specific: name products, plants, customers, "
          "competitors. Use null for unknown numbers and empty strings or lists when not stated; never invent figures. "
          "Respond with ONLY one valid JSON object, no markdown.")
 
@@ -422,7 +422,7 @@ def report_prompts(sym, ind, q, data, n):
                 "stages from raw material to end customer with the company's role in each, the ecosystem, and 6-8 short theme/risk tags.\n\n"
                 f"JSON shape:\n{PART_A}\n\nNOTES:\n{data}")
     b = head + ("Write PART 2: how the company changed over the last 3 fiscal years (compare the annual-report notes year by year). years oldest "
-                "first (₹ Cr, null if not in the notes), products launched and exited with the year, what works best and worst, recurring "
+                "first (₹ Cr; take each fiscal year's revenue, EBITDA and PAT from the annual-report and results notes for that year, and from prior-year comparatives they quote; null only if truly absent), products launched and exited with the year, what works best and worst, recurring "
                 "con-call themes (new/recurring/faded), guidance vs delivery, capital allocation, KPIs to watch, risks, bull and bear case. "
                 f"basis: say it was built by an AI model from {n} filings.\n\nJSON shape:\n{PART_B}\n\nNOTES:\n{data}")
     return a, b

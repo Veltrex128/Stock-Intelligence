@@ -1,0 +1,115 @@
+{
+ "v": 3,
+ "key": "seq:106711976",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/AAVAS_27072026164624_Transcript30062026.pdf",
+ "note": {
+  "summary": "AAVAS Financial Services reported a strong start to Q1 FY27, with loan disbursements growing 41% year-on-year to ₹1,610 Cr and net profit increasing by 23% to ₹171 Cr. The company's AUM reached ₹23,930 Cr as of June end, up 15.4% year-on-year, driven by improvements in resource productivity and customer acquisition.",
+  "business": "Financial services, specifically housing finance and home loans.",
+  "plants": "Not applicable",
+  "numbers": [
+   {
+    "metric": "Disbursements",
+    "value": "₹1,610 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "AUM",
+    "value": "₹23,930 Cr",
+    "period": "Q1 FY27 (June end)"
+   },
+   {
+    "metric": "Net Profit (PAT)",
+    "value": "₹171 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹5,220 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Outstanding Borrowings",
+    "value": "₹20,700 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Borrowings Raised",
+    "value": "₹1,474 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pre-provisioning Operating Profit",
+    "value": "₹233 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "7.70%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cost-to-Income Ratio",
+    "value": "43.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "3.19%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "13.34%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CAR",
+    "value": "44.66%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "1+ DPD",
+    "value": "3.76%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loan Segment",
+    "comment": "Delivered 38% Y-o-Y growth in Q1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Disbursement growth",
+    "target": "22% to 23% for the full year"
+   },
+   {
+    "item": "AUM growth",
+    "target": "17% to 18% for the current year, 20% sustainable growth over the medium term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust demand with strong pickup in volumes and customer acquisition.",
+  "margins": "NIMs expanded by 22 bps Y-o-Y to 7.70%; cost-to-income ratio improved by 254 bps to 43.7%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Ongoing West Asia Conflict",
+   "Ensuing expectation of shortfall of rainfall"
+  ],
+  "themes": [
+   "Productivity improvement",
+   "Digital and tech-led efficiencies",
+   "Direct sourcing focus"
+  ]
+ }
+}

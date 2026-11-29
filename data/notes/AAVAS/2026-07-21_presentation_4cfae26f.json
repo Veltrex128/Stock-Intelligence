@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106705347",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/AAVAS_21072026175915_IP.pdf",
+ "note": {
+  "summary": "AAVAS Financial Services reported a strong start to Q1 FY27, with disbursements growing 41% YoY to ₹1,610 Cr and AUM reaching ₹239.3 bn. Net profit for the quarter grew 23% YoY to ₹171.3 Cr, driven by healthy margins and volume pick-up.",
+  "business": "Housing finance company providing retail mortgage loans with a focus on self-employed and EWS & LIG segments.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹239.3 bn",
+    "period": "Jun-26"
+   },
+   {
+    "metric": "Disbursement",
+    "value": "₹1,610 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹171.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROA",
+    "value": "3.19%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "13.34%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.11%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "NNPA",
+    "value": "0.71%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹52.2 bn",
+    "period": "Jun-26"
+   },
+   {
+    "metric": "CRAR",
+    "value": "44.66%",
+    "period": "Jun-26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loan",
+    "comment": "64% of portfolio, grew 38% YoY"
+   },
+   {
+    "name": "Non-Home Loan",
+    "comment": "36% of portfolio"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Spread 5.06%, NIM 7.70%",
+  "customers": [
+   "Retail Customers",
+   "Self-Employed (62%)",
+   "Salaried (38%)",
+   "EWS & LIG (54%)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Retail Loans",
+   "Tier 3+ Expansion",
+   "Asset Quality"
+  ]
+ }
+}

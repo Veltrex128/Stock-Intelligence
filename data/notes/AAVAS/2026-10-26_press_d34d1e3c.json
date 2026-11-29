@@ -1,0 +1,164 @@
+{
+ "v": 3,
+ "key": "seq:106828848",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/AAVAS_26102026180322_merged.pdf",
+ "note": {
+  "summary": "Aavas Financiers Limited reported its financial and operational performance for the quarter and half year ended September 30, 2026. Assets under Management (AUM) reached ₹24,801 Cr, registering a growth of 16.1% YoY, while Net Profit for H1FY27 grew by 16.4% YoY to ₹353 Cr.",
+  "business": "Retail affordable housing finance company primarily serving low- and middle-income self-employed customers in semi-urban and rural areas in India, offering home loans, loans against property, and MSME loans.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Assets under Management (AuM)",
+    "value": "₹24,801 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Assets under Management (AuM)",
+    "value": "₹21,357 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Disbursements",
+    "value": "₹3,505 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Disbursements",
+    "value": "₹2,705 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Disbursements",
+    "value": "₹1,890 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹683 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹585 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹482 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹410 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹353 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹303 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹5,399 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹4,680 Cr",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Cost to Income",
+    "value": "42.95%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Cost to Income",
+    "value": "44.90%",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.11%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "GNPA",
+    "value": "1.24%",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "1+ DPD",
+    "value": "3.81%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "1+ DPD",
+    "value": "3.99%",
+    "period": "H1FY26"
+   },
+   {
+    "metric": "Active Loan Accounts",
+    "value": "2,82,707",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net NPA",
+    "value": "0.70%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "7.76%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "NIM",
+    "value": "7.81%",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "RoA",
+    "value": "3.28%",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "RoE",
+    "value": "13.63%",
+    "period": "Q2FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "AuM growth",
+    "target": "more than 20% growth over the long term"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "healthy demand across our markets",
+  "margins": "NIM at 7.76% for H1FY27 and 7.81% for Q2FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "volatile interest rate environment"
+  ],
+  "themes": [
+   "Financial Results",
+   "Affordable Housing Finance"
+  ]
+ }
+}

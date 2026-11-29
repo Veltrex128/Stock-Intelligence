@@ -1,0 +1,143 @@
+{
+ "v": 3,
+ "key": "seq:106839185",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/AAVAS_02112026113921_Transcript.pdf",
+ "note": {
+  "summary": "AAVAS reported strong financial performance for H1FY27, with loan disbursements growing 30% YoY to ₹3,510 Cr and AUM reaching ₹24,800 Cr as of September 2026. Asset quality remained robust, and net profit for H1FY27 increased by 16.4% YoY to ₹350 Cr, driven by improvements in operating leverage and Net Interest Income.",
+  "business": "Financial services, specifically affordable housing finance, MSME loans, and Loan Against Property (LAP).",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Loan disbursements H1FY27",
+    "value": "₹3,510 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "AUM as of Sep-26",
+    "value": "₹24,800 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Opex Ratio H1FY27",
+    "value": "3.33%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net profit H1FY27",
+    "value": "₹350 Cr",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹5,400 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "1+ DPD",
+    "value": "3.81%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross Stage 3",
+    "value": "1.11%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Stage 3",
+    "value": "0.70%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Credit costs H1FY27",
+    "value": "24 bps",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "RoA",
+    "value": "3.28%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "RoE",
+    "value": "13.63%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Pre Provisioning operating profit",
+    "value": "₹249 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CRAR",
+    "value": "43.77%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cost-to-income ratio",
+    "value": "42.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Margin",
+    "value": "7.81%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans (HL) and Non-Home Loans (Non-HL)",
+    "comment": "Maintained at a 65%-35% mix on the book level."
+   },
+   {
+    "name": "Loan Against Property (LAP) / MSME",
+    "comment": "LAP accounts for ~21% of H1 disbursements and ~14% of the AUM mix."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM growth for 2027",
+    "target": "16%-17%"
+   },
+   {
+    "item": "Long-term growth",
+    "target": "More than 20%"
+   },
+   {
+    "item": "Opex Ratio",
+    "target": "Below 3%"
+   },
+   {
+    "item": "Spreads",
+    "target": "Above 5%"
+   },
+   {
+    "item": "Credit costs",
+    "target": "Within 25 bps"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong underlying demand from affordable housing markets with no pressure seen on demand.",
+  "margins": "Spreads expected to stay above 5%; NIMs stable and expected to improve over coming quarters.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "NHB"
+  ],
+  "risks": [
+   "Regulatory changes coming into effect from 1st of April next year"
+  ],
+  "themes": [
+   "Affordable housing finance",
+   "Asset quality resilience",
+   "Tech-led efficiency",
+   "Productivity gains"
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24451_AAVAS_2023_2024_1207202418287.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24451_AAVAS_2023_2024_1207202418287.pdf",
+ "note": {
+  "summary": "Aavas Financiers Limited is a retail affordable housing finance company providing mortgage loans to low and middle-income self-employed customers across semi-urban and rural areas in India. For FY24, the company reported a total income of ₹2,020 crore and a profit after tax of ₹491 crore, reflecting continued growth across its operating regions.",
+  "business": "Retail affordable housing finance company servicing low and middle-income self-employed customers in semi-urban and rural areas.",
+  "plants": "Operations conducted through 367 branches covering 13 States.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Total income)",
+    "value": "₹2,020 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations (Total income)",
+    "value": "₹1,610 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹491 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹430 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹624 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹549 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EWS",
+    "comment": "Contributed 19% of the AUM as of March 31, 2024"
+   },
+   {
+    "name": "LIG",
+    "comment": "Contributed 36% of the AUM as of March 31, 2024"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong housing finance sector demand powered by a 15-year CAGR of 17% and market size of ₹33.7 lakh crore.",
+  "margins": "",
+  "customers": [
+   "Low and middle-income self-employed customers in India's semi-urban and rural areas with limited access to formal banking credit"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Challenging macroeconomic situation affecting portfolio quality",
+   "Increased market player and growing competition due to competitor strategies",
+   "Credit risk, ALM risk, concentration risk, interest rate risk, reputation risk, cybersecurity risk, fraud risk, business risk, exposure risk, competition risk, and regulatory risk"
+  ],
+  "themes": [
+   "Affordable Housing Finance",
+   "Retail Lending",
+   "MSME Portfolio"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27762_AAVAS_2024_2025_U_7848676_27082025153002.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27762_AAVAS_2024_2025_U_7848676_27082025153002.pdf",
+ "note": {
+  "summary": "Aavas Financiers Limited is a retail affordable housing finance company that reported consolidated revenue from operations of ₹2,354.51 Cr for FY25, up from ₹2,017.50 Cr in FY24. Profit after tax for the same period increased to ₹574.11 Cr compared to ₹490.69 Cr in the previous year, driven by strong growth in assets under management and housing loan disbursements.",
+  "business": "A retail affordable housing finance company dedicated to empowering low- and middle-income individuals and families by providing accessible housing loans for home purchases, construction, and renovations, along with MSME-focused business loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,354.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,017.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹574.11 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹490.69 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing Loans",
+    "comment": "Provided to salaried and self-employed individuals for home purchases, construction, and renovations"
+   },
+   {
+    "name": "Non-Housing Loans",
+    "comment": "MSME-focused business loans supporting small entrepreneurs"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Softer demand outlook globally amid slower-than-expected consumption growth",
+  "margins": "",
+  "customers": [
+   "Salaried individuals",
+   "Self-employed individuals",
+   "Small entrepreneurs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Amplified policy uncertainties",
+   "Ongoing tariff war between U.S and China",
+   "Market risk from fluctuations in market factors affecting fair value or future cash flows"
+  ],
+  "themes": [
+   "Financial Inclusion"
+  ]
+ }
+}

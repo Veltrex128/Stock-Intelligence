@@ -456,6 +456,43 @@
   "file": "AARTIPHARM"
  },
  {
+  "symbol": "AAVAS",
+  "industry": "Financial Services",
+  "name": "Aavas Financiers Limited",
+  "oneLiner": "A retail affordable housing finance company providing home loans and MSME loans to low- and middle-income individuals in semi-urban and rural India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Affordable Housing Finance",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Tech-Led Efficiency",
+    "kind": "pos"
+   },
+   {
+    "t": "Tier 3+ Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Changes Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Volatility",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795980888908,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AAVAS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

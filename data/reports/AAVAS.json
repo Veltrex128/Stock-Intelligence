@@ -1,0 +1,366 @@
+{
+ "symbol": "AAVAS",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795980888908,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/AAVAS_02112026113921_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/AAVAS_26102026175528_merged.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/AAVAS_26102026180322_merged.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30553_AAVAS_2025_2026_A_12954101_24082026165638.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/AAVAS_27072026164624_Transcript30062026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/AAVAS_21072026175915_IP.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27762_AAVAS_2024_2025_U_7848676_27082025153002.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24451_AAVAS_2023_2024_1207202418287.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AAVAS",
+  "name": "Aavas Financiers Limited",
+  "sector": "Financial Services · Housing Finance",
+  "oneLiner": "A retail affordable housing finance company providing home loans and MSME loans to low- and middle-income individuals in semi-urban and rural India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Assets under Management",
+    "value": "₹24,801 Cr",
+    "sub": "16.1% YoY growth as of Sep-26"
+   },
+   {
+    "label": "H1FY27 Net Profit",
+    "value": "₹353 Cr",
+    "sub": "16.4% YoY increase"
+   },
+   {
+    "label": "H1FY27 Loan Disbursements",
+    "value": "₹3,510 Cr",
+    "sub": "30% YoY growth"
+   },
+   {
+    "label": "Gross Stage 3",
+    "value": "1.11%",
+    "sub": "Robust asset quality as of Q2 FY27"
+   },
+   {
+    "label": "Net Interest Margin",
+    "value": "7.81%",
+    "sub": "For Q2 FY27"
+   },
+   {
+    "label": "CRAR",
+    "value": "43.77%",
+    "sub": "Strong capital adequacy as of Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aavas Financiers Limited operates as a retail-focused affordable housing finance company, catering primarily to self-employed, EWS, and LIG customers across semi-urban and rural areas in India. The company generates revenue through Net Interest Income by extending housing loans, non-housing loans, and MSME-focused loans against property. Driven by technology-led efficiencies, direct sourcing focus, and expanding branch networks across 13 states, Aavas delivers stable asset quality and robust profitability.",
+   "howMoney": "Aavas makes money by borrowing funds from banks, financial institutions, and capital markets, and lending them at higher interest rates to retail customers for housing and business purposes, capturing the Net Interest Margin (NIM) and fee-based income.",
+   "customers": "Low- and middle-income individuals, self-employed entrepreneurs, salaried workers, and EWS & LIG segments in semi-urban and rural areas with limited access to formal banking credit.",
+   "moat": "Deep penetration into underserved Tier 3+ markets, specialized underwriting capabilities for informal income customer profiles, proprietary technology integration for direct sourcing, and a high capital adequacy ratio (CRAR) exceeding 43%."
+  },
+  "segments": [
+   {
+    "name": "Housing Loans (HL)",
+    "offerings": "Loans for home purchase, construction, and renovation targeted at individuals, builders, and project customers.",
+    "sharePct": 63,
+    "trend": "up",
+    "note": "Maintains a 63% to 64% mix of the total AUM as of September 2026."
+   },
+   {
+    "name": "MSME and Loan Against Property (LAP)",
+    "offerings": "Non-housing loans and business loans supporting small entrepreneurs and self-employed individuals.",
+    "sharePct": 37,
+    "trend": "up",
+    "note": "Non-home loans account for 37% of the portfolio, with LAP representing roughly 14% of AUM."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Fund Sourcing",
+    "what": "Raising debt and capital from banks, financial institutions, NHB, and capital markets.",
+    "role": "in-house",
+    "players": "Commercial Banks, National Housing Bank (NHB), Debt Capital Markets"
+   },
+   {
+    "stage": "Customer Acquisition",
+    "what": "Direct sourcing and marketing to identify prospective borrowers in semi-urban and rural areas.",
+    "role": "in-house",
+    "players": "Aavas Direct Sourcing Teams, Local Connect Programs"
+   },
+   {
+    "stage": "Credit Underwriting",
+    "what": "Evaluating creditworthiness, particularly for informal and self-employed income profiles with limited documentation.",
+    "role": "in-house",
+    "players": "Aavas Underwriting and Risk Teams"
+   },
+   {
+    "stage": "Loan Disbursement",
+    "what": "Sanctioning and disbursing funds for home purchase, construction, or business requirements.",
+    "role": "in-house",
+    "players": "Aavas Financiers Operations"
+   },
+   {
+    "stage": "Collection and Servicing",
+    "what": "Managing loan repayments, customer service, and monitoring asset quality (DPD and Stage 3 assets).",
+    "role": "in-house",
+    "players": "Aavas Collections & Customer Relationship Teams"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Commercial Banks",
+    "National Housing Bank (NHB)",
+    "Debt Capital Market Investors"
+   ],
+   "customers": [
+    "Retail Customers",
+    "Self-Employed Individuals",
+    "Salaried Individuals",
+    "EWS & LIG Segments"
+   ],
+   "competitors": [
+    {
+     "name": "Housing Development Finance Companies and Banks",
+     "note": "Competing for retail affordable housing and MSME mortgage segments across Tier 3+ markets."
+    }
+   ],
+   "partners": [
+    "National Housing Bank (NHB)"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "National Housing Bank (NHB)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Affordable Housing Finance",
+    "kind": "pos"
+   },
+   {
+    "t": "Asset Quality Resilience",
+    "kind": "pos"
+   },
+   {
+    "t": "Tech-Led Efficiency",
+    "kind": "pos"
+   },
+   {
+    "t": "Tier 3+ Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Regulatory Changes Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Volatility",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2017.5,
+    "ebitda": null,
+    "pat": 490.7,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Total income reached ₹2,020 Cr",
+     "Profit after tax grew to ₹491 Cr",
+     "EWS and LIG contributed 19% and 36% of AUM respectively"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 2354.5,
+    "ebitda": null,
+    "pat": 574.1,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Revenue from operations grew to ₹2,354.51 Cr",
+     "Profit after tax increased to ₹574.11 Cr",
+     "Strong growth in assets under management and housing loan disbursements"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2683.5,
+    "ebitda": null,
+    "pat": 654.9,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Revenue from operations reached ₹2,683.46 Cr",
+     "AUM grew by 15% to ₹23,451.71 Cr",
+     "Profit after tax increased to ₹654.88 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Reliance on manual sourcing and traditional operations",
+    "to": "Tech-led efficiencies and direct sourcing focus",
+    "why": "To improve resource productivity, customer acquisition, and reduce cost-to-income ratios"
+   },
+   {
+    "from": "Broader geographic expansion",
+    "to": "Deepening penetration in Tier 3+ locations and underserved markets",
+    "why": "To capture high-margin segments in EWS and LIG categories"
+   }
+  ],
+  "launched": [],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Home Loans (HL) Segment",
+    "why": "Consistently drove portfolio expansion, representing ~63-64% of AUM with strong YoY volume growth."
+   },
+   {
+    "item": "Asset Quality Control",
+    "why": "Maintained robust asset quality with low Gross Stage 3 / GNPA (~1.11% in H1FY27) through disciplined underwriting."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-Home Loans / MSME and LAP Segments",
+    "why": "Smaller contribution relative to home loans, though scaling gradually."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Affordable housing finance demand",
+    "said": "Strong underlying demand from affordable housing markets with no pressure seen on demand.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Tech-led efficiency and productivity",
+    "said": "Investments in technology and direct sourcing are yielding improvements in resource productivity and cost-to-income ratios.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset quality resilience",
+    "said": "Asset quality remains robust with low credit costs and stable stage 3 metrics.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Regulatory changes",
+    "said": "Upcoming regulatory changes coming into effect from 1st of April next year pose a monitoring point.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM growth for FY27",
+    "target": "16%-17% (or 17%-18%)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Long-term AUM growth",
+    "target": "More than 20%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Opex Ratio",
+    "target": "Below 3%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Spreads",
+    "target": "Above 5%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Credit costs",
+    "target": "Within 25 bps",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Not applicable for financial services",
+   "balanceSheet": "Robust capital adequacy (CRAR at 43.77% as of Q2 FY27) with Net Worth of ₹5,400 Cr",
+   "dividends": "Not specifically detailed in notes",
+   "mna": "None reported"
+  },
+  "watch": [
+   {
+    "metric": "Cost-to-Income Ratio",
+    "why": "Observing continuous efficiency gains (improved to 42.9% in H1FY27)"
+   },
+   {
+    "metric": "Gross Stage 3 / GNPA",
+    "why": "Crucial for tracking asset quality resilience amid evolving macroeconomic and regulatory landscapes"
+   },
+   {
+    "metric": "Spreads and NIM",
+    "why": "Key indicators of profitability amidst fluctuating interest rate environments"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Regulatory changes coming into effect from 1st of April next year",
+    "sev": "high"
+   },
+   {
+    "risk": "Volatile interest rate environment and liquidity risk",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitical tensions and conflicts (West Asia) affecting macroeconomic conditions",
+    "sev": "low"
+   },
+   {
+    "risk": "Competition from other housing finance and banking players",
+    "sev": "med"
+   }
+  ],
+  "bull": "AAVAS is a retail-focused affordable housing financier with a stellar capital adequacy position (CRAR >43%), consistent AUM and PAT compounding, robust asset quality (GNPA ~1.11%), and expanding operating leverage driven by technology and direct sourcing.",
+  "bear": "Vulnerability to interest rate cycles, intensifying competition in affordable housing, and potential headwinds from upcoming regulatory changes could compress margins or elevate credit costs.",
+  "basis": "This company report was built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

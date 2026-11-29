@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30553_AAVAS_2025_2026_A_12954101_24082026165638.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30553_AAVAS_2025_2026_A_12954101_24082026165638.pdf",
+ "note": {
+  "summary": "Aavas Financiers Limited is a retail-focussed affordable housing finance company that provides housing loans to low- and middle-income individuals. In FY26, the company's assets under management (AUM) grew by 15% to reach ₹23,451.71 crore, while profit after tax increased by 14% to ₹655.88 crore (consolidated financials).",
+  "business": "Retail-focused affordable housing finance company offering housing loans to low- and middle-income individuals and families for home purchase, construction, and renovation.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,683.46 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,354.51 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": null,
+    "period": ""
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹654.88 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹574.11 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing Loans",
+    "comment": "Loans to individuals, builders/project loans, corporates, and others for housing purposes"
+   },
+   {
+    "name": "Non Housing Loans",
+    "comment": "Non-housing loans provided to individuals and other segments"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Steady demand for affordable housing supported by continued urbanisation, favourable demographics, and lender penetration into underserved customer segments.",
+  "margins": "Net Interest Margin (NIM) stood at 7.93% and spread at 5.20% for FY26.",
+  "customers": [
+   "Low- and middle-income individuals and families"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Liquidity risk",
+   "Credit risk",
+   "Interest rate risk",
+   "Conflict in West Asia, trade route disruptions, energy market volatility, and tighter financial conditions"
+  ],
+  "themes": [
+   "Affordable Housing",
+   "Pradhan Mantri Awas Yojana (PMAY)"
+  ]
+ }
+}

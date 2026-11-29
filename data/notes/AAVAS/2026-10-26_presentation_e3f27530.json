@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106828821",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/AAVAS_26102026175528_merged.pdf",
+ "note": {
+  "summary": "AAVAS reported strong momentum in Q2 FY27 with disbursements close to ₹1,900 Cr, growing by 21% YoY, and Assets under Management (AUM) expanding by 16.1% YoY to ₹24,801 Cr. The company achieved 16.4% YoY growth in Net profit for H1FY27, driven by robust business growth and improved operating efficiencies reflected in a 195-bps YoY reduction in the cost-to-income ratio.",
+  "business": "Financial services company focused on housing finance, MSME loans, and loan against property (LAP), primarily targeting underserved customer segments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Disbursements Q2 FY27",
+    "value": "₹1,891 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Assets under Management (AUM) Sep-26",
+    "value": "₹24,801 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net profit H1FY27 growth",
+    "value": "16.4%",
+    "period": "H1FY27"
+   },
+   {
+    "metric": "Cost-to-income ratio improvement",
+    "value": "195 bps YoY",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross Stage 3",
+    "value": "0.24%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Stage 3",
+    "value": "0.16%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capital Adequacy Ratio (CAR)",
+    "value": "43.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹5,399 Cr",
+    "period": "H1FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing Loan (HL)",
+    "comment": "Accounts for 63% of AUM as of Sep-26"
+   },
+   {
+    "name": "MSME",
+    "comment": "Accounts for 23% of AUM as of Sep-26"
+   },
+   {
+    "name": "Loan Against Property (LAP)",
+    "comment": "Accounts for 14% of AUM as of Sep-26"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM growth",
+    "target": "20%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand across markets",
+  "margins": "Net Interest Margin (NIM) at 12.66% for Q2 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Technology as force multiplier",
+   "Sustainable profitability",
+   "Robust governance",
+   "Disciplined liability management"
+  ]
+ }
+}

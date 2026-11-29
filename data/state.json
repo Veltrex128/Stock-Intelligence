@@ -403,5 +403,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:54:59+00:00"
+ },
+ "ABSLAMC": {
+  "seen": {
+   "seq:106830466": "2026-10-27_transcript_82da3b57.json",
+   "seq:106823286": "2026-10-21_presentation_65547275.json",
+   "seq:106710150": "2026-07-24_transcript_f8327f47.json",
+   "seq:106704827": "2026-07-21_presentation_289a22d7.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29605_ABSLAMC_2025_2026_A_8053616_07072026111525.pdf": "2026-08-31_annual_99247702.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29094_ABSLAMC_2024_2025_A_9321085_16092025135005.pdf": "2025-08-31_annual_fe9aa502.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24447_ABSLAMC_2023_2024_12072024172116.pdf": "2024-08-31_annual_81933ef2.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:57:27+00:00"
  }
 }

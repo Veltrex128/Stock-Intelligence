@@ -1,0 +1,368 @@
+{
+ "symbol": "ABSLAMC",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982255899,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-27",
+   "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_27102026170616_ABSLAMC.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_21102026142304_ABSLAMC.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29605_ABSLAMC_2025_2026_A_8053616_07072026111525.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_24072026180226_ABSLAMC.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-21",
+   "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_21072026135702_ABSLAMC.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29094_ABSLAMC_2024_2025_A_9321085_16092025135005.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24447_ABSLAMC_2023_2024_12072024172116.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ABSLAMC",
+  "name": "Aditya Birla Sun Life AMC Limited",
+  "sector": "Financial Services · Asset Management",
+  "oneLiner": "Asset management company providing mutual funds, portfolio management services, alternative investment funds, and institutional mandates like EPFO and ESIC.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Overall Average AUM",
+    "value": "₹11,056 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Mutual Fund Quarterly Average AUM",
+    "value": "₹4,418 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Total Revenue",
+    "value": "₹526 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax",
+    "value": "₹221 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Birla Sun Life AMC Limited operates as an asset management company offering a comprehensive suite of financial products including mutual funds, portfolio management services, alternative investment funds, and managing institutional mandates. Revenue is predominantly generated through investment management fees, advisory fees, and asset management services based on assets under management. The company scales its business through a robust multi-channel distribution network spanning national distributors, banks, independent financial distributors, and digital partners.",
+   "howMoney": "Earns investment management fees, advisory fees, and asset management charges calculated as a percentage of assets under management (AUM) across mutual funds, PMS, AIF, and institutional mandates.",
+   "customers": "Retail investors, institutional investors, high net worth individuals, EPFO, and ESIC.",
+   "moat": "Strong brand heritage backed by Aditya Birla Capital and Sun Life, extensive multi-channel distribution network with 96,000+ MF distributors, 90+ banks, 130+ digital partners, and deep presence in B30 cities."
+  },
+  "segments": [
+   {
+    "name": "Mutual Funds",
+    "offerings": "Equity mutual funds, debt mutual funds, liquid funds, passive funds, ETFs, Total Market Index Fund and ETF Fund, Financial Services Sectoral Debt Fund, ABSL Select Sector Fund",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Quarterly average AUM stood at ₹4,418 Cr with equity mutual fund quarterly average AUM at approximately ₹2,092 Cr."
+   },
+   {
+    "name": "Alternates (PMS, AIF, and Mandates)",
+    "offerings": "Portfolio Management Services (PMS), Alternative Investment Funds (AIF), Equity Long-Short Fund, Equity Ex-Top 100 Long-Short Fund, Real Estate Credit Opportunities Fund Series 2, institutional mandates (EPFO and ESIC)",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Assets crossed ₹6,635 Cr, bolstered by EPFO and ESIC mandates and scaling of alternate assets."
+   },
+   {
+    "name": "Passive and Real Estate",
+    "offerings": "Birla Passives brand, passive index funds, ETFs, Real Estate Credit Opportunities Fund",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Passive AUM reached ₹399 Cr and real estate business AUM reached ₹9 Cr."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Product Creation & Fund Structuring",
+    "what": "Designing mutual fund schemes, passive products, PMS, AIFs, and institutional mandates.",
+    "role": "in-house",
+    "players": "Aditya Birla Sun Life AMC investment and product teams"
+   },
+   {
+    "stage": "Regulatory Compliance & Custody",
+    "what": "Ensuring adherence to regulatory frameworks, trusteeship, and safekeeping of securities.",
+    "role": "partner",
+    "players": "Trustees, Custodians, SEBI"
+   },
+   {
+    "stage": "Distribution & Channel Reach",
+    "what": "Marketing and distributing financial products through multiple channels across cities.",
+    "role": "in-house",
+    "players": "National Distributors, 90+ Banks, 96,000+ MFDs, 130+ Digital Partners"
+   },
+   {
+    "stage": "Investor Onboarding & Servicing",
+    "what": "Processing folios, managing SIPs, and digital onboarding for retail and institutional clients.",
+    "role": "in-house",
+    "players": "ABSL AMC Digital Platforms, Registrar and Transfer Agents"
+   },
+   {
+    "stage": "Portfolio Management & Execution",
+    "what": "Deploying capital into equity, debt, real estate, and alternate instruments based on fund mandates.",
+    "role": "in-house",
+    "players": "Fund Managers and Treasury Team"
+   },
+   {
+    "stage": "End Customer Investment",
+    "what": "Capital allocation by retail, HNI, and institutional participants into diverse asset classes.",
+    "role": "not present",
+    "players": "Retail Investors, EPFO, ESIC, Institutional Investors"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Technology and digital infrastructure providers",
+    "Registrar and transfer agents",
+    "Custodians and trustees"
+   ],
+   "customers": [
+    "Retail investors",
+    "Institutional investors",
+    "EPFO",
+    "ESIC",
+    "High Net Worth Individuals"
+   ],
+   "competitors": [
+    {
+     "name": "Other Indian Asset Management Companies",
+     "note": "Competing for mutual fund AUM, SIP flows, and institutional mandates in the domestic market."
+    }
+   ],
+   "partners": [
+    "Aditya Birla Capital Limited",
+    "Sun Life (India) AMC Investments Inc.",
+    "90+ Banks",
+    "96,000+ MF Distributors",
+    "130+ Digital Partners"
+   ],
+   "regulators": [
+    "Securities and Exchange Board of India (SEBI)",
+    "Reserve Bank of India (RBI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Financialization of savings",
+    "kind": "pos"
+   },
+   {
+    "t": "Passive asset growth",
+    "kind": "pos"
+   },
+   {
+    "t": "B30 city expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Alternate assets scale",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Cybersecurity and ops risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1353.0,
+    "ebitda": 721.0,
+    "pat": 780.0,
+    "ebitdaMargin": 53.3,
+    "highlights": [
+     "Achieved high PAT of ₹780 Cr",
+     "Driven by strong growth in QAAUM and SIP books",
+     "Supported by multi-channel distribution network"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1684.8,
+    "ebitda": 944.0,
+    "pat": 930.6,
+    "ebitdaMargin": 56.0,
+    "highlights": [
+     "Achieved highest-ever profitability at the time with PAT of ₹931 Cr",
+     "Expanded distribution network",
+     "Scaled up passives and alternate assets business",
+     "Maintained robust return on equity of 27%"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1845.0,
+    "ebitda": 1051.0,
+    "pat": 975.1,
+    "ebitdaMargin": 57.0,
+    "highlights": [
+     "Revenue from operations grew to ₹1,845 Cr",
+     "Operating profit reached ₹1,051 Cr",
+     "PAT increased to ₹975 Cr",
+     "Growth driven by underlying strength of domestic demand and scaling passives/alternates"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional mutual fund centric distribution",
+    "to": "Multi-channel distribution including 130+ digital partners, 96,000+ MFDs, and 90+ banks",
+    "why": "To capture retail flows and expand presence across B30 cities."
+   },
+   {
+    "from": "Traditional active mutual funds focus",
+    "to": "Diversified asset base including passives (Birla Passives brand), AIF, PMS, and institutional mandates like EPFO and ESIC",
+    "why": "To capture alternative asset pools and institutional mandates for sustainable long-term growth."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Birla Passives",
+    "detail": "New dedicated brand for passive funds."
+   },
+   {
+    "fy": "FY27",
+    "item": "Equity Long-Short Fund and Equity Ex-Top 100 Long-Short Fund",
+    "detail": "Expanded alternate product offerings."
+   },
+   {
+    "fy": "FY27",
+    "item": "Total Market Index Fund and ETF Fund",
+    "detail": "New additions to the passive segment."
+   },
+   {
+    "fy": "FY27",
+    "item": "Financial Services Sectoral Debt Fund",
+    "detail": "New debt fund offering."
+   },
+   {
+    "fy": "FY27",
+    "item": "Aditya Birla Real Estate Credit Opportunities Fund - Series II",
+    "detail": "Targeted real estate credit fund."
+   },
+   {
+    "fy": "FY27",
+    "item": "ABSL Select Sector Fund and Apex SIF - Hybrid Long Short Fund",
+    "detail": "Expanded sectoral and hybrid product lines."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Alternative Assets and Institutional Mandates (EPFO and ESIC)",
+    "why": "Drove substantial growth in total average AUM crossing ₹11 lakh crores."
+   },
+   {
+    "item": "SIP and Retail Franchise",
+    "why": "Consistent retail participation and 11.4 mn investor folios supporting robust equity and mutual fund flows."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Real Estate AUM",
+    "why": "Remains relatively small at around ₹7 Cr to ₹9 Cr despite dedicated credit funds."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Financialization of household savings",
+    "said": "Strong domestic participation through SIPs and robust credit flows supporting capital markets.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Growth in B30 cities",
+    "said": "Expanding distribution footprint in B30 locations to tap underpenetrated retail markets.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Expansion in passive and alternate assets",
+    "said": "Scaling up passive funds under Birla Passives brand and alternate strategies like PMS, AIF, and EPFO/ESIC mandates.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AIF Performing Credit, AIF Money Market Fund, and AIF Real Estate Credit Fund target size",
+    "target": "₹5,000 crores to ₹7,000 crore each to start with",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "",
+   "balanceSheet": "Robust investment treasury book standing at ₹2,890 Cr in Q2 FY27.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Equity Mutual Fund QAAUM and SIP Contributions",
+    "why": "Core driver of high-margin operational revenue and retail stickiness."
+   },
+   {
+    "metric": "Growth of Alternate Assets (EPFO, ESIC, PMS, AIF)",
+    "why": "Key growth engine lifting overall average AUM past ₹11 lakh crores."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Near-term market volatility",
+    "sev": "med"
+   },
+   {
+    "risk": "Information security, cybersecurity, investment, operational, and strategic risks",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitics, commodities, and trade fragmentation",
+    "sev": "low"
+   }
+  ],
+  "bull": "Strong structural shift towards financialization of household savings, robust retail and SIP penetration, multi-channel distribution network (96,000+ MFDs, 90+ banks, 130+ digital partners), and scaling high-margin alternate and passive assets alongside large institutional mandates like EPFO and ESIC.",
+  "bear": "Vulnerability to equity market downturns and near-term market volatility impacting fee-based AUM, intense competition in the AMC space, and potential concentration risk with institutional mandates.",
+  "basis": "Built by an AI model from 7 filings including annual reports (FY24, FY25, FY26) and quarterly transcripts/presentations (Q1 FY27, Q2 FY27).",
+  "confidence": "high"
+ }
+}

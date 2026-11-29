@@ -1,0 +1,116 @@
+{
+ "v": 3,
+ "key": "seq:106830466",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-27",
+ "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_27102026170616_ABSLAMC.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC reported strong overall average AUM crossing ₹11.06 lakh crores for Q2 FY27, driven by alternate assets like the EPFO and ESIC mandates, while mutual fund quarterly average AUM stood at ₹4.42 lakh crores. Total revenue for Q2 FY27 was ₹526 Cr with a profit after tax of ₹221 Cr. Management highlighted ongoing investments in passive funds, digital capabilities, and expanding distribution in B30 cities.",
+  "business": "Asset management company providing mutual funds, portfolio management services (PMS), alternative investment funds (AIF), and managing institutional mandates like EPFO and ESIC.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Total Revenue",
+    "value": "₹526 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Profit Before Tax",
+    "value": "₹296 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Profit After Tax",
+    "value": "₹221 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Total Revenue",
+    "value": "₹1,152 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit Before Tax",
+    "value": "₹702 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit After Tax",
+    "value": "₹530 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Overall Average AUM (including alternates/mandates)",
+    "value": "₹11,06,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Mutual Fund Quarterly Average AUM",
+    "value": "₹4,42,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Equity Mutual Fund Quarterly Average AUM",
+    "value": "₹2,09,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PMS and AIF Assets",
+    "value": "₹6,57,109 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Investment Treasury Book",
+    "value": "₹2,890 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 ESOP Cost",
+    "value": "₹12 Cr to ₹13 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "SIF Platform Total Assets",
+    "value": "₹700 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mutual Funds",
+    "comment": "Quarterly average AUM stood at ₹4.42 lakh crores, with equity mutual fund quarterly average AUM at approximately ₹2.09 lakh crores."
+   },
+   {
+    "name": "Alternates (PMS, AIF, and Mandates)",
+    "comment": "Assets increased significantly, crossing ₹6.57 lakh crores, bolstered by EPFO and ESIC mandates."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Birla Passives (new dedicated brand)",
+   "Equity Long-Short Fund",
+   "Equity Ex-Top 100 Long-Short Fund",
+   "Total Market Index Fund and ETF Fund",
+   "Financial Services Sectoral Debt Fund",
+   "Real Estate Credit Opportunities Fund Series 2"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong domestic participation through SIPs, robust credit flows, and continuous financialization of household savings supporting capital markets.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Near-term market volatility may persist."
+  ],
+  "themes": [
+   "Financialization of household savings",
+   "Growth in B30 cities",
+   "Expansion in passive and alternate assets"
+  ]
+ }
+}

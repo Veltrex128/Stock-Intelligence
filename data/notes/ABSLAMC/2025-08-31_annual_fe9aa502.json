@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29094_ABSLAMC_2024_2025_A_9321085_16092025135005.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29094_ABSLAMC_2024_2025_A_9321085_16092025135005.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC Limited achieved its highest-ever profitability in FY25, reporting consolidated revenue of ₹1,685 Cr and a profit after tax of ₹931 Cr. The company expanded its distribution network and scaled up its passives and alternate assets business while maintaining a robust return on equity of 27%.",
+  "business": "Provides asset management services, advisory fees, portfolio management, and other related financial services.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,685 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,353 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹944 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Operating profit)",
+    "value": "₹721 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹931 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹780 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Asset Management Services",
+    "comment": "Includes mutual fund advisory and asset management fees."
+   },
+   {
+    "name": "Portfolio Management and Other Services",
+    "comment": "Includes management fees from portfolio management and other services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Information Security and Cybersecurity Risk",
+   "Investment Risk",
+   "Operational Risk",
+   "Strategic Risk"
+  ],
+  "themes": []
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "v": 3,
+ "key": "seq:106704827",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_21072026135702_ABSLAMC.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC Limited reported its Q1 FY27 financial results, highlighting a total revenue of ₹630 Cr and a Profit After Tax of ₹310 Cr. The company's mutual fund quarterly average assets under management (QAAUM) reached ₹4,277 Cr, backed by strong retail and SIP growth.",
+  "business": "Asset management company providing mutual funds, portfolio management services (PMS), alternative investment funds (AIF), real estate, and offshore assets.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹630 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹410 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹310 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Mutual Fund QAAUM",
+    "value": "₹4,277 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Equity AUM",
+    "value": "₹1,987 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Individual AUM",
+    "value": "₹2,106 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Passive AUM",
+    "value": "₹400 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Alternate AUM",
+    "value": "₹2,002 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PMS/AIF AUM",
+    "value": "₹1,945 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Real Estate AUM",
+    "value": "₹7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Offshore AUM",
+    "value": "₹50 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Overall Average AUM",
+    "value": "₹6,279 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mutual Fund - Equity",
+    "comment": "Includes SIF, contributing 32% of AUM mix"
+   },
+   {
+    "name": "Mutual Fund - Debt",
+    "comment": "Includes ETF, contributing 25% of AUM mix"
+   },
+   {
+    "name": "Mutual Fund - Liquid",
+    "comment": "Contributing 11% of AUM mix"
+   },
+   {
+    "name": "Alternate Assets",
+    "comment": "Contributing 32% of AUM mix"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Aditya Birla Capital Limited",
+   "Sun Life (India) AMC Investments Inc."
+  ],
+  "risks": [],
+  "themes": [
+   "AUM growth",
+   "Passive & Alternative investments",
+   "SIP flows",
+   "Digital platforms",
+   "Multi-channel distribution"
+  ]
+ }
+}

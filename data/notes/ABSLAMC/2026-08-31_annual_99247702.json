@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29605_ABSLAMC_2025_2026_A_8053616_07072026111525.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29605_ABSLAMC_2025_2026_A_8053616_07072026111525.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC Limited provides asset management and portfolio management services, experiencing growth in AUM and profitability in FY26. The company's growth was driven by strong domestic demand and expansion in its passives and alternate assets business.",
+  "business": "The company provides asset management services and portfolio management services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,845.03 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,684.78 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹1,051 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹944 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹975.07 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹930.60 Cr",
+    "period": "FY25 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Asset management services",
+    "comment": "Predominant operation of the group"
+   },
+   {
+    "name": "Portfolio management services",
+    "comment": "Predominant operation of the group"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Underlying strength of domestic demand",
+  "margins": "",
+  "customers": [
+   "Retail investors",
+   "Institutional investors"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "National Distributors",
+   "Banks",
+   "MFDs",
+   "Digital Partners"
+  ],
+  "risks": [
+   "Market risk",
+   "Credit risk",
+   "Liquidity risk",
+   "Interest rate risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Scaling up Passives and Alternate Assets"
+  ]
+ }
+}

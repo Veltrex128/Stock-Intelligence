@@ -957,6 +957,43 @@
   "file": "ABREL"
  },
  {
+  "symbol": "ABSLAMC",
+  "industry": "Financial Services",
+  "name": "Aditya Birla Sun Life AMC Limited",
+  "oneLiner": "Asset management company providing mutual funds, portfolio management services, alternative investment funds, and institutional mandates like EPFO and ESIC.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Financialization of savings",
+    "kind": "pos"
+   },
+   {
+    "t": "Passive asset growth",
+    "kind": "pos"
+   },
+   {
+    "t": "B30 city expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Alternate assets scale",
+    "kind": "pos"
+   },
+   {
+    "t": "Market volatility risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Cybersecurity and ops risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795982255899,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ABSLAMC"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

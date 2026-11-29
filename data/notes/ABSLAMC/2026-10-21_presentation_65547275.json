@@ -1,0 +1,129 @@
+{
+ "v": 3,
+ "key": "seq:106823286",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-21",
+ "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_21102026142304_ABSLAMC.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC Limited reported its Q2 FY27 investor presentation showcasing strong growth in total AUM to ₹11,056 Cr and Mutual Fund AUM reaching ₹4,418 Cr. The company delivered a total revenue of ₹530 Cr and a Profit After Tax of ₹221 Cr for the quarter.",
+  "business": "Asset management services, mutual funds, portfolio management services (PMS), alternative investment funds (AIF), passive and alternative investments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Revenue (Q2 FY27)",
+    "value": "₹530 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit Before Tax (Q2 FY27)",
+    "value": "₹296 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax (Q2 FY27)",
+    "value": "₹221 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Overall Average AUM (Q2 FY27)",
+    "value": "₹11,056 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Mutual Fund AUM (Q2 FY27)",
+    "value": "₹4,418 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Equity AUM (Q2 FY27)",
+    "value": "₹2,092 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Individual AUM (Q2 FY27)",
+    "value": "₹2,177 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Passive AUM",
+    "value": "₹399 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Alternate AUM",
+    "value": "₹6,635 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PMS/AIF AUM",
+    "value": "₹6,576 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Real Estate AUM",
+    "value": "₹9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Offshore AUM",
+    "value": "₹51 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "B-30 MAAUM (Sep-26)",
+    "value": "₹780 Cr",
+    "period": "Sep-26"
+   },
+   {
+    "metric": "Investor Folios",
+    "value": "11.4 mn",
+    "period": "Sep-26"
+   },
+   {
+    "metric": "MF Distributors",
+    "value": "96,000+",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Locations",
+    "value": "310+",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Digital Partners",
+    "value": "130+",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Asset Management Services",
+    "comment": "The primary segment identified as asset management services, covering mutual funds, alternative investments, and portfolio management services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Digital Partners (130+)",
+   "National Distributors",
+   "Banks (90+)"
+  ],
+  "risks": [],
+  "themes": [
+   "AUM growth",
+   "Passive & Alternative investments",
+   "SIP sustainable growth",
+   "Digital platforms",
+   "Retail franchise scaling"
+  ]
+ }
+}

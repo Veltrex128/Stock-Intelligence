@@ -1,0 +1,146 @@
+{
+ "v": 3,
+ "key": "seq:106710150",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/ABSLAMC_24072026180226_ABSLAMC.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC reported strong performance for Q1 FY27, with overall average AUM crossing ₹6 lakh crore driven by mandates like ESIC and EPFO. Total revenue for the quarter grew 11% year-on-year to ₹625 crore, and profit after tax rose 12% to ₹309 crore. The company is actively expanding its passive, alternate, and real estate credit fund segments.",
+  "business": "Asset Management Company (AMC) providing mutual funds, alternate assets, PMS, AIF, and real estate funds.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Industry quarterly average AUM",
+    "value": "₹83,14,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Industry SIP contribution",
+    "value": "₹31,780 Cr",
+    "period": "June 2026"
+   },
+   {
+    "metric": "Industry NFO collection",
+    "value": "₹4,759 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ABSL AMC overall average AUM",
+    "value": "₹6,28,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ABSL AMC mutual fund quarterly average AUM",
+    "value": "₹4,28,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ABSL AMC equity mutual fund quarterly average AUM",
+    "value": "₹1,99,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ABSL AMC June 2026 SIP contribution",
+    "value": "₹1,085 Cr",
+    "period": "June 2026"
+   },
+   {
+    "metric": "PMS and AIF assets",
+    "value": "₹2,00,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Real estate business AUM",
+    "value": "₹700 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Passive quarterly average AUM",
+    "value": "₹40,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Total revenue",
+    "value": "₹625 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total revenue",
+    "value": "₹565 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹406 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹372 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹309 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹277 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "SIP AUM",
+    "value": "₹87,000 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Mutual Fund",
+    "comment": "Equity mix for the quarter stood at 46.5%"
+   },
+   {
+    "name": "Real Estate",
+    "comment": "AUM stood at approximately ₹700 crore, reflecting a 25% year-over-year growth"
+   },
+   {
+    "name": "Passive",
+    "comment": "Quarterly average AUM stood at approximately ₹40,000 crore, representing 14% year-over-year growth"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AIF Performing Credit, AIF Money Market Fund, and AIF Real Estate Credit Fund target size",
+    "target": "₹5,000 crores to ₹7,000 crore each to start with"
+   }
+  ],
+  "launches": [
+   "ABSL Select Sector Fund",
+   "Aditya Birla Real Estate Credit Opportunities Fund - Series II",
+   "Apex SIF - Hybrid Long Short Fund"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Resilient private consumption, steady services, improving investment, and continuing government capex supporting growth, though a marginal reduction in the overall SIP book was witnessed.",
+  "margins": "",
+  "customers": [
+   "ESIC",
+   "EPFO"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Monsoon with below-normal rainfall due to El Niño",
+   "Geopolitics, commodities, and trade fragmentation"
+  ],
+  "themes": [
+   "AI and technology investment cycle",
+   "Passive business growth",
+   "Alternate assets expansion"
+  ]
+ }
+}

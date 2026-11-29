@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24447_ABSLAMC_2023_2024_12072024172116.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24447_ABSLAMC_2023_2024_12072024172116.pdf",
+ "note": {
+  "summary": "Aditya Birla Sun Life AMC Limited provides asset management and financial services, achieving its highest ever profit after tax of ₹780 Cr in FY24, driven by strong growth in Quarterly Average Assets under Management (QAAUM) and SIP books. The company offers a diverse range of mutual funds, portfolio management services, and alternative investment funds, supported by a vast multi-channel distribution network.",
+  "business": "Provides asset management, portfolio management, alternative investment, offshore, and real estate investment services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "period": "FY24",
+    "value": "₹1,353 Cr"
+   },
+   {
+    "metric": "Revenue from operations",
+    "period": "FY23",
+    "value": "₹1,227 Cr"
+   },
+   {
+    "metric": "Operating profit",
+    "period": "FY24",
+    "value": "₹721 Cr"
+   },
+   {
+    "metric": "Operating profit",
+    "period": "FY23",
+    "value": "₹667 Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY24",
+    "value": "₹780 Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY23",
+    "value": "₹596 Cr"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Asset Management Services",
+    "comment": "The company's business is restricted to a single operating segment of asset management services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "One customer contributing in excess of 10% of the total revenue"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic Risk",
+   "Operational Risk",
+   "Investment Risk",
+   "Information Security and Cybersecurity Risk"
+  ],
+  "themes": [
+   "Growth in SIP contributions",
+   "Expansion of B-30 and digital distribution network",
+   "Increase in individual MAAUM"
+  ]
+ }
+}

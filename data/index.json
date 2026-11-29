@@ -1627,6 +1627,43 @@
   "file": "ARE_and_M"
  },
  {
+  "symbol": "AMBER",
+  "industry": "Consumer Durables",
+  "name": "Amber Enterprises India Limited",
+  "oneLiner": "Diversified manufacturer of room air conditioners, electronics components, and railway subsystems for consumer and industrial markets.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Electronics division growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Railway contract risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion ramp-up",
+    "kind": "neu"
+   },
+   {
+    "t": "Mobile manufacturing entry",
+    "kind": "pos"
+   },
+   {
+    "t": "Project offtake delays",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795986392155,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AMBER"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

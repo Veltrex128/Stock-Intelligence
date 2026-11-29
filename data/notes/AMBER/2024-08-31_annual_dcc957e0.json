@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24586_AMBER_2023_2024_18072024221333.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24586_AMBER_2023_2024_18072024221333.pdf",
+ "note": {
+  "summary": "Amber Enterprises India Limited is a prominent manufacturer of consumer durables and electronics components, including printed circuit board assemblies (PCBA) and bare PCBs. The company has expanded its capabilities through strategic acquisitions like Ascent Circuits to serve diverse sectors including automotive, medical, and aerospace.",
+  "business": "The company manufactures consumer durables and electronics components, including PCBAs, bare PCBs (single, double, multilayer, flex), and various electronic applications for consumer electronics, appliances, mobiles, medical, telecom, automotive, aerospace, and defense sectors.",
+  "plants": "The company operates multiple manufacturing facilities, including those acquired through subsidiaries like ILJIN Electronics (India) Private Limited and Ascent Circuits, though specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,729.27 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,927.10 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹139.47 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹163.78 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electronics Manufacturing",
+    "comment": "Focuses on HDI, Flex, and semiconductor substrates for various applications with an expected growth rate of 35%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Electronics division growth",
+    "target": "35%"
+   },
+   {
+    "item": "Electronics division EBITDA margin",
+    "target": "7% to 7.5%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Strong domestic demand driven by population growth, rising income levels, and increased electronics penetration in defense, automotive, and railways.",
+  "margins": "Operating EBITDA margin was 7.71% in FY24 compared to 6.86% in FY23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supply chain management (strategy, financial, compliance, and operational risks)",
+   "Financial health of consolidated entities",
+   "Business performance and cash flow volatility"
+  ],
+  "themes": [
+   "Strategic acquisitions",
+   "Diversification into electronic applications",
+   "Semiconductor demand",
+   "Medical electronics growth"
+  ]
+ }
+}

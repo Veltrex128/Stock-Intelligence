@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106866160",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-19",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBER_19112026152128_SE_Intimation_Earnings_Call_Transcript.pdf",
+ "note": {
+  "summary": "Amber Enterprises reported strong consolidated revenue growth of 60% YoY for Q2 FY27, driven by significant expansion in the Electronics division. However, the Consumer Durables division faced margin pressure due to commodity price volatility, wage revisions, and ramp-up costs at the new Sri City plant. Management has revised its overall revenue growth guidance downward to 15%-20% due to delays in project offtakes.",
+  "business": "Amber Enterprises is a diversified manufacturer operating in Consumer Durables (CD), Electronics, and Railway Subsystems & Defence, providing integrated solutions including HVAC, electronics, and railway components.",
+  "plants": "Faridabad (HVAC, doors, gangways - operational), Sri City (under ramp-up phase).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue Q2 FY27",
+    "value": "₹2,627 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Operating EBITDA Q2 FY27",
+    "value": "₹127 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "CD Division Revenue Q2 FY27",
+    "value": "₹1,227 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Electronics Division Revenue Q2 FY27",
+    "value": "₹1,248 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Railway Subsystems & Defence Revenue Q2 FY27",
+    "value": "₹152 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹2,582 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Durables",
+    "comment": "Revenue grew 41% YoY; margins impacted by commodity prices, FX, wage hikes, and Sri City plant ramp-up."
+   },
+   {
+    "name": "Electronics",
+    "comment": "Revenue grew 94% YoY; EBITDA grew 195% YoY."
+   },
+   {
+    "name": "Railway Subsystems & Defence",
+    "comment": "Revenue grew 15% YoY; margins affected by commodity inflation and fixed-price contracts."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated Revenue Growth",
+    "target": "15%-20%"
+   },
+   {
+    "item": "Railway Division EBITDA Margin",
+    "target": "8%-10%"
+   },
+   {
+    "item": "Long-term Normalized EBITDA Margin",
+    "target": "14%-16%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,800 Cr-₹2,000 Cr for FY27",
+  "orderBook": "",
+  "demand": "Industry expected to grow 20%-22% annually; management noted delays in future project offtakes.",
+  "margins": "Consumer durable margin impact of 50-100 bps expected; Railway margins currently single-digit (8%-10%).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price volatility",
+   "Foreign currency fluctuation",
+   "Minimum wage revisions",
+   "Fixed-price contract risks in Railways",
+   "Delay in project offtakes"
+  ],
+  "themes": [
+   "Acquisition integration (Power-One, Unitronics, Shogini)",
+   "Operational ramp-up at Sri City",
+   "Railway legacy contract delivery",
+   "Electronics division growth"
+  ]
+ }
+}

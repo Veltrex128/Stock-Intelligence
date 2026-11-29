@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106857951",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBER_12112026225933_PressRelease.pdf",
+ "note": {
+  "summary": "Amber Enterprises reported a strong Q2 FY27 with consolidated revenue of ₹2,627 Cr, marking a 60% YoY growth. The company saw significant expansion across its Consumer Durables, Electronics, and Railway Sub-systems & Defence divisions.",
+  "business": "Amber Enterprises is a diversified manufacturer operating in Consumer Durables, Electronics, and Railway Sub-systems & Defence sectors.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue From Operations",
+    "value": "₹2,627 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue From Operations",
+    "value": "₹6,515 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹127 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹464 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Adjusted Loss After Tax",
+    "value": "₹57 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted Profit After Tax",
+    "value": "₹69 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Durables Division",
+    "comment": "Delivered a revenue growth of 41% YoY for the quarter."
+   },
+   {
+    "name": "Electronics Division",
+    "comment": "Delivered a revenue growth of 94% YoY for the quarter."
+   },
+   {
+    "name": "Railway Sub-systems & Defence division",
+    "comment": "Delivered a revenue growth of 15% YoY for the quarter."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Acquisitions",
+   "Consolidated growth",
+   "Diversification"
+  ]
+ }
+}

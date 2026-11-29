@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30632_AMBER_2025_2026_A_19660457_25082026232047.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30632_AMBER_2025_2026_A_19660457_25082026232047.pdf",
+ "note": {
+  "summary": "Amber Enterprises is a leading consumer durables manufacturer in India, specializing in room air conditioners and related components. The company has significantly expanded its footprint into electronics, railway subsystems, and defence sectors through strategic acquisitions and capacity enhancements.",
+  "business": "The company manufactures consumer durable products, including room air conditioners (RAC), PCB assemblies, electronics box builds, and air-conditioning equipment for railways and other applications. It also provides services for consumer durable products and components.",
+  "plants": "The company operates multiple manufacturing facilities across India for components, PCB assemblies, and air-conditioning equipment, though specific capacity figures are not provided.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,849.78 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,673.75 Cr",
+    "period": "FY25 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹226.45 Cr",
+    "period": "FY26 Consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹251.15 Cr",
+    "period": "FY25 Consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Electronics Division",
+    "comment": "Generated ₹3,268 Cr revenue with 49% YoY growth and ₹287 Cr Operating EBITDA."
+   },
+   {
+    "name": "Railway Subsystems and Defence Division",
+    "comment": "Generated ₹535 Cr revenue with 19% YoY growth and ₹90 Cr Operating EBITDA."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Significant investment in manufacturing capacity expansion for railway subsystems and defence divisions.",
+  "orderBook": null,
+  "demand": "Strong structural demand for RAC installations driven by real estate expansion, urbanization in Tier II and III cities, and rising lifestyle aspirations.",
+  "margins": "Net profit ratio was 1.83% in FY26 compared to 2.01% in FY25.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Dependency on continued employment for share-based payment vesting",
+   "Fluctuations in raw material costs",
+   "Integration risks of acquired subsidiaries"
+  ],
+  "themes": [
+   "Urbanization",
+   "Railway and Defence expansion",
+   "Electronics manufacturing growth",
+   "Real estate development"
+  ]
+ }
+}

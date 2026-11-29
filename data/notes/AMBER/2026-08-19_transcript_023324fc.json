@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "seq:106750130",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-19",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBER_19082026192731_SEIntimationQ1FY27EarningCallTranscript.pdf",
+ "note": {
+  "summary": "Amber Enterprises reported a 13% YoY revenue growth to ₹3,888 Cr in Q1 FY27, driven by strong performance in the Electronics division. While the Consumer Durable segment faced inventory headwinds, the company maintains a positive outlook for the full year, supported by significant PLI-backed capacity expansions in PCB manufacturing.",
+  "business": "Amber Enterprises is a diversified manufacturer operating in Consumer Durables (RAC), Electronics (EMS, PCB, Industrial/Automation), and Railway Sub-systems & Defense.",
+  "plants": "New capacity expansion projects include ₹3,200 Cr at Jewar Airport, ₹1,000 Cr in Hosur, and ₹500 Cr in Shogini, Pune.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹3,888 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹337 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹126 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer Durable Revenue",
+    "value": "₹2,758 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Electronics Division Revenue",
+    "value": "₹985 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Railway Sub-systems & Defense Revenue",
+    "value": "₹144 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Durables",
+    "comment": "Revenue grew 8% YoY; impacted by high inventory levels at customers and a shift to job-work models."
+   },
+   {
+    "name": "Electronics",
+    "comment": "Revenue grew 29% YoY; margin expanded to 10.8% despite margin compression in bare PCB due to copper costs."
+   },
+   {
+    "name": "Railway Sub-systems & Defense",
+    "comment": "Revenue grew 18% YoY; EBITDA declined 26% due to commodity inflation, currency depreciation, and wage revisions."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Railway Sub-systems & Defense Revenue Growth",
+    "target": "30% to 35%"
+   },
+   {
+    "item": "Railway Sub-systems & Defense EBITDA Margin",
+    "target": "15% to 16%"
+   },
+   {
+    "item": "Electronics Division Revenue Growth",
+    "target": "40%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,200 Cr (Jewar), ₹1,000 Cr (Hosur), ₹500 Cr (Shogini, Pune)",
+  "orderBook": "",
+  "demand": "Consumer durable demand is expected to be moderate for the upcoming festive season, with a strong summer anticipated starting November.",
+  "margins": "Electronics division margins are currently 10.8% but would be 12% at normalized copper costs; Railway division margins impacted by inflation.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price inflation (specifically copper)",
+   "Minimum wage revisions in Haryana",
+   "Currency depreciation",
+   "Inventory pile-up at customers",
+   "Time lag in price pass-through for PCB business"
+  ],
+  "themes": [
+   "PLI Scheme benefits",
+   "Vertical integration",
+   "Value-oriented business transition",
+   "Capacity expansion"
+  ]
+ }
+}

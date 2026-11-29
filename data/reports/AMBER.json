@@ -1,0 +1,344 @@
+{
+ "symbol": "AMBER",
+ "industry": "Consumer Durables",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795986392155,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBER_19112026152128_SE_Intimation_Earnings_Call_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBER_12112026225322_InvestorPresentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBER_12112026225933_PressRelease.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30632_AMBER_2025_2026_A_19660457_25082026232047.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBER_19082026192731_SEIntimationQ1FY27EarningCallTranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-14",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBER_14082026011046_AmberQ1FY27Investor_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27034_AMBER_2024_2025_A_18072025235747.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24586_AMBER_2023_2024_18072024221333.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AMBER",
+  "name": "Amber Enterprises India Limited",
+  "sector": "Consumer Durables · Electronics Manufacturing Services",
+  "oneLiner": "Diversified manufacturer of room air conditioners, electronics components, and railway subsystems for consumer and industrial markets.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹2,627 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating EBITDA",
+    "value": "₹127 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Electronics Division Revenue",
+    "value": "₹1,248 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consumer Durables Revenue",
+    "value": "₹1,227 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Railway Subsystems Revenue",
+    "value": "₹152 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹2,582 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Amber Enterprises operates as a diversified manufacturing partner providing integrated solutions across consumer durables, electronics, and railway subsystems. The company leverages an asset-light strategy and strategic acquisitions to scale its presence in high-growth sectors like mobile manufacturing and PCB assembly. Despite strong revenue growth, profitability is currently pressured by commodity volatility, wage revisions, and the ramp-up phase of new facilities.",
+   "howMoney": "Revenue is generated through manufacturing and assembly services for RACs, PCBs, and railway components, often under job-work or integrated manufacturing models.",
+   "customers": "Major consumer brands, railway authorities, and mobile OEMs including Oppo, Realme, and OnePlus.",
+   "moat": "Extensive manufacturing footprint, vertical integration in electronics (PCB/EMS), and specialized capabilities in railway HVAC and mobility subsystems."
+  },
+  "segments": [
+   {
+    "name": "Consumer Durables",
+    "offerings": "Room Air Conditioners (RAC), Commercial ACs, and related components",
+    "sharePct": 46.7,
+    "trend": "up",
+    "note": "Margins impacted by commodity inflation and Sri City plant ramp-up costs."
+   },
+   {
+    "name": "Electronics",
+    "offerings": "PCB assemblies, bare PCBs, power electronics, and mobile phone manufacturing",
+    "sharePct": 47.5,
+    "trend": "up",
+    "note": "Strongest growth driver with 94% YoY revenue increase."
+   },
+   {
+    "name": "Railway Subsystems & Defence",
+    "offerings": "HVAC, doors, gangways, and pantographs for railway and metro applications",
+    "sharePct": 5.8,
+    "trend": "up",
+    "note": "Margins constrained by fixed-price contracts and commodity inflation."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Copper, CCL, electronic components",
+    "role": "partner",
+    "players": "Global commodity suppliers"
+   },
+   {
+    "stage": "Component Manufacturing",
+    "what": "Bare PCBs, HVAC parts, railway components",
+    "role": "in-house",
+    "players": "Amber facilities (Faridabad, Sri City, Hosur, Pune)"
+   },
+   {
+    "stage": "Electronics Assembly",
+    "what": "PCBA, EMS, Mobile phone assembly",
+    "role": "in-house",
+    "players": "Amber Electronics Division"
+   },
+   {
+    "stage": "Final Product Assembly",
+    "what": "RAC units, Railway subsystems",
+    "role": "in-house",
+    "players": "Amber manufacturing plants"
+   },
+   {
+    "stage": "Distribution & Logistics",
+    "what": "Delivery to OEM partners",
+    "role": "partner",
+    "players": "Third-party logistics"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Consumer appliances, Railway/Metro operators",
+    "role": "not present",
+    "players": "Oppo, Realme, OnePlus, Indian Railways"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global copper and electronic component vendors"
+   ],
+   "customers": [
+    "Oppo",
+    "Realme",
+    "OnePlus",
+    "Indian Railways"
+   ],
+   "competitors": [
+    {
+     "name": "Not specified",
+     "note": "Company operates in highly competitive consumer durable and EMS landscapes."
+    }
+   ],
+   "partners": [
+    "IL JIN",
+    "Power-One",
+    "Ascent Circuits",
+    "Korea Circuit",
+    "Yujin Machinery"
+   ],
+   "regulators": [
+    "Ministry of Railways",
+    "Government of India (PLI Scheme)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Electronics division growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity price volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Railway contract risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity expansion ramp-up",
+    "kind": "neu"
+   },
+   {
+    "t": "Mobile manufacturing entry",
+    "kind": "pos"
+   },
+   {
+    "t": "Project offtake delays",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 4574.0,
+    "ebitda": 519.0,
+    "pat": 139.0,
+    "ebitdaMargin": 11.3,
+    "highlights": [
+     "Strategic acquisitions including Ascent Circuits",
+     "Diversification into electronic applications for automotive, medical, and aerospace"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 9673.8,
+    "ebitda": 796.0,
+    "pat": 251.2,
+    "ebitdaMargin": 8.2,
+    "highlights": [
+     "46% revenue growth in RAC and Non-RAC division",
+     "77% YoY growth in Electronics division",
+     "Investment in Hosur facility"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 11849.8,
+    "ebitda": null,
+    "pat": 226.4,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Electronics division revenue grew 49% YoY",
+     "Railway Subsystems and Defence division revenue grew 19% YoY"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play RAC manufacturer",
+    "to": "Diversified electronics and railway subsystem manufacturer",
+    "why": "Strategic acquisitions and PLI-backed capacity expansion to reduce dependency on seasonal RAC business"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Mobile phone manufacturing",
+    "detail": "Manufacturing for Oppo, Realme, and OnePlus"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Electronics Division",
+    "why": "Consistent high growth (94% YoY in Q2 FY27) and strong EBITDA expansion"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Railway Subsystems & Defence",
+    "why": "Margin pressure from fixed-price contracts and commodity inflation"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Electronics division growth",
+    "said": "Strong performance driven by PCB and EMS expansion",
+    "status": "recurring"
+   },
+   {
+    "theme": "Operational ramp-up at Sri City",
+    "said": "Ramp-up costs impacting short-term margins",
+    "status": "new"
+   },
+   {
+    "theme": "Railway legacy contract delivery",
+    "said": "Margins impacted by commodity inflation and fixed-price contracts",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated Revenue Growth",
+    "target": "15%-20%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Railway Division EBITDA Margin",
+    "target": "8%-10%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,800 Cr-₹2,000 Cr for FY27",
+   "balanceSheet": "Net Debt of ₹2,582 Cr as of Q2 FY27",
+   "dividends": null,
+   "mna": "Integration of Power-One, Unitronics, and Shogini"
+  },
+  "watch": [
+   {
+    "metric": "Copper prices",
+    "why": "Direct impact on PCB division margins"
+   },
+   {
+    "metric": "Project offtake delays",
+    "why": "Impacts revenue growth guidance"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Fixed-price contract risks in Railways",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong structural demand for RAC and electronics manufacturing, supported by PLI schemes and successful diversification into railway subsystems.",
+  "bear": "Margin compression due to commodity volatility, high debt levels, and execution risks associated with rapid capacity expansion and new plant ramp-ups.",
+  "basis": "Built by an AI model from 8 filings including Q2 FY27 transcripts, presentations, press releases, and FY24-FY26 annual reports.",
+  "confidence": "high"
+ }
+}

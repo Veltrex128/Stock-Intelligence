@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106743411",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-14",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBER_14082026011046_AmberQ1FY27Investor_Presentation.pdf",
+ "note": {
+  "summary": "Amber Enterprises reported a 13% YoY revenue growth to ₹3,888 Cr in Q1 FY27, driven by strong performance in its Consumer Durables and Electronics divisions. Despite an exceptional loss of ₹123 Cr, the company achieved an adjusted PAT of ₹126 Cr, reflecting a 19% growth compared to the previous year.",
+  "business": "Amber Enterprises is a diversified manufacturing company operating in Consumer Durables (RAC, CAC, components), Electronics (EMS, PCB-A, power electronics), and Railway Sub-systems & Mobility (HVAC, doors, pantographs).",
+  "plants": "Key facilities include a new HDI PCB manufacturing plant at YEIDA (near Jewar Airport), a multi-layer PCB facility in Hosur, a Pune facility expansion, and a new Sidwal greenfield facility for railway sub-systems.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹3,888 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹337 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹126 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Durables Division",
+    "comment": "Revenue of ₹2,758 Cr; grew 8% YoY with a 12% growth in Operating EBITDA."
+   },
+   {
+    "name": "Electronics Division",
+    "comment": "Revenue of ₹985 Cr; grew 29% YoY with a 117% growth in Operating EBITDA."
+   },
+   {
+    "name": "Railway Sub-systems & Mobility Division",
+    "comment": "Revenue of ₹144 Cr; grew 18% YoY, though Operating EBITDA declined by 26%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consumer Durables Revenue Growth",
+    "target": "Broadly in line with industry growth"
+   },
+   {
+    "item": "Railway Sub-systems & Defense Revenue Growth",
+    "target": "30-35% for FY27"
+   }
+  ],
+  "launches": [
+   "Mobile manufacturing (OPPO, Realme, OnePlus) starting Q1 FY28"
+  ],
+  "exits": [],
+  "capex": "Ongoing expansions in Pune, Hosur (multi-layer PCB), and YEIDA (HDI PCB).",
+  "orderBook": "₹2,750+ Cr (Railway Sub-systems & Defense Division)",
+  "demand": "Strong demand in Consumer Durables and Electronics; growth in Light Commercial AC segment.",
+  "margins": "Consolidated Operating EBITDA margin at 8.7%.",
+  "customers": [
+   "OPPO",
+   "Realme",
+   "OnePlus"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Yujin Machinery",
+   "ILJIN",
+   "Korea Circuit"
+  ],
+  "risks": [
+   "Commodity inflation (Copper, CCL)",
+   "Foreign currency fluctuation",
+   "Minimum wage revision",
+   "Margin compression in Bare PCB business"
+  ],
+  "themes": [
+   "Backward Integration",
+   "Diversification",
+   "Inorganic Growth",
+   "Asset-Light Strategy"
+  ]
+ }
+}

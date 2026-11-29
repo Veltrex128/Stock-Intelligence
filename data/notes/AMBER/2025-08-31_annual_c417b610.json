@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27034_AMBER_2024_2025_A_18072025235747.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27034_AMBER_2024_2025_A_18072025235747.pdf",
+ "note": {
+  "summary": "Amber Enterprises India Limited is a leading manufacturer of consumer durables, primarily focused on Room Air Conditioners (RAC) and electronics. The company has successfully diversified into railway subsystems, defense, and telecom through strategic acquisitions like Sidwal Refrigeration.",
+  "business": "Manufacturing of consumer durable products, including Room Air Conditioners (RAC) and electronic components, with recent expansion into railway subsystems, metros, buses, defense, and telecom.",
+  "plants": "New facility under construction in Hosur with an envisaged investment of ₹650 Cr, expected to increase multi-layer capacity by more than 200%.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,744 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹4,574 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹796 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹519 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹251 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹139 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RAC and Non-RAC",
+    "comment": "The division recorded 46% revenue growth, with RAC growing 49% and non-RAC growing 31%."
+   },
+   {
+    "name": "Electronics",
+    "comment": "Reported 77% YoY growth in revenue."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹650 Cr for the new Hosur facility.",
+  "orderBook": "",
+  "demand": "Strong domestic demand for consumer durables and infrastructure-related mobility solutions.",
+  "margins": "Operating EBITDA margin of 8.0% in FY25 compared to 7.7% in FY24.",
+  "customers": [
+   "Four external customers individually contributing more than 10% of total revenue"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Climate change (physical, regulatory, financial, and reputational risks)",
+   "Compliance risk regarding value chain partners"
+  ],
+  "themes": [
+   "Infrastructure and mobility transformation",
+   "Operating leverage",
+   "Product mix shift towards higher-margin segments"
+  ]
+ }
+}

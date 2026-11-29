@@ -1,0 +1,98 @@
+{
+ "v": 3,
+ "key": "seq:106857943",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/AMBER_12112026225322_InvestorPresentation.pdf",
+ "note": {
+  "summary": "Amber Enterprises reported a 60% YoY revenue growth in Q2 FY27, driven by strong performance in its Electronics division. The company is expanding into mobile phone manufacturing through a new subsidiary and continues to consolidate its group structure through acquisitions.",
+  "business": "Amber Enterprises is a diversified manufacturer operating in Consumer Durables (RAC, CAC, components), Electronics (PCB assembly, power electronics), and Railway Sub-systems & Mobility (HVAC, pantographs, doors).",
+  "plants": "Includes Sri City (Consumer Durables), Jewar (HDI PCB facility under construction), Hosur (Multi-layer PCB facility under construction), and Pune (PCB-Assembly expansion).",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,627 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹127 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted PAT",
+    "value": "₹(57) Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹6,515 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Consumer Durables Division",
+    "comment": "Revenue grew 41% YoY in Q2 FY27; margins impacted by commodity inflation and new plant ramp-up costs."
+   },
+   {
+    "name": "Electronics Division",
+    "comment": "Revenue grew 94% YoY in Q2 FY27; EBITDA grew 195% YoY."
+   },
+   {
+    "name": "Railway Sub-systems & Mobility Division",
+    "comment": "Revenue grew 15% YoY in Q2 FY27; margins impacted by fixed-price contracts and project delays."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consumer Durables FY27 Revenue",
+    "target": "Broadly in line with RAC industry growth"
+   },
+   {
+    "item": "Consumer Durables FY27 Margins",
+    "target": "Impacted by 50-100 bps"
+   },
+   {
+    "item": "Railways FY27 Revenue Growth",
+    "target": "15-20%"
+   }
+  ],
+  "launches": [
+   "Mobile phone manufacturing (Oppo, Realme, OnePlus)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹2,750+ Cr (Railways Sub-systems & Defence)",
+  "demand": "null",
+  "margins": "4.8% Operating EBITDA margin in Q2 FY27",
+  "customers": [
+   "Oppo",
+   "Realme",
+   "OnePlus"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "IL JIN",
+   "Power-One",
+   "Ascent Circuits",
+   "Korea Circuit",
+   "Yujin Machinery"
+  ],
+  "risks": [
+   "Commodity inflation",
+   "Foreign currency fluctuation",
+   "Minimum wage revision",
+   "Project delays in Railways division",
+   "Fixed price contracts"
+  ],
+  "themes": [
+   "Backward integration",
+   "Mobile electronics expansion",
+   "Group structure simplification",
+   "Asset-light strategy"
+  ]
+ }
+}

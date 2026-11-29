@@ -1,47 +1,37 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf",
  "kind": "annual",
  "q": "FY26",
  "filed": "2026-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_29368_POLYCAB_2025_2026_A_20879015_09062026002210.pdf",
  "note": {
-  "summary": "Polycab India Limited is a leading player in the Indian cables and wires market, reporting robust top-line and bottom-line growth in FY26 driven by strong domestic demand across power, infrastructure, and real estate. The company also expanded its FMEG business, which turned profitable during the year, and advanced its sustainability and supply chain compliance efforts.",
-  "business": "Manufactures and sells wires and cables (W&C), fast-moving electrical goods (FMEG) including switches, switchgears, lighting, and solar products.",
-  "plants": "Wires & Cables production capacity of 6 Mn km with 79% capacity utilisation.",
+  "summary": "Polycab India Limited reported consolidated revenue from operations of ₹28,883.8 Cr for FY26, representing a 29% growth over FY25, driven by robust performance in the Wires & Cables segment and turnaround in FMEG. The company maintained strong operating profitability through hedging, pricing actions, and manufacturing efficiencies.",
+  "business": "Manufacture and supply of Wires & Cables, Fast Moving Electrical Goods (FMEG) including solar products, and undertaking construction contracts.",
+  "plants": "",
   "numbers": [
    {
     "metric": "Revenue from operations",
-    "value": "₹28,883.8 Cr",
+    "value": "₹28,884 Cr",
     "period": "FY26"
    },
    {
     "metric": "Revenue from operations",
-    "value": "₹22,408.3 Cr",
-    "period": "FY24-25"
-   },
-   {
-    "metric": "Wires & Cables revenue",
-    "value": "₹25,200 Cr",
-    "period": "FY26"
-   },
-   {
-    "metric": "W&C EBIT margin",
-    "value": "13.8%",
-    "period": "FY26"
+    "value": "₹22,408 Cr",
+    "period": "FY25"
    }
   ],
   "segments": [
    {
-    "name": "Cables and Wires",
-    "comment": "Supplies global retail, industrial, and institutional customers across core sectors; W&C revenue grew 33% YoY to ₹252 billion, contributing 87% to overall revenue."
+    "name": "Wires & Cables",
+    "comment": "Supplies a diverse range of global retail, industrial and institutional customers across core sectors; revenue grew 33% YoY to ₹25,200 Cr, contributing 87% to overall revenue."
    },
    {
-    "name": "Fast-Moving Electrical Goods (FMEG)",
-    "comment": "Grew 25% YoY and turned profitable, driven by restructuring, distributor expansion, new SKU launches, and brand building."
+    "name": "Fast Moving Electrical Goods (FMEG)",
+    "comment": "Grew 25% YoY and turned profitable, driven by restructuring, distributor expansion, new SKU launches and focused brand-building."
    },
    {
-    "name": "Other FMEG (Solar Products)",
+    "name": "Other FMEG Categories",
     "comment": "Primarily comprises solar products, which delivered multi-fold growth during the year."
    }
   ],
@@ -57,24 +47,19 @@
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Strong growth driven by domestic demand across power, infrastructure, and real estate sectors.",
-  "margins": "EBITDA margins in W&C maintained at 13.6% (or 13.8% EBIT margin) despite commodity volatility; FMEG turned profitable.",
+  "demand": "Strong domestic demand across Power, infrastructure and real estate",
+  "margins": "EBITDA margins for W&C maintained at 13.6%",
   "customers": [
-   "global retail customers",
-   "industrial customers",
-   "institutional customers",
-   "architects",
-   "interior designers"
+   "global retail, industrial and institutional customers"
   ],
-  "competitors": [
-   "private and unorganised players"
-  ],
+  "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [
    "Geopolitical and Social Instability",
    "Succession Planning",
    "Threat from Competition",
+   "Monitoring of Strategic Goals",
    "Cyber and Information Security",
    "Technology Obsolescence & the ability to keep pace with digital innovation",
    "Environment, Social and Governance",
@@ -83,10 +68,10 @@
    "Statutory Compliances"
   ],
   "themes": [
-   "Market Leadership",
+   "Market Leadership in C&W",
    "Backward Integration",
-   "Sustainability",
-   "ESG Compliance"
+   "Advanced Manufacturing",
+   "Geographic Diversification"
   ]
  }
 }

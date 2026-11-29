@@ -1,54 +1,54 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
  "kind": "annual",
  "q": "FY24",
  "filed": "2024-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_24169_POLYCAB_2023_2024_2206202423828.pdf",
  "note": {
-  "summary": "Polycab India Limited is a leading manufacturer in the capital goods sector, specializing in wires and cables as well as fast-moving electrical goods (FMEG). For the fiscal year ended March 31, 2024, the company reported strong financial performance with total revenue of ₹18,039 Cr and a PAT of ₹1,803 Cr, driven by robust volume growth and strategic pricing revisions.",
-  "business": "Manufacture and sale of Wires and Cables (C&W), Fast Moving Electrical Goods (FMEG), execution of EPC contracts, and related electrical products.",
-  "plants": "28 Manufacturing units, 70-80% capacity utilisation of installed capacity, 29 warehouses and depots.",
+  "summary": "Polycab India Limited reported consolidated revenue from operations of ₹18,039.44 Cr for FY24, up from ₹14,107.78 Cr in FY23, driven by strong growth in the Wires & Cables segment. The company experienced robust domestic volume growth and improved profitability margins through strategic pricing revisions and favourable product mix.",
+  "business": "Manufacture and sale of wires, cables, and fast-moving electrical goods (FMEG), along with undertaking construction contracts.",
+  "plants": "",
   "numbers": [
    {
-    "metric": "Revenue from Operations",
-    "value": "₹18,039 Cr",
+    "metric": "Revenue from operations",
+    "value": "₹18,039.44 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹14,107.78 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,491.8 Cr",
     "period": "FY24"
    },
    {
     "metric": "EBITDA",
-    "value": "₹2,492 Cr",
+    "value": "₹1,842.9 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,802.9 Cr",
     "period": "FY24"
    },
    {
-    "metric": "PAT",
-    "value": "₹1,803 Cr",
-    "period": "FY24"
-   },
-   {
-    "metric": "Wires & Cables Revenue",
-    "value": "₹15,726 Cr",
-    "period": "FY24"
-   },
-   {
-    "metric": "FMEG Revenue",
-    "value": "₹1,275 Cr",
-    "period": "FY24"
-   },
-   {
-    "metric": "Capex",
-    "value": "₹858 Cr",
-    "period": "FY24"
+    "metric": "Profit after tax",
+    "value": "₹1,283.1 Cr",
+    "period": "FY23"
    }
   ],
   "segments": [
    {
     "name": "Wires & Cables",
-    "comment": "Grew by 27% YoY to reach ₹15,726 Cr, representing 88% of total sales, driven by strong domestic volume growth of 30%-40%."
+    "comment": "Grew 27% YoY to ₹15,900 Cr (approx ₹15,725.52 Cr from contracts), representing 88% of total sales; EBIT margin improved to 13.7%."
    },
    {
     "name": "Fast Moving Electrical Goods (FMEG)",
-    "comment": "Generated ₹1,275 Cr in revenue; profitability expected to gradually improve with a target 10% EBITDA margin range reinstated over time."
+    "comment": "Generated ₹1,274.85 Cr in FY24 compared to ₹1,240.00 Cr in FY23; profitability expected to gradually improve."
    }
   ],
   "guidance": [
@@ -57,27 +57,26 @@
     "target": "10% EBITDA margin range over time"
    },
    {
-    "item": "Cables and Wires EBITDA margin",
+    "item": "Cables and wires long-term EBITDA margin",
     "target": "11%-13%"
    }
   ],
   "launches": [],
   "exits": [],
-  "capex": "₹858 Cr",
+  "capex": "₹858.0 Cr (8,580 H Mn) in FY24",
   "orderBook": "",
-  "demand": "Demand growth is anticipated to outpace supply, mitigating material pressure on margins despite peer capacity additions.",
-  "margins": "Operating margin (EBITDA/Net sales) improved to 13.81% and Net profit margin improved to 9.99%.",
+  "demand": "Demand growth anticipated to outpace supply, mitigating material pressure on margins despite peer capacity additions.",
+  "margins": "Operating margin (EBITDA/Net sales) improved to 13.81% in FY24 from 13.06% in FY23; Net profit margin improved to 9.99% from 9.09%.",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
-  "risks": [
-   "Capacity additions by peers in FY 2024-25"
-  ],
+  "risks": [],
   "themes": [
-   "Project LEAP",
-   "Backward integration",
-   "Sustainability"
+   "Material Sourcing and Efficiency",
+   "Customer Centricity",
+   "Product Stewardship",
+   "Data Privacy and Cybersecurity"
   ]
  }
 }

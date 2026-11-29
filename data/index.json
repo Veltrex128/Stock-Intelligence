@@ -126,7 +126,7 @@
   "symbol": "POLYCAB",
   "industry": "Capital Goods",
   "name": "Polycab India Limited",
-  "oneLiner": "India's largest manufacturer of wires and cables, expanding rapidly in fast-moving electrical goods (FMEG) and solar products.",
+  "oneLiner": "Manufacturer of wires, cables, fast-moving electrical goods, and provider of engineering, procurement, and construction services.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
@@ -135,28 +135,32 @@
     "kind": "pos"
    },
    {
-    "t": "Record FMEG Profitability",
+    "t": "Solar Segment Boom",
     "kind": "pos"
    },
    {
-    "t": "Robust Net Cash",
+    "t": "EBITDA Margin Expansion",
     "kind": "pos"
+   },
+   {
+    "t": "Strong Net Cash",
+    "kind": "pos"
+   },
+   {
+    "t": "Trade & Export Tariffs",
+    "kind": "neg"
    },
    {
     "t": "Commodity Price Volatility",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical Export Risks",
-    "kind": "neg"
-   },
-   {
-    "t": "Peer Capacity Additions",
+    "t": "High Base Effect",
     "kind": "neu"
    }
   ],
-  "savedAt": 1795978208558,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1795979500784,
+  "engine": "google:gemini-3.8-flash",
   "file": "POLYCAB"
  },
  {

@@ -1,13 +1,13 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106818462",
  "kind": "press",
  "q": "Q2 FY27",
  "filed": "2026-10-15",
  "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15102026130834_PressRelease.pdf",
  "note": {
-  "summary": "Polycab India Limited reported its highest-ever second quarter and half-yearly revenue and profitability for Q2 FY27, driven by strong execution in Wires & Cables and breakthrough growth in FMEG. Consolidated revenue for Q2 FY27 grew 53% YoY to ₹9,899 Cr, while PAT increased by 43% YoY to ₹990 Cr.",
-  "business": "India's largest manufacturer of Wires and Cables and a fast-growing FMEG company, also engaged in EPC business.",
+  "summary": "Polycab India Limited reported its highest-ever second quarter and half-yearly performance for Q2 FY27, driven by robust growth across its Wires & Cables and Fast-Moving Electrical Goods (FMEG) businesses. Consolidated revenue for Q2 FY27 surged 53% YoY to ₹9,899 Cr, while PAT grew 43% YoY to ₹990 Cr.",
+  "business": "Manufacturer of Wires and Cables, and Fast-Moving Electrical Goods (FMEG) including solar products, and EPC contractor.",
   "plants": "26 manufacturing facilities",
   "numbers": [
    {
@@ -46,26 +46,6 @@
     "period": "H1 FY26"
    },
    {
-    "metric": "H1 FY26 W&C Revenue",
-    "value": "₹10,764 Cr",
-    "period": "H1 FY26"
-   },
-   {
-    "metric": "H1 FY27 W&C Revenue",
-    "value": "₹15,456 Cr",
-    "period": "H1 FY27"
-   },
-   {
-    "metric": "H1 FY26 FMEG Revenue",
-    "value": "₹890 Cr",
-    "period": "H1 FY26"
-   },
-   {
-    "metric": "H1 FY27 FMEG Revenue",
-    "value": "₹1,754 Cr",
-    "period": "H1 FY27"
-   },
-   {
     "metric": "H1 FY26 EBITDA",
     "value": "₹1,878 Cr",
     "period": "H1 FY26"
@@ -76,28 +56,48 @@
     "period": "H1 FY26"
    },
    {
-    "metric": "Net cash position",
-    "value": "₹4,520 Cr",
-    "period": "As of September 30, 2026"
+    "metric": "H1 FY27 W&C Revenue",
+    "value": "₹15,456 Cr",
+    "period": "H1 FY27"
    },
    {
-    "metric": "Net cash position previous year",
+    "metric": "H1 FY26 W&C Revenue",
+    "value": "₹10,764 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "H1 FY27 FMEG Revenue",
+    "value": "₹1,754 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 FMEG Revenue",
+    "value": "₹890 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Net cash position (as of 30th Sep 2026)",
+    "value": "₹4,520 Cr",
+    "period": "As of 30 Sep 2026"
+   },
+   {
+    "metric": "Net cash position (previous year)",
     "value": "₹2,940 Cr",
-    "period": "As of September 30, 2025"
+    "period": "As of 30 Sep 2025"
    }
   ],
   "segments": [
    {
     "name": "Wires & Cables (W&C)",
-    "comment": "Strong performance with 47% YoY growth, driven by a 50% increase in domestic revenues. Wires outperformed cables; channel sales grew faster than institutional sales. International business grew 17% YoY."
+    "comment": "Delivered 47% YoY growth driven by a 50% increase in domestic revenues. Wires outperformed cables; channel sales grew faster than institutional sales. International business grew 17% YoY."
    },
    {
     "name": "Fast-Moving Electrical Goods (FMEG)",
-    "comment": "Revenues more than doubled year-on-year (+124%). Solar led growth with multifold expansion and was the largest contributor. EBIT margins reached an all-time high of 10.1%."
+    "comment": "Revenues more than doubled YoY (+124%). Solar led growth with multifold expansion and was the largest segment contributor. EBIT margins reached an all-time high of 10.1%."
    },
    {
     "name": "EPC",
-    "comment": "Delivered 53% YoY revenue growth with healthy EBIT margins of 7.2%."
+    "comment": "Delivered 53% YoY revenue growth during the quarter with EBIT margins of 7.2%."
    }
   ],
   "guidance": [],
@@ -106,13 +106,14 @@
   "capex": "",
   "orderBook": "",
   "demand": "Domestic demand environment continues to be encouraging, supported by healthy infrastructure spending, increasing electrification opportunities, and improving private sector investment activity.",
-  "margins": "Consolidated EBITDA margins improved by ~53 bps sequentially to 14.4% in Q2 FY27. Q2 FY27 PAT margin stood at 10.0%. FMEG EBIT margins reached 10.1%. EPC EBIT margins at 7.2%. H1 FY27 EBITDA margin at 14.1% and PAT margin at 9.9%.",
+  "margins": "Q2 FY27 Consolidated EBITDA margin at 14.4%; PAT margin at 10.0%; FMEG EBIT margin at 10.1%; EPC EBIT margin at 7.2%",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Uncertain geopolitical environment affecting international business and global macroeconomic environment"
+   "Uncertain geopolitical environment",
+   "Challenging global macroeconomic environment"
   ],
   "themes": [
    "Project Spring"

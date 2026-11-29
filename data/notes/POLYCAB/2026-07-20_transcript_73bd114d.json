@@ -1,24 +1,24 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106703191",
  "kind": "transcript",
  "q": "Q1 FY27",
  "filed": "2026-07-20",
  "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_20072026120857_Intimation_of_Earnings_Call_Transcript.pdf",
  "note": {
-  "summary": "Polycab India Limited reported robust operating performance for Q1 FY27, driven by strong growth in Wires & Cables and FMEG segments. EBITDA increased 32% year-on-year with margins at 13.8%, and Profit After Tax reached a record high of ₹796.7 Cr. Management highlighted healthy demand supported by government capex, real estate, and export contributions, particularly from North America and the Middle East.",
-  "business": "Manufactures and sells wires, cables, fast-moving electrical goods (FMEG) including solar products, lighting, and luminaries, and undertakes EPC projects.",
+  "summary": "Polycab reported robust performance in Q1 FY27, with EBITDA increasing by 32% year-on-year and margins at 13.8%. The company achieved its highest-ever quarterly Profit After Tax of ₹796.7 Cr (₹7,967 million), growing 33% year-on-year, driven by strong growth in Wires & Cables and FMEG segments.",
+  "business": "Manufactures and sells wires, cables, FMEG (Fast Moving Electrical Goods), and executes EPC projects.",
   "plants": [],
   "numbers": [
    {
-    "metric": "Government capex (Apr-May FY27)",
+    "metric": "Government capex (first 2 months of FY27)",
     "value": "₹2,51,000 Cr",
-    "period": "Q1 FY27"
+    "period": "April-May FY27"
    },
    {
-    "metric": "Government capex (Apr-May previous year)",
+    "metric": "Government capex (first 2 months of previous year)",
     "value": "₹2,21,000 Cr",
-    "period": "Q1 FY26"
+    "period": "April-May FY26"
    },
    {
     "metric": "EBITDA margin",
@@ -41,7 +41,7 @@
     "period": "Q1 FY27"
    },
    {
-    "metric": "Domestic Wires & Cables YoY growth",
+    "metric": "Domestic Wires & Cables business YoY growth",
     "value": "43%",
     "period": "Q1 FY27"
    },
@@ -71,29 +71,29 @@
     "period": "Q1 FY27"
    },
    {
-    "metric": "Bharat Net potential revenue contribution",
-    "value": "₹800 Cr to ₹1,000 Cr",
-    "period": ""
+    "metric": "BSE 500 companies ex-BFSI capex commitment",
+    "value": "₹11,60,000 Cr",
+    "period": "Next 12 to 18 months"
    },
    {
-    "metric": "RDSS initial order book execution value",
+    "metric": "RDSS order book execution start",
     "value": "₹3,250 Cr",
-    "period": ""
+    "period": "Initial"
    },
    {
-    "metric": "Data centre demand per megawatt",
-    "value": "₹3.5 Cr",
+    "metric": "Data centre wire and cable demand factor",
+    "value": "₹3.5 Cr per 1 megawatt",
     "period": ""
    }
   ],
   "segments": [
    {
     "name": "Wires & Cables",
-    "comment": "Registered 39% YoY growth, with domestic business growing 43%. Wires outpaced cables. EBIT margin stood at 13.3%."
+    "comment": "Registered 39% YoY growth; domestic business grew 43% YoY with low to mid-single-digit volume growth on a strong base. Wires outpaced cables."
    },
    {
     "name": "FMEG",
-    "comment": "Delivered 71% YoY growth, marking the tenth consecutive quarter of outperforming industry growth rates. Solar was the primary growth engine. EBIT margins were 8%."
+    "comment": "Delivered 71% YoY growth, marking the tenth consecutive quarter of outperforming industry growth. Solar business is the primary growth engine, more than doubling YoY."
    },
    {
     "name": "EPC",
@@ -106,42 +106,41 @@
     "target": "11% to 13%"
    },
    {
-    "item": "FMEG EBITDA margin by FY 2030 (Project Spring)",
-    "target": "8% to 10%"
-   },
-   {
-    "item": "FMEG growth target",
+    "item": "FMEG revenue growth",
     "target": "1.5x to 2x of industry growth"
    },
    {
-    "item": "Overall top-line export share by 2030",
-    "target": "North of 10%"
+    "item": "FMEG EBITDA margins (Project Spring by FY2030)",
+    "target": "8% to 10%"
    },
    {
-    "item": "General volume/value growth strategy",
-    "target": "1.5x of market growth"
+    "item": "EPC operating margins",
+    "target": "High single-digit range"
+   },
+   {
+    "item": "Overall top line export contribution by 2030",
+    "target": "North of 10%"
    }
   ],
   "launches": [],
   "exits": [],
-  "capex": "Capital expenditure during the quarter amounted to ₹320 Cr.",
-  "orderBook": "",
-  "demand": "Robust market demand supported by government capex, real estate sector, formalization trends, and emerging areas like data centres, defence, and EV charging infrastructure.",
-  "margins": "EBITDA margins stood at 13.8% (up 70 bps sequentially). Wires & Cables EBIT margin at 13.3%, FMEG EBIT margin at 8%, and EPC margin at 11%.",
+  "capex": "₹320 Cr in Q1 FY27",
+  "orderBook": "Maintains a healthy order book across segments, including a sizable order book from U.S., Europe, and Latin America.",
+  "demand": "Robust market demand supported by government capex, real estate sector, formalization trends, and private capex in metals, semiconductors, manufacturing, and renewables.",
+  "margins": "Improved sequentially with EBITDA margins at 13.8% in Q1 FY27, aided by favourable business mix, premium product mix, and operational excellence.",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [
    "Geopolitical tensions and global risk aversion impacting foreign portfolio flows",
-   "Potential trade barriers",
-   "Potential delays in T&D capex impacting volume growth"
+   "Potential delays in T&D capex",
+   "Trade barriers affecting exports"
   ],
   "themes": [
-   "Capacity expansion",
+   "Project Spring",
    "Export growth",
-   "Project Spring execution",
-   "FMEG outperformance"
+   "Infrastructure and renewable energy capex"
   ]
  }
 }

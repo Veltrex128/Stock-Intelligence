@@ -1,17 +1,17 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106700036",
  "kind": "presentation",
  "q": "Q1 FY27",
  "filed": "2026-07-16",
  "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16072026140747_EarningsPresentation16july2026.pdf",
  "note": {
-  "summary": "Polycab India Limited reported robust consolidated revenue of ₹8,210 Cr in Q1 FY27, up 39% YoY, driven by strong performance across its Wires & Cables and FMEG segments. EBITDA grew by 32% YoY to ₹1,136 Cr, while PAT increased by 33% YoY to ₹797 Cr with a PAT margin of 9.7%.",
-  "business": "Manufacture and sale of Wires & Cables, Fast Moving Electrical Goods (FMEG), and execution of EPC projects.",
+  "summary": "Polycab India Limited reported robust consolidated revenue of ₹8,210 Cr in Q1 FY27, up 39% YoY, driven by strong momentum in its Wires & Cables and FMEG segments. EBITDA grew 32% YoY to ₹1,136 Cr with a margin of 13.8%, while PAT increased 33% YoY to ₹797 Cr.",
+  "business": "Manufacture and sale of wires, cables, fast moving electrical goods (FMEG), and execution of engineering, procurement, and construction (EPC) projects.",
   "plants": "",
   "numbers": [
    {
-    "metric": "Revenue from Operations",
+    "metric": "Consolidated Revenue",
     "value": "₹8,210 Cr",
     "period": "Q1 FY27"
    },
@@ -44,46 +44,52 @@
     "metric": "Capex Spends",
     "value": "₹317 Cr",
     "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Cash Position",
+    "value": "₹3,990 Cr",
+    "period": "Jun-26"
    }
   ],
   "segments": [
    {
     "name": "Wires & Cables",
-    "comment": "Domestic W&C business grew 39% YoY supported by resilient demand, Project Spring execution, and higher commodity prices. International business saw a 13% YoY degrowth."
+    "comment": "Domestic business grew 39% YoY supported by resilient demand, Project Spring execution, and higher commodity prices. International business degrew 13% YoY."
    },
    {
     "name": "FMEG",
-    "comment": "Delivered 71% YoY growth with highest-ever quarterly revenue of ₹761 Cr. Solar products grew over 2x YoY. On track to reach EBITDA margins of 8-10% by FY30 under Project Spring."
+    "comment": "Delivered 71% YoY growth, attaining highest-ever quarterly revenue of ₹761 Cr. Solar products grew over 2x YoY."
    },
    {
     "name": "EPC",
-    "comment": "Revenue declined 11% YoY due to project execution cycle timing, while EBIT margin improved by ~330 bps YoY to 11.0%."
+    "comment": "Revenue declined 11% YoY in line with the timing of the project execution cycle; EBIT margin improved to 11.0%."
    }
   ],
   "guidance": [
    {
-    "item": "FMEG EBITDA margin target under Project Spring",
-    "target": "8-10% by FY30"
+    "item": "FMEG EBITDA margins",
+    "target": "8–10% by FY30 under Project Spring"
    },
    {
-    "item": "EPC annual sustainable operating margin",
+    "item": "EPC Annual sustainable operating margin",
     "target": "High single digit over mid-to-long term"
    }
   ],
-  "launches": [],
+  "launches": [
+   "Solar products expansion"
+  ],
   "exits": [],
   "capex": "₹317 Cr in Q1 FY27",
   "orderBook": "",
-  "demand": "Resilient domestic demand supporting sustained expansion across W&C and FMEG.",
-  "margins": "Consolidated EBITDA margin at 13.8% and PAT margin at 9.7% in Q1 FY27.",
+  "demand": "Resilient domestic demand supporting sustained expansion",
+  "margins": "PAT margin at 9.7%, EBITDA margin at 13.8% in Q1 FY27",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [],
   "themes": [
-   "Project Spring",
-   "Solar Products Growth"
+   "Project Spring"
   ]
  }
 }

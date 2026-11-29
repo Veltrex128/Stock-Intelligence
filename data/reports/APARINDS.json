@@ -1,0 +1,330 @@
+{
+ "symbol": "APARINDS",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990266754,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_04112026181639_SubmissionofTranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026141200_InvestorupdateQ2FY27.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026134745_OutcomeQ2FY27.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30586_APARINDS_2025_2026_A_16931274_25082026144037.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_31072026154353_SubmissionofConcallTranscript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-24",
+   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_24072026131910_Earningscallupdate.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26814_APARINDS_2024_2025_A_09072025183831.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24746_APARINDS_2023_2024_31072024163549.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APARINDS",
+  "name": "APAR Industries Limited",
+  "sector": "Capital Goods · Electrical Equipment",
+  "oneLiner": "Manufacturer of conductors, specialty oils, and power/telecom cables for global energy and infrastructure sectors.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹13,522 Cr",
+    "sub": "Record half-yearly performance"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹787 Cr",
+    "sub": "11.4% margin"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹915 Cr",
+    "sub": "Strong YoY growth"
+   },
+   {
+    "label": "Total Order Book",
+    "value": "₹15,025 Cr",
+    "sub": "Conductors: ₹12,025 Cr; Cables: ₹3,000 Cr"
+   }
+  ],
+  "model": {
+   "summary": "APAR Industries is a diversified manufacturer serving the energy infrastructure sector through three core divisions: Conductors, Specialty Oils, and Cables. The company leverages a premium product mix and strong domestic demand to drive margin expansion, despite facing global logistics and raw material price volatility. It maintains a significant global footprint, acting as a critical supplier for renewable energy, transmission, and data center infrastructure projects.",
+   "howMoney": "Revenue is generated through the sale of high-specification conductors, transformer/specialty oils, and power/telecom cables, with margins driven by premiumization and operational efficiency.",
+   "customers": "Global and domestic utilities, renewable energy developers (wind/solar), automotive OEMs, railways, and data center operators like Meta, Microsoft, and Google.",
+   "moat": "Global leadership position (3rd largest transformer oil manufacturer), high-specification product capabilities, and strong integration into critical energy infrastructure supply chains."
+  },
+  "segments": [
+   {
+    "name": "Conductor",
+    "offerings": "Aluminium and alloy conductors for T&D infrastructure",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Revenue grew 21.1% in Q2 FY27; premium mix at 39.4%."
+   },
+   {
+    "name": "Oil",
+    "offerings": "Transformer oils and specialty lubricants",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Revenue grew 35.6% in Q2 FY27; EBITDA margin improved to 16.4%."
+   },
+   {
+    "name": "Cable",
+    "offerings": "Power and telecommunication cables",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Revenue grew 22.1% in Q2 FY27; domestic revenue grew 71.4% YoY."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Aluminium, Copper, Base Oils, Zinc",
+    "role": "in-house",
+    "players": "Global commodity suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Conductors, Oils, Cables",
+    "role": "in-house",
+    "players": "APAR manufacturing plants (e.g., Hamriyah)"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Global distribution",
+    "role": "partner",
+    "players": "Third-party logistics providers"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Infrastructure projects",
+    "role": "not present",
+    "players": "Utilities, Data Centers, Railways"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global metal and oil commodity markets"
+   ],
+   "customers": [
+    "Meta",
+    "Microsoft",
+    "Google",
+    "Power sector utilities",
+    "Automotive OEMs"
+   ],
+   "competitors": [
+    {
+     "name": "Power cable manufacturers",
+     "note": "General industry competition"
+    }
+   ],
+   "partners": [
+    "Ampoil Apar Lubricants Private Limited",
+    "Clean Max Rudra Private Limited"
+   ],
+   "regulators": [
+    "Ministry of Power (India)",
+    "International trade bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Margin expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Data center growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Logistics constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 16153.0,
+    "ebitda": 1632.0,
+    "pat": 825.0,
+    "ebitdaMargin": 10.1,
+    "highlights": [
+     "Record revenue achieved",
+     "Strong volume growth in conductors",
+     "Focus on renewable energy transition"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 18581.0,
+    "ebitda": 1681.0,
+    "pat": 821.0,
+    "ebitdaMargin": 9.0,
+    "highlights": [
+     "Robust growth in renewable energy sector",
+     "Strategic market diversification",
+     "Capacity expansion"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 22902.0,
+    "ebitda": 2067.0,
+    "pat": 977.0,
+    "ebitdaMargin": 9.0,
+    "highlights": [
+     "Record revenues",
+     "Strong operational performance despite geopolitical headwinds",
+     "Grid modernization focus"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Volume-led growth",
+    "to": "Premiumization and margin expansion",
+    "why": "Focus on high-margin product mix and operational discipline to offset raw material volatility"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Employees Stock Appreciation Rights Plan 2024 (ESAR)",
+    "detail": "Incentive scheme for employees"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Specialty Oil Division",
+    "why": "Significant EBITDA margin improvement to 16.4% in Q2 FY27"
+   },
+   {
+    "item": "Domestic Cable Business",
+    "why": "Strong demand growth (71.4% YoY in Q2 FY27)"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Conductor Export Volumes",
+    "why": "Impacted by metal price volatility, freight costs, and supply chain disruptions"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Margin expansion",
+    "said": "Focus on premium product mix and operational efficiency",
+    "status": "recurring"
+   },
+   {
+    "theme": "Data center growth",
+    "said": "Strong demand for copper products related to data centers",
+    "status": "new"
+   },
+   {
+    "theme": "Supply chain resilience",
+    "said": "Managing logistics constraints and port closures",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "10% to 12%",
+    "delivery": "met"
+   },
+   {
+    "item": "Revenue Growth",
+    "target": "25% year-on-year",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹300 Cr to ₹400 Cr annually",
+   "balanceSheet": "Robust order book of ₹15,025 Cr (Conductor + Cable)",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "EBITDA per metric ton (Conductor)",
+    "why": "Key indicator of premiumization success"
+   },
+   {
+    "metric": "Export volume trends",
+    "why": "Sensitivity to geopolitical conflicts and US tariffs"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Raw material price volatility (Copper, Aluminum, Base Oils)",
+    "sev": "high"
+   },
+   {
+    "risk": "Geopolitical conflicts impacting logistics/ports",
+    "sev": "high"
+   },
+   {
+    "risk": "Section 232 tariffs in the US",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong structural demand for transmission infrastructure and data centers, combined with successful premiumization strategy, positions APAR for sustained margin expansion.",
+  "bear": "High sensitivity to global geopolitical instability, raw material price spikes, and potential export volume declines could compress margins and revenue growth.",
+  "basis": "Built by an AI model from 8 filings including annual reports, transcripts, and press releases.",
+  "confidence": "high"
+ }
+}

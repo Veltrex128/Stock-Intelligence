@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24746_APARINDS_2023_2024_31072024163549.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24746_APARINDS_2023_2024_31072024163549.pdf",
+ "note": {
+  "summary": "APAR Industries is a leading manufacturer of conductors, specialty oils, and cables, serving global infrastructure needs. The company achieved record consolidated revenue of ₹16,153 Cr and a PAT of ₹825 Cr in FY24, driven by strong volume growth and premium product offerings.",
+  "business": "APAR Industries manufactures conductors, specialty oils, lubricants, and cables. It is the 3rd largest global manufacturer of transformer oils and the 10th largest lubricant marketer in India.",
+  "plants": "The company operates multiple manufacturing facilities for conductors, specialty oils, and cables, focusing on de-bottlenecking and capacity enhancement.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹16,153 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹14,295 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹825 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹639 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductors",
+    "comment": "47.66% of revenue; focus on technologically advanced conductors for renewable energy."
+   },
+   {
+    "name": "Speciality Oils and Lubricants",
+    "comment": "28.71% of revenue; 3rd largest global transformer oil manufacturer."
+   },
+   {
+    "name": "Cables",
+    "comment": "22.90% of revenue; growth driven by renewable energy, railways, and telecom."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Global GDP growth",
+    "target": "Slightly above 3% for the next two years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹330.67 Cr in FY24, focused on de-bottlenecking, capacity/capability enhancement, and R&D.",
+  "orderBook": "₹6,885 Cr",
+  "demand": "Driven by global shift to renewable energy, infrastructure expansion in generation, transmission & distribution, and railway/telecom projects.",
+  "margins": "Sustained healthy margins across all divisions.",
+  "customers": [
+   "Global generation, transmission & distribution infrastructure companies",
+   "Railways",
+   "Telecom companies"
+  ],
+  "competitors": [
+   "Power cable manufacturers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price volatility (Aluminium, Copper, Zinc, Oil)",
+   "Slowdown in US market affecting exports",
+   "Global economic growth fluctuations"
+  ],
+  "themes": [
+   "Premiumisation",
+   "Renewable energy transition",
+   "Export-led growth"
+  ]
+ }
+}

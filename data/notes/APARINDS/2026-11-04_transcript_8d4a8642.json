@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "seq:106845177",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_04112026181639_SubmissionofTranscript.pdf",
+ "note": {
+  "summary": "APAR Industries reported strong H1 FY27 performance with record revenue and profit, driven by margin improvements across all divisions despite volume challenges. The company is managing raw material inflation and logistics constraints while maintaining a robust order book for future execution.",
+  "business": "Manufacturer of conductors, transformer and specialty oils, and power/telecom cables.",
+  "plants": "Hamriyah plant (oil division), with overall capacity utilization exceeding 90%.",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹13,522 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹915 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹787 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductor",
+    "comment": "Revenue grew 21.1% in Q2; volume dipped 9.2% but EBITDA per metric ton improved to ₹48,241."
+   },
+   {
+    "name": "Oil",
+    "comment": "Revenue grew 35.6% in Q2; EBITDA grew 185% to ₹299 Cr despite volume decline."
+   },
+   {
+    "name": "Cable",
+    "comment": "Revenue grew 22.1% in Q2; EBITDA margin improved to 11%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "10% to 12%"
+   },
+   {
+    "item": "Revenue Growth",
+    "target": "25% year-on-year"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹300 Cr to ₹400 Cr annually",
+  "orderBook": "₹12,025 Cr (Conductor) and ₹3,000 Cr (Cable)",
+  "demand": "Structural demand drivers remain intact; strong demand for data center-related copper products.",
+  "margins": "EBITDA margins improved to 11.4% in Q2 FY27 from 8.7% in Q2 FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle East conflict impacting logistics",
+   "Raw material price volatility (copper, aluminum, base oils)",
+   "DDP revenue recognition delays"
+  ],
+  "themes": [
+   "Margin expansion",
+   "Operational discipline",
+   "Capacity expansion",
+   "Data center growth"
+  ]
+ }
+}

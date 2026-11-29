@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "seq:106834070",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026134745_OutcomeQ2FY27.pdf",
+ "note": {
+  "summary": "APAR Industries reported its highest-ever half-yearly revenue and profits for H1 FY27, with Q2 revenue growing 21.3% YoY to ₹6,931 Cr. The company achieved a 77.8% YoY growth in PAT for the quarter, driven by strong domestic demand across its conductor, oil, and cable segments.",
+  "business": "APAR Industries is a manufacturer of aluminium and alloy conductors, transformer and speciality oils, and speciality and renewable cables.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹6,931 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹787 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹447 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹13,522 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹915 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductors",
+    "comment": "Revenue ₹3,753 Cr, up 21.1% YoY; premium mix at 39.4%."
+   },
+   {
+    "name": "Transformer and speciality oils",
+    "comment": "Revenue ₹1,819 Cr, up 35.6% YoY."
+   },
+   {
+    "name": "Power / Telecom cables",
+    "comment": "Revenue ₹1,875 Cr, up 22.1% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹12,025 Cr",
+  "demand": "Strong domestic demand with domestic revenue up 34.3% YoY in Q2 FY27.",
+  "margins": "EBITDA margin at 11.4% in Q2 FY27 (up 270 bps YoY); PAT margin at 6.5% (up 210 bps YoY).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Ampoil Apar Lubricants Private Limited",
+   "Clean Max Rudra Private Limited"
+  ],
+  "risks": [],
+  "themes": [
+   "Highest ever half yearly revenue and profits",
+   "Strong domestic growth",
+   "Export revenue decline in cables"
+  ]
+ }
+}

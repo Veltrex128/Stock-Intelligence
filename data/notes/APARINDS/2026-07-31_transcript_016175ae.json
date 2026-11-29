@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106719172",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_31072026154353_SubmissionofConcallTranscript.pdf",
+ "note": {
+  "summary": "APAR Industries reported a strong Q1 FY27 with consolidated revenue growth of 29.1% to ₹6,591 Cr and a significant EBITDA increase of 62.7% to ₹814 Cr. The company navigated supply chain disruptions in its oil division and leveraged a premium product mix across its conductor and cable segments to achieve record performance.",
+  "business": "APAR Industries manufactures conductors, transformer and specialty oils, and power/telecom cables.",
+  "plants": "Hamriyah port facility (UAE) mentioned; capacity utilization ranges between 80% to 90% across divisions.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹6,591 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹814 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹467 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Conductor Division Revenue",
+    "value": "₹3,338 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Oil Division Revenue",
+    "value": "₹1,701 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cable Division Revenue",
+    "value": "₹1,838 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductor",
+    "comment": "Revenue grew 19.9%; EBITDA per ton increased to ₹53,418."
+   },
+   {
+    "name": "Oil",
+    "comment": "Revenue grew 34.7%; volumes impacted by UAE port closure; EBITDA per kL increased to ₹25,482."
+   },
+   {
+    "name": "Cable",
+    "comment": "Revenue grew 29.5%; EBITDA margin at 10.6%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cable Division EBITDA Margin",
+    "target": "10% to 11%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "The company is actively building capacity to support growth.",
+  "orderBook": "₹10,190 Cr",
+  "demand": "Fundamental demand remains stable; customers in the oil division postponed purchases to run down inventory due to supply chain disruptions.",
+  "margins": "EBITDA margin improved to 12.4% from 9.8% a year ago, driven by higher sales realization and premium product mix.",
+  "customers": [
+   "Meta",
+   "Microsoft",
+   "Google"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical conflicts affecting supply chains",
+   "Port closures",
+   "Section 232 tariffs (50% duty on aluminum/conductors in the U.S.)",
+   "Crude oil price volatility"
+  ],
+  "themes": [
+   "Premiumization",
+   "Export growth",
+   "Supply chain resilience"
+  ]
+ }
+}

@@ -1886,6 +1886,43 @@
   "file": "ANURAS"
  },
  {
+  "symbol": "APARINDS",
+  "industry": "Capital Goods",
+  "name": "APAR Industries Limited",
+  "oneLiner": "Manufacturer of conductors, specialty oils, and power/telecom cables for global energy and infrastructure sectors.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Margin expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Data center growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw material volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Logistics constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational discipline",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795990266754,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "APARINDS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

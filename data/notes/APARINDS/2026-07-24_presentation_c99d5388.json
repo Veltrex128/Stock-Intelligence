@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "seq:106709539",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-24",
+ "url": "https://nsearchives.nseindia.in/corporate/APARINDS_24072026131910_Earningscallupdate.pdf",
+ "note": {
+  "summary": "APAR Industries reported a strong Q1 FY27 with consolidated revenue of ₹6,591 Cr, a 29.1% increase YoY, and a significant PAT growth of 77.7% to ₹467 Cr. The company's performance was driven by robust growth in the Oil and Cable divisions, despite volume challenges in the Conductor division due to metal price volatility and supply chain disruptions at the UAE facility.",
+  "business": "APAR Industries is a diversified company operating in the electrical and metallurgical sectors, primarily manufacturing conductors, specialty oils, and cables.",
+  "plants": "UAE facility (Hamriyah port)",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹6,591 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹814 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹467 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductor Division",
+    "comment": "Revenue of ₹3,338 Cr; volume impacted by surge in metal prices."
+   },
+   {
+    "name": "Oil Division",
+    "comment": "Revenue of ₹1,701 Cr; EBITDA margin improved to 19.3%."
+   },
+   {
+    "name": "Cable Division",
+    "comment": "Revenue of ₹1,838 Cr; domestic revenue grew 59.9% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Global transmission capex mentioned as a driver for new orders",
+  "orderBook": "Conductor: ₹10,190 Cr; Cable: ₹1,925 Cr",
+  "demand": "Strong global demand for transmission infrastructure; domestic demand for cables remains robust.",
+  "margins": "Consolidated EBITDA margin at 12.4%; Oil division EBITDA margin at 19.3%; Cable division EBITDA margin at 10.6%.",
+  "customers": [
+   "Two major overseas electric utility companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Middle East crisis",
+   "Closure of Hamriyah port",
+   "Metal price volatility",
+   "Supply chain disruptions"
+  ],
+  "themes": [
+   "Transmission infrastructure",
+   "Export-led growth",
+   "Premium product mix"
+  ]
+ }
+}

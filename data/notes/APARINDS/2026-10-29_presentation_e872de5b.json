@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106834100",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/APARINDS_29102026141200_InvestorupdateQ2FY27.pdf",
+ "note": {
+  "summary": "APAR Industries reported strong financial growth for Q2 FY27, with consolidated revenue reaching ₹6,931 Cr and net profit rising 77.8% YoY to ₹447 Cr. The company's performance was driven by significant growth in domestic revenue across its segments, despite challenges in export volumes and specific international markets like the US.",
+  "business": "APAR Industries is a capital goods company operating in three primary segments: Conductors, Oil, and Cables.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹6,931 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹787 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹447 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Conductor Division Revenue",
+    "value": "₹3,753 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Oil Division Revenue",
+    "value": "₹1,819 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cable Division Revenue",
+    "value": "₹1,875 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductor Division",
+    "comment": "Revenue grew 21.1% YoY to ₹3,753 Cr; volume declined 9.2% due to sales clearances and higher metal/freight costs."
+   },
+   {
+    "name": "Oil Division",
+    "comment": "Revenue grew 35.6% YoY to ₹1,819 Cr; EBITDA margin improved significantly to 16.4%."
+   },
+   {
+    "name": "Cable Division",
+    "comment": "Revenue grew 22.1% YoY to ₹1,875 Cr, driven by higher realizations; domestic revenue grew 71.4% YoY."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "₹12,025 Cr",
+  "demand": "Lower demand in Conductor division due to increased metal prices and freight rates.",
+  "margins": "Consolidated EBITDA margin at 11.4% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Increased metal prices",
+   "Increased freight rates",
+   "Forex volatility",
+   "Declining export volumes in certain segments"
+  ],
+  "themes": [
+   "Domestic growth",
+   "Export mix shift",
+   "Higher realizations"
+  ]
+ }
+}

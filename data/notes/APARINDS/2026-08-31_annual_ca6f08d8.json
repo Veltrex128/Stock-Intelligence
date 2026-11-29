@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30586_APARINDS_2025_2026_A_16931274_25082026144037.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30586_APARINDS_2025_2026_A_16931274_25082026144037.pdf",
+ "note": {
+  "summary": "Apar Industries Limited is a leading manufacturer in the electrical and power infrastructure sector, specializing in conductors, specialty oils, and cable solutions. The company reported robust growth in FY26, achieving record revenues and maintaining strong operational performance despite global geopolitical headwinds.",
+  "business": "Apar Industries Limited operates in the capital goods sector, manufacturing conductors, specialty oils (transformer oils and lubricants), and a wide range of power and telecommunication cables.",
+  "plants": "The company operates multiple manufacturing facilities for conductors, specialty oils, and cables, though specific plant locations and individual capacities are not detailed in the provided text.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹22,902 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹18,581 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,067 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,681 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹977 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹821 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductors",
+    "comment": "Leading segment providing T&D infrastructure components; revenue ₹12,712 Cr."
+   },
+   {
+    "name": "Speciality Oils",
+    "comment": "3rd largest global manufacturer of transformer oil and 10th largest lubricant manufacturer in India; revenue ₹5,373 Cr."
+   },
+   {
+    "name": "Cable Solutions",
+    "comment": "High-specification technology partner for solar, wind, EV harness, railway, and defence sectors; revenue ₹6,220 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Employees Stock Appreciation Rights Plan 2024 (ESAR)"
+  ],
+  "exits": [],
+  "capex": "₹737 Cr",
+  "orderBook": "",
+  "demand": "Strong domestic demand for conductors and growth in OEM business for automotive and industrial lubricants.",
+  "margins": "EBITDA margin 9.0%; PAT margin 4.3%",
+  "customers": [
+   "OEMs (Automotive)",
+   "Power sector utilities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical landscape",
+   "Global shifts",
+   "Inventory management by customers"
+  ],
+  "themes": [
+   "Grid modernization",
+   "Renewable energy",
+   "Digital future",
+   "Sustainability"
+  ]
+ }
+}

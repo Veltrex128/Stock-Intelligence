@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26814_APARINDS_2024_2025_A_09072025183831.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26814_APARINDS_2024_2025_A_09072025183831.pdf",
+ "note": {
+  "summary": "APAR Industries is a global leader in energy infrastructure, specializing in conductors, cables, and specialty oils. The company delivered robust growth in FY25, driven by strong demand in the renewable energy sector and infrastructure development, while maintaining a focus on strategic market diversification.",
+  "business": "APAR Industries manufactures and supplies conductors, power and telecommunication cables, and specialty oils (transformer oils, lubricants) for the energy and infrastructure sectors.",
+  "plants": "The company operates multiple manufacturing facilities for conductors, cables, and specialty oils, with significant capacity expansion to meet global demand.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹18,581 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹16,153 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,681 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,632 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹821 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹825 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Conductors",
+    "comment": "Revenue of ₹9,582 Cr; primary focus on transmission and distribution infrastructure."
+   },
+   {
+    "name": "Cables",
+    "comment": "Revenue of ₹4,945 Cr; includes power and telecom cables."
+   },
+   {
+    "name": "Speciality Oils",
+    "comment": "Revenue of ₹5,087 Cr; includes transformer oils and automotive lubricants."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Transformer oil business",
+    "target": "Grow in tandem with growth in T&D space"
+   },
+   {
+    "item": "Cable business",
+    "target": "Amplify performance on back of strong demand from domestic and US markets"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹510 Cr",
+  "orderBook": "₹7,163 Cr",
+  "demand": "Strong demand from renewable energy (wind, solar, nuclear), infrastructure development, and T&D expansion.",
+  "margins": "EBITDA margin at 9.0% for FY25.",
+  "customers": [
+   "Major HVDC projects in India"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Headwinds leading to lower export mix",
+   "Fluctuations in raw material costs",
+   "Geopolitical impacts on global supply chains"
+  ],
+  "themes": [
+   "Energy Transition",
+   "Renewable Energy",
+   "Infrastructure Development",
+   "Global Market Diversification"
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf",
+ "note": {
+  "summary": "Adani Power Limited and its subsidiaries are engaged in the development and operation of power generation plants, trading, and related activities. During FY24, the company recorded consolidated revenue from operations of ₹50,351.25 Cr and a profit after tax of ₹20,828.79 Cr, supported by higher power demand, increased merchant and PPA sale volumes, improved tariff realization, and lower fuel prices.",
+  "business": "Development and operations of power generation plants, related activities, trading, and investments.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹50,351.25 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹38,773.30 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹20,828.79 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹10,726.64 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹28,111 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹14,312 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power generation and related activities",
+    "comment": "Development and operations of power generation plants and related activities"
+   },
+   {
+    "name": "Trading, investment and other activities",
+    "comment": "Trading and investment activities"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "High growth in power demand observed in economically leading states such as Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh, and Karnataka.",
+  "margins": "EBITDA margin improved to 47% of Total Revenues in FY24 from 33% in FY23; PAT margin was 35% in FY24 compared to 25% in FY23.",
+  "customers": [
+   "DISCOMs of states like Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh, and Karnataka"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk",
+   "Credit risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Currency risk",
+   "Commodity risk"
+  ],
+  "themes": [
+   "Power Generation",
+   "Long-term PPAs",
+   "Merchant Power"
+  ]
+ }
+}

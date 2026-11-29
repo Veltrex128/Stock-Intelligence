@@ -326,5 +326,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:44:15+00:00"
+ },
+ "ADANIPOWER": {
+  "seen": {
+   "seq:106863349": "2026-11-17_presentation_772e52b8.json",
+   "seq:106837594": "2026-10-30_transcript_cfb83746.json",
+   "seq:106773031": "2026-09-07_presentation_29247ae2.json",
+   "seq:106716246": "2026-07-29_transcript_50b65610.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf": "2026-08-31_annual_6ef6ed53.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf": "2025-08-31_annual_34cf6d9b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf": "2024-08-31_annual_faeb4794.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:45:59+00:00"
  }
 }

@@ -1,0 +1,62 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf",
+ "note": {
+  "summary": "Adani Power Limited is engaged in power generation and related activities in India. The company reported standalone revenue from operations of ₹49,710.76 Cr for FY25 compared to ₹46,456.50 Cr for FY24. Profit after tax on a standalone basis stood at ₹11,559.85 Cr for FY25 and ₹19,631.95 Cr for FY24.",
+  "business": "Development and operations of power generation plants including related activities and trading, investment and other activities",
+  "plants": "Current operating capacity, planned growth, and target capacity include assets such as Bitta Kutch Gujarat 40 MWp solar power plant, Dahanu Thermal Power Station (500 MW), and Moxie Power Generation Ltd (1,200 MW, 49% stake). Total target capacity includes 30,670 MW across various assets.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹49,710.76 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹46,456.50 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹11,559.85 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹19,631.95 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power generation and related activities",
+    "comment": "Core business activity involving development and operations of power plants"
+   },
+   {
+    "name": "Trading, investment and other activities",
+    "comment": "Secondary segment covering trading and investments"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Peak power demand is projected to grow, with an aggregate capacity of 930 GW required by 2031-32.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Thermal Capacity",
+   "Base Load Power",
+   "Renewable Integration"
+  ]
+ }
+}

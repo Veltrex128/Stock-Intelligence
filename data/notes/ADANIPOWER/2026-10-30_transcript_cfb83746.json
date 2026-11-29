@@ -1,0 +1,134 @@
+{
+ "v": 3,
+ "key": "seq:106837594",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-30",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_30102026221154_APLearningscalltranscript30102026.pdf",
+ "note": {
+  "summary": "Adani Power reported a blockbuster Q2 FY27 with a 28.5% increase in total continuing revenue to ₹17,528 Cr and a consolidated profit after tax of ₹7,019 Cr. Strong power demand driven by economic momentum and a weak monsoon boosted plant load factors (PLF) to 70.1%.",
+  "business": "Power generation and sale",
+  "plants": "Mutiara or Tuticorin power plant (capacity: 2 units of 600 MW each)",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Power Sales",
+    "value": "26.4 billion units",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Continuing Revenue from Operations",
+    "value": "₹17,014 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Total Continuing Revenue",
+    "value": "₹17,528 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Total Continuing Revenue",
+    "value": "₹35,464 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Reported Revenue",
+    "value": "₹19,951 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Reported Revenue",
+    "value": "₹39,273 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Continuing EBITDA",
+    "value": "₹6,321 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Continuing EBITDA",
+    "value": "₹13,304 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Reported EBITDA",
+    "value": "₹8,743 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Consolidated Profit After Tax",
+    "value": "₹7,019 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit After Tax",
+    "value": "nearly ₹12,000 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Fuel Cost",
+    "value": "₹10,229 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Fuel Cost",
+    "value": "₹19,769 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Finance Costs",
+    "value": "₹760 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Finance Costs",
+    "value": "₹1,662 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total Debt",
+    "value": "₹61,860 Cr",
+    "period": "As of Sep 30, 2026"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "approximately ₹45,000 Cr",
+    "period": "As of Sep 30, 2026"
+   },
+   {
+    "metric": "Peak Debt Expected",
+    "value": "around ₹1,00,000 Cr",
+    "period": "FY30 or FY31"
+   }
+  ],
+  "segments": [
+   {
+    "name": "PPA and Merchant",
+    "comment": "Merchant and short-term volume were 43% lower year-on-year due to tying up previously-open capacities under medium-term contracts, while short-term merchant tariffs surged by 33% per unit."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capacity target by 2032",
+    "target": "45 gigawatts (from 18 gigawatts, with 42 GW from new capacity additions and 3 GW from inorganic acquisitions)"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "India's power demand rose 11.5% year-on-year to 502 billion units in Quarter 2 due to lower hydropower output from weak monsoons and economic momentum; peak demand reached 270 gigawatts.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Capacity expansion",
+   "Debt management",
+   "Surging power demand",
+   "Fuel cost inflation"
+  ]
+ }
+}

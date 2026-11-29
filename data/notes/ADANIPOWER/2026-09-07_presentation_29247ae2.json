@@ -1,0 +1,71 @@
+{
+ "v": 3,
+ "key": "seq:106773031",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-09-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_07092026172530_APLInvestorPresentationpublicationUSD07092026.pdf",
+ "note": {
+  "summary": "Adani Power Limited is India's largest private sector thermal IPP portfolio, reporting robust performance in Q1 FY27 with 18,330 MW of operating capacity. The company achieved strong revenue and EBITDA growth, supported by high plant availability and strategic turnarounds of acquired assets like Mahan Energen and Raipur.",
+  "business": "Independent Power Producer (IPP) focused on power generation and supply through thermal power plants.",
+  "plants": "Mundra (4,620 MW), Kawai (1,320 MW + 3,200 MW), Udupi (1,200 MW), Mutiara (1,200 MW), Tiroda (3,300 MW), Butibori (600 MW), Raipur (1,370 MW + 1,600 MW), Korba (600 MW + 2,920 MW), Raigarh (600 MW + 3,200 MW), Godda (1,600 MW), Mirzapur (1,600 MW), Mahan (1,200 MW + 3,200 MW), Dahanu (500 MW), Bitta (40 MWp). Total operating capacity is 18,330 MW, locked-in capacity target 45 GW by FY32.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue",
+    "value": "₹18,903 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Continuing EBITDA",
+    "value": "₹8,371 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 PAT",
+    "value": "₹4,868 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹47,415 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Generation (IPP)",
+    "comment": "Thermal power generation and sale of power through long-term PPAs and merchant routes."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Target Capacity",
+    "target": "45 GW by FY32"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "95%+ PPAs Tied up for locked-in capacity",
+  "margins": "43% EBITDA Margin (Q1 FY27)",
+  "customers": [
+   "DISCOMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "EdgeConnex"
+  ],
+  "risks": [
+   "Commodity Price Risk",
+   "Legal, Regulatory & Tax Risk",
+   "Reputation Risk"
+  ],
+  "themes": [
+   "Operational Excellence",
+   "Asset Turnaround",
+   "ESG"
+  ]
+ }
+}

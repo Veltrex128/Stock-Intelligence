@@ -1,0 +1,103 @@
+{
+ "v": 3,
+ "key": "seq:106716246",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_29072026214437_APLearningscalltranscript29072026.pdf",
+ "note": {
+  "summary": "Adani Power reported its highest-ever quarterly performance for Q1 FY27, driven by a surge in peak power demand to 271 GW and a rise in energy consumption. Total continuing revenue grew by 27% year-on-year to ₹1,7936 Cr, while profit after tax jumped 47% to ₹4,867 Cr.",
+  "business": "Power generation and supply through long-term PPAs and short-term/merchant markets.",
+  "plants": "Churk power plant (180 MW added via acquisition), Butibori, Tuticorin, Raipur, Vidarbha",
+  "numbers": [
+   {
+    "metric": "Total continuing revenue",
+    "value": "₹17,936 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Continuing EBITDA without prior period items",
+    "value": "₹6,983 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,867 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Continuing revenue from operations",
+    "value": "₹17,550 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported total revenue including one-time prior period item",
+    "value": "₹19,322 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹8,369 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total debt outstanding",
+    "value": "₹58,381 Cr",
+    "period": "As of June 30, 2026"
+   },
+   {
+    "metric": "Net debt",
+    "value": "₹47,643 Cr",
+    "period": "As of June 30, 2026"
+   },
+   {
+    "metric": "Expansion CapEx",
+    "value": "₹25,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Expansion CapEx",
+    "value": "₹33,000 Cr",
+    "period": "FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Generation",
+    "comment": "Consolidated power sales volume reached 29 billion units, supported by higher operating capacity and PPA tie-ups."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Portfolio capacity expansion",
+    "target": "45 GW"
+   },
+   {
+    "item": "Net debt-to-EBITDA ratio",
+    "target": "Will not cross 3 times at any point"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹25,000 Cr for FY27, around ₹33,000 Cr for FY28, and more than ₹35,000 Cr thereafter",
+  "orderBook": "",
+  "demand": "Peak demand reached a record high of around 271 GW in May 2026; overall energy consumption rose by 8.4% YoY to 485 billion units in Q1 FY27.",
+  "margins": "Continuing EBITDA grew by 22% to ₹6,983 Cr with strong core profitability despite a 30% increase in fuel cost.",
+  "customers": [
+   "DISCOMs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Seasonality during monsoon months causing power drawdown to go down",
+   "Fluctuations in power offtake by DISCOMs"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Acquisitions",
+   "Strong demand environment",
+   "Robust financial performance"
+  ]
+ }
+}

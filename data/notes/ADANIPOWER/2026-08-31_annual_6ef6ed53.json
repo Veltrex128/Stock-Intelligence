@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf",
+ "note": {
+  "summary": "Adani Power Limited is a leading thermal power producer in India with an operating capacity of 18,150 MW. For FY26, the company reported a consolidated revenue from operations of ₹54,240.52 crore, an EBITDA of ₹23,431 crore, and a profit after tax of ₹12,971 crore.",
+  "business": "Generation and supply of electric power, primarily thermal power, with ongoing capacity expansion projects.",
+  "plants": "Operating capacity of 18,150 MW across assets including Thermal Power Plants at Mundra (Gujarat), Kawai (Rajasthan), Raipur (Chhattisgarh), and Vidarbha Industries Power Limited (VIPL); target capacity of 41,870 MW.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹54,240.52 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹56,203.09 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹23,431 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹24,008 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹12,971 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹12,750 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Generation",
+    "comment": "Generation and sale of thermal power under long-term and short-term PPAs."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Rapid power demand growth and large-scale renewable integration driving the need for baseload capacity, with India expected to require nearly 100 GW of additional coal-based generation capacity by FY 2035.",
+  "margins": "",
+  "customers": [
+   "State discoms"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Moxie Power Generation Ltd."
+  ],
+  "risks": [
+   "Legal, Regulatory and Tax Risks",
+   "Group-level reputation concerns regarding scrutiny over Adani Group governance matters impacting investor sentiment and capital raising"
+  ],
+  "themes": [
+   "Thermal Power",
+   "Capacity Expansion",
+   "Baseload Requirements"
+  ]
+ }
+}

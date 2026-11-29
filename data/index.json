@@ -727,6 +727,43 @@
   "file": "ADANIPORTS"
  },
  {
+  "symbol": "ADANIPOWER",
+  "industry": "Power",
+  "name": "Adani Power Limited",
+  "oneLiner": "India's largest private thermal power producer operating supercritical power plants and supplying reliable base load electricity.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Base Load Power",
+    "kind": "pos"
+   },
+   {
+    "t": "Surging Power Demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Fuel Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Group Governance Risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795981569540,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADANIPOWER"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

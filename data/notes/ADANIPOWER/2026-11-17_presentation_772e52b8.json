@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106863349",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-17",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_17112026105723_APLInvestorPresentationUSD17112026.pdf",
+ "note": {
+  "summary": "Adani Power Limited (APL) is India's largest private base load power company and thermal IPP portfolio, reporting an operating capacity of 18,330 MW and strong financial metrics for Q2 FY27 and H1 FY27. The company emphasizes coal as the critical base load fuel source for India's long-term energy security, grid stability, and affordability amidst rising power demand.",
+  "business": "Independent Power Producer (IPP) focusing on power generation, operating thermal power plants with supercritical and ultra-supercritical technologies, and managing long-term PPAs and merchant power sales.",
+  "plants": "Operating Capacity of 18,330 MW (as of H1 FY27); Capacity under construction of 11,720 MW across 13 projects by FY32; Locked-in Capacity of 23,720 MW with 60%+ Supercritical / Ultra-Supercritical Operating Capacity.",
+  "numbers": [
+   {
+    "metric": "Operating Capacity",
+    "value": "18,330 MW",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "$4,031 Mn",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "$1,799 Mn",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "44%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "$1,250 Mn",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "$4,820 Mn",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Cash and Cash Equivalents",
+    "value": "$1,676 Mn",
+    "period": "As of Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Independent Power Producer (IPP)",
+    "comment": "Generation and sale of power through long-term Power Purchase Agreements (PPAs) and merchant sales."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Rising power demand driven by economic growth, with coal acting as the backbone for stable, large-scale supply amid renewable variability.",
+  "margins": "EBITDA margin of 44% for H1 FY27.",
+  "customers": [
+   "Uttarakhand Power Corporation Ltd."
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Commodity price risk",
+   "Legal, Regulatory & Tax Risk",
+   "Reputation risk",
+   "IT & Data Security risk"
+  ],
+  "themes": [
+   "Energy Security",
+   "Base Load Power",
+   "Coal Infrastructure",
+   "ESG and Governance"
+  ]
+ }
+}

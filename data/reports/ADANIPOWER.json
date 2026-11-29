@@ -1,0 +1,326 @@
+{
+ "symbol": "ADANIPOWER",
+ "industry": "Power",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795981569540,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-17",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_17112026105723_APLInvestorPresentationUSD17112026.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-30",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_30102026221154_APLearningscalltranscript30102026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_07092026172530_APLInvestorPresentationpublicationUSD07092026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29298_ADANIPOWER_2025_2026_A_16975380_29052026213520.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIPOWER_29072026214437_APLearningscalltranscript29072026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26476_ADANIPOWER_2024_2025_A_31052025191523.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24072_ADANIPOWER_2023_2024_0206202413137.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ADANIPOWER",
+  "name": "Adani Power Limited",
+  "sector": "Utilities · Power Generation",
+  "oneLiner": "India's largest private thermal power producer operating supercritical power plants and supplying reliable base load electricity.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Operating Capacity",
+    "value": "18,330 MW",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Continuing Revenue",
+    "value": "₹17,528 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹7,019 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "44%",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Net Debt",
+    "value": "₹45,000 Cr",
+    "sub": "As of Sep 30, 2026"
+   }
+  ],
+  "model": {
+   "summary": "Adani Power operates as an Independent Power Producer (IPP) generating and selling base load electricity through thermal power plants. It capitalizes on surging national power demand via long-term Power Purchase Agreements (PPAs) and merchant sales. Growth is driven by strategic capacity additions, operational excellence, and asset turnarounds.",
+   "howMoney": "Generates revenue by selling electricity produced from thermal (coal-based) power plants through long-term PPAs and short-term/merchant power markets.",
+   "customers": "State distribution companies (DISCOMs) such as Uttarakhand Power Corporation Ltd. and DISCOMs across Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh, and Karnataka.",
+   "moat": "Scale as India's largest private thermal IPP, extensive supercritical/ultra-supercritical technology footprint, locked-in capacity growth targets, and secure fuel linkages."
+  },
+  "segments": [
+   {
+    "name": "Independent Power Producer (IPP) / Power Generation",
+    "offerings": "Generation and supply of thermal power through long-term PPAs and merchant/short-term sales.",
+    "sharePct": 100,
+    "trend": "up",
+    "note": "Core business driver bolstered by high plant load factors (PLF) of 70.1% in Q2 FY27."
+   },
+   {
+    "name": "Trading, Investment and Other Activities",
+    "offerings": "Secondary operations covering trading, investments, and related activities.",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Minor secondary segment contributing alongside core power generation."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Fuel Sourcing",
+    "what": "Procurement of coal as the critical base load fuel source",
+    "role": "in-house",
+    "players": "Coal suppliers and mining partners"
+   },
+   {
+    "stage": "Power Generation",
+    "what": "Conversion of fuel into electricity using supercritical and ultra-supercritical thermal power plants",
+    "role": "in-house",
+    "players": "Adani Power (Mundra, Kawai, Mahan, Raipur, Tiroda, etc.)"
+   },
+   {
+    "stage": "Transmission & Grid Connection",
+    "what": "Evacuation of generated power through high-voltage transmission networks",
+    "role": "partner",
+    "players": "Central and State Transmission Utilities"
+   },
+   {
+    "stage": "Power Distribution & Offtake",
+    "what": "Offtake of power under long-term PPAs and merchant contracts",
+    "role": "partner",
+    "players": "State DISCOMs (e.g., Uttarakhand Power Corporation Ltd.)"
+   },
+   {
+    "stage": "End Consumer Supply",
+    "what": "Delivery of electricity to retail, commercial, and industrial end-users",
+    "role": "outsourced",
+    "players": "State utilities and electricity distribution licensees"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Coal suppliers and fuel logistics providers"
+   ],
+   "customers": [
+    "Uttarakhand Power Corporation Ltd.",
+    "DISCOMs of Gujarat",
+    "Maharashtra",
+    "Rajasthan",
+    "Haryana",
+    "Madhya Pradesh",
+    "Karnataka"
+   ],
+   "competitors": [
+    {
+     "name": "Other private and public thermal IPPs",
+     "note": "Competing for PPA tenders and merchant market share"
+    }
+   ],
+   "partners": [
+    "EdgeConnex",
+    "Moxie Power Generation Ltd."
+   ],
+   "regulators": [
+    "Central Electricity Regulatory Commission (CERC)",
+    "State Electricity Regulatory Commissions (SERCs)",
+    "Ministry of Power"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Base Load Power",
+    "kind": "pos"
+   },
+   {
+    "t": "Surging Power Demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Fuel Cost Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Debt Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Group Governance Risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 46456.5,
+    "ebitda": 28111.0,
+    "pat": 19632.0,
+    "ebitdaMargin": 60.5,
+    "highlights": [
+     "Achieved consolidated revenue from operations of ₹50,351.25 Cr",
+     "Supported by higher power demand, increased merchant and PPA sale volumes, improved tariff realization, and lower fuel prices",
+     "EBITDA margin improved to 47% of Total Revenues"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 56203.1,
+    "ebitda": 24008.0,
+    "pat": 12750.0,
+    "ebitdaMargin": 42.7,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹56,203.09 Cr compared to ₹54,240.52 Cr reported for FY26 in comparative figures",
+     "Standalone PAT stood at ₹11,559.85 Cr",
+     "Focused on thermal capacity and renewable integration"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 54240.5,
+    "ebitda": 23431.0,
+    "pat": 12971.0,
+    "ebitdaMargin": 43.2,
+    "highlights": [
+     "Reported consolidated revenue from operations of ₹54,240.52 Cr",
+     "EBITDA stood at ₹23,431 Cr and PAT at ₹12,971 Cr",
+     "Operating capacity reached 18,150 MW with active expansion"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Low plant utilization and lower tariff realization",
+    "to": "Higher PLFs, robust medium/long-term PPA tie-ups, and scaling capacity",
+    "why": "Surging domestic power demand driven by economic growth and weak monsoons requiring reliable baseload power"
+   }
+  ],
+  "launched": [],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Mahan Energen and Raipur Assets",
+    "why": "Strategic turnaround and integration of acquired assets contributed significantly to operational performance"
+   },
+   {
+    "item": "Long-term PPA Capacity",
+    "why": "Secured high-tariff medium and long-term contracts which cushioned against merchant market volatility"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Merchant and Short-term Volumes",
+    "why": "Merchant and short-term volumes were 43% lower year-on-year due to proactive tying up of capacities under medium-term contracts"
+   }
+  ],
+  "concalink": null,
+  "concall": [
+   {
+    "theme": "Capacity Expansion",
+    "said": "Targeting 45 GW of total capacity by FY32 through both organic additions and inorganic acquisitions",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt Management",
+    "said": "Net debt-to-EBITDA ratio will not cross 3 times at any point despite massive expansion capex plans",
+    "status": "new"
+   },
+   {
+    "theme": "Fuel Cost Inflation",
+    "said": "Fuel costs remain a critical variable, with quarterly fuel expenses moving upwards alongside high generation volumes",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Portfolio capacity expansion",
+    "target": "45 GW by FY32",
+    "delivery": "pending"
+   },
+   {
+    "item": "Net debt-to-EBITDA ratio",
+    "target": "Will not cross 3 times at any point",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹25,000 Cr for FY27, around ₹33,000 Cr for FY28, and more than ₹35,000 Cr thereafter; peak debt expected around ₹1,00,000 Cr by FY30 or FY31",
+   "balanceSheet": "Total debt stood at ₹61,860 Cr and Net debt at approximately ₹45,000 Cr as of September 30, 2026",
+   "dividends": "",
+   "mna": "Acquisition of smaller plants like Churk power plant (180 MW) and ongoing evaluation of inorganic targets to add 3 GW out of the 45 GW target"
+  },
+  "watch": [
+   {
+    "metric": "Plant Load Factor (PLF)",
+    "why": "Directly impacts generation volumes and revenue realization amid fluctuating power demand"
+   },
+   {
+    "metric": "Fuel Costs",
+    "why": "Changes in coal and freight prices heavily influence operating margins"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Commodity Price Risk",
+    "sev": "high"
+   },
+   {
+    "risk": "Legal, Regulatory and Tax Risks",
+    "sev": "high"
+   },
+   {
+    "risk": "Group-level reputation concerns regarding governance scrutiny",
+    "sev": "med"
+   }
+  ],
+  "bull": "India is experiencing structural power demand growth driven by economic momentum and renewable intermittency, necessitating massive baseload thermal capacity. Adani Power is India's largest private thermal IPP with a clear roadmap to 45 GW by FY32, strong cash generation, and proactive PPA tie-ups.",
+  "bear": "Vulnerability to fuel cost inflation, regulatory and legal headwinds, and group-level reputation scrutiny could increase the cost of capital and constrain aggressive expansion plans requiring ₹1,00,000 Cr in peak debt.",
+  "basis": "This report was built by an AI model from 7 filings including annual reports and quarterly earnings transcripts.",
+  "confidence": "high"
+ }
+}

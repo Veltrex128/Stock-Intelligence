@@ -842,6 +842,43 @@
   "file": "ABCAPITAL"
  },
  {
+  "symbol": "ABFRL",
+  "industry": "Consumer Services",
+  "name": "Aditya Birla Fashion and Retail Limited",
+  "oneLiner": "Aditya Birla Fashion and Retail Limited operates diverse fashion, ethnic wear, luxury retail, and digital-first brands through formats like Pantaloons.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Festive Shift Impact",
+    "kind": "neu"
+   },
+   {
+    "t": "Emerging Business Scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Store Productivity Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Inflation Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "TMRW Loss Reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Retail Network Expansion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795981935256,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ABFRL"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

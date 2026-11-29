@@ -1,0 +1,60 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27917_ABFRL_2024_2025_A_20739377_29082025193019.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27917_ABFRL_2024_2025_A_20739377_29082025193019.pdf",
+ "note": {
+  "summary": "Aditya Birla Fashion and Retail Limited (ABFRL) operates in the consumer services sector, offering lifestyle brands and apparel through a vast retail network. For FY25, the company reported consolidated revenue from operations of ₹7,355 Cr and continues to focus on store rationalization, profitable channel growth, and enhancing store-level productivity.",
+  "business": "Apparel and retail, lifestyle brands, ethnic wear, and designer wear through various subsidiaries and brands like Jaypore, Sabyasachi, House of Masaba, and TCNS.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,355 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,441 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹854 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Lifestyle Brands",
+    "comment": "Posted revenue of ₹6,575 crore"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue and EBITDA Growth",
+    "target": "Consistent double-digit growth in both Revenue and EBITDA over the next five years"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Exited underperforming formats and stores"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Enhanced Profitability",
+   "Strong Revenue Growth",
+   "Store Network Rationalisation"
+  ]
+ }
+}

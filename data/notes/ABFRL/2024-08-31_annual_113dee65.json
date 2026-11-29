@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25201_ABFRL_2023_2024_2708202420358.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25201_ABFRL_2023_2024_2708202420358.pdf",
+ "note": {
+  "summary": "Aditya Birla Fashion and Retail Limited (ABFRL) operates in the fashion and retail industry, offering diverse lifestyle brands, ethnic wear, and youth western wear. For FY24, the standalone operations reported a revenue of ₹12,351.15 Cr and a net loss of ₹(177.73) Cr. The company focuses on expanding its high-growth segments while navigating cost pressures and economic fluctuations.",
+  "business": "Manufacturing, retailing and distribution of branded fashion apparel and accessories across lifestyle brands, youth western wear, ethnic wear, and retail formats.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "period": "FY24",
+    "value": "₹12,351.15 Cr"
+   },
+   {
+    "metric": "Revenue from operations",
+    "period": "FY23",
+    "value": "₹11,736.86 Cr"
+   },
+   {
+    "metric": "EBITDA",
+    "period": "FY24",
+    "value": "₹1,870 Cr"
+   },
+   {
+    "metric": "EBITDA",
+    "period": "FY23",
+    "value": "₹1,705 Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY24",
+    "value": "₹(177.73) Cr"
+   },
+   {
+    "metric": "Profit after tax",
+    "period": "FY23",
+    "value": "₹132.52 Cr"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Madura Fashion & Lifestyle",
+    "comment": "Lifestyle brands achieved highest-ever EBITDA of ₹1,284 Cr with margin expansion."
+   },
+   {
+    "name": "Pantaloons",
+    "comment": "Retail segment monitoring and operations."
+   },
+   {
+    "name": "Ethnic & Others",
+    "comment": "Includes ethnic brands and recent brand additions."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "American Eagle network expansion to 65 stores and over 120 departmental stores",
+   "Reebok full year of operations"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Lifestyle brands EBITDA margin expanded by 300 basis points to reach 19.6%",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Various risks managed via Risk Management Framework in alignment with COSO's enterprise risk management"
+  ],
+  "themes": [
+   "Digital payments and e-commerce growth",
+   "Human capital development and human rights"
+  ]
+ }
+}

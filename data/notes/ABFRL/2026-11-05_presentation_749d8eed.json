@@ -1,0 +1,143 @@
+{
+ "v": 3,
+ "key": "seq:106847949",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/ABFRL_05112026174157_SE.pdf",
+ "note": {
+  "summary": "Aditya Birla Fashion and Retail Limited reported its Q2 and H1 FY27 financial results, highlighting a 2% YoY consolidated revenue growth for Q2 at ₹2,030 Cr, impacted by a festive shift and negative operating leverage. Newer businesses and luxury segments, including Galeries Lafayette and OWND, continued to sustain robust growth momentum.",
+  "business": "Operates in consumer services, fashion, and retail sectors, spanning masstige and value retail (Pantaloons), ethnic brands, luxury retail, and digital-first brands (TMRW).",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹2,030 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹1,982 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹67 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹116 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "-₹376 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "-₹295 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹4,056 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹3,813 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹233 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹286 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "-₹625 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "-₹529 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Pantaloons Segment Revenue",
+    "value": "₹1,140 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Pantaloons Segment Revenue",
+    "value": "₹1,142 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Ethnic Businesses Revenue",
+    "value": "₹517 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Ethnic Businesses Revenue",
+    "value": "₹505 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "TMRW Revenue",
+    "value": "₹244 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "TMRW Revenue",
+    "value": "₹222 Cr",
+    "period": "Q2 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pantaloons Segment",
+    "comment": "Revenue at ₹1,140 Cr in Q2 FY27; format LTL at -7% due to festive shift (Pujo shift to Q3) impacting East markets."
+   },
+   {
+    "name": "Ethnic Businesses",
+    "comment": "Revenue at ₹517 Cr in Q2 FY27, up 2% YoY; ethnic portfolio up 12% vs LY excluding TCNS."
+   },
+   {
+    "name": "TMRW",
+    "comment": "Revenue at ₹244 Cr in Q2 FY27, up 10% YoY with narrowing losses."
+   },
+   {
+    "name": "Others",
+    "comment": "Revenue at ₹158 Cr in Q2 FY27, up 11% YoY, reflecting scale-up of Galeries Lafayette."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Subdued wedding calendar and festive shift impacted established businesses; non-east markets delivered positive LTL growth for Pantaloons.",
+  "margins": "Consolidated EBITDA margin at 3.3% in Q2 FY27 down from 5.9% in Q2 FY26.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Galeries Lafayette"
+  ],
+  "risks": [],
+  "themes": [
+   "Festive shift",
+   "Expansion",
+   "Ethnic portfolio growth",
+   "Loss reduction in TMRW"
+  ]
+ }
+}

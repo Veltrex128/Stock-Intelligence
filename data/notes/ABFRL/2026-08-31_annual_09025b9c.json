@@ -1,0 +1,108 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30116_ABFRL_2025_2026_A_23244327_31072026210408.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30116_ABFRL_2025_2026_A_23244327_31072026210408.pdf",
+ "note": {
+  "summary": "Aditya Birla Fashion and Retail Limited (ABFRL) delivered a strong performance in FY26, marked by double-digit consolidated revenue growth of 11% to reach ₹8,177 Cr, supported by healthy momentum across key business segments including Pantaloons, Ethnic Businesses, TMRW, and Luxury. The company continues to focus on digital expansion, retail footprint enhancement, and margin improvement across its diverse fashion and lifestyle brand portfolio.",
+  "business": "Apparel and fashion retail, operating across masstige and value retail (Pantaloons), ethnic wear, digital-first brands (TMRW), and luxury segments.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹8,177 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹7,355 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹967 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹854 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹(830) Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹(624) Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹5,906.03 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹5,608.90 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹(351.49) Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹(304.03) Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pantaloons Segment",
+    "comment": "Revenue of ₹4,560 Cr in FY26, 4% growth year-on-year; EBITDA margin at 16.2%"
+   },
+   {
+    "name": "Ethnic Businesses",
+    "comment": "Revenue of ₹2,227 Cr, 14% growth year-on-year; includes designer partnerships like Sabyasachi, Tarun Tahiliani (TASVA), Masaba, Shantnu & Nikhil, Jaypore, W, Aurelia, Folkson, Eleven, Wishful"
+   },
+   {
+    "name": "TMRW",
+    "comment": "Digital-first brand portfolio, revenue of ₹872 Cr, 34% growth year-on-year"
+   },
+   {
+    "name": "Luxury",
+    "comment": "Revenue of ₹596 Cr, 15% growth year-on-year, supported by TCMB and launch of Galeries Lafayette"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Galeries Lafayette"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated EBITDA margin at 11.8% in FY26",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sabyasachi",
+   "Tarun Tahiliani",
+   "Masaba",
+   "Shantnu & Nikhil"
+  ],
+  "risks": [],
+  "themes": [
+   "Digital expansion",
+   "Omni-channel distribution",
+   "Retail expansion",
+   "Ethnic platform scaling"
+  ]
+ }
+}

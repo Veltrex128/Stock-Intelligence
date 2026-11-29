@@ -1,0 +1,134 @@
+{
+ "v": 3,
+ "key": "seq:106856536",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-12",
+ "url": "https://nsearchives.nseindia.in/corporate/ABFRL_12112026134628_SE_Transcript_Q2FY27.pdf",
+ "note": {
+  "summary": "ABFRL reported Q2 FY27 revenue of ₹2,030 Cr, registering a 2% Y-o-Y growth, impacted by a festive shift into Q3. EBITDA for the quarter stood at ₹67 Cr, constrained by operating leverage and investments in newer businesses. Management expects a stronger H2 driven by festive and wedding demand, improved operating efficiencies, and working capital release.",
+  "business": "Aditya Birla Fashion and Retail Limited (ABFRL) operates in consumer services, engaging in fashion retail, apparel, ethnic wear, luxury retail, and emerging digital brands through formats like Pantaloons, OWND, Jaypore, TCNS, The Collective, Mono Brands, and Galeries Lafayette.",
+  "plants": "Retail network includes 387 Pantaloons stores and 90 OWND stores.",
+  "numbers": [
+   {
+    "metric": "Q2 consolidated revenue",
+    "value": "₹2,030 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 consolidated EBITDA",
+    "value": "₹67 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated gross cash",
+    "value": "₹1,143 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone gross cash",
+    "value": "₹628 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Ethnic portfolio revenue",
+    "value": "₹517 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Ethnic portfolio growth excluding TCNS",
+    "value": "12%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Luxury portfolio growth",
+    "value": "11%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Luxury portfolio H1 growth",
+    "value": "20%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "TMRW growth",
+    "value": "10%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "OWND growth",
+    "value": "58%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Pantaloons store count",
+    "value": "387",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "OWND store count",
+    "value": "90",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pantaloons",
+    "comment": "Delivered 10% Y-o-Y growth on a festive-adjusted basis (approx 6% including 16 store closures). Post-Ind AS EBITDA margins held near 18%."
+   },
+   {
+    "name": "Ethnic Portfolio",
+    "comment": "Revenue of ₹517 Cr, growing 2% Y-o-Y, and 12% excluding TCNS. Jaypore saw a reduction in losses. TCNS growth lagged with low single-digit same-store growth."
+   },
+   {
+    "name": "Luxury Retail",
+    "comment": "Delivered 20% growth in H1, driven by The Collective, Mono Brands, and Galeries Lafayette."
+   },
+   {
+    "name": "TMRW",
+    "comment": "Grew revenue by 10% (19% including WROGN). Profitability improved Y-o-Y for the fourth consecutive quarter."
+   },
+   {
+    "name": "OWND",
+    "comment": "Recorded 58% Y-o-Y revenue growth supported by newer stores."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Standalone cash balance by end of FY27",
+    "target": "₹350 Cr to ₹400 Cr"
+   },
+   {
+    "item": "Pantaloons post-Ind AS EBITDA margin aspiration over next couple of years",
+    "target": "Past 20% (200-300 bps above current levels)"
+   }
+  ],
+  "launches": [
+   "Newer international brands in luxury retail"
+  ],
+  "exits": [
+   "Selected Pantaloons store locations no longer aligned with network strategy"
+  ],
+  "capex": "₹600 Cr planned investment in FY27",
+  "orderBook": "",
+  "demand": "Festive and wedding-led demand expected to support business momentum in H2",
+  "margins": "Gross margin impacted by about 100 bps due to cost inflation (4%-5%) not fully passed on in Pantaloons. Post-Ind AS EBITDA margins for Pantaloons consistent around 18%.",
+  "customers": [
+   "Very important clients (VICs) in Galeries Lafayette",
+   "Luxury consumers from across India"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Calendar shifts in festive season impacting quarterly operating leverage",
+   "Cost inflation impacting gross margins"
+  ],
+  "themes": [
+   "Festive shift",
+   "Emerging business scaling",
+   "Store productivity",
+   "Profitable growth"
+  ]
+ }
+}

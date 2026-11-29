@@ -1,0 +1,139 @@
+{
+ "v": 3,
+ "key": "seq:106733256",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-08",
+ "url": "https://nsearchives.nseindia.in/corporate/ABFRL_08082026164413_SE.pdf",
+ "note": {
+  "summary": "Aditya Birla Fashion and Retail Limited (ABFRL) reported its Q1 FY27 results, highlighting an 11% YoY growth in consolidated revenue to ₹2,026 Cr while EBITDA stood at ₹167 Cr with an EBITDA margin of 8.2%. The company experienced robust performance across key segments like Pantaloons, TMRW, and Luxury, despite a moderation in occasion-led demand due to Adhik Maas and emerging input cost pressures.",
+  "business": "Operates as a fashion and retail company with portfolios spanning masstige and value retail, ethnic wear, luxury retail, and digital-first brands.",
+  "plants": "Retail footprint now >7.9 Mn. sq. ft. across various brand and format stores.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue Q1 FY27",
+    "value": "₹2,026 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue Q1 FY26",
+    "value": "₹1,831 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA Q1 FY27",
+    "value": "₹167 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Q1 FY26",
+    "value": "₹169 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin Q1 FY27",
+    "value": "8.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin Q1 FY26",
+    "value": "9.3%",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated EBIT Q1 FY27",
+    "value": "-₹183 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PBT Q1 FY27",
+    "value": "-₹320 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT Q1 FY27",
+    "value": "-₹249 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pantaloons Segment Revenue Q1 FY27",
+    "value": "₹1,204 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pantaloons Segment EBITDA Q1 FY27",
+    "value": "₹192 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Ethnic Businesses Revenue Q1 FY27",
+    "value": "₹454 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Ethnic Businesses EBITDA Q1 FY27",
+    "value": "₹1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "TMRW Revenue Q1 FY27",
+    "value": "₹220 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "TMRW EBITDA Q1 FY27",
+    "value": "-₹42 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Others Revenue Q1 FY27",
+    "value": "₹157 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Others EBITDA Q1 FY27",
+    "value": "₹16 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pantaloons Segment",
+    "comment": "Grew 10% YoY with segment revenue at ₹1,204 Cr and EBITDA margin at 15.9%."
+   },
+   {
+    "name": "Ethnic Businesses",
+    "comment": "Grew 4% YoY with revenue at ₹454 Cr in a shortened wedding season."
+   },
+   {
+    "name": "TMRW",
+    "comment": "Delivered 11% YoY growth with revenue at ₹220 Cr and sharp reduction in losses."
+   },
+   {
+    "name": "Others",
+    "comment": "Recorded revenue of ₹157 Cr, up 30% YoY, driven by luxury and other operations."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Occasion-led demand saw moderation YoY due to Adhik Maas disrupting peak wedding-related consumption.",
+  "margins": "Overall EBITDA margin at 8.2%, down YoY due to lower other income and scale-up of newer formats like OWND and Galeries Lafayette.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Input cost pressures including inflation across raw materials, logistics, and wages",
+   "High competitive intensity in value retail"
+  ],
+  "themes": [
+   "Value Retail",
+   "Ethnic Brand Stores",
+   "Luxury Retail",
+   "Digital First Brands (TMRW)"
+  ]
+ }
+}

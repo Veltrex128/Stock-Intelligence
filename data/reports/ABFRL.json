@@ -1,0 +1,411 @@
+{
+ "symbol": "ABFRL",
+ "industry": "Consumer Services",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795981935256,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/ABFRL_12112026134628_SE_Transcript_Q2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/ABFRL_05112026174157_SE.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30116_ABFRL_2025_2026_A_23244327_31072026210408.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/ABFRL_13082026173242_SE.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-08",
+   "url": "https://nsearchives.nseindia.in/corporate/ABFRL_08082026164413_SE.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27917_ABFRL_2024_2025_A_20739377_29082025193019.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25201_ABFRL_2023_2024_2708202420358.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ABFRL",
+  "name": "Aditya Birla Fashion and Retail Limited",
+  "sector": "Consumer Services · Apparel & Retail",
+  "oneLiner": "Aditya Birla Fashion and Retail Limited operates diverse fashion, ethnic wear, luxury retail, and digital-first brands through formats like Pantaloons.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹2,030 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹67 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Pantaloons Store Count",
+    "value": "387",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Ethnic Portfolio Revenue",
+    "value": "₹517 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "OWND Store Count",
+    "value": "90",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aditya Birla Fashion and Retail Limited is a prominent Indian fashion and retail enterprise operating across masstige, value retail, ethnic wear, luxury, and digital-first direct-to-consumer spaces. The company generates revenue through retail store networks and digital channels, featuring major formats such as Pantaloons, Jaypore, TCNS, Tasva, The Collective, and TMRW. Despite short-term headwinds from festive shifts and cost inflations, ABFRL continues to focus on store productivity, retail network expansion, and loss reduction in newer digital ventures.",
+   "howMoney": "Retail sales of branded apparel, ethnic wear, luxury items, and digital-first lifestyle products across physical store networks and e-commerce platforms.",
+   "customers": "Retail consumers across India, value-conscious shoppers, wedding and occasion wear buyers, and very important clients (VICs) in luxury formats like Galeries Lafayette.",
+   "moat": "Extensive multi-format retail footprint spanning over 7.9 million square feet, powerful brand partnerships with marquee designers, and a balanced portfolio covering value, ethnic, and luxury segments."
+  },
+  "segments": [
+   {
+    "name": "Pantaloons",
+    "offerings": "Value and masstige fashion retail, apparel, and accessories through Pantaloons and OWND stores.",
+    "sharePct": 56.2,
+    "trend": "up",
+    "note": "Delivered robust growth on a festive-adjusted basis with post-Ind AS EBITDA margins holding near 18%."
+   },
+   {
+    "name": "Ethnic Businesses",
+    "offerings": "Ethnic wear and designer brands including Jaypore, TCNS, Tasva, Sabyasachi, Tarun Tahiliani, Masaba, and Shantnu & Nikhil.",
+    "sharePct": 25.5,
+    "trend": "up",
+    "note": "Grew 12% excluding TCNS; scaling network expansion for Tasva."
+   },
+   {
+    "name": "TMRW",
+    "offerings": "Digital-first lifestyle and casual wear brands including WROGN.",
+    "sharePct": 12.0,
+    "trend": "up",
+    "note": "Achieved 10% Y-o-Y revenue growth with fourth consecutive quarter of narrowing EBITDA losses."
+   },
+   {
+    "name": "Luxury Retail",
+    "offerings": "Luxury and international premium brands through The Collective, Mono Brands, and Galeries Lafayette.",
+    "sharePct": 6.3,
+    "trend": "up",
+    "note": "Delivered strong H1 growth supported by store expansions and new international brand launches."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procuring fabrics, textiles, trims, and accessories from suppliers.",
+    "role": "partner",
+    "players": "External textile mills and raw material vendors"
+   },
+   {
+    "stage": "Design and Manufacturing",
+    "what": "Creating private label apparel, designer wear lines, and digital-first collections.",
+    "role": "in-house",
+    "players": "In-house design teams and partner designer collaborations (e.g., Sabyasachi, Tarun Tahiliani)"
+   },
+   {
+    "stage": "Warehousing and Logistics",
+    "what": "Managing inventory storage, distribution centers, and supply chain logistics to stores.",
+    "role": "in-house",
+    "players": "ABFRL supply chain networks and logistics partners"
+   },
+   {
+    "stage": "Retail and Distribution",
+    "what": "Operating multi-brand outlets, large format department stores, and exclusive brand stores.",
+    "role": "in-house",
+    "players": "Pantaloons (387 stores), OWND (90 stores), The Collective, Galeries Lafayette"
+   },
+   {
+    "stage": "End Customer Sales",
+    "what": "Selling apparel and lifestyle products to retail consumers and luxury buyers.",
+    "role": "in-house",
+    "players": "Retail consumers and VICs across India"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Textile and fabric manufacturers",
+    "Trim and accessory suppliers",
+    "Third-party apparel manufacturers"
+   ],
+   "customers": [
+    "Value fashion shoppers",
+    "Occasion and wedding wear customers",
+    "Very important clients (VICs) in luxury segments"
+   ],
+   "competitors": [
+    {
+     "name": "Reliance Retail / Trends",
+     "note": "Competing in value and mass apparel retail"
+    },
+    {
+     "name": "Shoppers Stop",
+     "note": "Competing in department store and lifestyle retail"
+    },
+    {
+     "name": "Trent (Westside)",
+     "note": "Competing in value fashion and private label retail"
+    }
+   ],
+   "partners": [
+    "Sabyasachi",
+    "Tarun Tahiliani",
+    "Masaba",
+    "Shantnu & Nikhil",
+    "Galeries Lafayette"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs (MCA)",
+    "Securities and Exchange Board of India (SEBI)",
+    "Tax authorities for GST and income tax"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Festive Shift Impact",
+    "kind": "neu"
+   },
+   {
+    "t": "Emerging Business Scaling",
+    "kind": "pos"
+   },
+   {
+    "t": "Store Productivity Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Inflation Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "TMRW Loss Reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "Retail Network Expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 6441.0,
+    "ebitda": 1870.0,
+    "pat": 177.7,
+    "ebitdaMargin": 29.0,
+    "highlights": [
+     "Madura Fashion & Lifestyle achieved highest-ever EBITDA of ₹1,284 Cr with margin expansion",
+     "American Eagle network expanded to 65 stores and over 120 departmental stores",
+     "Reebok completed full year of operations"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 7355.0,
+    "ebitda": 854.0,
+    "pat": 624.0,
+    "ebitdaMargin": 11.6,
+    "highlights": [
+     "Consolidated revenue reached ₹7,355 Cr with EBITDA of ₹854 Cr",
+     "Continued store rationalization and focus on profitable channel growth",
+     "Lifestyle brands posted revenue of ₹6,575 Cr"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 8177.0,
+    "ebitda": 967.0,
+    "pat": 830.0,
+    "ebitdaMargin": 11.8,
+    "highlights": [
+     "Double-digit consolidated revenue growth of 11% to reach ₹8,177 Cr",
+     "Ethnic businesses grew 14% year-on-year to reach ₹2,227 Cr",
+     "Digital-first brand portfolio TMRW grew 34% to ₹872 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Broad reliance on traditional lifestyle and apparel retail",
+    "to": "Multi-pillar growth including value retail (Pantaloons), ethnic platforms, luxury retail, and digital-first brands (TMRW)",
+    "why": "Strategic diversification into high-growth consumer segments and digital-first brands"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "American Eagle network expansion",
+    "detail": "Expanded network to 65 stores and over 120 departmental stores"
+   },
+   {
+    "fy": "FY24",
+    "item": "Reebok operations",
+    "detail": "Full year of operations integrated into portfolio"
+   },
+   {
+    "fy": "FY26",
+    "item": "Galeries Lafayette",
+    "detail": "Launched luxury retail department store operations"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY25",
+    "item": "Underperforming stores and formats",
+    "detail": "Exited selected underperforming formats and stores as part of network rationalisation"
+   },
+   {
+    "fy": "FY27",
+    "item": "Selected Pantaloons stores",
+    "detail": "Closed store locations no longer aligned with network strategy"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Pantaloons",
+    "why": "Consistently maintains strong operating metrics with post-Ind AS EBITDA margins near 18% and stable customer demand"
+   },
+   {
+    "item": "TMRW",
+    "why": "Rapid scaling of digital-first brands with 34% growth in FY26 and four consecutive quarters of improving profitability through Q2 FY27"
+   },
+   {
+    "item": "Luxury Portfolio",
+    "why": "Delivered robust 20% growth in H1 FY27 supported by The Collective, Mono Brands, and Galeries Lafayette"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "TCNS / Ethnic Portfolio (Selected brands)",
+    "why": "Growth lagged with low single-digit same-store growth and wedding-related consumption disruptions"
+   },
+   {
+    "item": "Consolidated Bottom Line",
+    "why": "Continued net losses driven by higher depreciation, finance costs, and investments in newer businesses like OWND and Galeries Lafayette"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Festive shift",
+    "said": "Calendar shifts in festive and wedding seasons impact quarterly operating leverage and revenue recognition between Q2 and Q3.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Emerging business scaling",
+    "said": "Newer formats like OWND, TMRW, and Galeries Lafayette continue to scale up rapidly while working towards full profitability.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Store productivity & rationalization",
+    "said": "Continuous optimization of retail footprint by closing unaligned locations and expanding profitable stores.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Profitable growth",
+    "said": "Management remains focused on improving operating efficiencies, margin expansion, and working capital release in H2.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "TMRW full year revenue growth",
+    "target": "20% plus",
+    "delivery": "pending"
+   },
+   {
+    "item": "TMRW portfolio full profitability",
+    "target": "FY29",
+    "delivery": "pending"
+   },
+   {
+    "item": "Tasva store expansion",
+    "target": "25-30 stores added in FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Standalone cash balance by end of FY27",
+    "target": "₹350 Cr to ₹400 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Pantaloons post-Ind AS EBITDA margin aspiration",
+    "target": "Past 20% (200-300 bps above current levels) over next couple of years",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹600 Cr planned investment in FY27 (including >₹300 Cr core capex and working capital requirements)",
+   "balanceSheet": "Consolidated gross cash of ₹1,143 Cr and standalone gross cash of ₹628 Cr as of Q2 FY27",
+   "dividends": "Not specified",
+   "mna": "Focused on scaling existing subsidiaries like TMRW, TCNS, and designer partnerships rather than major new M&A"
+  },
+  "watch": [
+   {
+    "metric": "Pantaloons margin trajectory",
+    "why": "Key gauge of value retail profitability amidst input cost inflation and competitive intensity"
+   },
+   {
+    "metric": "TMRW loss reduction",
+    "why": "Measures the path to profitability for the digital-first brand portfolio targeted by FY29"
+   },
+   {
+    "metric": "Standalone cash balance",
+    "why": "Tracks liquidity management against projected year-end target of ₹350 Cr to ₹400 Cr"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Calendar shifts in festive and wedding seasons impacting quarterly operating leverage",
+    "sev": "med"
+   },
+   {
+    "risk": "Cost inflation impacting gross margins when price increases cannot be fully passed on",
+    "sev": "med"
+   },
+   {
+    "risk": "High competitive intensity in value retail and scaling costs of newer formats",
+    "sev": "high"
+   },
+   {
+    "risk": "Higher Ind AS depreciation and finance costs from aggressive store expansion",
+    "sev": "med"
+   }
+  ],
+  "bull": "ABFRL possesses a dominant retail footprint anchored by Pantaloons, a fast-growing ethnic portfolio featuring top designer partnerships, and high-growth digital brands under TMRW. With structural tailwinds in Indian retail, expanding luxury operations (Galeries Lafayette), and management focus on operational efficiency and working capital release, the company is poised for significant margin expansion and profitability as newer businesses mature.",
+  "bear": "The company continues to report consolidated net losses driven by high depreciation, finance costs, and heavy investments in scaling new formats like OWND and Galeries Lafayette. Persistent cost inflation, competitive intensity in value retail, and vulnerability to wedding calendar shifts and festive timing create earnings volatility and near-term margin pressure.",
+  "basis": "This report was built by an AI model from 7 filings including annual reports, quarterly financial presentations, and earnings call transcripts of ABFRL.",
+  "confidence": "high"
+ }
+}

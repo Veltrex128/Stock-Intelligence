@@ -1,0 +1,139 @@
+{
+ "v": 3,
+ "key": "seq:106742143",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/ABFRL_13082026173242_SE.pdf",
+ "note": {
+  "summary": "ABFRL reported Q1 FY27 revenue growth driven by newer businesses scaling up by about 30% year-on-year, while overall profitability faced headwinds from lower treasury income, continued investments, and higher depreciation and finance costs. Pantaloons and ethnic wear segments continued expansion despite impacts from fewer wedding dates and Adhik Maas on occasion wear. Management expects losses to narrow going forward, targeting profitability for the TMRW portfolio by 2029.",
+  "business": "Apparel and retail fashion, operating segments including Pantaloons, ethnic wear portfolio (including TCNS and Tasva), and TMRW.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹167 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA margin",
+    "value": "8.2%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 reported loss",
+    "value": "₹249 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pantaloons Q1 FY27 revenue",
+    "value": "₹1,204 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Pantaloons Q1 FY27 EBITDA margin",
+    "value": "15.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Ethnic portfolio annual revenue",
+    "value": ">₹2,200 Cr",
+    "period": "FY26/Annual"
+   },
+   {
+    "metric": "Ethnic portfolio Q1 FY27 revenue",
+    "value": "₹454 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Starting cash for the year",
+    "value": "₹1,150 Cr - ₹1,200 Cr",
+    "period": "Start of FY27"
+   },
+   {
+    "metric": "Current cash",
+    "value": "₹1,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Year-end projected cash",
+    "value": "₹500 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Total capex and working capital requirement",
+    "value": "₹450 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Total capex",
+    "value": ">₹300 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Pantaloons",
+    "comment": "Delivered 10% Y-o-Y growth with revenue of ₹1,204 crores; EBITDA margin at 15.9% impacted by OWND scale-up; added 1 Pantaloons store and 9 OWND stores."
+   },
+   {
+    "name": "Ethnic Portfolio",
+    "comment": "Reported Q1 revenue of ₹454 crores, 4% Y-o-Y growth; impacted by fewer wedding dates and Adhik Maas; designer wear affected by global disruptions."
+   },
+   {
+    "name": "TCNS",
+    "comment": "Retail revenue grew 10% Y-o-Y with low single-digit like-to-like growth and 8 new stores added; non-retail channels de-grew for profitable building."
+   },
+   {
+    "name": "TMRW",
+    "comment": "Demonstrated improving profitability trajectory with narrowing Y-o-Y EBITDA losses; expected to grow 20% plus in revenue for the year."
+   },
+   {
+    "name": "Tasva",
+    "comment": "Planning to add 25-30 stores on a current network of about 90 stores, targeting 30% network expansion and 35% Y-o-Y growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "TMRW full year revenue growth",
+    "target": "20% plus"
+   },
+   {
+    "item": "TMRW portfolio full profitability",
+    "target": "FY29"
+   },
+   {
+    "item": "Ethnic segment full year performance",
+    "target": "North of 20% overall growth"
+   },
+   {
+    "item": "Tasva store expansion",
+    "target": "25-30 stores added in FY27"
+   }
+  ],
+  "launches": [
+   "OWND brand expansion"
+  ],
+  "exits": [],
+  "capex": "₹300+ Cr (plus working capital making total ₹450 Cr)",
+  "orderBook": "",
+  "demand": "Impacted in Q1 by fewer wedding dates, Adhik Maas on occasion wear, and lower wedding purchases from global disruptions affecting designer wear.",
+  "margins": "Pantaloons EBITDA margin at 15.9%; overall EBITDA margin at 8.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Lower treasury income",
+   "Continued investment in scaling newer businesses",
+   "Higher Ind AS depreciation and finance costs from new store openings",
+   "Global disruptions affecting designer wear order books"
+  ],
+  "themes": [
+   "Retail network expansion",
+   "Profitable scaling of new businesses",
+   "Narrowing losses in TMRW",
+   "Ethnic portfolio growth"
+  ]
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "symbol": "APTUS",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990842699,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-12",
+   "url": "https://nsearchives.nseindia.in/corporate/APTUS_12112026173330_Aptus_Value_Investor_Call_Transcript_Q2FY_27_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/APTUS_04112026165726_Covering_Letter_Aptus_Value_Investor_Presentation_Q2_FY27_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29771_APTUS_2025_2026_A_10488937_13072026203545.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/APTUS_07082026105042_Aptus_Value_Investor_Call_Transcript_Q1FY_27_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY26",
+   "filed": "2026-07-31",
+   "url": "https://nsearchives.nseindia.in/corporate/APTUS_31072026133350_Aptus_Value_Investor_Presentation_Q1_FY26_signed.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q4 FY26",
+   "filed": "2026-05-06",
+   "url": "https://nsearchives.nseindia.in/corporate/APTUS_06052026205815_Aptus_Value_Press_release__Q4_FY26_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27169_APTUS_2024_2025_A_29072025202014.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24620_APTUS_2023_2024_22072024193314.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APTUS",
+  "name": "Aptus Value Housing Finance India Limited",
+  "sector": "Financial Services · Housing Finance",
+  "oneLiner": "Affordable housing finance company providing home and small business loans to self-employed individuals in semi-urban and rural India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated AUM",
+    "value": "₹14,177 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹528 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Consolidated Disbursements",
+    "value": "₹2,206 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Consolidated Net Worth",
+    "value": "₹5,467 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Consolidated NIM to Assets",
+    "value": "13.2%",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aptus operates as a specialized lender targeting the underserved self-employed segment in Tier-II, III, and IV locations. The company utilizes a fully in-house team and digital loan origination systems to maintain high asset quality and operational efficiency. Growth is driven by a contiguous branch expansion strategy across Southern and Western India.",
+   "howMoney": "The company earns revenue through interest income on home loans, quasi-home loans, and small business loans, maintaining high spreads through a low cost of funds and secured lending.",
+   "customers": "Self-employed individuals, low-to-middle income families, and first-time home buyers in semi-urban and rural areas.",
+   "moat": "Deep penetration in Tier-II to IV markets, a fully in-house operational model, and a robust digital-first underwriting process."
+  },
+  "segments": [
+   {
+    "name": "Home Loans",
+    "offerings": "Purchase, self-construction, home improvement, and extension loans",
+    "sharePct": 68,
+    "trend": "up",
+    "note": "Core segment targeting first-time homebuyers."
+   },
+   {
+    "name": "Small Business Loans",
+    "offerings": "Loans for business purposes and expansion",
+    "sharePct": 20,
+    "trend": "up",
+    "note": "Primarily provided through the NBFC entity."
+   },
+   {
+    "name": "Quasi Home Loans",
+    "offerings": "Home construction, purchase, and refinancing",
+    "sharePct": 12,
+    "trend": "flat",
+    "note": "Includes top-up and insurance support loans."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Capital Sourcing",
+    "what": "Raising funds via debt and equity",
+    "role": "in-house",
+    "players": "Banks, NHB, DFIs"
+   },
+   {
+    "stage": "Lead Generation",
+    "what": "Sourcing customers in semi-urban areas",
+    "role": "in-house",
+    "players": "Direct sales force"
+   },
+   {
+    "stage": "Underwriting",
+    "what": "Credit assessment and risk evaluation",
+    "role": "in-house",
+    "players": "Digital LOS"
+   },
+   {
+    "stage": "Loan Disbursement",
+    "what": "Issuing funds to borrowers",
+    "role": "in-house",
+    "players": "Aptus HFC/NBFC"
+   },
+   {
+    "stage": "Collection",
+    "what": "Repayment monitoring and recovery",
+    "role": "in-house",
+    "players": "Branch network"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Banks",
+    "National Housing Bank (NHB)",
+    "Development Financial Institutions (IFC)"
+   ],
+   "customers": [
+    "Self-employed individuals",
+    "Low/Middle income families",
+    "Micro-entrepreneurs"
+   ],
+   "competitors": [
+    {
+     "name": "Affordable Housing Finance Companies",
+     "note": "Various regional and national players in the affordable segment."
+    }
+   ],
+   "partners": [
+    "25+ bank relationships"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "National Housing Bank (NHB)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Affordable Housing Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Contiguous Branch Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Compliance",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1417.0,
+    "ebitda": 1219.0,
+    "pat": 612.0,
+    "ebitdaMargin": 86.0,
+    "highlights": [
+     "Retail-focused housing finance for low/middle-income self-employed",
+     "Strong presence in Tier-3 and Tier-4 cities"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1670.0,
+    "ebitda": 1544.0,
+    "pat": 751.0,
+    "ebitdaMargin": 92.5,
+    "highlights": [
+     "23% growth in net profit",
+     "Digital transformation initiatives implemented"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1944.0,
+    "ebitda": null,
+    "pat": 943.0,
+    "ebitdaMargin": null,
+    "highlights": [
+     "AUM reached ₹13,107 Cr",
+     "Branch network expanded to 339"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Concentrated regional presence",
+    "to": "Contiguous expansion into Maharashtra and Odisha",
+    "why": "Strategic growth to capture demand in new geographies"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Mobile-first, fully digital Lead Origination System (LOS)",
+    "detail": "Enhanced digital loan origination capabilities"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Affordable Housing Finance",
+    "why": "Strong demand from self-employed individuals in semi-urban and rural areas"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "NIM stability",
+    "why": "NIM declined from 13.35% in FY24 to 12.96% in FY25"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Contiguous expansion",
+    "said": "Focus on expanding branch network into Maharashtra and Odisha",
+    "status": "recurring"
+   },
+   {
+    "theme": "Digital transformation",
+    "said": "Leveraging technology for underwriting and loan origination",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset quality",
+    "said": "Maintaining focus on low-LTV, secured lending model",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM Growth",
+    "target": "22-24% for FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Not stated",
+   "balanceSheet": "Strong with consolidated net worth of ₹5,467 Cr as of H1 FY27",
+   "dividends": "Not stated",
+   "mna": "Not stated"
+  },
+  "watch": [
+   {
+    "metric": "Gross NPA",
+    "why": "Indicator of credit risk in the affordable housing segment"
+   },
+   {
+    "metric": "Cost of funds",
+    "why": "Impacts NIM and overall profitability"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Credit risk due to seasoning normalization",
+    "sev": "high"
+   },
+   {
+    "risk": "Interest rate fluctuations",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong market position in the underserved affordable housing segment with a robust digital-first, in-house operational model and consistent AUM growth.",
+  "bear": "Potential for asset quality deterioration as the portfolio seasons and increased competition in the affordable housing finance space.",
+  "basis": "Built by an AI model from 8 filings including annual reports, quarterly presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

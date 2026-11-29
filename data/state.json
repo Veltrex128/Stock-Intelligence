@@ -774,5 +774,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:16:09+00:00"
+ },
+ "APTUS": {
+  "seen": {
+   "seq:106857056": "2026-11-12_transcript_1aa24bc1.json",
+   "seq:106844683": "2026-11-04_presentation_09acff40.json",
+   "seq:106730407": "2026-08-07_transcript_504e3209.json",
+   "seq:106718904": "2026-07-31_presentation_1c6378ef.json",
+   "seq:106611860": "2026-05-06_press_04c88fbc.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29771_APTUS_2025_2026_A_10488937_13072026203545.pdf": "2026-08-31_annual_b56ecb12.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27169_APTUS_2024_2025_A_29072025202014.pdf": "2025-08-31_annual_e9fd7d54.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24620_APTUS_2023_2024_22072024193314.pdf": "2024-08-31_annual_bbf6eaa9.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:20:22+00:00"
  }
 }

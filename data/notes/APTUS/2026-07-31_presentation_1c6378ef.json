@@ -1,0 +1,43 @@
+{
+ "v": 3,
+ "key": "seq:106718904",
+ "kind": "presentation",
+ "q": "Q1 FY26",
+ "filed": "2026-07-31",
+ "url": "https://nsearchives.nseindia.in/corporate/APTUS_31072026133350_Aptus_Value_Investor_Presentation_Q1_FY26_signed.pdf",
+ "note": {
+  "summary": "Aptus Value Housing Finance India Ltd. provides housing finance solutions with a focus on a fully in-house team and digital loan origination systems. The company is expanding through a contiguous branch network strategy.",
+  "business": "Housing finance company providing loans for residential properties.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": null,
+    "period": "Q1 FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing Finance",
+    "comment": "Core business segment focused on value housing."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Contiguous Branch Expansion",
+   "Fully In-House Team",
+   "Fully Digital LOS"
+  ]
+ }
+}

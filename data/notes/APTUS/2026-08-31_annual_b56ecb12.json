@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29771_APTUS_2025_2026_A_10488937_13072026203545.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29771_APTUS_2025_2026_A_10488937_13072026203545.pdf",
+ "note": {
+  "summary": "Aptus Value Housing Finance is a specialized lender focusing on self-employed, low-to-middle income borrowers in Tier 2, 3, and 4 cities. The company maintains a strong balance sheet with high returns on assets and equity, supported by a secured, low-LTV lending model.",
+  "business": "Aptus provides housing finance (Home Loans, Quasi Home Loans) and Small Business Loans (SBL) to self-employed individuals in the informal sector, operating through both an HFC and an NBFC entity.",
+  "plants": "The company operates through a network of branches; specific plant capacities are not applicable as it is a financial services company.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,944 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,670 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹943 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹751 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans (HL)",
+    "comment": "68% of HFC book; target for first-time homebuyers."
+   },
+   {
+    "name": "Quasi Home Loans (QHL)",
+    "comment": "25% of HFC book; for home construction, purchase, and refinancing."
+   },
+   {
+    "name": "Small Business Loans (SBL)",
+    "comment": "100% of NBFC book; for micro-entrepreneurs."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "null",
+  "demand": "Continued demand across target customer segments for housing and business loans.",
+  "margins": "Net Interest Margin (NIM) at 13.3% of average AUM; Net Interest Spread at 8.9%.",
+  "customers": [
+   "Self-employed low to middle income individuals",
+   "Tier 2/3/4 city residents",
+   "Micro-entrepreneurs"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "25+ bank relationships"
+  ],
+  "risks": [
+   "Credit risk due to seasoning normalization",
+   "Interest rate volatility",
+   "Macroeconomic environment shifts"
+  ],
+  "themes": [
+   "Financial inclusion",
+   "Digital transformation",
+   "Asset quality management"
+  ]
+ }
+}

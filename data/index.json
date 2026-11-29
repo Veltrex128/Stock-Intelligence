@@ -2034,6 +2034,43 @@
   "file": "APOLLOTYRE"
  },
  {
+  "symbol": "APTUS",
+  "industry": "Financial Services",
+  "name": "Aptus Value Housing Finance India Limited",
+  "oneLiner": "Affordable housing finance company providing home and small business loans to self-employed individuals in semi-urban and rural India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Affordable Housing Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Contiguous Branch Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Regulatory Compliance",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795990842699,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "APTUS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

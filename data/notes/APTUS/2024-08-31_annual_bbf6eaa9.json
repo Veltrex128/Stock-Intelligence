@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24620_APTUS_2023_2024_22072024193314.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24620_APTUS_2023_2024_22072024193314.pdf",
+ "note": {
+  "summary": "APTUS is a retail-focused housing finance company serving low and middle-income self-employed customers in rural and semi-urban markets of India. The company specializes in affordable housing finance solutions tailored for Tier-3 and Tier-4 cities.",
+  "business": "Retail focused housing finance company primarily serving low and middle income self-employed customers in the rural and semi-urban markets of India, offering home loans, loans against property, and business loans.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,417 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,134 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹793 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit Before Tax",
+    "value": "₹654 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹612 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹503 Cr",
+    "period": "FY23 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "60% of portfolio; includes purchase, construction, renovation, improvement and extension loans"
+   },
+   {
+    "name": "Small Business Loans",
+    "comment": "20% of portfolio"
+   },
+   {
+    "name": "Quasi Home Loans",
+    "comment": "16% of portfolio"
+   },
+   {
+    "name": "Top-up loans",
+    "comment": "2% of portfolio"
+   },
+   {
+    "name": "Insurance support",
+    "comment": "2% of portfolio"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Net Interest Margin (NIM) for FY24 was 13.45%",
+  "customers": [
+   "low and middle income self-employed customers in rural and semi-urban markets",
+   "customers in Tier-3 and Tier-4 cities"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Banks",
+   "National Housing Bank (NHB)",
+   "Development Financial Institutions (DFIs) like IFC",
+   "Securitization"
+  ],
+  "partners": [],
+  "risks": [
+   "capital risk",
+   "credit risk",
+   "interest rate risk",
+   "market risk",
+   "operational risk",
+   "liquidity risk",
+   "information technology risk",
+   "regulatory and compliance risk"
+  ],
+  "themes": [
+   "Affordable housing",
+   "Rural and semi-urban market expansion"
+  ]
+ }
+}

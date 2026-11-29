@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106611860",
+ "kind": "press",
+ "q": "Q4 FY26",
+ "filed": "2026-05-06",
+ "url": "https://nsearchives.nseindia.in/corporate/APTUS_06052026205815_Aptus_Value_Press_release__Q4_FY26_sd.pdf",
+ "note": {
+  "summary": "Aptus Value Housing Finance reported a strong performance for Q4 FY26 with a 26% year-on-year growth in net profit to ₹261 Cr and AUM reaching ₹13,107 Cr. The company expanded its branch network to 339 and plans to accelerate growth in FY27 by leveraging technology and expanding into newer states like Maharashtra and Odisha.",
+  "business": "Aptus Value Housing Finance India Limited is an affordable housing finance company providing home loans for purchase, self-construction, home improvement, extension, and loans against property to low and middle-income groups.",
+  "plants": "The company operates a network of 339 branches across Tamil Nadu, Telangana, Andhra Pradesh, Karnataka, Odisha, and Maharashtra.",
+  "numbers": [
+   {
+    "metric": "AUM",
+    "value": "₹13,107 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Disbursements",
+    "value": "₹1,242 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Total Income",
+    "value": "₹2,246 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹261 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Net Profit",
+    "value": "₹943 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Housing Finance",
+    "comment": "Includes home loans for purchase, self-construction, home improvement, and extension."
+   },
+   {
+    "name": "Non-Housing Finance",
+    "comment": "Includes loan against property and business loans."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "AUM Growth",
+    "target": "22-24% for FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand witnessed in existing markets and new geographies like Maharashtra and Odisha.",
+  "margins": "Spreads for FY26 improved to 8.9% due to a decline in cost of funds to 8.3%.",
+  "customers": [
+   "Low and middle-income groups"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Significant changes in economic environment in India and overseas",
+   "Tax laws",
+   "Inflation",
+   "Litigation"
+  ],
+  "themes": [
+   "Digitisation",
+   "Contiguous expansion",
+   "Technology-led underwriting"
+  ]
+ }
+}

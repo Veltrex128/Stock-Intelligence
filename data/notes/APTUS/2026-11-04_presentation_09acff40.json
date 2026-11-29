@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106844683",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/APTUS_04112026165726_Covering_Letter_Aptus_Value_Investor_Presentation_Q2_FY27_sd.pdf",
+ "note": {
+  "summary": "Aptus Value Housing Finance is a housing finance company providing home and small business loans to self-employed customers in semi-urban areas. The company has demonstrated strong growth with a consolidated AUM of ₹14,177 Cr as of H1 FY27 and maintains a focus on contiguous expansion into Maharashtra and Odisha.",
+  "business": "Financial services company providing home loans and small business loans primarily to self-employed individuals in Tier-II, III, and IV locations.",
+  "plants": "Not applicable; the company operates through a network of 397 branches.",
+  "numbers": [
+   {
+    "metric": "Consolidated AUM",
+    "value": "₹14,177 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹528 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Disbursements",
+    "value": "₹2,206 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Net Worth",
+    "value": "₹5,467 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone HFC AUM",
+    "value": "₹10,086 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "NBFC AUM",
+    "value": "₹4,091 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Home Loans",
+    "comment": "Targeting self-employed, low/middle income families in Tier-2/3/4 cities."
+   },
+   {
+    "name": "Small Business Loans",
+    "comment": "Primarily used for business purposes or expansion by self-employed individuals."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand from self-employed borrowers in semi-urban and rural peripheries.",
+  "margins": "Consolidated NIM to Assets at 13.2% for H1 FY27.",
+  "customers": [
+   "Self-employed individuals",
+   "Low/Middle Income Families",
+   "First-time home buyers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Operational risk",
+   "Interest rate fluctuations"
+  ],
+  "themes": [
+   "Contiguous expansion",
+   "Digital transformation",
+   "Asset quality focus",
+   "Diversified liability base"
+  ]
+ }
+}

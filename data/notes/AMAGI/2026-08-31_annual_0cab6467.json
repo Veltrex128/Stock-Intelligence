@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31050_AMAGI_2025_2026_A_10468979_01092026212121.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31050_AMAGI_2025_2026_A_10468979_01092026212121.pdf",
+ "note": {
+  "summary": "Amagi is a cloud-native technology company providing broadcast infrastructure and software solutions for media companies. The company has successfully transitioned from an early-stage investment phase to achieving profitability in FY26, driven by strong operating leverage and revenue growth across its three core divisions.",
+  "business": "Amagi provides cloud-native broadcast infrastructure and software, enabling media companies to transition from hardware-based systems to cloud-based operations. Its platform supports mission-critical workflows including monetization, streaming, and cloud modernization.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,506 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,163 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹156 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹23 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹72 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹-69 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Monetization & Marketplace",
+    "comment": "Revenue of ₹838 Cr in FY26."
+   },
+   {
+    "name": "Streaming",
+    "comment": "Revenue of ₹381 Cr in FY26."
+   },
+   {
+    "name": "Unification/Cloud Modernization",
+    "comment": "Revenue of ₹286 Cr in FY26; helps broadcasters transition from hardware to cloud."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Broad-based secular expansion across core business divisions with steady new logo additions and deeper enterprise penetration.",
+  "margins": "Adjusted EBITDA margin improved to 10.3% in FY26 from 2.0% in FY25.",
+  "customers": [
+   "Broadcasters",
+   "Media companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Cloud-native broadcast infrastructure",
+   "Operating leverage",
+   "AI and autonomous operations",
+   "Digital transformation"
+  ]
+ }
+}

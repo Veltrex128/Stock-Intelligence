@@ -1,0 +1,84 @@
+{
+ "v": 3,
+ "key": "seq:106846599",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AMAGI_05112026122950_InvestorpresentationSept2026.pdf",
+ "note": {
+  "summary": "Amagi Media Labs provides cloud-based SaaS technology for the media and entertainment industry, focusing on broadcast operations, streaming, and monetization. The company reported strong Q2 FY27 performance with ₹476 Cr in revenue and significant margin expansion, driven by its AI-driven platform.",
+  "business": "Amagi provides cloud-based technology platforms for content preparation, live production, broadcast operations, streaming unification, and ad-monetization for content providers and distributors.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹476 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adj. EBITDA",
+    "value": "₹89 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹75 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash and Treasury",
+    "value": "₹1,774 Cr",
+    "period": "30 Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cloud Modernization",
+    "comment": "20% of revenue"
+   },
+   {
+    "name": "Streaming Unification",
+    "comment": "25% of revenue"
+   },
+   {
+    "name": "Monetization & Marketplace",
+    "comment": "55% of revenue"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "Durable growth in a stable band"
+   },
+   {
+    "item": "Gross Margin",
+    "target": "67–69%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹9 Cr (H1 FY27)",
+  "orderBook": "null",
+  "demand": "Strong demand for cloud modernization, streaming unification, and ad-monetization tools; 15 customers with > US$1 Mn revenue in H1 FY27.",
+  "margins": "Adj. EBITDA margin 18.7%; Gross margin 68.1%; PAT margin 14.9%.",
+  "customers": [
+   "503 active customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings and revenue",
+   "Intense competition",
+   "Customer concentration",
+   "Currency exchange rate movements",
+   "Technology and AI-related developments"
+  ],
+  "themes": [
+   "Cloud Modernization",
+   "Streaming Unification",
+   "Monetization & Marketplace",
+   "AI-Driven Business Cycle"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106741661",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13082026153302_InvestorPresentationQ1FY27.pdf",
+ "note": {
+  "summary": "Amagi Media Labs reported strong growth in Q1 FY27 with a 32% year-on-year revenue increase to ₹437 Cr and significant margin expansion. The company is leveraging AI and cloud modernization to capture a large addressable market, supported by a robust cash position of ₹1,616 Cr.",
+  "business": "Amagi provides cloud-based SaaS technology for the media and entertainment industry, specializing in cloud playout, streaming, and monetization solutions for content providers.",
+  "plants": "Not applicable; the company operates as a cloud-based SaaS provider.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹437 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹50 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹34 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash and bank balance",
+    "value": "₹1,616 Cr",
+    "period": "As of 30 Jun 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cloud Modernization",
+    "comment": "25% of revenue; 17% Y/Y growth."
+   },
+   {
+    "name": "Streaming Unification",
+    "comment": "57% of revenue; 39% Y/Y growth."
+   },
+   {
+    "name": "Monetization & Marketplace",
+    "comment": "18% of revenue; 30% Y/Y growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "NEWSPULSE"
+  ],
+  "exits": [],
+  "capex": "₹2 Cr",
+  "orderBook": "",
+  "demand": "Strong demand for cloud migration and AI-driven media operations; 10+ active AI pilots.",
+  "margins": "Adjusted EBITDA margin of 11.5% and PAT margin of 7.5% for Q1 FY27.",
+  "customers": [
+   "Major U.S. network"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in earnings and revenue",
+   "Intense competition",
+   "Ability to manage growth",
+   "Technology and AI-related developments",
+   "Customer concentration",
+   "Currency exchange rate movements",
+   "Changes in laws and regulations",
+   "General economic conditions"
+  ],
+  "themes": [
+   "Cloud Modernization",
+   "Streaming",
+   "CTV Monetization",
+   "AI Adoption"
+  ]
+ }
+}

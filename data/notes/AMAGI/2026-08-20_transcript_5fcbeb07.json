@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "seq:106750959",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-20",
+ "url": "https://nsearchives.nseindia.in/corporate/AMAGI_20082026152215_TranscriptQ1FY27.pdf",
+ "note": {
+  "summary": "Amagi reported a strong start to FY27 with record quarterly revenue of ₹437 Cr, representing 32% year-over-year growth. The company demonstrated significant operating leverage, with adjusted EBITDA margins expanding to 11.5% and a material narrowing of cash burn compared to the previous year.",
+  "business": "Amagi provides cloud-based broadcast and streaming technology solutions, including streaming unification, monetization, and marketplace services for media companies.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹437 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹50 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹34 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash and investments",
+    "value": "₹1,616 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Streaming Unification Revenue",
+    "value": "₹249 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Monetization and Marketplace Revenue",
+    "value": "₹110 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Streaming Unification",
+    "comment": "Grew 39% to ₹249 Cr, driven by existing customer expansion and 10,000 channel deliveries."
+   },
+   {
+    "name": "Monetization and Marketplace",
+    "comment": "Grew 30% to ₹110 Cr, reaching 13.6 billion monetized impressions."
+   },
+   {
+    "name": "Cloud Modernization",
+    "comment": "Grew 17% reported (32% excluding base effects)."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Gross Margin",
+    "target": "67% to 69%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Broad-based and volume-driven demand; customers are focused on vendor consolidation.",
+  "margins": "Adjusted EBITDA margin of 11.5%; Gross margin of 67.3%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "FX translation adjustments",
+   "Seasonality of salary increments in Q1"
+  ],
+  "themes": [
+   "Operating leverage",
+   "AI-related initiatives",
+   "Cloud cost optimization",
+   "Vendor consolidation"
+  ]
+ }
+}

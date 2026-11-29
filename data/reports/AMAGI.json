@@ -1,0 +1,318 @@
+{
+ "symbol": "AMAGI",
+ "industry": "Information Technology",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795983943740,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13112026195942_TranscriptQ2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/AMAGI_05112026122950_InvestorpresentationSept2026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31050_AMAGI_2025_2026_A_10468979_01092026212121.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-20",
+   "url": "https://nsearchives.nseindia.in/corporate/AMAGI_20082026152215_TranscriptQ1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13082026153302_InvestorPresentationQ1FY27.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q1 FY27",
+   "filed": "2026-08-13",
+   "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13082026151844_PressReleaseQ1.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AMAGI",
+  "name": "Amagi Media Labs",
+  "sector": "Information Technology · SaaS",
+  "oneLiner": "Cloud-native SaaS platform providing broadcast, streaming, and monetization technology for global media and entertainment companies.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹476 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Adjusted EBITDA",
+    "value": "₹89 Cr",
+    "sub": "18.7% margin"
+   },
+   {
+    "label": "Profit after tax",
+    "value": "₹75 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Cash balance",
+    "value": "₹1,774 Cr",
+    "sub": "As of 30 Sep 2026"
+   },
+   {
+    "label": "Gross Margin",
+    "value": "68.1%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Amagi provides a cloud-native SaaS platform that enables media companies to transition from legacy hardware-based broadcast systems to flexible cloud operations. The company generates revenue through three core segments: Cloud Modernization, Streaming Unification, and Monetization & Marketplace. It has achieved significant operating leverage, transitioning from losses in FY25 to consistent profitability in FY26 and FY27.",
+   "howMoney": "Subscription-based SaaS fees, usage-based streaming charges, and revenue-share models from ad-monetization and marketplace services.",
+   "customers": "Broadcasters, media companies, and content providers, including major U.S. TV networks.",
+   "moat": "Cloud-native infrastructure with deep integration into mission-critical broadcast workflows, high switching costs, and AI-driven operational efficiency."
+  },
+  "segments": [
+   {
+    "name": "Cloud Modernization",
+    "offerings": "Cloud migration and infrastructure transition services",
+    "sharePct": 20,
+    "trend": "flat",
+    "note": "Helps broadcasters transition from hardware to cloud."
+   },
+   {
+    "name": "Streaming Unification",
+    "offerings": "Cloud playout, streaming delivery, and channel management",
+    "sharePct": 55,
+    "trend": "up",
+    "note": "Grew 35% in Q2 FY27 driven by volume."
+   },
+   {
+    "name": "Monetization & Marketplace",
+    "offerings": "Ad-monetization tools and marketplace services",
+    "sharePct": 25,
+    "trend": "up",
+    "note": "Grew 28% in Q2 FY27 with monetized impressions up 65%."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Content Ingestion",
+    "what": "Receiving raw media content",
+    "role": "in-house",
+    "players": "Amagi Platform"
+   },
+   {
+    "stage": "Content Preparation",
+    "what": "AI-driven processing and formatting",
+    "role": "in-house",
+    "players": "Amagi Platform"
+   },
+   {
+    "stage": "Broadcast Operations",
+    "what": "Cloud playout and scheduling",
+    "role": "in-house",
+    "players": "Amagi Platform"
+   },
+   {
+    "stage": "Streaming Distribution",
+    "what": "Delivery to streaming platforms",
+    "role": "in-house",
+    "players": "Amagi Platform"
+   },
+   {
+    "stage": "Ad Monetization",
+    "what": "Inserting ads and marketplace matching",
+    "role": "in-house",
+    "players": "Amagi Platform"
+   },
+   {
+    "stage": "End Consumer",
+    "what": "Viewing on TV/Streaming devices",
+    "role": "not present",
+    "players": "Viewers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Cloud infrastructure providers"
+   ],
+   "customers": [
+    "Major U.S. TV networks",
+    "Global media companies"
+   ],
+   "competitors": [
+    {
+     "name": "Traditional broadcast hardware vendors",
+     "note": "Legacy systems being replaced by Amagi"
+    }
+   ],
+   "partners": [
+    ""
+   ],
+   "regulators": [
+    "Ministry of Information and Broadcasting (India)",
+    "International media regulators"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Cloud migration",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer concentration",
+    "kind": "neg"
+   },
+   {
+    "t": "AI-driven expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Currency risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Capital-light model",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 1163.0,
+    "ebitda": 23.0,
+    "pat": -69.0,
+    "ebitdaMargin": 2.0,
+    "highlights": [
+     "Early-stage investment phase",
+     "Transitioning to cloud-native infrastructure"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1506.0,
+    "ebitda": 156.0,
+    "pat": 72.0,
+    "ebitdaMargin": 10.4,
+    "highlights": [
+     "Achieved profitability",
+     "Strong operating leverage",
+     "Revenue growth across all three core divisions"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Hardware-based broadcast systems",
+    "to": "Cloud-native SaaS broadcast infrastructure",
+    "why": "Industry-wide digital transformation and demand for cloud modernization"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Amagi NEWSPULSE",
+    "detail": "AI-enabled product for news media operations"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Streaming Unification",
+    "why": "High growth driven by volume and expansion of existing customer base"
+   },
+   {
+    "item": "Operating Leverage",
+    "why": "Significant margin expansion as revenue scales"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Cloud Modernization",
+    "why": "Slower growth relative to streaming and monetization segments"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Operating leverage",
+    "said": "Significant improvement in margins as revenue scales",
+    "status": "recurring"
+   },
+   {
+    "theme": "AI-driven market expansion",
+    "said": "AI is central to new product development and operational efficiency",
+    "status": "new"
+   },
+   {
+    "theme": "Vendor consolidation",
+    "said": "Customers are consolidating their tech stack with Amagi",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Constant currency revenue growth",
+    "target": "20%+",
+    "delivery": "pending"
+   },
+   {
+    "item": "Gross margin",
+    "target": "67%-69%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "₹9 Cr (H1 FY27)",
+   "balanceSheet": "₹1,774 Cr cash and treasury as of 30 Sep 2026",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "Adjusted EBITDA conversion to cash",
+    "why": "Targeting 50%-60% conversion to ensure efficient capital generation"
+   },
+   {
+    "metric": "Customer concentration",
+    "why": "Top 10 customers account for 41% of revenue"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Customer concentration",
+    "sev": "high"
+   },
+   {
+    "risk": "Intense competition",
+    "sev": "med"
+   },
+   {
+    "risk": "Currency exchange rate movements",
+    "sev": "med"
+   }
+  ],
+  "bull": "Continued secular growth in FAST channel adoption and successful cross-selling of AI-driven tools to existing large media enterprise customers.",
+  "bear": "High customer concentration and potential for revenue volatility if major US network clients reduce spending or consolidate vendors away from Amagi.",
+  "basis": "This report was built by an AI model from 6 filings including transcripts, presentations, and annual reports.",
+  "confidence": "high"
+ }
+}

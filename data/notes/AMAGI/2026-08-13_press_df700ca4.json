@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106741621",
+ "kind": "press",
+ "q": "Q1 FY27",
+ "filed": "2026-08-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13082026151844_PressReleaseQ1.pdf",
+ "note": {
+  "summary": "Amagi Media Labs reported its highest-ever quarterly revenue of ₹437 Cr in Q1 FY27, marking a 32.4% year-over-year growth. The company achieved significant profitability improvements, with Adjusted EBITDA rising to ₹50 Cr and PAT growing to ₹34 Cr, driven by strong adoption of its cloud-native streaming and AI-enabled media solutions.",
+  "business": "Amagi is a cloud-native SaaS platform providing AI-enabled solutions for the global media and entertainment industry, including streaming unification, monetization, and cloud modernization.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹437 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹50 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹34 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash and investments",
+    "value": "₹1,616 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Streaming Unification",
+    "comment": ""
+   },
+   {
+    "name": "Monetization & Marketplace",
+    "comment": ""
+   },
+   {
+    "name": "Cloud Modernization",
+    "comment": ""
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Amagi NEWSPULSE (AI product)"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Driven by existing customers expanding on the platform and adoption of cloud-native streaming, monetization, and broadcast workflows.",
+  "margins": "Adjusted EBITDA margin at 11.5% (up 6.4 ppts Y/Y); PAT margin at 7.5% (up 6.3 ppts Y/Y).",
+  "customers": [
+   "Major US news network",
+   "2 major US TV networks"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Government actions",
+   "Local, political, or economic developments",
+   "Industry risks"
+  ],
+  "themes": [
+   "AI transformation",
+   "Cloud-native streaming",
+   "FAST channel mandates",
+   "Media Industry Cloud"
+  ]
+ }
+}

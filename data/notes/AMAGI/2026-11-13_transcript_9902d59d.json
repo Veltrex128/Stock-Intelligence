@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106859761",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-13",
+ "url": "https://nsearchives.nseindia.in/corporate/AMAGI_13112026195942_TranscriptQ2FY27.pdf",
+ "note": {
+  "summary": "Amagi reported strong Q2 FY27 results with revenue of ₹476 Cr, a 27% year-on-year increase, and Adjusted EBITDA of ₹89 Cr, representing an 18.7% margin. The company demonstrated significant operating leverage and improved cash conversion, with free cash flow reaching ₹85 Cr for the quarter.",
+  "business": "Amagi provides cloud-based broadcast and streaming technology solutions, including cloud modernization, streaming unification, and monetization/marketplace services for media companies.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹476 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Adjusted EBITDA",
+    "value": "₹89 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹75 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash balance",
+    "value": "₹1,774 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "68.1%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cloud Modernization",
+    "comment": "Accounts for roughly 20% of revenue."
+   },
+   {
+    "name": "Streaming Unification",
+    "comment": "Accounts for 55% of revenue; grew 35% driven by volume."
+   },
+   {
+    "name": "Monetization & Marketplace",
+    "comment": "Accounts for 25% of revenue; grew 28% with monetized impressions up 65%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Constant currency revenue growth",
+    "target": "20%+"
+   },
+   {
+    "item": "Gross margin",
+    "target": "67%-69%"
+   },
+   {
+    "item": "Adjusted EBITDA conversion to cash",
+    "target": "50%-60%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹9 Cr",
+  "orderBook": "",
+  "demand": "Secular growth across all parameters; strong traction in cloud migration and streaming volumes.",
+  "margins": "Adjusted EBITDA margin of 18.7%, up 7.6 points year-on-year; 47% flow-through on incremental sales.",
+  "customers": [
+   "Top 10 customers account for 41% of revenue"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Operating leverage",
+   "Cloud migration",
+   "Capital-light model",
+   "AI-driven market expansion"
+  ]
+ }
+}

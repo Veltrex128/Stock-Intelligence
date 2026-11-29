@@ -602,5 +602,17 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_29044_ABDL_2024_2025_A_8964182_15092025202134.pdf": 1
   },
   "checked": "2026-11-29T20:19:00+00:00"
+ },
+ "AMAGI": {
+  "seen": {
+   "seq:106859761": "2026-11-13_transcript_9902d59d.json",
+   "seq:106846599": "2026-11-05_presentation_98b11e9e.json",
+   "seq:106750959": "2026-08-20_transcript_5fcbeb07.json",
+   "seq:106741661": "2026-08-13_presentation_a4b0f1ab.json",
+   "seq:106741621": "2026-08-13_press_df700ca4.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31050_AMAGI_2025_2026_A_10468979_01092026212121.pdf": "2026-08-31_annual_0cab6467.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:25:37+00:00"
  }
 }

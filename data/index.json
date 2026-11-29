@@ -1553,6 +1553,43 @@
   "file": "ABDL"
  },
  {
+  "symbol": "AMAGI",
+  "industry": "Information Technology",
+  "name": "Amagi Media Labs",
+  "oneLiner": "Cloud-native SaaS platform providing broadcast, streaming, and monetization technology for global media and entertainment companies.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Cloud migration",
+    "kind": "pos"
+   },
+   {
+    "t": "Operating leverage",
+    "kind": "pos"
+   },
+   {
+    "t": "Customer concentration",
+    "kind": "neg"
+   },
+   {
+    "t": "AI-driven expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Currency risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Capital-light model",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795983943740,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AMAGI"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

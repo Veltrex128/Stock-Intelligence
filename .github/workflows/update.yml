@@ -41,8 +41,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pypdf==5.1.0
+      - run: |
+          git config user.name "company-lens-bot"
+          git config user.email "company-lens-bot@users.noreply.github.com"
       - name: Fetch new filings and analyse
         env:
+          LENS_COMMIT: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           IN_SYMBOLS: ${{ github.event.inputs.symbols }}

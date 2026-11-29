@@ -278,13 +278,19 @@ def condense(text, budget):
 API = "https://generativelanguage.googleapis.com/v1beta"
 
 class AI:
-    def __init__(self, key, model=None, tpm=14000, rpm=25):
-        self.key, self.tpm, self.rpm = key, tpm, rpm
-        self.win = deque()  # (time, tokens)
-        self.model = self.pick(model)
+    """Gemini API client that spreads work over the free models available to the key.
+    If a model is busy (503/500) or rate-limited it moves straight to the next one, and
+    comes back to it after a cool-down, instead of waiting minutes on one model."""
+    def __init__(self, key, model=None, tpm=14000):
+        self.key, self.tpm = key, tpm
+        self.models = self.pick(model)
+        self.model = self.models[0]
+        self.cool = {}      # model -> time until which it is skipped
+        self.dead = set()   # models out of daily quota for this run
+        self.win = {}       # model -> deque of (time, tokens)
         self.calls = self.tokens = 0
 
-    def _req(self, method, path, body=None, timeout=300):
+    def _req(self, method, path, body=None, timeout=240):
         req = urllib.request.Request(API + path, method=method, data=None if body is None else json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json", "x-goog-api-key": self.key})
         with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -296,68 +302,86 @@ class AI:
                       if "generateContent" in m.get("supportedGenerationMethods", [])]
         except urllib.error.HTTPError as e:
             sys.exit(f"Gemini API key rejected ({e.code}): check the GEMINI_API_KEY secret. {e.read()[:300]!r}")
-        if wanted:
-            if wanted in models:
-                return wanted
-            log(f"Model {wanted} not available; choosing automatically.")
-        def score(n):
+        def gemma(n):
             m = re.match(r"gemma-(\d+)(?:n)?-(\d+)b-it$", n)
-            return (int(m.group(1)), int(m.group(2))) if m else None
-        gem = sorted((n for n in models if score(n)), key=score, reverse=True)
-        if not gem:
-            sys.exit("No Gemma model is available to this API key. Set GEMINI_MODEL to a model from AI Studio.")
-        return gem[0]
+            return (int(m.group(1)), int(m.group(2))) if m and int(m.group(2)) >= 12 else None
+        def lite(n):
+            m = re.match(r"gemini-(\d+(?:\.\d+)?)-flash-lite(?:-latest)?$", n)
+            return float(m.group(1)) if m else None
+        order = sorted((n for n in models if gemma(n)), key=gemma, reverse=True)
+        order += sorted((n for n in models if lite(n) is not None), key=lite, reverse=True)
+        if wanted:
+            order = [wanted] + [n for n in order if n != wanted] if wanted in models else order
+        if not order:
+            sys.exit("No suitable free model is available to this API key. Set GEMINI_MODEL to a model from AI Studio.")
+        log("Models, in order of use: " + ", ".join(order))
+        return order
 
-    def _wait(self, est):
+    def _limit(self, m):
+        return self.tpm if m.startswith("gemma") else 200000
+
+    def _ready(self, m, est):
+        t = time.time()
+        w = self.win.setdefault(m, deque())
+        while w and t - w[0][0] > 60:
+            w.popleft()
+        return sum(k for _, k in w) + est <= self._limit(m) and len(w) < 25
+
+    def _choose(self, est):
         while True:
+            live = [m for m in self.models if m not in self.dead]
+            if not live:
+                raise DailyLimit("every model is out of today's free quota")
             t = time.time()
-            while self.win and t - self.win[0][0] > 60:
-                self.win.popleft()
-            used = sum(k for _, k in self.win)
-            if used + est <= self.tpm and len(self.win) < self.rpm:
-                return
-            time.sleep(max(1.0, 61 - (t - self.win[0][0])) if self.win else 1.0)
+            for m in live:
+                if self.cool.get(m, 0) <= t and self._ready(m, est):
+                    return m
+            time.sleep(3)
 
     def json(self, prompt, max_out=4096):
         est = len(prompt) // 3 + max_out // 2
-        gemini = self.model.startswith("gemini")
-        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "generationConfig": {"temperature": 0.2, "maxOutputTokens": max_out, **({"responseMimeType": "application/json"} if gemini else {})}}
         last = None
-        for attempt in range(5):
-            self._wait(est)
+        for attempt in range(8):
+            m = self._choose(est)
+            gemini = m.startswith("gemini")
+            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                    "generationConfig": {"temperature": 0.2, "maxOutputTokens": max_out, **({"responseMimeType": "application/json"} if gemini else {})}}
             try:
-                out = self._req("POST", f"/models/{self.model}:generateContent", body)
+                out = self._req("POST", f"/models/{m}:generateContent", body)
                 used = int(out.get("usageMetadata", {}).get("totalTokenCount") or est)
-                self.win.append((time.time(), used))
+                self.win[m].append((time.time(), used))
                 self.calls += 1
                 self.tokens += used
+                self.model = m
                 txt = "".join(p.get("text", "") for p in (out.get("candidates") or [{}])[0].get("content", {}).get("parts", []))
                 txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M)
                 a, b = txt.find("{"), txt.rfind("}")
                 return json.loads(txt[a:b + 1])
             except urllib.error.HTTPError as e:
                 msg = e.read().decode("utf8", "replace")
-                self.win.append((time.time(), est))
-                if e.code == 429:
-                    m = re.search(r'"retryDelay":\s*"(\d+)', msg)
-                    if "PerDay" in msg or "per day" in msg.lower():
-                        raise DailyLimit(msg[:300])
-                    time.sleep(int(m.group(1)) + 2 if m else 30 * (attempt + 1))
-                elif e.code in (500, 502, 503, 504):
-                    time.sleep(20 * (attempt + 1))
-                elif e.code == 400 and "token" in msg.lower() and len(prompt) > 8000:
+                self.win[m].append((time.time(), est))
+                last = f"{m}: HTTP {e.code}"
+                if e.code == 429 and ("PerDay" in msg or "per day" in msg.lower()):
+                    self.dead.add(m)
+                    log(f"      {m} is out of today's quota; switching")
+                elif e.code in (429, 500, 502, 503, 504):
+                    mm = re.search(r'"retryDelay":\s*"(\d+)', msg)
+                    self.cool[m] = time.time() + (int(mm.group(1)) if mm else (90 if e.code == 429 else 300))
+                    log(f"      {m} busy ({e.code}); trying another model")
+                elif e.code == 400 and len(prompt) > 8000:
                     prompt = prompt[: int(len(prompt) * 0.7)]
-                    body["contents"][0]["parts"][0]["text"] = prompt
+                elif e.code in (400, 404) and len(self.models) > 1:
+                    self.dead.add(m)
+                    log(f"      {m} rejected the request ({e.code}); dropping it")
                 else:
                     raise RuntimeError(f"Gemini API {e.code}: {msg[:300]}")
-                last = f"HTTP {e.code}"
             except (ValueError, urllib.error.URLError, TimeoutError, OSError) as e:
-                last = str(e)
+                last = f"{m}: {e}"
                 if isinstance(e, ValueError):
-                    body["contents"][0]["parts"][0]["text"] = prompt + "\n\nReturn ONLY the JSON object, nothing else."
-                time.sleep(5)
-        raise RuntimeError(f"model gave no usable JSON ({last})")
+                    prompt = prompt + "\n\nReturn ONLY the JSON object, nothing else."
+                else:
+                    self.cool[m] = time.time() + 120
+        raise RuntimeError(f"no model gave usable JSON ({last})")
 
 class DailyLimit(Exception):
     pass
@@ -442,7 +466,7 @@ def process(sym, ind, nse, ai, state, today, force=False):
         try:
             pages = pdf_pages(nse.pdf(d["url"], d["ref"]))
             raw = annual_sections(pages) if d["kind"] == "annual" else " ".join(pages)
-            text = condense(raw, 26000 if d["kind"] == "annual" else 18000)
+            text = condense(raw, 15000 if d["kind"] == "annual" else 10000)
             note = {"summary": "No readable text (scanned PDF)."} if len(text) < 300 else ai.json(note_prompt(sym, ind, d, text), 2048)
             fname = f'{d["filed"]}_{d["kind"]}_{hashlib.md5(d["key"].encode()).hexdigest()[:8]}.json'
             dump(os.path.join(ndir, fname), {"v": NOTE_VERSION, "key": d["key"], "kind": d["kind"], "q": d.get("q", ""),
@@ -476,7 +500,7 @@ def process(sym, ind, nse, ai, state, today, force=False):
     q = qtext_max(use)
     if old and old.get("engine") == "claude" and qnum(q) <= qnum(old.get("quarter", "")) and not force:
         return "kept the Claude-written report (no newer quarter yet)"
-    pa, pb = report_prompts(sym, ind, q, compact(use, 30000), len(use))
+    pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
     a = ai.json(pa, 4096)
     b = ai.json(pb, 4096)
     a["symbol"] = sym
@@ -500,6 +524,31 @@ def write_index(universe):
     dump(os.path.join(DATA, "index.json"), idx)
     return len(idx)
 
+def commit_push(msg):
+    """Save progress to GitHub after each company (only inside GitHub Actions)."""
+    if os.environ.get("LENS_COMMIT") != "1":
+        return
+    import subprocess
+    run = lambda *c: subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
+    run("git", "add", "data")
+    if run("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    run("git", "commit", "-m", msg)
+    for _ in range(3):
+        if run("git", "pull", "--rebase", "-X", "theirs").returncode == 0 and run("git", "push").returncode == 0:
+            return
+        time.sleep(5)
+    log("    (could not push this update; it will be saved at the end of the run)")
+
+def save_progress(universe, state, status, ai, done, errors, stop):
+    dump(os.path.join(DATA, "state.json"), state)
+    n = write_index(universe)
+    status.update({"lastRun": now_iso(), "model": ai.model, "checkedThisRun": done, "aiCalls": ai.calls, "aiTokens": ai.tokens,
+                   "analysed": n, "universe": len(universe), "neverChecked": sum(1 for s, _ in universe if not state.get(s, {}).get("checked")),
+                   "stopReason": stop or "running", "recentErrors": (errors + status.get("recentErrors", []))[:25]})
+    dump(os.path.join(DATA, "status.json"), status)
+    return n
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=float, default=320, help="stop starting new companies after this many minutes")
@@ -520,7 +569,7 @@ def main():
         todo = [s for s, i in universe if not a.sector or i.lower() == a.sector.lower()]
         todo.sort(key=lambda s: state.get(s, {}).get("checked", ""))  # never checked first, then oldest
     ai = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000")))
-    log(f"Model: {ai.model} | {len(todo)} companies queued | budget {a.minutes:.0f} min")
+    log(f"{len(todo)} companies queued | budget {a.minutes:.0f} min")
     nse = NSE()
     status = load(os.path.join(DATA, "status.json"), {})
     done, errors, stop = 0, [], ""
@@ -541,14 +590,10 @@ def main():
             state.setdefault(sym, {"seen": {}, "fails": {}})["checked"] = now_iso()
         log(f"    {res}")
         done += 1
-        if i % 5 == 0:
-            dump(os.path.join(DATA, "state.json"), state)
-    dump(os.path.join(DATA, "state.json"), state)
-    n = write_index(universe)
-    status.update({"lastRun": now_iso(), "model": ai.model, "checkedThisRun": done, "aiCalls": ai.calls, "aiTokens": ai.tokens,
-                   "analysed": n, "universe": len(universe), "neverChecked": sum(1 for s, _ in universe if not state.get(s, {}).get("checked")),
-                   "stopReason": stop or "finished", "recentErrors": (errors + status.get("recentErrors", []))[:25]})
-    dump(os.path.join(DATA, "status.json"), status)
+        if res.startswith("report saved") or i % 10 == 0:
+            save_progress(universe, state, status, ai, done, errors, "")
+            commit_push(f"Research: {sym} ({res})")
+    n = save_progress(universe, state, status, ai, done, errors, stop or "finished")
     log(f"\nDone: {done} companies checked, {n} reports in total, {ai.calls} AI calls, {(time.time() - t0) / 60:.0f} min. {stop}")
 
 if __name__ == "__main__":

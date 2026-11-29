@@ -85,7 +85,7 @@
   "symbol": "KAYNES",
   "industry": "Capital Goods",
   "name": "Kaynes Technology India Limited",
-  "oneLiner": "End-to-end and IoT solutions enabled integrated electronics manufacturing company providing EMS, OSAT, and PCB manufacturing.",
+  "oneLiner": "End-to-end and IoT solutions enabled integrated electronics manufacturing company offering PCB assembly, box-build, OSAT, and ODM services.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
@@ -94,7 +94,7 @@
     "kind": "pos"
    },
    {
-    "t": "EMS Core Growth",
+    "t": "Core EMS Growth",
     "kind": "pos"
    },
    {
@@ -106,15 +106,15 @@
     "kind": "neg"
    },
    {
-    "t": "Working Capital Pressure",
+    "t": "Input Cost Inflation",
     "kind": "neg"
    },
    {
-    "t": "AI Data Centre Crowdout",
-    "kind": "neu"
+    "t": "Geopolitical Risks",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795976554925,
+  "savedAt": 1795976903796,
   "engine": "google:gemini-3.5-flash-lite",
   "file": "KAYNES"
  },

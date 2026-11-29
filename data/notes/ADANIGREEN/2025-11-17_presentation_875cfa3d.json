@@ -1,0 +1,109 @@
+{
+ "v": 3,
+ "key": "seq:106447201",
+ "kind": "presentation",
+ "q": "Q2 FY26",
+ "filed": "2025-11-17",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_17112025111639_Letter_1_1.pdf",
+ "note": {
+  "summary": "Adani Green Energy Limited (AGEL) reported its Q2 FY26 financial and operational performance, highlighting strong capacity growth to 16.7 GW and robust EBITDA margins of ~92%. The company is progressing towards its target of 50 GW by 2030, leveraging large-scale renewable projects in Khavda and expanding hybrid and hydro pumped storage portfolios.",
+  "business": "Renewable energy power generation including solar, wind, hybrid, and hydro pumped storage solutions.",
+  "plants": "Khavda (World's largest single-location Renewable Energy Project); solar and wind sites in Gujarat (23 GW) and Rajasthan (10+ GW); Hydro Pumped Storage sites in Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu, and Uttar Pradesh. Total operational capacity of 16.7 GW as of Sep-25.",
+  "numbers": [
+   {
+    "metric": "Operational Capacity",
+    "value": "16.7 GW",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Targeted Capacity",
+    "value": "50 GW",
+    "period": "FY30E"
+   },
+   {
+    "metric": "Revenue from Power Supply",
+    "value": "₹9,495 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "EBITDA from Power Supply",
+    "value": "₹8,818 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Cash Profit",
+    "value": "₹3,094 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹64,462 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Capex Incurred",
+    "value": "₹28,366 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Generation",
+    "value": "28 Bn Units",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Revenue from Power Supply",
+    "value": "₹6,088 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA from Power Supply",
+    "value": "₹5,651 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Solar",
+    "comment": "Operational capacity of 11,593 MW as of H1 FY26; CUF of 25%"
+   },
+   {
+    "name": "Wind",
+    "comment": "Operational capacity of 2,142 MW as of H1 FY26"
+   },
+   {
+    "name": "Hybrid",
+    "comment": "Operational capacity of 3,470 MW as of H1 FY26"
+   },
+   {
+    "name": "PSP (Pumped Storage Project)",
+    "comment": "Hydro Pumped Storage development in Maharashtra, Andhra Pradesh, Telangana, Tamil Nadu & Uttar Pradesh"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Renewable Energy Capacity",
+    "target": "50 GW by FY30"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹28,366 Cr",
+  "orderBook": "",
+  "demand": "India peak power demand expected to grow to ~388 GW by FY32 from 250 GW in FY25",
+  "margins": "91.8% EBITDA Margin from Power Supply in H1 FY26",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "TotalEnergies"
+  ],
+  "risks": [
+   "Intermittent nature of RE sources requiring grid integration of energy storage systems"
+  ],
+  "themes": [
+   "Energy Transition",
+   "Renewable Energy Growth",
+   "ESG Excellence"
+  ]
+ }
+}

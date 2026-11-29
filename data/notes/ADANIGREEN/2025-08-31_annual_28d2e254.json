@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf",
+ "note": {
+  "summary": "Adani Green Energy Limited delivered strong consolidated financial performance in FY25, reporting a 23% YoY increase in revenue from power supply and robust EBITDA growth. The company maintains resilience in its renewable energy operations across various subsidiaries.",
+  "business": "Power generation from renewable sources (solar and wind energy).",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Consolidated)",
+    "value": "₹11,212 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations (Consolidated)",
+    "value": "₹9,220 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,818 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹2,001 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Consolidated)",
+    "value": "₹1,260 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹19,613 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹12,001 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹654 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹-546 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

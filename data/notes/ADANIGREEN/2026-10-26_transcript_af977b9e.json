@@ -1,0 +1,136 @@
+{
+ "v": 3,
+ "key": "seq:106828233",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_26102026125605_Letter.pdf",
+ "note": {
+  "summary": "Adani Green Energy reported a strong H1 FY27 performance, crossing 20 gigawatts of operational capacity and expanding its renewable energy and battery storage footprint. Revenue and EBITDA saw significant year-on-year growth, driven by greenfield capacity additions and cost optimization. The company remains focused on its long-term capex program and maintaining target returns through long-term power purchase agreements with AA+ and above counterparties.",
+  "business": "Renewable energy generation including solar, wind, hybrid, and energy storage systems.",
+  "plants": "Khavda renewable energy plant (10.8 gigawatt hour of solar, wind, and hybrid capacity commissioned), Chitravathi pump storage project (500-megawatt), Khavda battery energy storage (3 gigawatt hour commissioned, taking total installed storage to 6.6 gigawatt hour).",
+  "numbers": [
+   {
+    "metric": "Operational Capacity",
+    "value": "20.8 gigawatt",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Energy Sales",
+    "value": "25.7 billion units",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Revenue from Power Supply",
+    "value": "₹8,299 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA from Power Supply",
+    "value": "₹7,957 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total EBITDA",
+    "value": "₹8,276 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin (H1)",
+    "value": "93%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Revenue from Power Supply",
+    "value": "₹4,019 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA from Power Supply",
+    "value": "₹3,835 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA Margin (Q2)",
+    "value": "92%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Battery Energy Storage Capacity",
+    "value": "6.6 gigawatt hour",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capex Program (through FY30)",
+    "value": "₹2,40,000 Cr",
+    "period": "FY30"
+   },
+   {
+    "metric": "Target RE Capacities",
+    "value": "45 gigawatt",
+    "period": "FY30"
+   },
+   {
+    "metric": "Target Pump Storage Capacity",
+    "value": "5 gigawatt",
+    "period": "FY30"
+   },
+   {
+    "metric": "Target Battery Storage Capacity",
+    "value": "40-50 gigawatt hour",
+    "period": "FY30"
+   },
+   {
+    "metric": "Target Operating Capacity",
+    "value": "30 gigawatt",
+    "period": ""
+   },
+   {
+    "metric": "Average Interest Cost",
+    "value": "8.9%",
+    "period": "FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Battery Energy Storage Capacity",
+    "target": "Exceed 10 gigawatt hour during the year"
+   },
+   {
+    "item": "Commissioning Target",
+    "target": "4.5 to 5 gigawatts for the fiscal year"
+   }
+  ],
+  "launches": [
+   "Chitravathi 500-megawatt pump storage project (progressing towards completion by year-end)",
+   "3 gigawatt hour battery energy storage at Khavda"
+  ],
+  "exits": [],
+  "capex": "₹2,40,000 Cr through FY30",
+  "orderBook": "",
+  "demand": "Rising power demand from industrial growth, electric mobility, data centers, hyperscalers, AI, and broader electrification of the economy, alongside growing demand for integrated renewables plus storage solutions from C&I customers.",
+  "margins": "Industry-leading EBITDA margin of 93% in H1 FY27 and 92% in Q2 FY27.",
+  "customers": [
+   "Commercial and industrial (C&I) customers",
+   "Hyperscalers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "SECI",
+   "AESL"
+  ],
+  "risks": [
+   "Execution risk",
+   "Interest rate fluctuations",
+   "Curtailment"
+  ],
+  "themes": [
+   "Renewable Energy Expansion",
+   "Battery Energy Storage Systems (BESS)",
+   "Debt and Rating Improvement",
+   "Capacity Tie-ups"
+  ]
+ }
+}

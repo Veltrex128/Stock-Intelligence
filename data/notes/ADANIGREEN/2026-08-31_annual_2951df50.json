@@ -1,0 +1,119 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf",
+ "note": {
+  "summary": "Adani Green Energy Limited is India's largest renewable energy company, having added a record 5,051 MW of greenfield capacity in FY25-26 to reach an operational capacity of 19,294 MW. The company reported consolidated revenue from contracts with customers of ₹12,804 Cr and standalone revenue from operations of ₹18,340 Cr for FY26, driven by robust performance across solar, wind, and hybrid assets.",
+  "business": "Generation of renewable power (solar, wind, hybrid) and energy storage solutions.",
+  "plants": "Operational capacity of 19,294 MW across solar, wind, and hybrid plants, including Khavda in Gujarat.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹18,340 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹19,613 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Net Profit (Standalone)",
+    "value": "₹604 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Profit (Standalone)",
+    "value": "₹654 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from contract with customers (Consolidated)",
+    "value": "₹12,804 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from contract with customers (Consolidated)",
+    "value": "₹11,141 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from power supply",
+    "value": "₹11,602 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from power supply",
+    "value": "₹9,495 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA from power supply",
+    "value": "₹10,865 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA from power supply",
+    "value": "₹8,818 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Solar",
+    "comment": "Solar portfolio capacity utilization factor at 24% backed by 99.2% plant availability."
+   },
+   {
+    "name": "Wind",
+    "comment": "Wind portfolio capacity utilization factor at 26.6% backed by 95.6% plant availability."
+   },
+   {
+    "name": "Hybrid",
+    "comment": "Hybrid portfolio capacity utilization factor at 35.2% backed by 98.5% plant availability."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Renewable capacity",
+    "target": "50 GW by 2030"
+   },
+   {
+    "item": "Green Power",
+    "target": "60% by FY 2027-28"
+   },
+   {
+    "item": "Pumped Storage Plant (PSP) capacity",
+    "target": "Over 5 GW by 2030"
+   }
+  ],
+  "launches": [
+   "Strategic entry into Battery Energy Storage System (BESS) with 1,376 MWh operationalised in Khavda"
+  ],
+  "exits": [],
+  "capex": "₹30,365 Cr in FY 2025-26",
+  "orderBook": "",
+  "demand": "Driven by global and national transition to clean energy, with renewables projected to overtake coal as top electricity source.",
+  "margins": "EBITDA margin from power supply at 91.2%",
+  "customers": [
+   "Gulbarga Electricity Supply Company Limited (GESCOM)",
+   "Hubli Electricity Supply Company Limited",
+   "Uttar Pradesh Power Corporation Limited (UPPCL)",
+   "Assam Power Distribution Company Limited"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Differential tariff disputes and delayed commissioning of projects pending with APTEL and Hon'ble Supreme Court"
+  ],
+  "themes": [
+   "Renewable Energy",
+   "Greenfield Capacity Expansion",
+   "ESG Leadership",
+   "Battery Energy Storage Systems"
+  ]
+ }
+}

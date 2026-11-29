@@ -1,0 +1,132 @@
+{
+ "v": 3,
+ "key": "seq:106711832",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_27072026150703_Letter.pdf",
+ "note": {
+  "summary": "Adani Green Energy reported a strong Q1 FY27, with revenue from power supply increasing 29% Y-o-Y to ₹4,280 crore and EBITDA from power supply surging 33% to ₹4,122 crore at a 94% margin. Energy sales rose 30% Y-o-Y to 13.7 billion units, driven by 4.3 GW of energy capacity addition and strong operations. The company is progressing with its Khavda renewable energy installation and expanding battery and pump storage capacity.",
+  "business": "Renewable energy power generation and clean energy solutions including solar, wind, hybrid, battery energy storage systems (BESS), and pump storage projects.",
+  "plants": "Khavda renewable energy installation with group capacities over 10 GW of solar, wind, and hybrid assets; 3.5 GW-hour battery energy storage capacity at Khavda; Chitravathi pump storage project in Andhra Pradesh with 500 MW capacity.",
+  "numbers": [
+   {
+    "metric": "Non-fossil capacity in India",
+    "value": "283 GW",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "India non-fossil capacity target for 2030",
+    "value": "500 GW",
+    "period": "2030"
+   },
+   {
+    "metric": "Energy sales",
+    "value": "13.7 billion units",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Energy capacity addition",
+    "value": "4.3 GW",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Battery energy storage capacity commissioned at Khavda",
+    "value": "1.9 GW",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total installed battery energy storage capacity",
+    "value": "3.5 GW-hour",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from power supply",
+    "value": "₹4,280 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA from power supply",
+    "value": "₹4,122 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin from power supply",
+    "value": "94%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "CapEx",
+    "value": "₹8,800 crore",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Curtailment impact on EBITDA",
+    "value": "5% to 7%",
+    "period": "current scenario"
+   },
+   {
+    "metric": "Current run-rate EBITDA for operational portfolio",
+    "value": "₹17,000 crore",
+    "period": "current"
+   },
+   {
+    "metric": "Expected run-rate EBITDA for FY27",
+    "value": "₹21,000 crore",
+    "period": "FY27"
+   },
+   {
+    "metric": "CapEx guidance for FY27",
+    "value": "₹42,000 crore",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "C&I business",
+    "comment": "Contracted capacity tied up with AESL on an arm's length basis to de-risk and concentrate on project execution."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Greenfield capacity addition",
+    "target": "5 GW this year"
+   },
+   {
+    "item": "Cumulative BESS capacity",
+    "target": "10-plus GW-hour this year"
+   },
+   {
+    "item": "Cumulative BESS capacity till FY30",
+    "target": "50 GW-hour"
+   },
+   {
+    "item": "CapEx for FY27",
+    "target": "₹42,000 crore"
+   }
+  ],
+  "launches": [
+   "Maiden 500 MW pump storage project at Chitravathi, Andhra Pradesh"
+  ],
+  "exits": [],
+  "capex": "₹8,800 crore in Q1 FY27; ₹42,000 crore guidance for FY27",
+  "orderBook": "",
+  "demand": "Rising renewable energy penetration, power demand, and AI- and data-center-led power demand",
+  "margins": "94% EBITDA margin from power supply in Q1 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Adani Energy Limited (AESL)"
+  ],
+  "risks": [
+   "Curtailment impact of 5% to 7% on overall EBITDA",
+   "Battery fires"
+  ],
+  "themes": [
+   "Green energy expansion",
+   "Energy storage (BESS and Pump Storage)",
+   "Transmission and curtailment"
+  ]
+ }
+}

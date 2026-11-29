@@ -300,5 +300,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:40:56+00:00"
+ },
+ "ADANIGREEN": {
+  "seen": {
+   "seq:106828233": "2026-10-26_transcript_af977b9e.json",
+   "seq:106711832": "2026-07-27_transcript_9fd48c9c.json",
+   "seq:106447201": "2025-11-17_presentation_875cfa3d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf": "2026-08-31_annual_2951df50.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf": "2025-08-31_annual_28d2e254.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf": "2024-08-31_annual_2d71b005.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:42:21+00:00"
  }
 }

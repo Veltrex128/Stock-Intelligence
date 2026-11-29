@@ -1,0 +1,44 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf",
+ "note": {
+  "summary": "Adani Green Energy Limited reported an EBITDA from power supply of ₹7,222 crore for FY24 with an industry-leading EBITDA margin of 92%. The company's net profit (Profit after tax) for the consolidated entity stood at ₹1,260 crore for FY24.",
+  "business": "Power supply from renewable energy sources such as solar and wind.",
+  "plants": "Operational capacity with a run-rate EBITDA of ₹10,462 crore.",
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,260 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA from power supply",
+    "value": "₹7,222 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Supply",
+    "comment": "EBITDA from power supply increased by 30% to ₹7,222 crore with a 92% EBITDA margin."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "92% EBITDA margin from power supply",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

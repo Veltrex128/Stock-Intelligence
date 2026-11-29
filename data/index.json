@@ -649,6 +649,47 @@
   "file": "ADANIENT"
  },
  {
+  "symbol": "ADANIGREEN",
+  "industry": "Power",
+  "name": "Adani Green Energy Limited",
+  "oneLiner": "Adani Green Energy is India's largest renewable energy company, generating clean power through solar, wind, hybrid, and energy storage systems.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Renewable Energy Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Battery Energy Storage Systems",
+    "kind": "pos"
+   },
+   {
+    "t": "High EBITDA Margins",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Fluctuations",
+    "kind": "neg"
+   },
+   {
+    "t": "Grid Curtailment",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity Tie-ups",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795981353757,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADANIGREEN"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

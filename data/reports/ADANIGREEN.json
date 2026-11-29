@@ -1,0 +1,365 @@
+{
+ "symbol": "ADANIGREEN",
+ "industry": "Power",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795981353757,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_26102026125605_Letter.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29306_ADANIGREEN_2025_2026_A_15613080_30052026111335.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_27072026150703_Letter.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY26",
+   "filed": "2025-11-17",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_17112025111639_Letter_1_1.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26468_ADANIGREEN_2024_2025_A_30052025223925.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24043_ADANIGREEN_2023_2024_28052024191142.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ADANIGREEN",
+  "name": "Adani Green Energy Limited",
+  "sector": "Utilities · Power",
+  "oneLiner": "Adani Green Energy is India's largest renewable energy company, generating clean power through solar, wind, hybrid, and energy storage systems.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Operational Capacity",
+    "value": "20.8 GW",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Revenue from Power Supply",
+    "value": "₹8,299 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "EBITDA from Power Supply",
+    "value": "₹7,957 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "93%",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Energy Sales",
+    "value": "25.7 billion units",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Battery Energy Storage",
+    "value": "6.6 GWh",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Adani Green Energy develops, builds, and operates utility-scale solar, wind, hybrid, and energy storage renewable power plants across India. The company monetizes its greenfield and operational capacities primarily through long-term power purchase agreements (PPAs) with stable counterparties like state distribution companies and central agencies, achieving industry-leading EBITDA margins. It is executing an aggressive multi-year capex plan to scale up capacity significantly toward its long-term targets.",
+   "howMoney": "Revenues are earned through long-term power purchase agreements (PPAs) by supplying electricity generated from solar, wind, and hybrid renewable assets, alongside energy storage solutions, to utilities and commercial and industrial (C&I) clients.",
+   "customers": "Commercial and industrial (C&I) customers, hyperscalers, Gulbarga Electricity Supply Company Limited (GESCOM), Hubli Electricity Supply Company Limited, Uttar Pradesh Power Corporation Limited (UPPCL), and Assam Power Distribution Company Limited.",
+   "moat": "Unmatched scale with massive single-location installations like Khavda, superior execution capabilities in greenfield projects, long-term secure PPAs with AA+-rated or equivalent high-credit counterparties, and industry-leading EBITDA margins around 92-94%."
+  },
+  "segments": [
+   {
+    "name": "Solar",
+    "offerings": "Utility-scale solar power generation",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Solar portfolio capacity utilization factor backed by high plant availability."
+   },
+   {
+    "name": "Wind",
+    "offerings": "Utility-scale wind power generation",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Operational capacity expanding across key windy regions."
+   },
+   {
+    "name": "Hybrid",
+    "offerings": "Combined solar and wind hybrid power generation",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Higher capacity utilization factor driven by complementary generation profiles."
+   },
+   {
+    "name": "Battery Energy Storage Systems (BESS)",
+    "offerings": "Grid-scale battery energy storage solutions",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Rapidly scaling up storage capacity with major installations at Khavda."
+   },
+   {
+    "name": "Pumped Storage Projects (PSP)",
+    "offerings": "Hydro pumped storage solutions",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Under-development projects including the Chitravathi 500 MW project."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Equipment and Component Sourcing",
+    "what": "Procuring solar panels, wind turbines, inverters, and battery storage units",
+    "role": "outsourced",
+    "players": "Global and domestic equipment manufacturers"
+   },
+   {
+    "stage": "Greenfield Project Development & Construction",
+    "what": "Land acquisition, infrastructure setup, and plant engineering at locations like Khavda",
+    "role": "in-house",
+    "players": "Adani Green Energy engineering teams"
+   },
+   {
+    "stage": "Power Generation",
+    "what": "Generating electricity from solar, wind, and hybrid renewable assets",
+    "role": "in-house",
+    "players": "Adani Green Energy operational plants"
+   },
+   {
+    "stage": "Energy Storage Integration",
+    "what": "Storing excess energy via battery and pump storage systems to manage intermittency",
+    "role": "in-house",
+    "players": "Adani Green Energy BESS and PSP facilities"
+   },
+   {
+    "stage": "Power Transmission",
+    "what": "Evacuating generated power through transmission grids",
+    "role": "partner",
+    "players": "Adani Energy Limited (AESL) and grid operators"
+   },
+   {
+    "stage": "Power Supply and Offtake",
+    "what": "Delivering electricity to utility buyers, C&I clients, and hyperscalers under PPAs",
+    "role": "in-house",
+    "players": "Adani Green Energy commercial teams"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global and domestic solar/wind/battery equipment manufacturers"
+   ],
+   "customers": [
+    "Commercial and industrial (C&I) customers",
+    "Hyperscalers",
+    "Gulbarga Electricity Supply Company Limited (GESCOM)",
+    "Hubli Electricity Supply Company Limited",
+    "Uttar Pradesh Power Corporation Limited (UPPCL)",
+    "Assam Power Distribution Company Limited"
+   ],
+   "competitors": [],
+   "partners": [
+    "SECI",
+    "Adani Energy Limited (AESL)",
+    "TotalEnergies"
+   ],
+   "regulators": [
+    "APTEL",
+    "Hon'ble Supreme Court"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Renewable Energy Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Battery Energy Storage Systems",
+    "kind": "pos"
+   },
+   {
+    "t": "High EBITDA Margins",
+    "kind": "pos"
+   },
+   {
+    "t": "Execution Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Fluctuations",
+    "kind": "neg"
+   },
+   {
+    "t": "Grid Curtailment",
+    "kind": "neg"
+   },
+   {
+    "t": "Capacity Tie-ups",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 9220.0,
+    "ebitda": 7222.0,
+    "pat": 1260.0,
+    "ebitdaMargin": 78.3,
+    "highlights": [
+     "Achieved EBITDA from power supply of ₹7,222 Cr with a 92% margin.",
+     "Consolidated profit after tax stood at ₹1,260 Cr."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 11141.0,
+    "ebitda": 8818.0,
+    "pat": 2001.0,
+    "ebitdaMargin": 79.1,
+    "highlights": [
+     "Consolidated revenue from operations grew 23% YoY to ₹11,212 Cr.",
+     "Consolidated PAT increased significantly to ₹2,001 Cr."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 12804.0,
+    "ebitda": 10865.0,
+    "pat": 604.0,
+    "ebitdaMargin": 84.9,
+    "highlights": [
+     "Added a record 5,051 MW of greenfield capacity in FY25-26, reaching 19,294 MW operational capacity.",
+     "Consolidated revenue from contracts with customers reached ₹12,804 Cr and power supply EBITDA reached ₹10,865 Cr."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure solar and wind generation portfolio",
+    "to": "Integrated solar, wind, hybrid, and large-scale battery energy storage systems (BESS) and pump storage projects",
+    "why": "To address grid integration challenges and capture higher value from round-the-clock power demand."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Battery Energy Storage System (BESS) at Khavda",
+    "detail": "Strategic entry into BESS with 1,376 MWh operationalised."
+   },
+   {
+    "fy": "FY27",
+    "item": "Chitravathi Pump Storage Project",
+    "detail": "Maiden 500-megawatt pump storage project in Andhra Pradesh."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Khavda Renewable Energy Plant",
+    "why": "World's largest single-location renewable energy project driving massive capacity addition and scale economies."
+   },
+   {
+    "item": "Hybrid Portfolio",
+    "why": "Delivered superior capacity utilization factor (CUF) of 35.2% backed by high plant availability."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Wind Portfolio",
+    "why": "Lower capacity utilization factors relative to hybrid assets, though backed by steady plant availability."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Renewable Energy Expansion",
+    "said": "Scaling up rapidly towards the 50 GW by 2030 target, supported by massive execution at Khavda.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Battery Energy Storage Systems (BESS)",
+    "said": "Aggressive scaling of BESS and pump storage to provide firm, dispatchable power and meet growing C&I and hyperscaler demand.",
+    "status": "new"
+   },
+   {
+    "theme": "Transmission and Curtailment",
+    "said": "Addressing grid integration and managing a 5% to 7% curtailment impact on overall EBITDA.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Greenfield capacity addition for FY27",
+    "target": "4.5 to 5 gigawatts",
+    "delivery": "pending"
+   },
+   {
+    "item": "Cumulative BESS capacity for FY27",
+    "target": "Exceed 10 gigawatt hours",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹30,365 Cr in FY26; ₹42,000 Cr planned for FY27; ₹2,40,000 Cr total through FY30.",
+   "balanceSheet": "Net debt stood at ₹64,462 Cr as of H1 FY26 with an average interest cost of 8.9% in FY27.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Operational Capacity Additions",
+    "why": "Tracks progress towards the 50 GW by 2030 target."
+   },
+   {
+    "metric": "BESS and Pump Storage Commissioning",
+    "why": "Critical for addressing curtailment and capturing high-margin C&I and hyperscaler demand."
+   },
+   {
+    "metric": "Grid Curtailment Levels",
+    "why": "Directly impacts realization and EBITDA margins."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Execution and delay risks on massive multi-gigawatt greenfield projects",
+    "sev": "high"
+   },
+   {
+    "risk": "Grid curtailment impacting generation and EBITDA",
+    "sev": "med"
+   },
+   {
+    "risk": "Interest rate fluctuations on heavy debt load",
+    "sev": "med"
+   },
+   {
+    "risk": "Differential tariff disputes and regulatory hurdles pending with APTEL and Supreme Court",
+    "sev": "high"
+   }
+  ],
+  "bull": "AGEL is India's undisputed renewable energy leader with unmatched execution capabilities at Khavda, industry-leading EBITDA margins above 90%, and a strategic pivot towards high-value storage solutions (BESS and Pumped Storage) to serve surging power demand from AI data centers, electric mobility, and C&I clients.",
+  "bear": "The company carries a heavy debt burden (net debt exceeding ₹64,000 Cr) requiring continuous massive capital outlays, faces execution and grid curtailment risks, and is exposed to regulatory headwinds and tariff disputes pending in courts.",
+  "basis": "This company report was built by an AI model from 6 filings.",
+  "confidence": "high"
+ }
+}

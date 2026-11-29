@@ -1,0 +1,93 @@
+{
+ "v": 2,
+ "key": "seq:106705327",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-21",
+ "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21072026174535_20260721_TranscriptofEarningsCall-signed.pdf",
+ "note": {
+  "summary": "360 ONE reported strong Q1 FY27 results with a 20% increase in total revenue to ₹870 Cr and a 14.8% rise in profit after tax to ₹330 Cr. The company is focusing on scaling its wealth and asset management businesses, achieving break-even in its HNI segment, and targeting profitability for ET Money by the end of the fiscal year.",
+  "business": "Financial services company providing wealth management, asset management, and institutional equity services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total ARR AUM",
+    "value": "₹3,42,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Wealth AUM",
+    "value": "₹2,42,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Asset Management AUM",
+    "value": "₹1,00,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ARR Net Flows",
+    "value": "₹10,815 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Revenue",
+    "value": "₹870 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹330 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "Core UHNI franchise showing sustained momentum with strong net flows."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Gross flows remained strong, though net flows were impacted by one large institutional mandate outflow."
+   },
+   {
+    "name": "ET Money",
+    "comment": "Undergoing strategic transformation to reach break-even by end of FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "ET Money profitability",
+    "target": "Break-even by end of FY27"
+   },
+   {
+    "item": "TBR revenue contribution",
+    "target": "12-15% of total revenue"
+   }
+  ],
+  "launches": [
+   "Execution platform"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Sustained momentum in core UHNI franchise and strong institutional equity performance.",
+  "margins": "Cost to income ratio was 51.3% in Q1 FY27; expected to improve as businesses scale.",
+  "customers": [
+   "UHNI clients",
+   "Institutional clients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market volatility",
+   "Lumpy nature of institutional mandates"
+  ],
+  "themes": [
+   "Digital-first operating model",
+   "Strategic acquisition synergies (B&K)",
+   "Productivity improvement of wealth teams"
+  ]
+ }
+}

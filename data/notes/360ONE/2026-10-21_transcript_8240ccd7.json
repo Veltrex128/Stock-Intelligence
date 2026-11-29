@@ -1,0 +1,159 @@
+{
+ "v": 2,
+ "key": "seq:106823881",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-21",
+ "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_21102026192907_20261021TranscriptofEarningsCallSigned.pdf",
+ "note": {
+  "summary": "360 ONE reported a strong Q2 FY27 with total AUM reaching ₹9 lakh crore, up 31% year-on-year, and ARR AUM at ₹3,53,000 crore. Operating PBT grew 19.7% year-on-year to ₹434 crore, while PAT stood at ₹302 crore. The company declared a second interim dividend of ₹7.5 per share.",
+  "business": "Financial services, wealth management, asset management, alternate investment funds, and digital wealth platform.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total AUM",
+    "value": "₹9,00,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ARR AUM",
+    "value": "₹3,53,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ARR net flows",
+    "value": "₹12,482 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹896 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "ARR revenue",
+    "value": "₹706 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Transaction and brokerage income",
+    "value": "₹190 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Other income",
+    "value": "-₹44 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total revenue",
+    "value": "₹853 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total costs",
+    "value": "₹462 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Employee costs",
+    "value": "₹342 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Admin and other costs",
+    "value": "₹120 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating PBT",
+    "value": "₹434 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PBT",
+    "value": "₹391 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹302 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Wealth ARR AUM",
+    "value": "₹2,52,627 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Wealth ARR revenue",
+    "value": "₹503 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Asset management ARR AUM",
+    "value": "₹1,00,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Asset management net flows",
+    "value": "₹1,492 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Asset management ARR revenue",
+    "value": "₹203 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AIF AUM",
+    "value": "₹58,139 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "Saw a strong quarter backed by strong flows and higher retentions; ARR AUM grew 24.3% year-on-year."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "ARR AUM stood at over ₹1,00,000 crores, up 9.4% year-on-year with net flows improving to ₹1,492 crores."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Profit target over the next 3.5 years",
+    "target": "Double profits over the next 3.5 years"
+   },
+   {
+    "item": "ROE target",
+    "target": "20% in the short term, with potential to push to 25%"
+   }
+  ],
+  "launches": [
+   "Multi-stage AI fund",
+   "Defence and space fund",
+   "ARISE credit fund"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand in wealth management, broad-based net flows, and high client stickiness.",
+  "margins": "ARR retention improved to 79 basis points from 74 basis points in Q1; cost-to-operating income ratio improved to 51.5%.",
+  "customers": [
+   "Clients with more than ₹10 crores of AUM exceed 4,100"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "UBS"
+  ],
+  "risks": [],
+  "themes": [
+   "Wealth Management growth",
+   "Digital wealth expansion",
+   "Alternative assets growth"
+  ]
+ }
+}

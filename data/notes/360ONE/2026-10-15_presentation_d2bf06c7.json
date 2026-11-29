@@ -1,0 +1,111 @@
+{
+ "v": 2,
+ "key": "seq:106818733",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-15",
+ "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_15102026162841_InvestorPresenationSigned.pdf",
+ "note": {
+  "summary": "360 ONE WAM Limited announced its Q2 FY27 financial results with a Profit After Tax of ₹302 Cr and total revenue of ₹853 Cr. Overall Assets Under Management reached ₹8,99,481 Cr, supported by growth in both Wealth Management and Asset Management segments.",
+  "business": "Wealth and alternate asset management",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Profit After Tax (incl. OCI)",
+    "value": "₹302 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Total Revenue",
+    "value": "₹853 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Overall Assets Under Management (AUM)",
+    "value": "₹8,99,481 Cr",
+    "period": "September 2026"
+   },
+   {
+    "metric": "Annual Recurring Revenue (ARR) AUM",
+    "value": "₹3,53,382 Cr",
+    "period": "September 2026"
+   },
+   {
+    "metric": "ARR Net Flows",
+    "value": "₹12,482 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹896 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Annual Recurring Revenue",
+    "value": "₹706 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Transactional / Brokerage Income",
+    "value": "₹190 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Other Income",
+    "value": "-₹44 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Expenses",
+    "value": "₹462 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Profit Before Tax",
+    "value": "₹434 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit before Tax",
+    "value": "₹391 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Tangible net worth",
+    "value": "₹7,268 Cr",
+    "period": "September 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "ARR AUM rose to ₹2,52,627 Cr (+24.3% YoY); manages assets for 9,000+ families and corporates."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "ARR AUM increased to ₹1,00,754 Cr (+9.4% YoY) driven by growth across Private Equity, Credit and Real Assets segments."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "9,000+ families and corporates"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Heightened macroeconomic volatility"
+  ],
+  "themes": [
+   "Wealth Management",
+   "Asset Management",
+   "AI-native platform"
+  ]
+ }
+}

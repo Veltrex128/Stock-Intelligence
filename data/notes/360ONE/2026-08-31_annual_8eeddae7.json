@@ -1,0 +1,75 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30295_360ONE_2025_2026_A_13329916_11082026184412.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30295_360ONE_2025_2026_A_13329916_11082026184412.pdf",
+ "note": {
+  "summary": "360 ONE WAM Limited provides wealth and asset management services, managing total AUM of ₹6,74,492 Cr in FY26. Total revenue from operations reached ₹3,066 Cr, backed by strong growth in Annual Recurring Revenues.",
+  "business": "Wealth management, asset management, distribution, portfolio management, and related financial services.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Total Revenue from Operations",
+    "value": "₹3,066 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Revenues",
+    "value": "₹3,144 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Costs",
+    "value": "₹1,568 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Annual Recurring Revenues (ARR)",
+    "value": "₹2,289 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹1,225 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total AUM",
+    "value": "₹6,74,492 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total ARR AUM",
+    "value": "₹3,11,940 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Wealth Management",
+    "comment": "Witnessed sustained growth driven by an increase in ARR-generating assets and strong retention."
+   },
+   {
+    "name": "Asset Management",
+    "comment": "Performance supported by healthy inflows across alternates and Mutual Funds."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "8,500+ relevant clients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

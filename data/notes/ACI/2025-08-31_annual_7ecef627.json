@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29066_ACI_2024_2025_A_7282215_16092025105856.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29066_ACI_2024_2025_A_7282215_16092025105856.pdf",
+ "note": {
+  "summary": "Archean Chemical Industries Limited is a manufacturer of marine chemicals with a significant global export footprint. The company operates an integrated manufacturing site in the Rann of Kutch, leveraging direct access to brine reserves.",
+  "business": "The company is engaged in the manufacture of marine chemicals, including bromine and salt, serving both domestic and international markets.",
+  "plants": "The company operates an integrated manufacturing site in the Rann of Kutch with a designed handling capacity of 5 million MT per annum and a twin conveyor system capable of loading up to 28,000 MT.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,041.02 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,330.09 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹162.14 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹318.97 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India",
+    "comment": "Domestic geographical segment"
+   },
+   {
+    "name": "Rest of the World",
+    "comment": "International geographical segment"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "The global salt industry sustained its growth trajectory, though regional demand fluctuations were observed, particularly in East Asia.",
+  "margins": "",
+  "customers": [
+   "33 domestic customers",
+   "41 international customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Foreign currency fluctuations",
+   "Commodity price risk",
+   "Demand fluctuations in core markets"
+  ],
+  "themes": [
+   "Marine chemicals",
+   "Export-oriented",
+   "Integrated manufacturing"
+  ]
+ }
+}

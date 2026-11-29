@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29270_ACI_2025_2026_A_17400704_21052026210127.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29270_ACI_2025_2026_A_17400704_21052026210127.pdf",
+ "note": {
+  "summary": "Archean Chemical Industries Limited is a leading manufacturer and exporter of marine chemicals, primarily industrial salt and bromine derivatives. The company reported stable performance in FY26, driven by strong export demand despite facing headwinds in bromine production due to climatic conditions.",
+  "business": "The company is engaged in the manufacturing, distribution, and marketing of marine chemicals, including industrial salt, bromine, and sulphate of potash (SOP). It serves various industries such as chlor-alkali, flame retardants, agrochemicals, pharmaceuticals, and water treatment.",
+  "plants": "Industrial salt production capacity is 4 million MT per annum. All manufacturing facilities are located in India.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,081.05 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,041.02 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Profit Margin",
+    "value": "21.90%",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating Profit Margin",
+    "value": "31.20%",
+    "period": "FY25"
+   },
+   {
+    "metric": "Net Profit Margin",
+    "value": "14.82%",
+    "period": "FY26"
+   },
+   {
+    "metric": "Net Profit Margin",
+    "value": "17.40%",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "comment": "Leading exporter with strong market position in South and East Asia; used in chlor-alkali industry."
+   },
+   {
+    "name": "Bromine and Derivatives",
+    "comment": "Includes Acume Chemicals; focus on value-added products for flame retardants, agrochemicals, and pharmaceuticals."
+   },
+   {
+    "name": "Sulphate of Potash (SOP)",
+    "comment": "Used as a water-soluble fertiliser in agricultural applications."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New bromine derivative products via Acume Chemicals"
+  ],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "",
+  "demand": "Stable global demand for industrial salt; rising demand for bromine derivatives and sustainable agricultural inputs.",
+  "margins": "Operating margins are being squeezed by surging electricity costs and escalating freight surcharges in the energy-intensive chlor-alkali industry.",
+  "customers": [
+   "Chlor-alkali industry players",
+   "Flame retardant manufacturers",
+   "Agrochemical companies",
+   "Pharmaceutical companies",
+   "Water treatment companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Climatic conditions affecting bromine production",
+   "Rising electricity costs and freight surcharges",
+   "Dependence on imported feedstocks",
+   "Carbon emission regulatory scrutiny",
+   "Competitive risk in the chemical industry",
+   "Raw material price volatility"
+  ],
+  "themes": [
+   "Sustainability",
+   "Backward integration",
+   "Export-oriented growth",
+   "Value-added product expansion"
+  ]
+ }
+}

@@ -2071,6 +2071,43 @@
   "file": "APTUS"
  },
  {
+  "symbol": "ACI",
+  "industry": "Chemicals",
+  "name": "Archean Chemical Industries Limited",
+  "oneLiner": "Leading manufacturer of marine chemicals including industrial salt, bromine, and bromine derivatives for global industrial applications.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Export-oriented growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Logistics cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Semiconductor diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt-funded capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical supply risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Marine chemical leadership",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795990911357,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "ACI"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,334 @@
+{
+ "symbol": "ACI",
+ "industry": "Chemicals",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990911357,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_06112026185750_Investor_Transcript_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-02",
+   "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_02112026200327_Investor_Presentation_Sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29270_ACI_2025_2026_A_17400704_21052026210127.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_07082026155109_Intimation_Transcript_Sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-01",
+   "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_01082026181135_Investor_Presentation_Intimation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29066_ACI_2024_2025_A_7282215_16092025105856.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24094_ACI_2023_2024_05062024194242.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ACI",
+  "name": "Archean Chemical Industries Limited",
+  "sector": "Chemicals · Specialty Chemicals",
+  "oneLiner": "Leading manufacturer of marine chemicals including industrial salt, bromine, and bromine derivatives for global industrial applications.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹301.6 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹74.5 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹31.3 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Bromine Revenue",
+    "value": "₹127.5 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Industrial Salt Revenue",
+    "value": "₹161 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Archean Chemical Industries is a dominant player in marine chemicals, leveraging integrated manufacturing in the Rann of Kutch. The company is currently diversifying its portfolio from industrial salt and bromine into high-growth areas like semiconductor materials and energy storage. Despite recent logistics and demand headwinds, it maintains a strong export-oriented business model.",
+   "howMoney": "Revenue is generated through the sale of industrial salt, bromine, and value-added bromine derivatives to global and domestic clients in the pharma, agrochemical, and chlor-alkali sectors.",
+   "customers": "Serves 77 total clients, including major Japanese trading conglomerates and various global players in the chlor-alkali, flame retardant, and pharmaceutical industries.",
+   "moat": "Integrated manufacturing site with direct access to brine reserves, significant scale in industrial salt production, and a growing portfolio of specialized bromine derivatives."
+  },
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "offerings": "Industrial grade salt for chlor-alkali production",
+    "sharePct": 55,
+    "trend": "flat",
+    "note": "Impacted by road infrastructure challenges and order deferments."
+   },
+   {
+    "name": "Bromine",
+    "offerings": "Elemental bromine for flame retardants, oilfield chemicals, and energy storage",
+    "sharePct": 44,
+    "trend": "up",
+    "note": "Strong export demand despite domestic pressure from agro and pharma sectors."
+   },
+   {
+    "name": "SOP",
+    "offerings": "Sulphate of Potash (water-soluble fertilizer)",
+    "sharePct": 1,
+    "trend": "flat",
+    "note": "Niche segment with ongoing scaling efforts."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Extraction",
+    "what": "Brine reserves from Rann of Kutch",
+    "role": "in-house",
+    "players": "Archean Chemical Industries"
+   },
+   {
+    "stage": "Primary Processing",
+    "what": "Salt harvesting and Bromine extraction",
+    "role": "in-house",
+    "players": "Archean Chemical Industries"
+   },
+   {
+    "stage": "Derivative Manufacturing",
+    "what": "Bromine derivatives (Acume Chemicals)",
+    "role": "in-house",
+    "players": "Acume Chemicals"
+   },
+   {
+    "stage": "Logistics",
+    "what": "Transportation and shipping",
+    "role": "partner",
+    "players": "Third-party logistics and shipping lines"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Chlor-alkali, Pharma, Agrochemicals",
+    "role": "not present",
+    "players": "Global industrial manufacturers"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Energy providers",
+    "Logistics and freight partners"
+   ],
+   "customers": [
+    "Sojitz Corporation",
+    "Chlor-alkali industry players",
+    "Pharma companies",
+    "Agrochemical companies"
+   ],
+   "competitors": [
+    {
+     "name": "Australian Bromine Producers",
+     "note": "New capacity additions impacting market dynamics"
+    },
+    {
+     "name": "Chinese Chemical Manufacturers",
+     "note": "Pricing pressure in domestic markets"
+    }
+   ],
+   "partners": [
+    "Clas-SiC Wafer Fab Limited",
+    "India Semiconductor Mission",
+    "Offgrid Energy Labs",
+    "India Resurgence Fund"
+   ],
+   "regulators": [
+    "Ministry of Environment",
+    "State Pollution Control Boards"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Export-oriented growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Logistics cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Semiconductor diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt-funded capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical supply risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Marine chemical leadership",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1330.1,
+    "ebitda": 497.5,
+    "pat": 319.0,
+    "ebitdaMargin": 37.4,
+    "highlights": [
+     "Industrial salt contributed 65% of revenue",
+     "Invested ₹7.3 Cr in solar systems"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1041.0,
+    "ebitda": 31.2,
+    "pat": 17.4,
+    "ebitdaMargin": 3.0,
+    "highlights": [
+     "Global salt industry growth moderated",
+     "Export-oriented focus maintained"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1081.0,
+    "ebitda": 21.9,
+    "pat": 14.8,
+    "ebitdaMargin": 2.0,
+    "highlights": [
+     "Margins squeezed by electricity and freight costs",
+     "Climatic conditions impacted bromine production"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Pure-play marine chemicals",
+    "to": "Diversified specialty chemicals and semiconductors",
+    "why": "Strategic entry into silicon carbide power devices and energy storage"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "NPBr, IPBr, PBR3, CBR, CaBR",
+    "detail": "New bromine derivatives for pharma and flame retardants"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Bromine segment",
+    "why": "Strong export demand and leadership position in merchant sales"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Industrial Salt",
+    "why": "Impacted by vessel shortages, fuel issues, and order deferments"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Logistics cost inflation",
+    "said": "Elevated freight costs and road/sea logistics challenges impacting margins",
+    "status": "recurring"
+   },
+   {
+    "theme": "Semiconductor diversification",
+    "said": "Strategic investment in Clas-SiC Wafer Fab and India Semiconductor Mission",
+    "status": "new"
+   },
+   {
+    "theme": "Export expansion",
+    "said": "Focus on Southeast and East Asia markets",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Performance",
+    "target": "Lower end of guidance",
+    "delivery": "pending"
+   },
+   {
+    "item": "PTA plant",
+    "target": "Breakeven in FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,000 Cr - ₹1,100 Cr planned; USD 249 million for semiconductor fab",
+   "balanceSheet": "Debt-funded growth",
+   "dividends": "null",
+   "mna": "Strategic stake in Clas-SiC Wafer Fab"
+  },
+  "watch": [
+   {
+    "metric": "Bromine volume",
+    "why": "Key indicator of demand from pharma and flame retardant sectors"
+   },
+   {
+    "metric": "Logistics costs",
+    "why": "Direct impact on EBITDA margins"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical tensions (West Asia)",
+    "sev": "high"
+   },
+   {
+    "risk": "Unscheduled power cuts",
+    "sev": "med"
+   },
+   {
+    "risk": "Pricing pressure in domestic markets",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful transition into high-value bromine derivatives and semiconductor materials, coupled with leadership in marine chemicals.",
+  "bear": "High dependence on logistics, vulnerability to climatic conditions, and margin compression from energy/freight costs.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

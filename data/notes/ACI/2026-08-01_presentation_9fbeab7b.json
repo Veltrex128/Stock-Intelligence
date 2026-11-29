@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "seq:106721014",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-01",
+ "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_01082026181135_Investor_Presentation_Intimation.pdf",
+ "note": {
+  "summary": "ACI is a leading manufacturer of specialty marine chemicals, including bromine and industrial salt, with a focus on expanding into semiconductor and energy storage sectors. The company reported Q1 FY27 performance impacted by logistics challenges and geopolitical tensions affecting exports, while simultaneously advancing its diversification strategy through strategic acquisitions and new product development.",
+  "business": "Manufacturer of specialty marine chemicals including bromine, industrial salt, sulphate of potash, and bromine derivatives, with recent strategic expansion into compound semiconductors and energy storage solutions.",
+  "plants": "Integrated production facility at Hajipir (Rann of Kutch); Bromine Derivatives plant at Jhagadia (Bharuch); Idealis Mudchemie plants in Gujarat, Andhra Pradesh, and Tamil Nadu; upcoming compound semiconductor fab in Bhubaneshwar, Odisha; Offgrid Energy Labs pilot unit in Hampshire, UK.",
+  "numbers": [
+   {
+    "metric": "Industrial Salt Revenue",
+    "value": "₹17.13 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bromine Revenue",
+    "value": "₹13.33 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bromine Derivatives Revenue",
+    "value": "₹2.96 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bromine Derivatives EBITDA",
+    "value": "₹0.19 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY26 Revenue",
+    "value": "₹1,108 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY26 EBITDA",
+    "value": "₹266 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY26 PAT",
+    "value": "₹105 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "comment": "100% export-oriented business with 7.5 million MTPA capacity."
+   },
+   {
+    "name": "Bromine",
+    "comment": "Leadership position in merchant sales with 28,500 MTPA capacity."
+   },
+   {
+    "name": "Bromine Derivatives",
+    "comment": "Operated by Acume Chemicals; includes PTA catalysts, clear brine fluids, and flame retardants."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Flame Retardant Bromine project",
+    "target": "Come on stream over next 12-18 months"
+   },
+   {
+    "item": "PTA plant",
+    "target": "Breakeven in FY27"
+   }
+  ],
+  "launches": [
+   "New organic bromides",
+   "PBR3",
+   "CBR",
+   "CaBR",
+   "NPBr"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": "Healthy",
+  "demand": "Rising demand for bromine in electronics, fire safety, and water treatment; strong demand for industrial salt in chloralkali production.",
+  "margins": "Impacted by elevated freight costs and logistics challenges.",
+  "customers": [
+   "Sojitz Corporation"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Sojitz Corporation",
+   "India Resurgence Fund",
+   "Piramal Enterprises",
+   "Bain Capital Credit",
+   "India Semiconductor Mission",
+   "Offgrid Energy Labs",
+   "Clas-SiC Wafer Fab Limited"
+  ],
+  "risks": [
+   "West Asia conflict impacting exports",
+   "Logistics and transportation challenges",
+   "Rising fuel prices",
+   "Forward-looking statement uncertainties"
+  ],
+  "themes": [
+   "Semiconductor manufacturing",
+   "Energy storage",
+   "Logistics optimization",
+   "Vertical integration"
+  ]
+ }
+}

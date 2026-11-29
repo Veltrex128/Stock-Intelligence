@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24094_ACI_2023_2024_05062024194242.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24094_ACI_2023_2024_05062024194242.pdf",
+ "note": {
+  "summary": "Archean Chemical Industries Limited is a leading global manufacturer of industrial salt and bromine derivatives. The company operates primarily in the chemical sector, with a significant portion of its revenue derived from industrial salt production and exports to international markets.",
+  "business": "The company manufactures and sells industrial salt and bromine derivatives. It is one of the largest global players in the industrial salt segment, which contributes approximately 65% of its total revenue.",
+  "plants": "All manufacturing facilities are located in India.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,330.09 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,441.07 Cr",
+    "period": "FY23 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹497.52 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹580.31 Cr",
+    "period": "FY23 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹318.97 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹382.56 Cr",
+    "period": "FY23 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "comment": "Contributes nearly 65% of total revenue; company is one of the largest global players."
+   },
+   {
+    "name": "Bromine Derivatives",
+    "comment": "Demand remains stable but slower than expected."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹7.3 Cr invested in solar systems to reduce carbon emissions.",
+  "orderBook": null,
+  "demand": "Demand from the end-user market of bromine derivatives remains stable but slower than expected.",
+  "margins": null,
+  "customers": [
+   "Two external customers contributed more than 10% of total revenues."
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market demand fluctuations for bromine derivatives."
+  ],
+  "themes": [
+   "Sustainability",
+   "Renewable Energy",
+   "Battery Technology Development"
+  ]
+ }
+}

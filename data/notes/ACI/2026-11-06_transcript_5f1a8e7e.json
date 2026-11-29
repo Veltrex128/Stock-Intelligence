@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106851447",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_06112026185750_Investor_Transcript_sd.pdf",
+ "note": {
+  "summary": "Archean Chemical Industries reported a consolidated revenue of ₹301.6 Cr for Q2 FY27, up 26% year-on-year, despite facing headwinds from power cuts and tepid demand in the agrochemical sector. The company is focusing on expanding its export footprint in Southeast and East Asia and expects to meet the lower end of its annual guidance.",
+  "business": "Manufacturer of industrial salt, bromine, and bromine derivatives (including clear brine fluids and organic compounds) and SOP.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹301.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹74.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹31.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bromine Revenue",
+    "value": "₹127 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bromine Volume",
+    "value": "4,100 tons",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "comment": "55% of business mix; impacted by deferments in customer schedules."
+   },
+   {
+    "name": "Bromine",
+    "comment": "44% of business mix; strong export demand but domestic market pressured by agro and pharma slowdown."
+   },
+   {
+    "name": "SOP",
+    "comment": "1% of business mix."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual Performance",
+    "target": "Expect to meet the lower end of guidance."
+   }
+  ],
+  "launches": [
+   "NPBr (for pharma)",
+   "IPBr"
+  ],
+  "exits": [],
+  "capex": "Planned investment of ₹1,000 Cr to ₹1,100 Cr over a period of time, to be funded largely through debt.",
+  "orderBook": "Solid order book, though shipments were impacted by deferrals.",
+  "demand": "Tepid demand in agriculture sector due to monsoon impact; muted trends in pharma; strong export demand for bromine.",
+  "margins": "Impacted by unfavorable product mix (lower demand for organic compounds), one-time costs, and inventory revaluation.",
+  "customers": [
+   "Pharma companies",
+   "Agrochemical companies"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Unscheduled power cuts",
+   "Pricing pressure in domestic markets",
+   "Transportation cost increases",
+   "Monsoon impact on agro demand",
+   "Competitive intensity"
+  ],
+  "themes": [
+   "Export expansion",
+   "Capacity utilization",
+   "Operational efficiency",
+   "Debt-funded growth"
+  ]
+ }
+}

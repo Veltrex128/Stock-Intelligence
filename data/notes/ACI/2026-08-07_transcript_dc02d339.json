@@ -1,0 +1,91 @@
+{
+ "v": 3,
+ "key": "seq:106731210",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_07082026155109_Intimation_Transcript_Sd.pdf",
+ "note": {
+  "summary": "ACI reported a standalone revenue of ₹332 Cr for Q1 FY27, marking a 14% year-on-year increase, despite facing headwinds from higher logistics costs and raw material price variances. The company remains optimistic about H2 FY27, focusing on normalizing salt volumes and scaling up its bromine derivatives and SOP businesses.",
+  "business": "Manufacturer of bromine, bromine derivatives, and industrial salt.",
+  "plants": "Three plants commissioned in the last 12 months; Gujarat plant is production-ready pending state approvals; Nagri plant (Andhra) for pack and starch; Mandvi plant (Gujarat) for bentonite.",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue",
+    "value": "₹332.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹83.87 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Profit After Tax",
+    "value": "₹40.53 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Bromine Revenue",
+    "value": "₹133.3 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Industrial Salt Revenue",
+    "value": "₹171.3 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Bromine",
+    "comment": "Revenue up 58% YoY on volumes of 4,175 tons; demand firm across flame retardants, oilfield chemicals, and energy storage."
+   },
+   {
+    "name": "Industrial Salt",
+    "comment": "Revenue down 12% YoY on volumes of 982,000 tons due to vessel and fuel shortages and order deferments."
+   },
+   {
+    "name": "Acume",
+    "comment": "EBITDA of ₹1.9 Cr compared to a loss of ₹2.7 Cr in Q1 FY26."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Salt volumes",
+    "target": "Normalize from Q3 FY27"
+   },
+   {
+    "item": "Bromine derivatives",
+    "target": "Exit year at 20,000 to 25,000 tons run rate"
+   }
+  ],
+  "launches": [
+   "NPBR for pharma",
+   "Additional spec variants of CABR"
+  ],
+  "exits": [],
+  "capex": "Semicon capex of USD 249 million; 60%-65% to be incurred in FY27, balance in FY28.",
+  "orderBook": "",
+  "demand": "Firm demand for bromine and derivatives; healthy demand from flame retardants, oilfield chemicals, and energy storage.",
+  "margins": "EBITDA margin at 25.3% in Q1 FY27, up from 21.8% in Q4 FY26.",
+  "customers": [],
+  "competitors": [
+   "New capacity additions in Australia"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "High logistics costs (road and sea freight)",
+   "West Asia conflict causing order deferments",
+   "Competitive pricing pressure in China",
+   "Grid power shortages"
+  ],
+  "themes": [
+   "Logistics cost inflation",
+   "Supply chain normalization",
+   "Capacity debottlenecking",
+   "Shift to higher value product basket"
+  ]
+ }
+}

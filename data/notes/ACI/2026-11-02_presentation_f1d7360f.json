@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106840596",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-02",
+ "url": "https://nsearchives.nseindia.in/corporate/ARCHEAN_02112026200327_Investor_Presentation_Sd.pdf",
+ "note": {
+  "summary": "ACI reported a strong Q2 FY27 with total income of ₹301.6 Cr, driven by significant growth in Bromine and Bromine Derivatives segments. The company is diversifying into silicon carbide technology through a strategic stake in Clas-SiC Wafer Fab and continues to focus on marine chemicals.",
+  "business": "Manufacturer of specialty marine chemicals including Bromine, Industrial Salt, Sulphate of Potash (SOP), and Bromine derivatives, with recent expansion into silicon carbide power devices.",
+  "plants": "9 state-of-the-art manufacturing plants; Industrial Salt capacity 7,500,000 MTPA; Bromine capacity 28,500 MTPA (merchant) and 14,000 MTPA (captive); SOP capacity 132,000 MTPA.",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "₹301.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹74.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit after Tax",
+    "value": "₹31.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Industrial Salt Revenue",
+    "value": "₹161 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bromine Revenue",
+    "value": "₹127.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Bromine Derivatives Revenue",
+    "value": "₹36 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Industrial Salt",
+    "comment": "Revenue grew 9% YoY to ₹161 Cr; volumes moderated to 0.8 million tons due to road infrastructure challenges."
+   },
+   {
+    "name": "Bromine",
+    "comment": "Revenue grew 76% YoY to ₹127.5 Cr with sales volumes of 4,086 tons."
+   },
+   {
+    "name": "Bromine Derivatives (Acume Chemicals)",
+    "comment": "Revenue grew 81% YoY to ₹36 Cr led by organic bromides."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New Bromine derivative products"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "Healthy orderbook mentioned for Bromine segment",
+  "demand": "Strong demand visibility for Industrial Salt with long-term contracts; increasing demand for Bromine from pharma, agrochemicals, and flame retardants.",
+  "margins": "null",
+  "customers": [
+   "77 total clients",
+   "Japanese Trading Conglomerate (largest customer)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Clas-SiC Wafer Fab Limited, UK"
+  ],
+  "risks": [
+   "Supply chain challenges",
+   "Elevated freight costs",
+   "Logistical and transportation challenges"
+  ],
+  "themes": [
+   "Diversification into Silicon Carbide",
+   "Export-oriented growth",
+   "Marine chemical leadership"
+  ]
+ }
+}

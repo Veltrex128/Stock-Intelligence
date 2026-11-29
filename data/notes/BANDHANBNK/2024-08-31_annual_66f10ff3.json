@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24696_BANDHANBNK_2023_2024_27072024231812.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24696_BANDHANBNK_2023_2024_27072024231812.pdf",
+ "note": {
+  "summary": "Bandhan Bank is a financial services provider focused on financial inclusion and serving the base of the economic pyramid. The bank operates through various segments including Emerging Entrepreneurs Business (EEB) and manages a comprehensive enterprise-wide risk framework.",
+  "business": "The company is a banking institution providing financial services, including retail banking, microfinance, and insurance distribution.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "null",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Emerging Entrepreneurs Business (EEB)",
+    "comment": "Focuses on financial inclusion and serving borrowers at the base of the economic pyramid."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Industry credit growth recovered in FY 2023-24, with growth observed in micro, small, and large-scale industries.",
+  "margins": "Net Interest Margin was 7.35% in FY24 compared to 7.21% in FY23.",
+  "customers": [
+   "Retail customers",
+   "Micro-entrepreneurs",
+   "Small and large-scale industries"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bajaj Allianz Life Insurance",
+   "HDFC Life Insurance",
+   "Kotak Life Insurance",
+   "Bajaj Allianz General Insurance",
+   "Niva Bupa Health Insurance",
+   "Oriental General Insurance",
+   "HDFC ERGO General Insurance"
+  ],
+  "risks": [
+   "Credit risk",
+   "Market risk",
+   "Liquidity risk",
+   "Operational risk",
+   "Climate change vulnerabilities",
+   "Information security risk",
+   "Reputational risk"
+  ],
+  "themes": [
+   "Financial inclusion",
+   "Risk management",
+   "Sustainability",
+   "Digital transformation"
+  ]
+ }
+}

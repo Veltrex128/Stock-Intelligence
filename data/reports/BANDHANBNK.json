@@ -1,0 +1,359 @@
+{
+ "symbol": "BANDHANBNK",
+ "industry": "Financial Services",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795995146087,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY26",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_03112026193648_SE_EarningsCall_Transcript_Q2FY26_03112026_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_28102026161705_SE_Disclosure_Investor_PPT_Q2_28102026_sd.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_28102026160525_SE_Disclosure_BM_Outcome_UFR_PressRelease_281026_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-09-22",
+   "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_22092026181135_SE_PriorIntimation_InvestorsConferences_22092026_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30085_BANDHANBNK_2025_2026_A_10342063_31072026100038.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY26",
+   "filed": "2026-07-27",
+   "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_27072026194833_SE_EarningsCall_Transcript_Q1FY26_27072026_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27174_BANDHANBNK_2024_2025_A_30072025014424.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24696_BANDHANBNK_2023_2024_27072024231812.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BANDHANBNK",
+  "name": "Bandhan Bank Limited",
+  "sector": "Financial Services · Banking",
+  "oneLiner": "A universal bank providing retail, wholesale, and micro-banking services with a focus on financial inclusion and diversified asset growth.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Profit After Tax",
+    "value": "₹622 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Interest Income",
+    "value": "₹2,960 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Gross Advances",
+    "value": "₹1,58,369 Cr",
+    "sub": "As of 30th Sep 2026"
+   },
+   {
+    "label": "Total Deposits",
+    "value": "₹1,72,688 Cr",
+    "sub": "As of 30th Sep 2026"
+   },
+   {
+    "label": "Gross NPA",
+    "value": "3.1%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Net Interest Margin",
+    "value": "6.2%",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bandhan Bank is a universal bank that has transitioned from a microfinance-heavy model to a diversified financial services provider. It operates through a vast network of 6,415 banking outlets, focusing on balancing its EEB micro-banking roots with growth in retail assets, housing finance, and wholesale banking. The bank is currently prioritizing asset quality improvement and digital transformation to drive sustainable profitability.",
+   "howMoney": "Revenue is primarily generated through net interest income from a diversified loan book (EEB, Housing, Retail, Wholesale) and fee-based income from banking services and third-party product distribution.",
+   "customers": "Serves 2 crore customers ranging from micro-entrepreneurs and rural households to retail individuals, corporate salary accounts, and large-scale industrial entities.",
+   "moat": "Deep penetration in underserved markets through an extensive distribution network and a strong legacy in micro-banking (EEB) providing high-yield opportunities."
+  },
+  "segments": [
+   {
+    "name": "EEB (Emerging Entrepreneurs Business)",
+    "offerings": "Group loans, small business loans, and agri loans",
+    "sharePct": 22,
+    "trend": "flat",
+    "note": "Portfolio stabilized with improved collection indicators."
+   },
+   {
+    "name": "Wholesale Banking",
+    "offerings": "Corporate credit and commercial banking products",
+    "sharePct": 34,
+    "trend": "up",
+    "note": "Grew 31.6% YoY."
+   },
+   {
+    "name": "Housing Finance",
+    "offerings": "Mortgage and home loan products",
+    "sharePct": 22,
+    "trend": "up",
+    "note": "Core focus area for secured lending."
+   },
+   {
+    "name": "Retail Assets",
+    "offerings": "Commercial vehicles, construction equipment, auto, and gold loans",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Grew 41.9% YoY."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Deposit Mobilization",
+    "what": "Sourcing retail and corporate deposits",
+    "role": "in-house",
+    "players": "Bandhan Bank branches and digital channels"
+   },
+   {
+    "stage": "Credit Assessment",
+    "what": "Underwriting and risk evaluation",
+    "role": "in-house",
+    "players": "Internal risk management teams"
+   },
+   {
+    "stage": "Loan Disbursement",
+    "what": "Capital allocation to borrowers",
+    "role": "in-house",
+    "players": "EEB, Retail, and Wholesale divisions"
+   },
+   {
+    "stage": "Third-party Distribution",
+    "what": "Selling insurance and pension products",
+    "role": "partner",
+    "players": "Bajaj Allianz, HDFC Life, Kotak Life, Niva Bupa"
+   },
+   {
+    "stage": "Collection",
+    "what": "Recovery of interest and principal",
+    "role": "in-house",
+    "players": "Field collection teams and digital payment gateways"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Retail depositors",
+    "Corporate depositors",
+    "Institutional lenders"
+   ],
+   "customers": [
+    "Micro-entrepreneurs",
+    "Retail individuals",
+    "Corporate entities",
+    "Gen Z and premium lifestyle consumers"
+   ],
+   "competitors": [
+    {
+     "name": "Public Sector Banks",
+     "note": "Competition in retail and wholesale lending"
+    },
+    {
+     "name": "Private Sector Banks",
+     "note": "Competition in deposit mobilization and digital banking"
+    },
+    {
+     "name": "NBFCs",
+     "note": "Competition in microfinance and vehicle financing"
+    }
+   ],
+   "partners": [
+    "Bajaj Allianz Life Insurance",
+    "HDFC Life Insurance",
+    "Kotak Life Insurance",
+    "Bandhan Life Insurance",
+    "Niva Bupa Health Insurance",
+    "ICICI Lombard General Insurance"
+   ],
+   "regulators": [
+    "Reserve Bank of India (RBI)",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Asset Quality Improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital Banking Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Portfolio Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Funding Cost Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Financial Inclusion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 11728.0,
+    "ebitda": 7668.0,
+    "pat": 2745.0,
+    "ebitdaMargin": 65.4,
+    "highlights": [
+     "Steady balance sheet growth",
+     "NIM at 7.07%",
+     "Launch of Prime Lending Channel"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 11537.0,
+    "ebitda": 5865.0,
+    "pat": 1224.0,
+    "ebitdaMargin": 50.8,
+    "highlights": [
+     "Strategic shift toward secured loan book",
+     "NIM at 6.08%",
+     "Operating profit of ₹5,865 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Micro-banking/EEB dominance",
+    "to": "Diversified portfolio with secured lending focus",
+    "why": "To reduce credit concentration risk and improve asset quality"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Prime Lending Channel",
+    "detail": "Strategic channel to drive retail asset growth"
+   },
+   {
+    "fy": "FY27",
+    "item": "Credit Card variants",
+    "detail": "Sparks, Ignite, Flare, Lumina"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Retail Assets",
+    "why": "Strong growth (42% YoY) in commercial vehicles, auto, and gold loans"
+   },
+   {
+    "item": "Wholesale Banking",
+    "why": "Grew 32% YoY, contributing to portfolio diversification"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Housing Finance",
+    "why": "Slow growth of 4% YoY"
+   },
+   {
+    "item": "EEB Book",
+    "why": "Slow growth of 2% YoY as the bank pivots to secured assets"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Asset Quality Improvement",
+    "said": "GNPA improved to 3.1% in Q2 FY27",
+    "status": "recurring"
+   },
+   {
+    "theme": "Digital Transformation",
+    "said": "Focus on mBandhan app and digital banking expansion",
+    "status": "recurring"
+   },
+   {
+    "theme": "Portfolio Diversification",
+    "said": "Non-EEB business growing 20% YoY",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year loan growth",
+    "target": "14%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Q4 exit ROA",
+    "target": "1.2%–1.4%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "null",
+   "balanceSheet": "Total deposits ₹1,72,688 Cr; Gross advances ₹1,58,369 Cr",
+   "dividends": "null",
+   "mna": "null"
+  },
+  "watch": [
+   {
+    "metric": "NIM",
+    "why": "Currently 6.2%; monitoring funding cost headwinds"
+   },
+   {
+    "metric": "GNPA",
+    "why": "Currently 3.1%; critical for asset quality stability"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Credit risk in EEB portfolio",
+    "sev": "high"
+   },
+   {
+    "risk": "Deposit growth lag relative to loan growth",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful pivot to a secured, diversified retail and wholesale book while maintaining strong NIMs and improving asset quality.",
+  "bear": "High sensitivity to credit risk in the legacy EEB segment and potential margin compression due to elevated funding costs.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

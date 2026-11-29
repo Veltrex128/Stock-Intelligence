@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "seq:106832284",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_28102026161705_SE_Disclosure_Investor_PPT_Q2_28102026_sd.pdf",
+ "note": {
+  "summary": "Bandhan Bank reported a Profit After Tax (PAT) of ₹6.2 Cr for Q2 FY27, reflecting a 455.7% YoY growth. The bank maintains a diversified asset portfolio with a focus on EEB, Housing Finance, and Wholesale Banking, supported by a network of 6,415 banking outlets.",
+  "business": "Bandhan Bank is a financial services company providing banking products and services including deposits, advances (EEB, Housing, Retail, Wholesale), and third-party financial products.",
+  "plants": "The bank operates 6,415 banking outlets as of 30th Sep 2026, with a regional presence across Eastern, North Eastern, Central, Northern, Southern, and Western India.",
+  "numbers": [
+   {
+    "metric": "Net Interest Income",
+    "value": "₹29.6 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹6.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Average Advances",
+    "value": "₹1,527.9 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "₹49.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹1,726.9 Cr",
+    "period": "As of 30th Sep 2026"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EEB (Emerging Entrepreneurs Business)",
+    "comment": "Includes group loans, small business, and agri loans; average advances of ₹522.6 Cr."
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "Average advances of ₹344.1 Cr."
+   },
+   {
+    "name": "Retail Assets",
+    "comment": "Average advances of ₹163.9 Cr."
+   },
+   {
+    "name": "Wholesale Banking",
+    "comment": "Average advances of ₹496.8 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "null",
+  "margins": "NIM (Annualized) at 6.4% for Q2 FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Asset Quality Improvement",
+   "Digital Banking Expansion",
+   "Regional Diversification"
+  ]
+ }
+}

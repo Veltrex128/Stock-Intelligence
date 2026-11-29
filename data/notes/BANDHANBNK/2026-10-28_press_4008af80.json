@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "seq:106832245",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_28102026160525_SE_Disclosure_BM_Outcome_UFR_PressRelease_281026_sd.pdf",
+ "note": {
+  "summary": "Bandhan Bank reported a strong Q2 FY27 with a 5-fold increase in PAT to ₹622 Cr, driven by a 14% growth in Net Interest Income. The bank improved its asset quality with GNPA at 3.1% and maintained a healthy Capital Adequacy Ratio of 18.3%.",
+  "business": "Bandhan Bank is a universal bank providing financial services including retail, wholesale, and treasury banking.",
+  "plants": "The bank operates a distribution network spanning over 6,400 banking outlets.",
+  "numbers": [
+   {
+    "metric": "Net Profit",
+    "value": "₹622 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹2,960 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross Advances",
+    "value": "₹1,58,369 Cr",
+    "period": "As of Sept 30, 2026"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹1,72,688 Cr",
+    "period": "As of Sept 30, 2026"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹1,556 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Treasury",
+    "comment": "Segment revenue of ₹689 Cr for Q2 FY27."
+   },
+   {
+    "name": "Retail Banking",
+    "comment": "Segment revenue of ₹5,619 Cr for Q2 FY27."
+   },
+   {
+    "name": "Wholesale Banking",
+    "comment": "Segment revenue of ₹878 Cr for Q2 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Retail book (other than housing) grew 42%, Wholesale Banking grew 32%, Housing book grew 4%, and EEB book grew 2% YoY.",
+  "margins": "Net Interest Margin (NIM) for H1 FY27 stands at 6.2%.",
+  "customers": [
+   "2 crore customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Asset quality fluctuations"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Retail franchise expansion",
+   "Asset quality improvement"
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27174_BANDHANBNK_2024_2025_A_30072025014424.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27174_BANDHANBNK_2024_2025_A_30072025014424.pdf",
+ "note": {
+  "summary": "Bandhan Bank is a financial services institution focused on retail and corporate banking, with a strong emphasis on financial inclusion and underserved markets. In FY25, the bank demonstrated steady growth in its balance sheet and advances, supported by digital expansion and a robust risk management framework.",
+  "business": "Bandhan Bank provides a range of banking services including retail banking, corporate/wholesale banking, and micro-banking, alongside the distribution of insurance and pension products.",
+  "plants": "The bank operates a network of over 625 branches as of March 2025.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "null",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Retail Banking",
+    "comment": "Derives revenue from interest on loans, banking service fees, and ATM interchange fees."
+   },
+   {
+    "name": "Corporate/Wholesale Banking",
+    "comment": "Derives revenue from interest and fees earned on loans to corporate customers."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Prime Lending Channel (launched in FY24, contributing to FY25 growth)"
+  ],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Steady rural demand and resilient agricultural sector growth.",
+  "margins": "Net Interest Margin was 7.07% in FY25 compared to 7.35% in FY24.",
+  "customers": [
+   "Underserved segments",
+   "Retail customers",
+   "Corporate entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bajaj Allianz Life Insurance",
+   "HDFC Life Insurance",
+   "Kotak Life Insurance",
+   "Bandhan Life Insurance",
+   "Bajaj Allianz General Insurance",
+   "Niva Bupa Health Insurance",
+   "Oriental General Insurance",
+   "ICICI Lombard General Insurance"
+  ],
+  "risks": [
+   "Credit risk",
+   "Credit concentration risk",
+   "Market risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Operational risk",
+   "Fraud risk",
+   "Conduct risk",
+   "IT risk",
+   "Outsourcing risk",
+   "Compliance and legal risk",
+   "Information security risk",
+   "Reputational risk",
+   "Strategic risk",
+   "Business risk",
+   "Climate change-related risks"
+  ],
+  "themes": [
+   "Financial inclusion",
+   "Digital expansion",
+   "Risk management",
+   "Process automation"
+  ]
+ }
+}

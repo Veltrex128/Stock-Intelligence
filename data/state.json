@@ -1236,5 +1236,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:30:05+00:00"
+ },
+ "BANDHANBNK": {
+  "seen": {
+   "seq:106842774": "2026-11-03_transcript_84554345.json",
+   "seq:106832284": "2026-10-28_presentation_fa1f0af2.json",
+   "seq:106832245": "2026-10-28_press_4008af80.json",
+   "seq:106788048": "2026-09-22_presentation_a19a0831.json",
+   "seq:106712561": "2026-07-27_transcript_6b0c3a67.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30085_BANDHANBNK_2025_2026_A_10342063_31072026100038.pdf": "2026-08-31_annual_40e7b3a7.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27174_BANDHANBNK_2024_2025_A_30072025014424.pdf": "2025-08-31_annual_758398fd.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24696_BANDHANBNK_2023_2024_27072024231812.pdf": "2024-08-31_annual_66f10ff3.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:32:19+00:00"
  }
 }

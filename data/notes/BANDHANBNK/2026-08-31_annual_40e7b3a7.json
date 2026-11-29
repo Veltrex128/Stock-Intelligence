@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30085_BANDHANBNK_2025_2026_A_10342063_31072026100038.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30085_BANDHANBNK_2025_2026_A_10342063_31072026100038.pdf",
+ "note": {
+  "summary": "Bandhan Bank is a universal bank serving 3.18 crore customers across India with a focus on retail liabilities and diversified asset portfolios. In FY26, the bank navigated a challenging environment, reporting a profit after tax of ₹1,224 Cr amidst a strategic shift toward a more secured loan book.",
+  "business": "Bandhan Bank provides a diversified suite of banking products including retail liabilities, EEB (Emerging Entrepreneurs Business) loans, commercial banking, and housing finance.",
+  "plants": "The bank operates a nationwide network consisting of 1,955 branches, 4,400 banking units, and 438 ATMs across 35 states and union territories.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Net Total Income)",
+    "value": "₹11,537 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Net Total Income)",
+    "value": "₹11,728 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹5,865 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹7,668 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,224 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,745 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EEB Group",
+    "comment": "Emerging Entrepreneurs Business group loans."
+   },
+   {
+    "name": "EEB Individual",
+    "comment": "Individual loans under the EEB segment."
+   },
+   {
+    "name": "Retail Loans",
+    "comment": "General retail lending products."
+   },
+   {
+    "name": "Commercial Banking",
+    "comment": "Includes PTC and other commercial credit products."
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "Mortgage and home loan products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Net Interest Margin (NIM) was 6.08% in FY26 compared to 7.07% in FY25.",
+  "customers": [
+   "3.18 crore total customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Bajaj Allianz Life Insurance",
+   "HDFC Life Insurance",
+   "Kotak Life Insurance",
+   "Bandhan Life Insurance",
+   "Bajaj Allianz General Insurance",
+   "Niva Bupa Health Insurance",
+   "Oriental General Insurance",
+   "ICICI Lombard General Insurance"
+  ],
+  "risks": [
+   "Credit risk",
+   "Credit concentration risk",
+   "Market risk",
+   "Liquidity risk",
+   "Interest rate risk",
+   "Operational risk",
+   "Fraud risk",
+   "Conduct risk",
+   "IT risk",
+   "Outsourcing risk",
+   "Compliance and legal risk",
+   "Information security risk",
+   "Reputational risk",
+   "Strategic risk",
+   "Business risk"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Financial inclusion",
+   "Retail deposit growth",
+   "Secured loan book expansion"
+  ]
+ }
+}

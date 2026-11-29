@@ -3407,6 +3407,43 @@
   "file": "BANCOINDIA"
  },
  {
+  "symbol": "BANDHANBNK",
+  "industry": "Financial Services",
+  "name": "Bandhan Bank Limited",
+  "oneLiner": "A universal bank providing retail, wholesale, and micro-banking services with a focus on financial inclusion and diversified asset growth.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Asset Quality Improvement",
+    "kind": "pos"
+   },
+   {
+    "t": "Digital Banking Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Portfolio Diversification",
+    "kind": "pos"
+   },
+   {
+    "t": "Credit Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Funding Cost Headwinds",
+    "kind": "neg"
+   },
+   {
+    "t": "Financial Inclusion",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795995146087,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BANDHANBNK"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

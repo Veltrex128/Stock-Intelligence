@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "seq:106712561",
+ "kind": "transcript",
+ "q": "Q1 FY26",
+ "filed": "2026-07-27",
+ "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_27072026194833_SE_EarningsCall_Transcript_Q1FY26_27072026_sd.pdf",
+ "note": {
+  "summary": "Bandhan Bank reported a 35% YoY increase in profit after tax to ₹502 Cr for Q1 FY27, supported by a 16% growth in gross advances to ₹1.56 lakh Cr. The bank is strategically shifting its portfolio toward secured lending, which now accounts for 57% of total advances, while maintaining a stable margin of 6.2% despite funding cost headwinds.",
+  "business": "A financial services company providing banking products including retail, wholesale, and micro-banking (EEB) services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Advances",
+    "value": "₹156,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹165,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Total Income",
+    "value": "₹3,524 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹1,358 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹502 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net Interest Income",
+    "value": "₹2,921 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EEB (Emerging Entrepreneurs Business)",
+    "comment": "Accounts for 23% of advances; growth targeted at 5-10% for FY27."
+   },
+   {
+    "name": "Non-EEB",
+    "comment": "Grew 27% YoY; includes retail assets, wholesale banking, and housing finance."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full Year Credit Growth",
+    "target": "14%"
+   },
+   {
+    "item": "EEB Growth",
+    "target": "5% to 10%"
+   },
+   {
+    "item": "Non-EEB Growth",
+    "target": "20%+"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Strong demand in retail assets (commercial vehicles, construction equipment, auto loans, gold loans) and wholesale banking.",
+  "margins": "Stable at 6.2% despite elevated funding costs.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated funding costs",
+   "Uncertain external operating environment",
+   "Credit risk in EEB portfolio"
+  ],
+  "themes": [
+   "Portfolio optimization",
+   "Increasing share of secured lending",
+   "Reducing reliance on bulk deposits"
+  ]
+ }
+}

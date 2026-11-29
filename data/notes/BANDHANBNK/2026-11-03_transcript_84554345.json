@@ -1,0 +1,106 @@
+{
+ "v": 3,
+ "key": "seq:106842774",
+ "kind": "transcript",
+ "q": "Q2 FY26",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/BANDHANBNK_03112026193648_SE_EarningsCall_Transcript_Q2FY26_03112026_sd.pdf",
+ "note": {
+  "summary": "Bandhan Bank reported a strong Q2 FY27 with a 5.5x YoY increase in profit after tax to ₹622 Cr and improved return ratios. The bank successfully launched its credit card business and continues to focus on portfolio diversification, with non-EEB business growing 20% YoY.",
+  "business": "Universal banking services including retail, wholesale, and EEB (Emerging Entrepreneurs Business) lending, housing finance, and deposit mobilization.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Gross Loan Book",
+    "value": "₹1,58,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Deposits",
+    "value": "₹1,73,000 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Total Income",
+    "value": "₹3,655 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating Profit",
+    "value": "₹1,556 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹622 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Gross NPA",
+    "value": "3.1%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net NPA",
+    "value": "0.9%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "EEB",
+    "comment": "Constitutes 22% of advances; portfolio stabilized with improved collection indicators."
+   },
+   {
+    "name": "Wholesale Banking",
+    "comment": "Constitutes 34% of advances; grew 31.6% YoY."
+   },
+   {
+    "name": "Retail Assets",
+    "comment": "Grew 41.9% YoY, led by commercial vehicles, construction equipment, auto, and gold loans."
+   },
+   {
+    "name": "Housing Finance",
+    "comment": "Constitutes 22% of advances."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full-year loan growth",
+    "target": "14%"
+   },
+   {
+    "item": "Q4 exit ROA",
+    "target": "1.2%–1.4%"
+   }
+  ],
+  "launches": [
+   "Credit card variants: Sparks, Ignite, Flare, Lumina",
+   "mBandhan app features"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Healthy demand across diversified segments; management expects 8%-10% growth in Q3 and Q4.",
+  "margins": "Resilient margin profile with NIM at 6.2% for H1 FY27.",
+  "customers": [
+   "Gen Z",
+   "Emerging affluent",
+   "Frequent travelers",
+   "Premium lifestyle consumers",
+   "Corporate salary customers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "External factors affecting growth",
+   "Potential deposit growth lag relative to loan growth"
+  ],
+  "themes": [
+   "Portfolio diversification",
+   "Digital transformation",
+   "Asset quality stabilization"
+  ]
+ }
+}

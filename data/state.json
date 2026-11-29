@@ -465,5 +465,17 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:02:11+00:00"
+ },
+ "AEGISVOPAK": {
+  "seen": {
+   "seq:106854530": "2026-11-10_transcript_c163b8c9.json",
+   "seq:106749498": "2026-08-19_transcript_b3008d24.json",
+   "seq:106731433": "2026-08-07_presentation_77c9b9e4.json",
+   "seq:106648780": "2026-05-30_presentation_746e04ff.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29781_AEGISVOPAK_2025_2026_A_6055215_14072026154806.pdf": "2026-08-31_annual_96e98c3b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27054_AEGISVOPAK_2024_2025_A_21072025191219.pdf": "2025-08-31_annual_7bb79a42.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:04:47+00:00"
  }
 }

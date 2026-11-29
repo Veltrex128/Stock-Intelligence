@@ -1,0 +1,97 @@
+{
+ "v": 3,
+ "key": "seq:106731433",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-07",
+ "url": "https://nsearchives.nseindia.in/corporate/AVTL_07082026164455_AVTL_InvestorPresentation_Q1FY27_sIGNED.pdf",
+ "note": {
+  "summary": "Aegis Vopak Terminals Limited reported its Q1 FY27 financial results, with revenue from operations reaching ₹2,337.74 Cr and a net profit (PAT) of ₹694.14 Cr. The company continues to expand its liquid and gas storage capacities across major Indian ports through strategic projects and acquisitions like HALPG.",
+  "business": "AVTL is India's largest third-party liquid and gas storage tank terminal owner and operator, offering secure storage and infrastructure for petroleum, chemicals, lubricants, vegetable oil, and LPG.",
+  "plants": "Operating across 22 tank terminals in 6 ports (Kandla, Haldia, Pipavav, JNPA, Mangalore, and Kochi) with 1.7 mn cbm liquid storage capacity and 225.8k MT static capacity for LPG. Upcoming projects include a 51,998 MT refrigerated double steel LPG storage tank in JNPA and 49,577 cbm liquid storage tank in Kochi.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,337.74 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Liquid",
+    "value": "₹1,265.35 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Revenue from Gas",
+    "value": "₹1,072.39 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,794.33 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹694.14 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gas Throughput",
+    "value": "0.9 mn MT",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Terminalling",
+    "comment": "Contributed 54.1% of revenue share with revenue of ₹1,265.35 Cr in Q1 FY27."
+   },
+   {
+    "name": "Gas Terminalling",
+    "comment": "Contributed 45.9% of revenue share with revenue of ₹1,072.39 Cr in Q1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capex",
+    "target": "To reach capex of 1.2 billion dollars by next year and reach 5 billion dollars aggregate capex by 2030-31"
+   }
+  ],
+  "launches": [
+   "Upcoming 51,998 MT capacity of refrigerated double steel LPG storage tank in JNPA",
+   "Upcoming 49,577 cbm capacity of liquid storage tank in Kochi"
+  ],
+  "exits": [],
+  "capex": "Targeting 1.2 billion dollars by next year and 5 billion dollars aggregate capex by 2030-31, funded by internal accruals and debt (debt gearing ratio of 0.6x capped to 3.5 times of EBITDA)",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Q1 FY27 EBITDA margin is 76.75% and PAT margin is 29.69%",
+  "customers": [
+   "OMCs",
+   "MNCs",
+   "specialty chemical companies",
+   "traders"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Aegis Logistics",
+   "Royal Vopak"
+  ],
+  "risks": [
+   "Performance of the Indian economy and international markets",
+   "Industry performance in India and worldwide",
+   "Competition",
+   "Ability to successfully implement strategy",
+   "Future levels of growth and expansion",
+   "Technological implementation",
+   "Market preferences and exposure to market risks"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "JV strengths",
+   "Infrastructure logistics",
+   "Acquisition"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27054_AEGISVOPAK_2024_2025_A_21072025191219.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27054_AEGISVOPAK_2024_2025_A_21072025191219.pdf",
+ "note": {
+  "summary": "Aegis Vopak Terminals Limited reported robust profit growth for FY 2024-25, driven by increased LPG throughput volumes and liquid tankage capacity. The operational profit of the Group increased to ₹461.43 crore, backed by strong performances in both the Liquid Logistics and Gas Terminalling divisions.",
+  "business": "Oil, Gas & Chemicals Logistics business, including liquid terminalling and gas terminalling (LPG) storage and handling services.",
+  "plants": "Mangalore (75,230 m3 capacity addition completed in March 2025), JNPT/JNPA (101,900 m3 capacity addition completed in March 2025), Haldia, Kandla, Kochi.",
+  "numbers": [
+   {
+    "metric": "Operational Profit (Group EBITDA)",
+    "value": "₹461.43 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Operational Profit (Group EBITDA)",
+    "value": "₹403.17 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Liquid Logistics Revenue",
+    "value": "₹344.73 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Liquid Logistics Revenue",
+    "value": "₹356.46 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Liquid Logistics EBITDA",
+    "value": "₹236.32 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Liquid Logistics EBITDA",
+    "value": "₹252.56 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Gas Terminalling Revenue",
+    "value": "₹276.35 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Gas Terminalling Revenue",
+    "value": "₹245.36 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Gas Terminalling EBITDA",
+    "value": "₹245.36 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Gas Terminalling EBITDA",
+    "value": "₹173.88 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹127.23 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹86.54 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Logistics Division",
+    "comment": "Revenue impacted by the absence of a one-time take-or-pay revenue of ₹45 crores recorded in the previous year; capacity additions at Mangalore and JNPT expected to benefit current fiscal."
+   },
+   {
+    "name": "Gas Terminalling Division",
+    "comment": "Recorded revenue of ₹276.35 crore and EBITDA of ₹245.36 crore due to higher throughput volume."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,352.94 Cr",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Customer-1",
+   "Customer-2",
+   "Customer-3"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk including currency risk and interest risk"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Throughput volume growth",
+   "Profit growth"
+  ]
+ }
+}

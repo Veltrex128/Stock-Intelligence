@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29781_AEGISVOPAK_2025_2026_A_6055215_14072026154806.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29781_AEGISVOPAK_2025_2026_A_6055215_14072026154806.pdf",
+ "note": {
+  "summary": "Aegis Vopak Terminals Limited reported strong growth in profitability for FY26, driven by a sharp increase in LPG throughput volumes and the scaling up of newly commissioned liquid tankage capacity. The Group's consolidated EBITDA surged to ₹703.45 Cr, supported by its balanced, multi-commodity revenue model across liquid logistics and gas terminalling divisions.",
+  "business": "The company operates in the oil, gas, and consumable fuels sector, specializing in liquid logistics and gas terminalling/storage services for products such as LPG and various liquids across multiple ports.",
+  "plants": "Ports mentioned with terminal operations and capacity additions include JNPA, Haldia, Kandla, Mangalore, and Kochi; acquired LPG tank terminal at Mangalore port from Sealord Containers Limited (SCL) in FY26.",
+  "numbers": [
+   {
+    "metric": "EBITDA",
+    "value": "₹703.45 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹578.73 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Liquid Logistics Revenue",
+    "value": "₹440.47 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Gas Terminalling Revenue",
+    "value": "₹482.60 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Gas Terminalling Revenue",
+    "value": "₹444.48 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Gas Terminalling EBITDA",
+    "value": "₹414.51 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Gas Terminalling EBITDA",
+    "value": "₹362.64 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Logistics Division",
+    "comment": "Demonstrated strong structural resilience and growth; revenue grew to ₹440.47 Cr in FY26; contributed 43% of segment EBITDA."
+   },
+   {
+    "name": "Gas Terminalling Division",
+    "comment": "Delivered outstanding volume and margin expansion; revenue grew to ₹482.60 Cr and EBITDA surged to ₹414.51 Cr in FY26; contributed 57% of segment EBITDA."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by a sharp increase in LPG throughput volumes and scaling up of newly commissioned liquid tankage capacity.",
+  "margins": "Net Profit Margin was 37.04% for FY26 compared to 28.49% for FY25.",
+  "customers": [
+   "Customer-1 (12% of total revenue in FY26, 13% in FY25)",
+   "Customer-2 (11% of total revenue in FY26, 0.01% in FY25)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk (including currency risk and interest rate risk)"
+  ],
+  "themes": [
+   "Debt repayment and deleveraging",
+   "Capacity expansion via acquisitions and new terminals"
+  ]
+ }
+}

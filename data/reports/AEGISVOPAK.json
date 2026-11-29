@@ -1,0 +1,404 @@
+{
+ "symbol": "AEGISVOPAK",
+ "industry": "Oil Gas & Consumable Fuels",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982696354,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-10",
+   "url": "https://nsearchives.nseindia.in/corporate/AVTL_10112026224057_AVTL_Earningcall_Transcript_FY27_CV_Signed.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29781_AEGISVOPAK_2025_2026_A_6055215_14072026154806.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AVTL_19082026125421_AVTL_TranscriptQ1FY27_S.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-07",
+   "url": "https://nsearchives.nseindia.in/corporate/AVTL_07082026164455_AVTL_InvestorPresentation_Q1FY27_sIGNED.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-05-30",
+   "url": "https://nsearchives.nseindia.in/corporate/AVTL_30052026091933_AVTL_IP_Q4FY26_vf.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27054_AEGISVOPAK_2024_2025_A_21072025191219.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AEGISVOPAK",
+  "name": "Aegis Vopak Terminals Limited",
+  "sector": "Oil Gas & Consumable Fuels · Storage & Logistics",
+  "oneLiner": "India's largest third-party liquid and gas storage tank terminal owner and operator, providing infrastructure for petroleum, chemicals, and LPG.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹4,570 Cr",
+    "sub": "Up year-on-year"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹1,184 Cr",
+    "sub": "Driven by Liquid and Gas"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹866 Cr",
+    "sub": "Doubled year-on-year"
+   },
+   {
+    "label": "Q2 FY27 Revenue",
+    "value": "₹2,213 Cr",
+    "sub": "Quarterly total"
+   },
+   {
+    "label": "Q2 FY27 EBITDA",
+    "value": "₹456 Cr",
+    "sub": "Strong operating earnings"
+   },
+   {
+    "label": "Q2 FY27 PAT",
+    "value": "₹321 Cr",
+    "sub": "Robust bottom line"
+   }
+  ],
+  "model": {
+   "summary": "Aegis Vopak Terminals operates an integrated network of port terminals providing vital storage, handling, and logistics infrastructure for liquid petroleum, chemicals, vegetable oils, and gases like LPG and ammonia. The company generates steady, fee-based revenues through terminalling, storage, bottling, and distribution services across major Indian ports. Backed by strategic joint ventures and continuous capacity expansions, it captures strong structural demand from India's growing energy and industrial needs.",
+   "howMoney": "Charging terminalling fees, storage rentals, and handling charges for liquid and gas products, alongside revenues from LPG distribution and sourcing operations.",
+   "customers": "Oil Marketing Companies (OMCs), multinational corporations (MNCs), specialty chemical companies, traders, HPCL, and HZL.",
+   "moat": "Extensive strategic footprint across major Indian ports with large-scale cryogenic and liquid storage capacities, integrated pipeline connectivity, and strong joint-venture backing."
+  },
+  "segments": [
+   {
+    "name": "Liquid Division / Terminalling",
+    "offerings": "Storage and logistics infrastructure for petroleum, chemicals, lubricants, and vegetable oil across tank terminals.",
+    "sharePct": 47.7,
+    "trend": "up",
+    "note": "Delivered record H1 FY27 performance with revenues of ₹366 Cr and EBITDA of ₹284 Cr, achieving a 78% margin."
+   },
+   {
+    "name": "Gas Division / Terminalling",
+    "offerings": "Cryogenic storage, handling, and terminalling services for LPG and ammonia.",
+    "sharePct": 52.3,
+    "trend": "up",
+    "note": "Exceptional first half EBITDA of ₹900 Cr, up 137% year-on-year, driven by high throughput and new capacities."
+   },
+   {
+    "name": "Distribution Business",
+    "offerings": "LPG distribution and bottling services including the JNPT bottling plant.",
+    "sharePct": 0.0,
+    "trend": "up",
+    "note": "Volumes up 25% in Q2 and 54% in H1 year-on-year."
+   },
+   {
+    "name": "Sourcing Business",
+    "offerings": "Sourcing of LPG and related products through integrated supply chains.",
+    "sharePct": 0.0,
+    "trend": "down",
+    "note": "Volumes were lower during the year due to some expiring contracts."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Procuring bulk LPG, ammonia, and liquid chemicals globally and domestically.",
+    "role": "in-house",
+    "players": "Global commodity traders and producers"
+   },
+   {
+    "stage": "Port Marine Logistics",
+    "what": "Berthing VLGC and liquid vessels via port jetties.",
+    "role": "partner",
+    "players": "APM Terminals, port authorities at JNPA, Kandla, Pipavav, Haldia, Mangalore, Kochi"
+   },
+   {
+    "stage": "Terminal Storage & Terminalling",
+    "what": "Receiving, storing, and handling liquid and gas products in cryogenic and vertical steel tanks.",
+    "role": "in-house",
+    "players": "Aegis Vopak Terminals Limited"
+   },
+   {
+    "stage": "Pipeline Transmission",
+    "what": "Transporting products inland via pipeline networks like Jamnagar-Loni and Kandla-Gorakhpur.",
+    "role": "partner",
+    "players": "Pipeline operating partners"
+   },
+   {
+    "stage": "Bottling & Processing",
+    "what": "Bottling LPG into cylinders at plants such as JNPT.",
+    "role": "in-house",
+    "players": "Aegis Logistics / Aegis Vopak"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Supplying industrial users, OMCs, and retail consumers.",
+    "role": "not present",
+    "players": "HPCL, OMCs, industrial and specialty chemical clients"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global energy traders",
+    "Petrochemical producers"
+   ],
+   "customers": [
+    "OMCs (HPCL)",
+    "MNCs",
+    "Specialty chemical companies",
+    "HZL"
+   ],
+   "competitors": [
+    {
+     "name": "Independent tank storage operators",
+     "note": "Other port-based liquid and gas terminalling providers in India"
+    }
+   ],
+   "partners": [
+    "Royal Vopak",
+    "Aegis Logistics",
+    "ITOCHU Corporation",
+    "APM Terminals",
+    "L&T"
+   ],
+   "regulators": [
+    "Port Authorities (JNPA, etc.)",
+    "Government of India statutory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Integrated business model",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong cash generation",
+    "kind": "pos"
+   },
+   {
+    "t": "Pipeline connectivity",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic partnership",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Higher finance costs",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": null,
+    "ebitda": 173.9,
+    "pat": 86.5,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Group EBITDA increased to ₹403.17 Cr",
+     "Liquid Logistics revenue was ₹356.46 Cr and EBITDA ₹252.56 Cr",
+     "Gas Terminalling revenue was ₹245.36 Cr and EBITDA ₹173.88 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": null,
+    "ebitda": 362.6,
+    "pat": 127.2,
+    "ebitdaMargin": null,
+    "highlights": [
+     "Operational profit (Group EBITDA) grew to ₹461.43 Cr",
+     "Liquid Logistics revenue stood at ₹344.73 Cr (impacted by absence of ₹45 Cr one-time take-or-pay revenue recorded previously) and EBITDA at ₹236.32 Cr",
+     "Gas Terminalling revenue was ₹276.35 Cr and EBITDA ₹245.36 Cr due to higher throughput volumes",
+     "Completed capacity additions at Mangalore and JNPT in March 2025"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 923.0,
+    "ebitda": 414.5,
+    "pat": 342.0,
+    "ebitdaMargin": 74.43,
+    "highlights": [
+     "Full year revenue reached ₹923 Cr, EBITDA ₹687 Cr, and PAT ₹342 Cr",
+     "Consolidated EBITDA surged to ₹703.45 Cr supported by balanced multi-commodity model",
+     "Liquid Logistics revenue grew to ₹440.47 Cr; Gas Terminalling revenue grew to ₹482.60 Cr and EBITDA surged to ₹414.51 Cr",
+     "Commissioned 82,000-metric-ton cryogenic LPG terminal at Mangalore Port and 48,000 metric ton cryogenic LPG terminal at Pipavav Port"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Standalone and smaller regional liquid/gas operations",
+    "to": "Integrated multi-commodity terminal network across 22 tank terminals in 6 major ports with joint venture backing",
+    "why": "Aggressive capacity expansions, strategic port acquisitions like Mangalore from Sealord Containers Limited, and large-scale cryogenic LPG infrastructure development."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "82,000-metric-ton cryogenic LPG terminal at Mangalore Port",
+    "detail": "Commissioned during FY26, significantly expanding LPG storage capabilities."
+   },
+   {
+    "fy": "FY26",
+    "item": "48,000 metric ton cryogenic LPG terminal at Pipavav Port",
+    "detail": "Inaugurated to handle higher gas throughput volumes."
+   },
+   {
+    "fy": "FY26",
+    "item": "India's first independent 36,000-MT Ammonia Terminal",
+    "detail": "Strategic infrastructure addition for ammonia handling."
+   },
+   {
+    "fy": "FY27",
+    "item": "Ammonia product addition",
+    "detail": "Expanded product handling capabilities."
+   },
+   {
+    "fy": "FY27",
+    "item": "Jamnagar-Loni LPG pipeline",
+    "detail": "Completed and rendered operational."
+   },
+   {
+    "fy": "FY27",
+    "item": "JNPT LPG bottling plant",
+    "detail": "35,000 metric tons annual capacity commissioned on October 15, 2026."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Sourcing Business contracts",
+    "detail": "Some sourcing contracts expired, lowering sourcing volumes during the period."
+   }
+  ],
+  "winners": [
+   {
+    "item": "Liquid Division / Liquid Terminalling",
+    "why": "Delivered exceptional performance with segment margins around 78% (e.g., H1 FY27 revenue of ₹366 Cr and EBITDA of ₹284 Cr), driven by strong demand and newly commissioned capacities."
+   },
+   {
+    "sitem": "Gas Terminalling Division",
+    "why": "Surged on the back of sharp increases in LPG throughput volumes and robust demand, contributing significantly to group EBITDA."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Sourcing Business",
+    "why": "Volumes were lower on account of contract expirations."
+   },
+   {
+    "item": "Gas terminalling Q1 FY27 revenue mix",
+    "why": "Experienced a slight 3.5% year-on-year decline in Q1 FY27 before rebounding strongly in H1."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Capacity expansion",
+    "said": "Ongoing expansions across ports like JNPA, Haldia, Pipavav, and Kandla to scale up liquid and gas storage capacity",
+    "status": "recurring"
+   },
+   {
+    "theme": "Integrated business model",
+    "said": "Balanced multi-commodity model across liquid logistics and gas terminalling divisions driving structural resilience",
+    "status": "recurring"
+   },
+   {
+    "theme": "Strategic partnership",
+    "said": "Leveraging partnerships with Royal Vopak, ITOCHU Corporation, and APM Terminals",
+    "status": "recurring"
+   },
+   {
+    "theme": "Pipeline connectivity",
+    "said": "Jamnagar-Loni pipeline operational and Kandla-Gorakhpur pipeline connection expected during H1 FY27",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume growth",
+    "target": "Increase volumes at least 25% year-on-year for foreseeable future",
+    "delivery": "pending"
+   },
+   {
+    "item": "Long-term capex objective",
+    "target": "$5 billion capex objective by 2030-2031 ($1.2 billion by next year)",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Targeting long-term capex objective of $5 billion by 2030-2031 (including ₹1,675 crs for JNPA expansion and ₹1,352.94 Cr spent in FY25), funded by internal accruals and debt.",
+   "balanceSheet": "Debt gearing capped at 0.6x and capped at 3.5 times EBITDA. Maintained robust cash generation with cash PAT of ₹124.9 Cr in Q1 FY27.",
+   "dividends": "Not explicitly detailed in terms of payout ratios in notes, focus heavily on reinvestment and capex.",
+   "mna": "Acquired LPG tank terminal at Mangalore port from Sealord Containers Limited (SCL) during FY26."
+  },
+  "watch": [
+   {
+    "metric": "LPG Throughput Volumes",
+    "why": "Drives high-margin Gas Terminalling division earnings."
+   },
+   {
+    "metric": "Liquid Division Margin",
+    "why": "Has consistently maintained high margins (~78%), critical for overall profitability stability."
+   },
+   {
+    "metric": "Debt Gearing and Leverage",
+    "why": "Capped at 0.6x gearing and 3.5x EBITDA to ensure financial stability during aggressive $5 billion capex rollout."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical issues and global uncertainty",
+    "sev": "high"
+   },
+   {
+    "risk": "Higher finance costs and tax burdens",
+    "sev": "med"
+   },
+   {
+    "risk": "Market risks including currency fluctuations and interest rate risk",
+    "sev": "med"
+   },
+   {
+    "risk": "Competition and performance of Indian and international economies",
+    "sev": "med"
+   }
+  ],
+  "bull": "Aegis Vopak Terminals Limited is India's largest third-party liquid and gas storage tank terminal owner and operator, boasting unmatched infrastructure across major ports like JNPA, Kandla, Haldia, Pipavav, and Mangalore. With rock-solid EBITDA margins of ~77-78% in its liquid division, an expanding pipeline network (Jamnagar-Loni), and a massive long-term $5 billion capex plan backed by Royal Vopak and ITOCHU, the company is exceptionally positioned to ride India's surging industrial LPG and chemical storage demand, ensuring multi-year compounding in revenue and cash flows.",
+  "bear": "The company faces heavy execution risks tied to its aggressive $5 billion long-term capex target, which could strain the balance sheet if debt limits (capped at 3.5x EBITDA) are tested during economic downturns. Additionally, heavy customer concentration (with top customers accounting for significant revenue percentages), potential geopolitical disruptions impacting global supply chains, and contract expirations in the sourcing division represent recurring vulnerabilities.",
+  "basis": "This report was built by an AI model from 6 filings including annual reports, quarterly presentations, and earnings transcripts of Aegis Vopak Terminals Limited / Aegis Logistics.",
+  "confidence": "high"
+ }
+}

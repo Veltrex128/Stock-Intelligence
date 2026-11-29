@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "seq:106648780",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-05-30",
+ "url": "https://nsearchives.nseindia.in/corporate/AVTL_30052026091933_AVTL_IP_Q4FY26_vf.pdf",
+ "note": {
+  "summary": "Aegis Vopak Terminals Limited reported its financial performance for Q4 FY26 and full year FY26, highlighting growth in revenue, EBITDA, and PAT driven by expansions in gas and liquid terminalling. The company is actively expanding its infrastructure across ports like Pipavav, Mangalore, Kandla, and Haldia, alongside strategic investments in ammonia terminals and green energy projects.",
+  "business": "Provides oil, gas, and liquid terminalling, storage, and logistics services.",
+  "plants": "Pipavav Port (LPG capacity 70,800 metric tons), Mangalore Port (cryogenic LPG terminal 82,000 metric tons), Haldia (25,000 MT LPG capacity, integrated storage and bottling), Kandla (VLGC berth and Ammonia terminal).",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Q4 FY26)",
+    "value": "₹244 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "EBITDA (Q4 FY26)",
+    "value": "₹179 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "PAT (Q4 FY26)",
+    "value": "₹74 Cr",
+    "period": "Q4 FY26"
+   },
+   {
+    "metric": "Revenue from Operations (FY26)",
+    "value": "₹923 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (FY26)",
+    "value": "₹687 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "PAT (FY26)",
+    "value": "₹342 Cr",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Gas Terminalling",
+    "comment": "52.3% revenue share in FY26"
+   },
+   {
+    "name": "Liquid Terminalling",
+    "comment": "47.7% revenue share in FY26"
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Commissioned 82,000-metric-ton cryogenic LPG terminal at Mangalore Port",
+   "Inaugurated 48,000 metric ton cryogenic LPG terminal at Pipavav Port",
+   "India's first independent 36,000-MT Ammonia Terminal"
+  ],
+  "exits": [],
+  "capex": "₹1,675 crs for JNPA expansion",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "HPCL",
+   "HZL"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "L&T",
+   "Itochu"
+  ],
+  "risks": [
+   "Performance of Indian economy and international markets",
+   "competition",
+   "technological changes",
+   "market risks"
+  ],
+  "themes": [
+   "Capacity Expansion",
+   "ESG",
+   "Infrastructure Development"
+  ]
+ }
+}

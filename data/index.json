@@ -1142,6 +1142,47 @@
   "file": "AEGISLOG"
  },
  {
+  "symbol": "AEGISVOPAK",
+  "industry": "Oil Gas & Consumable Fuels",
+  "name": "Aegis Vopak Terminals Limited",
+  "oneLiner": "India's largest third-party liquid and gas storage tank terminal owner and operator, providing infrastructure for petroleum, chemicals, and LPG.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Integrated business model",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong cash generation",
+    "kind": "pos"
+   },
+   {
+    "t": "Pipeline connectivity",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic partnership",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Higher finance costs",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795982696354,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AEGISVOPAK"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

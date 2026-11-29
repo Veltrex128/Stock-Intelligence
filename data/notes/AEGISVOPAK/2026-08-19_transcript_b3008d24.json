@@ -1,0 +1,93 @@
+{
+ "v": 3,
+ "key": "seq:106749498",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-19",
+ "url": "https://nsearchives.nseindia.in/corporate/AVTL_19082026125421_AVTL_TranscriptQ1FY27_S.pdf",
+ "note": {
+  "summary": "Aegis Vopak reported Q1 FY27 revenue from operations of ₹233.8 Cr, up 12.4% year-on-year, driven by strong growth in the liquid terminaling segment. Operating EBITDA increased by 15.6% year-on-year to ₹179.4 Cr with an EBITDA margin of approximately 76.7%, while cash PAT stood at ₹124.9 Cr. Management highlighted ongoing capacity expansions across various ports including JNPA, Haldia, Pipavav, and Kandla, and maintained a long-term capex objective of $5 billion by 2030-2031.",
+  "business": "Oil, Gas & Consumable Fuels sector; engages in liquid and gas terminaling, storage, and handling of products such as LPG.",
+  "plants": "JNPA: liquid storage capacity approximately 101,900 cubic meters (with expansion of 318,100 cubic meters of additional liquid storage, 77,236 metric tons of LPG capacity, and a 35,000 metric tons annual capacity LPG bottling plant); Hindustan Aegis LPG Limited at Haldia: ~25,000 metric tons of LPG storage capacity; Pipavav: 48,000 metric ton cryogenic LPG terminal commissioned in June 2025, taking total capacity at the site to approximately 70,800 metric tons (board approved expansion for a further 49,577 cubic meters of liquid capacity).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹233.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Liquid terminaling revenue",
+    "value": "₹126.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gas terminaling revenue",
+    "value": "₹107.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹179.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "76.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Cash PAT",
+    "value": "₹124.9 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gas quarterly throughput",
+    "value": "0.9 million metric tons",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid terminaling",
+    "comment": "Contributed ₹126.5 crores (54.1% of revenue mix), growing 31% year-on-year driven by higher volumes, capacity additions, and a favorable product mix."
+   },
+   {
+    "name": "Gas terminaling",
+    "comment": "Contributed ₹107.2 crores (45.9% of revenue mix), registering a decline of 3.5% year-on-year."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Volume growth",
+    "target": "Increase volumes at least 25% year-on-year for foreseeable future"
+   },
+   {
+    "item": "Long-term capex objective",
+    "target": "$5 billion capex objective by 2030-2031"
+   }
+  ],
+  "launches": [
+   "Jamnagar-Loni LPG pipeline (complete and operational)",
+   "Kandla-Gorakhpur LPG pipeline (expected connection during first half of FY27)",
+   "VLGC-compliant liquid jetty at Pipavav managed by APM Terminals (expected completion and operations during the year)"
+  ],
+  "exits": [],
+  "capex": "Targeting $5 billion capex objective by 2030-2031 with max $3 billion from debt and $2 billion equity net worth; debt gearing capped at 0.6 and cap to 3.5 times EBITDA.",
+  "orderBook": "",
+  "demand": "Strong industrial LPG demand in India expected to witness growth similar to China; volume-focused growth approach.",
+  "margins": "Operating EBITDA margin at approximately 76.7% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "APM Terminals"
+  ],
+  "risks": [],
+  "themes": [
+   "Capacity expansion",
+   "Pipeline connectivity",
+   "Volume growth",
+   "Strong cash generation"
+  ]
+ }
+}

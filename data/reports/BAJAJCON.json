@@ -1,0 +1,332 @@
+{
+ "symbol": "BAJAJCON",
+ "industry": "Fast Moving Consumer Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795994017163,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-21",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_21102026110839_Exchanges_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-14",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_14102026180224_20261014_Exchanges_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29744_BAJAJCON_2025_2026_A_9433751_11072026151854.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-15",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_15072026135057_Exchanges_Concall_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-13",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_13072026131354_20260713_Exchanges_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29216_BAJAJCON_2024_2025_A_10171118_31122025110922.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24504_BAJAJCON_2023_2024_15072024192544.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BAJAJCON",
+  "name": "Bajaj Consumer Care Limited",
+  "sector": "FMCG · Personal Care",
+  "oneLiner": "An FMCG company primarily focused on hair care and personal care products, anchored by its flagship Almond Drops Hair Oil brand.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Q2 Revenue",
+    "value": "₹233 Cr",
+    "sub": "Standalone"
+   },
+   {
+    "label": "Q2 EBITDA",
+    "value": "₹53 Cr",
+    "sub": "Standalone"
+   },
+   {
+    "label": "Q2 PAT",
+    "value": "₹70 Cr",
+    "sub": "Standalone"
+   },
+   {
+    "label": "Gross Margin",
+    "value": "59.9%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "25%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Bajaj Consumer Care is a leading FMCG player specializing in hair oils and personal care, with its core Almond Drops franchise driving stable cash flows. The company is actively expanding its growth portfolio through new product launches in body lotions, shampoos, and the Banjara's brand. It utilizes a multi-channel distribution strategy, including General Trade, Modern Trade, and Quick-comm, to reach consumers across rural and urban India.",
+   "howMoney": "Revenue is generated through the sale of hair care and personal care products, with pricing strategies involving calibrated price increases and ml-age reductions to manage input cost volatility.",
+   "customers": "Retail consumers across India and international markets, served through General Trade, Modern Trade, E-commerce, and Quick-comm channels.",
+   "moat": "Strong brand equity in the hair oil category, particularly with Almond Drops, combined with an extensive distribution network (Project Aarohan) and high gross margins."
+  },
+  "segments": [
+   {
+    "name": "Almond Drops",
+    "offerings": "Almond Drops Hair Oil",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Core franchise; growth driven by small and medium-sized packs."
+   },
+   {
+    "name": "Growth Portfolio",
+    "offerings": "Coconut oil, amla oils, body lotion, shampoos, Banjara's products",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Focus on improving profitability and scaling revenue."
+   },
+   {
+    "name": "International Business",
+    "offerings": "Hair care and personal care products",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Showing sharp improvement in profitability and revenue scale-up."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Sourcing",
+    "what": "Raw materials like LLP, RMO, and Copra",
+    "role": "partner",
+    "players": "Global and domestic commodity suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Production of hair oils and personal care items",
+    "role": "in-house",
+    "players": "Company-owned manufacturing facilities"
+   },
+   {
+    "stage": "R&D",
+    "what": "Product innovation and packaging upgrades",
+    "role": "in-house",
+    "players": "Company R&D centers"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Logistics and supply chain management",
+    "role": "partner",
+    "players": "Distribution partners and depots"
+   },
+   {
+    "stage": "Retail",
+    "what": "Sales to end consumers",
+    "role": "partner",
+    "players": "General Trade, Modern Trade, E-commerce, Quick-comm"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Commodity suppliers for LLP, RMO, and Copra"
+   ],
+   "customers": [
+    "General Trade",
+    "Modern Trade",
+    "E-commerce",
+    "Quick-comm",
+    "CSD"
+   ],
+   "competitors": [
+    {
+     "name": "Marico",
+     "note": "Competes in hair oil and personal care categories"
+    },
+    {
+     "name": "Dabur",
+     "note": "Competes in hair care and personal care"
+    }
+   ],
+   "partners": [
+    "Vishal Personal Care Limited",
+    "Peepul Capital Fund III LLC"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Distribution Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Hyperinflationary Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 967.7,
+    "ebitda": 162.6,
+    "pat": 158.8,
+    "ebitdaMargin": 16.8,
+    "highlights": [
+     "High single-digit volume growth",
+     "Rural demand driven by small SKUs"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 942.8,
+    "ebitda": 136.3,
+    "pat": 130.1,
+    "ebitdaMargin": 14.5,
+    "highlights": [
+     "Challenging macroeconomic environment",
+     "Initiated strategic acquisitions"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1081.0,
+    "ebitda": 229.0,
+    "pat": 194.0,
+    "ebitdaMargin": 21.2,
+    "highlights": [
+     "Crossed ₹1,000 Cr revenue milestone",
+     "Acquired South India-based personal care company"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Core hair oil dependency",
+    "to": "Diversified personal care portfolio",
+    "why": "Strategic acquisition of Vishal Personal Care and Banjara's brand integration"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Lip Balm, Color Shampoo, Amla Nourishing Body Lotion",
+    "detail": "Expansion of growth portfolio"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Almond Drops Hair Oil (ADHO)",
+    "why": "Core franchise with robust momentum and strong performance in small/medium packs"
+   },
+   {
+    "item": "Quick-comm channel",
+    "why": "Fastest-growing sub-channel for distribution"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Legacy non-hair care portfolio",
+    "why": "Requires ongoing brand revamping and scale-up efforts"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Project Aarohan",
+    "said": "Distribution expansion phase 3 is driving reach",
+    "status": "recurring"
+   },
+   {
+    "theme": "Hyperinflationary management",
+    "said": "Using calibrated price increases and ml-age reduction to manage input costs",
+    "status": "new"
+   },
+   {
+    "theme": "Premiumization",
+    "said": "Focus on enhancing brand positioning",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Q3 Price Increase",
+    "target": "5%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Portfolio scale",
+    "target": "Double scale in 3 years",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Not stated",
+   "balanceSheet": "Strong cash position supporting acquisitions",
+   "dividends": "Not stated",
+   "mna": "Acquisition of Vishal Personal Care Limited"
+  },
+  "watch": [
+   {
+    "metric": "Gross Margin",
+    "why": "Sensitive to West Asia conflict and edible oil/LLP price volatility"
+   },
+   {
+    "metric": "Rural Volume Growth",
+    "why": "Key indicator for core hair oil demand recovery"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "West Asia conflict impacting raw material supply",
+    "sev": "high"
+   },
+   {
+    "risk": "Competitive intensity in hair care",
+    "sev": "med"
+   }
+  ],
+  "bull": "Successful scale-up of the growth portfolio (Banjara's/Body lotions) combined with strong operating leverage from Project Aarohan could lead to sustained double-digit earnings growth.",
+  "bear": "Prolonged geopolitical instability in West Asia causing sustained input cost inflation, coupled with a failure to gain traction in the new personal care categories, could compress margins.",
+  "basis": "Built by an AI model from 7 filings.",
+  "confidence": "high"
+ }
+}

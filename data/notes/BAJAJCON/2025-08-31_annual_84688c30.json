@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29216_BAJAJCON_2024_2025_A_10171118_31122025110922.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29216_BAJAJCON_2024_2025_A_10171118_31122025110922.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care is a fast-moving consumer goods (FMCG) company focused on personal care products. In FY25, the company faced a challenging macroeconomic environment, resulting in a decline in consolidated sales and profitability, while initiating strategic acquisitions to drive future growth.",
+  "business": "Bajaj Consumer Care is primarily engaged in the business of manufacturing and marketing personal care products, including hair oils and other grooming items.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹942.76 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹967.71 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹136.28 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹162.60 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹130.14 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹158.77 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Personal Care",
+    "comment": "Focuses on hair care and grooming products."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FMCG Industry Revenue Growth",
+    "target": "6-8% for FY26"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "null",
+  "orderBook": "null",
+  "demand": "Rural markets showing resilience; urban demand expected to rebound.",
+  "margins": "Gross margin at 53.4% in FY25; EBITDA margin at 14.7%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Peepul Capital Fund III LLC",
+   "Vishal Personal Care Private Limited"
+  ],
+  "risks": [
+   "Macroeconomic environment",
+   "Intensifying competition",
+   "Counterfeiting",
+   "US tariff levies on India"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Rural development",
+   "Cost-control measures",
+   "Acquisition of D2C brands"
+  ]
+ }
+}

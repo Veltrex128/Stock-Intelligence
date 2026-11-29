@@ -1,0 +1,97 @@
+{
+ "v": 3,
+ "key": "seq:106823055",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-21",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_21102026110839_Exchanges_Transcript.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care reported a revenue of ₹233 Cr for Q2 FY27 with 2.7% growth, supported by strong performance in small and medium-sized packs. The company is navigating input cost volatility through calibrated price increases and ml-age reductions while focusing on its core Almond Drops franchise and growth portfolio.",
+  "business": "Fast Moving Consumer Goods (FMCG) company primarily focused on hair oils and personal care products.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Q2 Revenue",
+    "value": "₹233 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 EBITDA",
+    "value": "₹53 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 PAT",
+    "value": "₹70 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹674 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 EBITDA",
+    "value": "₹167 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 PAT",
+    "value": "₹141 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Almond Drops",
+    "comment": "Core franchise; growth led by small and medium-sized packs; new enhanced positioning launched."
+   },
+   {
+    "name": "Growth Portfolio",
+    "comment": "Includes coconut oil, amla oils, body lotion, and Banjara's; focus on improving profitability and revenue scale."
+   },
+   {
+    "name": "International Business",
+    "comment": "Showing sharp improvement in profitability and revenue scale-up."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Q3 Price Increase",
+    "target": "Approximately 5% (2-3% frontal price increase and balance via ml-age reduction)"
+   }
+  ],
+  "launches": [
+   "Enhanced Almond Drops positioning",
+   "Refined amla oil mix",
+   "Upgraded body lotion product and packaging",
+   "New Banjara's packs"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Resilient demand despite hyperinflationary environment; rural growth is marginally ahead of urban; quick-comm is the fastest-growing sub-channel.",
+  "margins": "Gross margin at 59.9% for Q2; EBITDA margin at 25%; PAT margin at 21%.",
+  "customers": [
+   "General Trade",
+   "Modern Trade",
+   "E-commerce",
+   "Quick-comm"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia war",
+   "Edible oil inflation",
+   "Input cost volatility",
+   "Changing consumer preferences"
+  ],
+  "themes": [
+   "Premiumization",
+   "Cost optimization",
+   "Direct distribution expansion",
+   "Hyperinflationary management"
+  ]
+ }
+}

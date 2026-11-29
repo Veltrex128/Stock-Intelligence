@@ -1113,5 +1113,18 @@
    "https://nsearchives.nseindia.in/annual_reports/AR_26883_BAJAJ-AUTO_2024_2025_A_12072025202033.pdf": 1
   },
   "checked": "2026-11-29T23:12:12+00:00"
+ },
+ "BAJAJCON": {
+  "seen": {
+   "seq:106823055": "2026-10-21_transcript_5a5445c7.json",
+   "seq:106817568": "2026-10-14_presentation_8225957b.json",
+   "seq:106698464": "2026-07-15_transcript_6b00c8c8.json",
+   "seq:106695451": "2026-07-13_presentation_4e290f29.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29744_BAJAJCON_2025_2026_A_9433751_11072026151854.pdf": "2026-08-31_annual_655b2b38.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29216_BAJAJCON_2024_2025_A_10171118_31122025110922.pdf": "2025-08-31_annual_84688c30.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24504_BAJAJCON_2023_2024_15072024192544.pdf": "2024-08-31_annual_669267b6.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T23:13:30+00:00"
  }
 }

@@ -3037,6 +3037,43 @@
   "file": "BAJAJ-AUTO"
  },
  {
+  "symbol": "BAJAJCON",
+  "industry": "Fast Moving Consumer Goods",
+  "name": "Bajaj Consumer Care Limited",
+  "oneLiner": "An FMCG company primarily focused on hair care and personal care products, anchored by its flagship Almond Drops Hair Oil brand.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Premiumization",
+    "kind": "pos"
+   },
+   {
+    "t": "Input Cost Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Distribution Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Hyperinflationary Management",
+    "kind": "neu"
+   },
+   {
+    "t": "Geopolitical Risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Digital Transformation",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795994017163,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BAJAJCON"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

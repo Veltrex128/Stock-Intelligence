@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106698464",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-15",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_15072026135057_Exchanges_Concall_Transcript.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care delivered a strong Q1 FY27 with 28% revenue growth to ₹341 Cr, driven by broad-based performance across urban and rural markets. EBITDA doubled to ₹84.4 Cr, reflecting a 24.7% margin, despite raw material price volatility and a slight sequential dip in gross margins.",
+  "business": "Fast Moving Consumer Goods (FMCG) company primarily engaged in hair care and skin care products.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹341 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹84.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹70.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Gross Margin",
+    "value": "61.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA Margin",
+    "value": "24.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "20.7%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Almond Drop Hair Oil",
+    "comment": "Continues strong performance with low-teen volume growth."
+   },
+   {
+    "name": "Banjara's",
+    "comment": "Contributes approximately 5% to total revenue; currently undergoing brand revamping and pilot testing."
+   },
+   {
+    "name": "Coconut Portfolio",
+    "comment": "Showed significant volume growth despite value corrections."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Long-term growth aspiration",
+    "target": "Consistent double-digit year-on-year growth"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong momentum in general trade, organized trade, modern trade, and e-commerce; rural business recovered and is growing in line with urban.",
+  "margins": "Gross margins faced pressure due to raw material volatility (West Asia war impact) but improved 510 bps YoY; EBITDA margins reached 24.7%.",
+  "customers": [
+   "General trade",
+   "Modern trade",
+   "E-commerce",
+   "Rural retail",
+   "Wholesale"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Raw material price volatility",
+   "Execution risk regarding distribution strategy (Aarohan)",
+   "Inflationary pressures"
+  ],
+  "themes": [
+   "Operating leverage",
+   "Distribution expansion",
+   "Market share gain",
+   "Brand investment"
+  ]
+ }
+}

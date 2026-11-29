@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "seq:106817568",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-14",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_14102026180224_20261014_Exchanges_Investor_Presentation.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care Limited reported strong Q2 FY27 performance with a 27.3% YoY revenue growth to ₹332.7 Cr and a 66.0% increase in PAT. The company continues to expand its distribution network through Project Aarohan and is focusing on both mass-market and premium product segments.",
+  "business": "Bajaj Consumer Care is an FMCG company primarily known for its hair care products, including Almond Drops Hair Oil (ADHO), and is expanding its growth portfolio with products like body lotions and shampoos.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Topline",
+    "value": "₹332.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹83.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹70.2 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Topline",
+    "value": "₹674.1 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hair Care",
+    "comment": "Includes Almond Drops Hair Oil (ADHO) which continues to show robust momentum."
+   },
+   {
+    "name": "Growth Portfolio",
+    "comment": "Includes coconut oil, body lotions, and shampoos; currently scaling with improved profitability."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Outlet Addition",
+    "target": "~60K"
+   },
+   {
+    "item": "Distribution Partner Addition",
+    "target": "~1,000"
+   }
+  ],
+  "launches": [
+   "Lip Balm",
+   "Color Shampoo",
+   "Amla Nourishing Body Lotion"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Broad-based demand across geographies with rural growth edging ahead of urban in Q2.",
+  "margins": "Gross Margin at 59.9% and EBITDA margin at 25.0% for Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia conflict impacting LLP prices",
+   "Middle East conflict disrupting oilseed supply chains",
+   "El Niño impact on Copra prices",
+   "Commodity and currency volatility",
+   "Competitive intensity"
+  ],
+  "themes": [
+   "Project Aarohan",
+   "Premiumization",
+   "Digital Transformation",
+   "Rural Expansion"
+  ]
+ }
+}

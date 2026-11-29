@@ -1,0 +1,65 @@
+{
+ "v": 3,
+ "key": "seq:106695451",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-13",
+ "url": "https://nsearchives.nseindia.in/corporate/BAJAJCON_13072026131354_20260713_Exchanges_Investor_Presentation.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care reported strong Q1 FY27 performance with a 28.3% YoY growth in consolidated net sales to ₹341.4 Cr and a 84.8% increase in PAT to ₹70.7 Cr. The company benefited from robust volume growth in its core hair oil portfolio and a successful turnaround in its international business.",
+  "business": "Fast Moving Consumer Goods (FMCG) company primarily engaged in the manufacturing and sale of hair care and personal care products.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Net Sales Value",
+    "value": "₹341.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹84.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹70.7 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hair Care",
+    "comment": "Includes Coconut and Amla portfolios; Coconut saw good traction in price point packs."
+   },
+   {
+    "name": "Banjara’s",
+    "comment": "Integration of the brand is complete."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong momentum in domestic business with early teens volume growth; rural demand strengthened.",
+  "margins": "Gross Margin at 61.8% and EBITDA margin at 24.7% for Q1 FY27.",
+  "customers": [
+   "General Trade",
+   "Modern Trade",
+   "E-commerce",
+   "Canteens & Institutions (CSD)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "West Asia crisis impacting international business",
+   "Volatility in raw material prices (LLP, RMO, Copra)"
+  ],
+  "themes": [
+   "Aarohan Phase 3 distribution expansion",
+   "International business turnaround",
+   "Scheme of Arrangement with Vishal Personal Care Limited"
+  ]
+ }
+}

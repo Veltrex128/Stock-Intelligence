@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29744_BAJAJCON_2025_2026_A_9433751_11072026151854.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29744_BAJAJCON_2025_2026_A_9433751_11072026151854.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care achieved significant growth in FY26, crossing the ₹1,000 crore revenue milestone. The company focused on disciplined revenue management, cost optimization, and a favorable product mix to drive profitability, while expanding its portfolio through brand growth and new product introductions.",
+  "business": "Bajaj Consumer Care is a Fast Moving Consumer Goods (FMCG) company primarily known for its hair oil portfolio, including the flagship Almond Drops Hair Oil. The company operates in the personal care segment and recently acquired a South India-based personal care company in May 2025.",
+  "plants": "The company operates plants, R&D centers, and depots; specific capacity figures are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,081 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹928 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹229 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹136 Cr",
+    "period": "FY25 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹194 Cr",
+    "period": "FY26 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹130 Cr",
+    "period": "FY25 (Standalone)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Personal Care",
+    "comment": "Includes hair oils and other personal care products, with a focus on Almond Drops Hair Oil."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Portfolio scale",
+    "target": "Double the scale of the portfolio over the next three years"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not stated",
+  "orderBook": "null",
+  "demand": "Category demand is supported by GST 2.0 rate rationalization; management remains watchful of input-cost-led pricing impacts on consumer demand.",
+  "margins": "EBITDA margin at 19.5% (consolidated) and 21.2% (standalone); Gross margin at 60.1%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Non-compliance with existing and emerging laws and regulations",
+   "Changes in consumer preferences",
+   "Competitive intensity",
+   "Input cost volatility"
+  ],
+  "themes": [
+   "Digital transformation",
+   "ESG commitment",
+   "Brand equity",
+   "Market leadership"
+  ]
+ }
+}

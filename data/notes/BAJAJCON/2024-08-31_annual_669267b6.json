@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24504_BAJAJCON_2023_2024_15072024192544.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24504_BAJAJCON_2023_2024_15072024192544.pdf",
+ "note": {
+  "summary": "Bajaj Consumer Care Limited is a leading FMCG company primarily focused on hair care products. In FY24, the company achieved consolidated revenue of ₹968 Cr with a 2% value growth and high single-digit volume growth.",
+  "business": "Bajaj Consumer Care Limited is an FMCG company engaged in the manufacturing and marketing of hair care and skin care products.",
+  "plants": "The company operates modern manufacturing facilities in India to produce premium-grade products.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹968 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹950 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹160 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹146 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹159 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹140 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hair Care",
+    "comment": "Includes the flagship ADHO (Almond Drops Hair Oil) and non-ADHO portfolio."
+   },
+   {
+    "name": "Non-Hair Care",
+    "comment": "Includes skin care and other FMCG products."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Rural demand is driven by low-price brands and small SKUs (₹10-₹20) due to inflationary pressures.",
+  "margins": "Consolidated EBITDA margin stood at 16.5% in FY24, an increase of 90 basis points over the previous year.",
+  "customers": [
+   "Retail consumers in India and international markets"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Fluctuations in raw material prices",
+   "Global economic slowdown",
+   "Inflationary impact on consumer spending power"
+  ],
+  "themes": [
+   "Volume growth",
+   "Premiumization",
+   "Rural market penetration"
+  ]
+ }
+}

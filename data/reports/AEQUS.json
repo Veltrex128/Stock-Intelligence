@@ -1,0 +1,358 @@
+{
+ "symbol": "AEQUS",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982753066,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29102026175502_Transcript_Q2FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-26",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26102026162036_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30315_AEQUS_2025_2026_A_11823308_13082026125800.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_04082026202033_Investor_Meet_Transcript.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-29",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29072026162440_Investor_Presentation_Q1_FY_27.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AEQUS",
+  "name": "Aequs Limited",
+  "sector": "Capital Goods · Precision Manufacturing & Engineering",
+  "oneLiner": "Engineering-led vertically integrated precision contract manufacturing ecosystem operating in aerospace components and consumer products including toys and electronics.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹409.1 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "H1 Consolidated Revenue",
+    "value": "₹804.6 Cr",
+    "sub": "H1 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹24.5 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Aerospace Order Book",
+    "value": "USD 1,096 Mn",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Aerospace Segment Revenue",
+    "value": "₹351.4 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consumer Segment Revenue",
+    "value": "₹57.7 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aequs operates as an engineering-led, vertically integrated contract manufacturer delivering precision components and assemblies across two core segments: Aerospace and Consumer. The company leverages dedicated manufacturing ecosystems and special economic zones (SEZs) in locations like Belagavi, Hubballi, Hosur, and Koppal to provide end-to-end solutions. While the aerospace division provides steady high-margin growth backed by a robust multi-year order book, the consumer segment is scaling up its commercial operations in toys, consumer electronics, and appliances.",
+   "howMoney": "Aequs generates revenue through long-term serial-production contracts and purchase orders for precision aerospace parts (machined parts, components, and assemblies) and consumer goods (toys, consumer electronics, cookware, and homeware) supplied to global OEMs.",
+   "customers": "Airbus, Boeing, Safran, Mattel",
+   "moat": "Vertically integrated manufacturing ecosystems and SEZ footprints offering end-to-end capabilities from raw material processing to final assembly, underpinned by sticky, long-term serial-production contracts and deep customer qualifications."
+  },
+  "segments": [
+   {
+    "name": "Aerospace",
+    "offerings": "Precision aerospace components, nose-to-tail assemblies, and aircraft wheels (such as A320 aircraft wheels under serial-production contracts)",
+    "sharePct": 86,
+    "trend": "up",
+    "note": "Delivered strong growth and profitability with healthy demand, contributing the vast majority of revenue."
+   },
+   {
+    "name": "Consumer",
+    "offerings": "Consumer electronics, toys, cookware, homeware, and Make in India aluminum wheels",
+    "sharePct": 14,
+    "trend": "up",
+    "note": "Ramp slower than anticipated due to qualification timelines, customer shifts, supply chain constraints, and weather disruptions, leading to EBITDA losses."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials",
+    "what": "Metals, plastics, and electronic components required for precision manufacturing",
+    "role": "outsourced",
+    "players": "Global and domestic raw material suppliers"
+   },
+   {
+    "stage": "Component Machining & Molding",
+    "what": "Precision machining using CNC machines (3/4/5-axis), hydraulic presses, screw presses, injection molding, and blow molding",
+    "role": "in-house",
+    "players": "Aequs (Belagavi, Hubballi, Hosur, Koppal facilities)"
+   },
+   {
+    "stage": "Surface Treatment & Processing",
+    "what": "Specialized finishing and treatment processes for aerospace and consumer parts",
+    "role": "in-house",
+    "players": "Aequs SEZ manufacturing plants"
+   },
+   {
+    "stage": "Assembly & Testing",
+    "what": "Nose-to-tail aerospace assemblies, toy assembly lines, and consumer electronics assembly",
+    "role": "in-house",
+    "players": "Aequs Advanced Technology Products Facility and assembly plants"
+   },
+   {
+    "stage": "Quality & Qualification",
+    "what": "Stringent quality testing and customer qualification milestones",
+    "role": "in-house",
+    "players": "Aequs quality control teams with OEM validation"
+   },
+   {
+    "stage": "Final Delivery to OEMs",
+    "what": "Logistics and shipping of finished precision components and consumer goods to global brand owners",
+    "role": "partner",
+    "players": "Logistics providers and global OEMs like Airbus, Boeing, Safran, and Mattel"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global raw material and component vendors"
+   ],
+   "customers": [
+    "Airbus",
+    "Boeing",
+    "Safran",
+    "Mattel",
+    "Customer 1 Aerospace",
+    "Customer 2 Aerospace",
+    "Customer 3 Aerospace",
+    "Customer 4 Aerospace"
+   ],
+   "competitors": [
+    {
+     "name": "Global and domestic aerospace and consumer contract manufacturers",
+     "note": "Competes globally for precision engineering and toy/electronics manufacturing contracts."
+    }
+   ],
+   "partners": [
+    "Accel India Fund",
+    "Vagus"
+   ],
+   "regulators": [
+    "Indian aviation and statutory authorities",
+    "SEZ regulatory bodies"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Aerospace Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Consumer Segment Losses",
+    "kind": "neg"
+   },
+   {
+    "t": "Promoter Capital Infusion",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Supply Chain Constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "SEZ Ecosystems",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 924.6,
+    "ebitda": 108.0,
+    "pat": 102.4,
+    "ebitdaMargin": 11.7,
+    "highlights": [
+     "Aerospace and consumer contract manufacturing growth",
+     "Continued investments in manufacturing ecosystems"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1230.4,
+    "ebitda": 154.5,
+    "pat": 113.3,
+    "ebitdaMargin": 12.6,
+    "highlights": [
+     "Revenue grew 33% YoY driven by aerospace and consumer segments",
+     "EBITDA expanded to ₹154.5 Cr with a 13% margin",
+     "Liquidation of non-core subsidiaries like Aequs Home Appliances and Koppal Toys Tooling COE"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Standalone consumer manufacturing",
+    "to": "Vertically integrated consumer electronics and goods ecosystem across Hubballi and Koppal clusters",
+    "why": "To capture larger share of wallet in toys, cookware, and consumer electronics"
+   },
+   {
+    "from": "Traditional aerospace component supply",
+    "to": "Long-term serial-production contracts like Safran A320 aircraft wheels",
+    "why": "To lock in multi-year revenue streams backed by an expanding USD 1 billion+ order book"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Safran A320 aircraft wheels serial-production contract",
+    "detail": "15-year serial-production contract signed with Safran for A320 aircraft wheels"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY26",
+    "item": "Aequs Home Appliances Private Limited",
+    "detail": "Liquidated effective June 27, 2025"
+   },
+   {
+    "fy": "FY26",
+    "item": "Koppal Toys Tooling COE Private Limited",
+    "detail": "Liquidated effective November 30, 2024"
+   },
+   {
+    "fy": "FY26",
+    "item": "Aequs Material Management Private Limited",
+    "detail": "Liquidated effective June 29, 2024"
+   },
+   {
+    "fy": "FY26",
+    "item": "Aequs Force Technology Company limited",
+    "detail": "Liquidated effective August 8, 2024"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Aerospace Segment",
+    "why": "Delivered robust margins of 18% to 23%, high capacity utilization (76% in India), and steady growth backed by a USD 1.1 billion order book."
+   },
+   {
+    "item": "Consumer Electronics Ramp-up (Hubballi)",
+    "why": "Successfully scaled consumer segment revenue, nearly tripling YoY in Q1 FY27 and doubling in H1 FY27."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Consumer Segment Profitability",
+    "why": "Incurred heavy EBITDA losses (e.g., ₹40.1 Cr loss in Q2 FY27) due to higher operating costs upon commercial operations, supply chain constraints, and weather disruptions."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Aerospace growth",
+    "said": "Aerospace demand remains very healthy, driving strong revenue and segment EBITDA margins above 20%.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Consumer segment ramp-up challenges",
+    "said": "Consumer segment volume ramps are slower than anticipated due to extended qualification timelines, component shortages, and weather-related logistics disruptions.",
+    "status": "new"
+   },
+   {
+    "theme": "Promoter capital infusion",
+    "said": "Promoter group has committed ₹650 Cr through preferential warrants to fund capital requirements and capacity expansion.",
+    "status": "new"
+   },
+   {
+    "theme": "Capacity expansion and capex recalibration",
+    "said": "Total annual capex deployment is expected to be lower than the initial ₹660 Cr guidance following a recalibration of spending.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated top-line revenue growth for FY27",
+    "target": "45% to 50%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Consumer segment EBITDA break-even",
+    "target": "Q4 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Consolidated PAT breakeven",
+    "target": "H1 FY28",
+    "delivery": "pending"
+   },
+   {
+    "item": "Total annual capex",
+    "target": "Significantly lower than initial INR660 Cr guidance",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "H1 FY27 capex was ₹159.7 Cr, predominantly towards aerospace. Full-year capex is being recalibrated below the initial ₹650-660 Cr guidance.",
+   "balanceSheet": "Strengthened by a ₹650 Cr promoter commitment via preferential warrants (~₹289 Cr for capex and ₹100 Cr for working capital).",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Consumer Segment EBITDA Break-even",
+    "why": "To monitor if scaling volumes at Hubballi and shifting to Mattel can offset current operating cost pressures and stem quarterly EBITDA losses."
+   },
+   {
+    "metric": "Aerospace Order Book Execution",
+    "why": "Ensures steady delivery against the USD 1.1 billion order book spanning 5 to 7 years."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Supply chain constraints and raw material/component shortages on select consumer products",
+    "sev": "high"
+   },
+   {
+    "risk": "Extended qualification timelines and learning curve pace in consumer electronics",
+    "sev": "med"
+   },
+   {
+    "risk": "Weather-related logistic disruptions affecting consumer segment volume ramps",
+    "sev": "low"
+   }
+  ],
+  "bull": "Aequs is well-positioned as a vertically integrated precision manufacturing leader with a rapidly expanding USD 1.1 billion aerospace order book delivering high margins. If the consumer segment achieves its targeted EBITDA break-even by Q4 FY27 and scales utilization to 40-50%, the combined operational leverage will drive significant earnings growth, supported by ₹650 Cr in promoter backing.",
+  "bear": "Persistent supply chain constraints, component shortages, and slower-than-anticipated volume ramps in the consumer segment could prolong heavy EBITDA losses, offsetting the steady profitability of the aerospace business and straining liquidity despite promoter capital injections.",
+  "basis": "This company report was built by an AI model from 5 company filings including annual reports, quarterly presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

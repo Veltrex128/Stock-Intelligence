@@ -1,0 +1,79 @@
+{
+ "v": 3,
+ "key": "seq:106828542",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-26",
+ "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26102026162036_Investor_Presentation.pdf",
+ "note": {
+  "summary": "Aeqqus reported a 50% YoY increase in revenue to ₹804.60 Cr for H1 FY27, driven by strong growth in the aerospace segment and a doubling of consumer revenues. Despite top-line momentum, the company posted a net loss of ₹105.40 Cr for H1 FY27, largely due to consumer electronics operating costs now being expensed following the commencement of commercial operations. The aerospace order book stood at USD 1,096 Mn, bolstered by a significant 15-year serial-production contract with Safran for A320 aircraft wheels.",
+  "business": "The company operates in the capital goods sector, manufacturing aerospace parts and consumer goods/electronics.",
+  "plants": "Advanced Technology Products Facility started less than a year ago; Aerospace capacity utilisation at 76% and Consumer capacity utilisation at 69% in Q2 FY27.",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹804.60 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹46.00 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "-₹105.40 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹409.10 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹24.50 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Aerospace Order Book",
+    "value": "USD 1,096 Mn",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Delivered strong growth and profitability with healthy demand, achieving ₹673.60 Cr in H1 FY27 revenue."
+   },
+   {
+    "name": "Consumer",
+    "comment": "Volume ramp progressed slower than anticipated due to extended qualification timelines and supply chain constraints, with H1 FY27 revenue at ₹131.00 Cr."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Safran A320 aircraft wheels serial-production contract"
+  ],
+  "exits": [],
+  "capex": "₹159.70 Cr (H1 FY27)",
+  "orderBook": "USD 1,096 Mn (Aerospace)",
+  "demand": "Healthy demand in Aerospace; Consumer volume ramp slower than anticipated due to extended qualification timelines and supply chain constraints.",
+  "margins": "6% EBITDA margin and -13% PAT margin in H1 FY27",
+  "customers": [
+   "Safran"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Extended qualification timelines",
+   "Supply chain constraints",
+   "Raw material shortages on select products"
+  ],
+  "themes": [
+   "Aerospace growth",
+   "Consumer electronics commercialization ramp-up"
+  ]
+ }
+}

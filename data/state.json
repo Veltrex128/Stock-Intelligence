@@ -477,5 +477,16 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:04:47+00:00"
+ },
+ "AEQUS": {
+  "seen": {
+   "seq:106834843": "2026-10-29_transcript_70e06506.json",
+   "seq:106828542": "2026-10-26_presentation_2e6bde4c.json",
+   "seq:106725136": "2026-08-04_transcript_38d861a2.json",
+   "seq:106715420": "2026-07-29_presentation_c6556e60.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30315_AEQUS_2025_2026_A_11823308_13082026125800.pdf": "2026-08-31_annual_4b36f7a4.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:05:41+00:00"
  }
 }

@@ -1,0 +1,171 @@
+{
+ "v": 3,
+ "key": "seq:106834843",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29102026175502_Transcript_Q2FY27.pdf",
+ "note": {
+  "summary": "Aequs reported consolidated Q2 FY27 revenue of ₹409.1 Cr, up 45% year-on-year, driven by strong aerospace growth and consumer business ramp-up. However, consumer segment profitability was impacted by higher operating costs after the commencement of commercial operations and slower-than-anticipated volume ramps, leading to a consolidated EBITDA of ₹24.5 Cr. The promoter group has committed ₹650 Cr through preferential warrants to fund capital requirements, including the Hosur aerospace ecosystem and capacity expansion.",
+  "business": "Manufacts precision aerospace components and consumer products (including toys and consumer electronics).",
+  "plants": "Belagavi, Hosur",
+  "numbers": [
+   {
+    "metric": "Q2 consolidated revenue",
+    "value": "₹409.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 consolidated revenue",
+    "value": "₹804.6 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 aerospace revenue",
+    "value": "₹351.4 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 aerospace segment EBITDA",
+    "value": "₹78.3 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 consumer revenue",
+    "value": "₹57.7 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 consumer revenue",
+    "value": "₹131.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 consumer segment EBITDA loss",
+    "value": "₹40.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 consumer segment EBITDA loss",
+    "value": "₹76.3 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 consolidated reported EBITDA",
+    "value": "₹24.5 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 reported EBITDA",
+    "value": "₹46.0 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 revenue including JV share",
+    "value": "₹448.0 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 revenue including JV share",
+    "value": "₹878.1 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 EBITDA including JV share",
+    "value": "₹33.1 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 EBITDA including JV share",
+    "value": "₹63.8 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 capital expenditure",
+    "value": "₹159.7 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Promoter preferential warrants commitment",
+    "value": "₹650.0 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Aerospace CNC machines count",
+    "value": "229",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Aerospace annualized machining hours",
+    "value": "2.12 million",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Aerospace utilization",
+    "value": "69%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Aerospace utilization in India",
+    "value": "76%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consumer utilization target",
+    "value": "40% to 50%",
+    "period": "FY27"
+   },
+   {
+    "metric": "Aerospace order book",
+    "value": "USD 1.1 billion",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Delivered strong growth and profitability with healthy demand; contributed 86% of revenue in Q2."
+   },
+   {
+    "name": "Consumer",
+    "comment": "Ramp slower than anticipated due to phasing out of an existing customer, shifting to Mattel, supply chain constraints, and weather-related logistics disruptions; incurred EBITDA losses."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consumer utilization",
+    "target": "40% to 50%"
+   },
+   {
+    "item": "Total annual capex",
+    "target": "Significantly lower than initial INR660 Cr guidance"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "H1 capex was ₹159.7 Cr, predominantly towards aerospace. Full year capex deployment is expected to be lower than the initial ₹660 Cr guidance due to recalibration. Out of the ₹650 Cr promoter funding, about ₹289 Cr is allocated towards capex (existing aerospace, Belagavi, Hosur, and consumer) and ₹100 Cr towards working capital.",
+  "orderBook": "USD 1.1 billion (timeline of around 5 to 7 years for aerospace)",
+  "demand": "Healthy demand in aerospace; consumer demand impacted by slower volume ramps and component shortages.",
+  "margins": "Q2 consolidated EBITDA margin at 6% (down from 16% in Q2 last year due to consumer segment costs). Aerospace segment EBITDA margin at approximately 22%. Q2 consolidated margin including JV share at 7%.",
+  "customers": [
+   "Mattel",
+   "Safran"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Supply chain constraints",
+   "Component shortages on select products",
+   "Weather-related logistic disruptions",
+   "Learning curve pace in consumer electronics",
+   "Volume ramp-up delays in toys"
+  ],
+  "themes": [
+   "Aerospace growth",
+   "Consumer segment ramp-up challenges",
+   "Promoter capital infusion",
+   "Capacity expansion"
+  ]
+ }
+}

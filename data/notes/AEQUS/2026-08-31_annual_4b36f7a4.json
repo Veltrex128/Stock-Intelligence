@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30315_AEQUS_2025_2026_A_11823308_13082026125800.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30315_AEQUS_2025_2026_A_11823308_13082026125800.pdf",
+ "note": {
+  "summary": "Aequs reported a consolidated revenue of ₹1,230.4 Cr for FY26, representing a 33% increase over the previous year, driven by strong growth in both its aerospace and consumer manufacturing segments. EBITDA expanded to ₹154.5 Cr with an improved margin of 13%, while the company continued to execute programs with discipline and progress newly commissioned capacities.",
+  "business": "Contract manufacturing and precision engineering across aerospace and consumer segments, with integrated manufacturing capabilities spanning plastics, metals, and consumer electronics.",
+  "plants": "Operates within a single SEZ with end-to-end manufacturing capabilities for the Aerospace segment in India; features 10,000 Ton Hydraulic press, 1200 Ton Screw press, precision machining, multi-spindle and multitasking machines, 3/4/5-axis CNC machines, and consumer facilities equipped with injection molding, blow molding, mechanical/hydraulic presses, and assembly lines.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,230.4 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹924.6 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹154.5 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹108.0 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "-₹113.3 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "-₹102.4 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Contract manufacturing of precision aerospace components and assemblies from nose-to-tail."
+   },
+   {
+    "name": "Consumer",
+    "comment": "Precision components and finished products across consumer electronics, toys, cookware, and homeware."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [
+   "Aequs Home Appliances Private Limited (liquidated w.e.f. June 27, 2025)",
+   "Koppal Toys Tooling COE Private Limited (liquidated w.e.f. November 30, 2024)",
+   "Aequs Material Management Private Limited (liquidated w.e.f. June 29, 2024)",
+   "Aequs Force Technology Company limited (liquidated w.e.f. August 8, 2024)"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "EBITDA margin expanded to 13% in FY26 from 12% in FY25.",
+  "customers": [
+   "Customer 1 Aerospace",
+   "Customer 2 Aerospace",
+   "Customer 3 Aerospace",
+   "Customer 4 Aerospace"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Aerospace & Consumer Contract Manufacturing"
+  ]
+ }
+}

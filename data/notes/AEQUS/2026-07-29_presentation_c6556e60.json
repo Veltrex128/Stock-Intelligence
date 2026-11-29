@@ -1,0 +1,88 @@
+{
+ "v": 3,
+ "key": "seq:106715420",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29072026162440_Investor_Presentation_Q1_FY_27.pdf",
+ "note": {
+  "summary": "Aequs reported a strong start to FY27 with consolidated revenue growing 55% YoY to ₹395.5 Cr, driven by higher build rates in Aerospace and ramping up of new facilities in Consumer. The company's Aerospace order book crossed USD 1 billion, and operating momentum improved with operational EBITDA reaching ₹14.8 Cr (operational figures referenced in text) and total EBITDA at ₹21.5 Cr.",
+  "business": "Engineering-led vertically integrated precision manufacturing ecosystems operating in Aerospace and Consumer segments.",
+  "plants": "2.22 Mn sq. ft. area across manufacturing plants; 438 CNC machines and 179 molding machines with an annual installed capacity of 4.78 Mn hours (machining/molding hours). Plants located in Belagavi SEZ, Bengaluru, Koppal Manufacturing Cluster, and Hubballi Manufacturing Cluster.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹395.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹21.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "-₹53.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Aerospace Revenue",
+    "value": "₹322.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer Revenue",
+    "value": "₹73.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹83.0 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Revenue grew 40% YoY to ₹322.2 Cr, supported by higher build rates, expanding portfolio, and strong order book."
+   },
+   {
+    "name": "Consumer",
+    "comment": "Revenue nearly tripled YoY to ₹73.4 Cr as new facilities moved up the production curve; losses narrowed 24%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consumer EBITDA breakeven",
+    "target": "Q4 FY27"
+   },
+   {
+    "item": "Consolidated PAT breakeven",
+    "target": "H1 FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹83.0 Cr",
+  "orderBook": "USD 1,004 Mn",
+  "demand": "Strong demand reflected in order book crossing USD 1 billion, up 13% sequentially.",
+  "margins": "EBITDA Margin: 5%, PAT Margin: -13%",
+  "customers": [
+   "Airbus",
+   "Boeing"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Accel India Fund",
+   "Vagus"
+  ],
+  "risks": [],
+  "themes": [
+   "Aerospace & Defense",
+   "Consumer Electronics & Goods",
+   "Precision Manufacturing",
+   "SEZ Ecosystems"
+  ]
+ }
+}

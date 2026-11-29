@@ -1,0 +1,112 @@
+{
+ "v": 3,
+ "key": "seq:106725136",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_04082026202033_Investor_Meet_Transcript.pdf",
+ "note": {
+  "summary": "Aequs reported consolidated revenue of ₹395.5 Cr for Q1 FY27, up 55% year-on-year, driven by strong growth in both aerospace and consumer segments. Reported EBITDA was ₹21.5 Cr, impacted by lower other income compared to the previous quarter, while operational EBITDA increased significantly. Management reaffirmed full-year guidance of 45% to 50% revenue growth with a doubling of operational EBITDA.",
+  "business": "Manufacturer of precision aerospace components and consumer products, including consumer electronics ramp-up at Hubballi and Make in India aluminum wheels.",
+  "plants": "Hubballi (consumer electronics manufacturing footprint)",
+  "numbers": [
+   {
+    "metric": "Consolidated revenue",
+    "value": "₹395.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated revenue including JVs",
+    "value": "₹430.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Aerospace revenue",
+    "value": "₹322.2 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consumer revenue",
+    "value": "₹73.4 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Reported EBITDA",
+    "value": "₹21.5 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA including JVs",
+    "value": "₹30.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Aerospace segment EBITDA",
+    "value": "₹73.1 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order book",
+    "value": "₹8,343.32 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Aerospace",
+    "comment": "Grew 40% year-on-year to ₹322.2 Cr with a segment EBITDA margin of 23%."
+   },
+   {
+    "name": "Consumer",
+    "comment": "Nearly tripled year-on-year to ₹73.4 Cr, contributing 19% of total revenue, driven by consumer electronics ramp-up at Hubballi."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Consolidated top-line revenue growth for FY27",
+    "target": "45% to 50%"
+   },
+   {
+    "item": "Aerospace revenue growth for FY27",
+    "target": "25% to 30%"
+   },
+   {
+    "item": "Aerospace segment EBITDA margin",
+    "target": "Above 20% (18% to 22% range)"
+   },
+   {
+    "item": "Consumer segment EBITDA break-even",
+    "target": "Q4 FY27"
+   },
+   {
+    "item": "Consumer revenue growth over FY26",
+    "target": "125% to 150%"
+   },
+   {
+    "item": "Consumer segment EBITDA margin",
+    "target": "18% to 20%"
+   },
+   {
+    "item": "Operational EBITDA for FY27",
+    "target": "Doubling compared to FY26"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Evaluating acceleration of aerospace capex plan; consumer capex targeted around ₹500 Cr with potential adjustments",
+  "orderBook": "₹8,343.32 Cr (over USD 1 billion)",
+  "demand": "Strong customer demand across both segments, with production fully shipped",
+  "margins": "Aerospace segment margin at 23%; consolidated EBITDA margin at 7% (including JVs)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Aerospace growth",
+   "Consumer segment ramp-up",
+   "Capacity utilization",
+   "EBITDA break-even"
+  ]
+ }
+}

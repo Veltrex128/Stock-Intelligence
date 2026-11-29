@@ -1183,6 +1183,43 @@
   "file": "AEGISVOPAK"
  },
  {
+  "symbol": "AEQUS",
+  "industry": "Capital Goods",
+  "name": "Aequs Limited",
+  "oneLiner": "Engineering-led vertically integrated precision contract manufacturing ecosystem operating in aerospace components and consumer products including toys and electronics.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Aerospace Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Consumer Segment Losses",
+    "kind": "neg"
+   },
+   {
+    "t": "Promoter Capital Infusion",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity Expansion",
+    "kind": "neu"
+   },
+   {
+    "t": "Supply Chain Constraints",
+    "kind": "neg"
+   },
+   {
+    "t": "SEZ Ecosystems",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795982753066,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AEQUS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

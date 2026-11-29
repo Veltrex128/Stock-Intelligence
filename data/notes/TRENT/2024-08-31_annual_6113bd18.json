@@ -1,75 +1,69 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_24018_TRENT_2023_2024_18052024194352_05252024152623.zip",
  "kind": "annual",
  "q": "FY24",
  "filed": "2024-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_24018_TRENT_2023_2024_18052024194352_05252024152623.zip",
  "note": {
-  "summary": "Trent Limited operates in the consumer services and retail sector, managing various fashion, lifestyle, and beauty concepts alongside grocery and hypermarket joint ventures. In FY24, the company expanded its Zudio footprint across numerous cities and experienced robust consumer traction and volume growth. The Star business (Trent Hypermarket Private Limited) also reported strong performance with increasing footfalls and total income.",
-  "business": "Retail and consumer services encompassing fashion, lifestyle, beauty products, and hypermarket operations through concepts such as Westside, Zudio, Utsa, Samoh, Misbu, and Star.",
-  "plants": "",
+  "summary": "Trent Limited is an Indian consumer services company operating in retail, fashion, and grocery segments. The company reported strong consolidated financial performance for FY24, with significant increases in revenue from operations, EBITDA, and profit after tax compared to the previous fiscal year.",
+  "business": "Retail and consumer services, encompassing lifestyle, fashion, and grocery retailing through various formats, brands, joint ventures, and subsidiaries.",
+  "plants": null,
   "numbers": [
    {
-    "metric": "Trent Hypermarket Private Limited Total Income",
-    "value": "2167.10",
+    "metric": "Revenue from operations",
+    "value": "₹12,375.11 Cr",
     "period": "FY24"
    },
    {
-    "metric": "Trent Hypermarket Private Limited Total Income",
-    "value": "1798.26",
+    "metric": "Revenue from operations",
+    "value": "₹8,242.02 Cr",
     "period": "FY23"
    },
    {
-    "metric": "Turnover for CSR applicability",
-    "value": "11926.56",
+    "metric": "EBITDA (Operating Profit / Profit before exceptional items and tax plus finance costs and depreciation)",
+    "value": "₹2,211.40 Cr",
     "period": "FY24"
    },
    {
-    "metric": "Net worth",
-    "value": "4447.18",
+    "metric": "EBITDA (Operating Profit / Profit before exceptional items and tax plus finance costs and depreciation)",
+    "value": "₹1,334.57 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,477.46 Cr",
     "period": "FY24"
-   }
-  ],
-  "segments": [
-   {
-    "name": "Fashion & Lifestyle",
-    "comment": "Includes concepts like Westside, Zudio, Utsa, Samoh, and Misbu."
    },
    {
-    "name": "Beauty",
-    "comment": "Covers fragrance, lip cosmetics, and nail cosmetics."
-   },
-   {
-    "name": "Star Business (Trent Hypermarket)",
-    "comment": "Grocery and hypermarket retail business showing strong footfalls and like-for-like invoice growth."
+    "metric": "Profit after tax",
+    "value": "₹393.63 Cr",
+    "period": "FY23"
    }
   ],
+  "segments": [],
   "guidance": [],
-  "launches": [
-   "Zudio entered 46 cities and added more presence in 48 cities in FY24"
-  ],
+  "launches": [],
   "exits": [],
-  "capex": "",
-  "orderBook": "",
-  "demand": "Like-for-like portfolio growth in excess of 10% in FY24; strong consumer traction and growing footfalls observed in the Star business.",
-  "margins": "",
+  "capex": null,
+  "orderBook": null,
+  "demand": null,
+  "margins": null,
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [
    "Inditex",
    "Massimo Dutti",
-   "Tesco (via Trent Hypermarket)"
+   "MAS"
   ],
   "risks": [
-   "Market risk including interest rate risk, currency risk, and other price risks such as equity price risk and commodity risk",
-   "Contingent liabilities in respect of Income Tax matters amounting to ` 93.71 crore"
+   "Foreign exchange rate fluctuations",
+   "Excessive risk concentration"
   ],
   "themes": [
    "Retail expansion",
-   "Volume growth",
-   "Store footprint scaling"
+   "Consolidated financial growth"
   ]
  }
 }

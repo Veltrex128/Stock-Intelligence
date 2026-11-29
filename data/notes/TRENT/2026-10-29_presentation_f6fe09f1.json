@@ -1,81 +1,91 @@
 {
- "v": 2,
+ "v": 3,
  "key": "seq:106834446",
  "kind": "presentation",
  "q": "Q2 FY27",
  "filed": "2026-10-29",
  "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026161637_InvestorPresentationQ2FY27.pdf",
  "note": {
-  "summary": "Trent Limited reported Q2 FY27 standalone revenue from operations of ₹5,788 crore and consolidated revenue from operations of ₹5,873 crore, backed by strong traction in fashion and food & grocery concepts. The company crossed the milestone of 1000 Zudio stores, operating over 1,300 large-box fashion stores across 339 cities globally, including the UAE.",
-  "business": "Consumer services, specifically operating fashion retail stores (including Westside, Zudio, Samoh, Burnt Toast), emerging categories (beauty & personal care, innerwear, footwear), and food & grocery retail (Star).",
-  "plants": "",
+  "summary": "Trent Limited reported a standalone revenue from operations of ₹5,788 Cr for Q2 FY27, reflecting a 23% growth compared to the previous year. The company crossed the milestone of 1,000 Zudio stores during the quarter, operating a total portfolio of over 1,300 large-box fashion stores across 339 cities.",
+  "business": "Consumer services and retail company operating fashion and grocery concepts including Westside, Zudio, Star, Samoh, and Burnt Toast.",
+  "plants": null,
   "numbers": [
    {
-    "metric": "Q2FY27 Standalone Revenue from operations",
-    "value": "₹ 5,788 Cr",
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹5,788 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Consolidated Revenue from operations",
-    "value": "₹ 5,873 Cr",
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹5,873 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Standalone Op. EBIT",
-    "value": "₹ 669 Cr",
+    "metric": "Op. EBIT (Standalone)",
+    "value": "₹669 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Consolidated Op. EBIT",
-    "value": "₹ 653 Cr",
+    "metric": "Op. EBIT (Consolidated, incl. share from JVs & Assoc.)",
+    "value": "₹653 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Standalone PAT",
-    "value": "₹ 490 Cr",
+    "metric": "PAT (Standalone)",
+    "value": "₹490 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Consolidated PAT",
-    "value": "₹ 468 Cr",
+    "metric": "PAT (Consolidated)",
+    "value": "₹468 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Standalone Op. EBITDA",
-    "value": "₹ 791 Cr",
+    "metric": "Op. EBITDA (Standalone)",
+    "value": "₹791 Cr",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Q2FY27 Consolidated Op. EBITDA",
-    "value": "₹ 785 Cr",
+    "metric": "Op. EBITDA (Consolidated, incl. share from JVs & Assoc.)",
+    "value": "₹785 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Zudio Store Count",
+    "value": "1,006",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Westside Store Count",
+    "value": "311",
     "period": "Q2 FY27"
    }
   ],
   "segments": [
    {
     "name": "Westside",
-    "comment": "10 stores opened in Q2FY27, 311 total stores, 7.46 Mn+ sq. ft. retail area across 98 cities"
+    "comment": "Fashion concept with 311 stores and 7.46 Mn+ sq. ft. retail area across 98 cities"
    },
    {
     "name": "Zudio",
-    "comment": "1000th Zudio store opened, 1,006 revenues (excl. GST) in Q2FY27, total large-box fashion presence exceeding 1300 stores across 339 cities (including 3 cities in UAE)"
+    "comment": "Fashion concept with 1,006 stores (including Zudio stores operated in Star and in UAE) and 1.52 Mn+ sq. ft. retail area across 13 cities"
    },
    {
-    "name": "Star (Food & Grocery)",
-    "comment": "Revenues grew by over 20% during the quarter; own brand share at 74%"
+    "name": "Star",
+    "comment": "Food and grocery business witnessing revenue growth over 20% during the quarter"
    }
   ],
   "guidance": [],
   "launches": [
    "Burnt Toast",
    "Samoh",
-   "YNG second designer collection"
+   "YNG designer collection"
   ],
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Consumer sentiment was broadly positive and resonated well across product offerings, brands, and categories. Like-for-like growth for the fashion portfolio in Q2FY27 was in the mid-single digits.",
-  "margins": "Op. EBIT Margin at 12% in Q2 FY27 (Standalone)",
+  "demand": "Consumer sentiment was broadly positive and resonated well across product offerings, brands, and categories. Like-for-like growth for the fashion portfolio was in the mid-single digits in Q2 FY27.",
+  "margins": "Op. EBIT margin for standalone fashion portfolio was 12% in Q2 FY27.",
   "customers": [],
   "competitors": [],
   "suppliers": [],
@@ -83,14 +93,13 @@
    "Tata Neu"
   ],
   "risks": [
-   "Economic conditions affecting demand/supply and price conditions, environmental changes, government regulations, laws, statutes, judicial pronouncements"
+   "Economic conditions affecting demand/supply and price conditions, environmental changes, government regulations, laws, statutes, and judicial pronouncements."
   ],
   "themes": [
    "Organised fashion retail formalisation",
-   "Consumer aspirations",
-   "Premiumisation",
-   "Structural cost optimisation",
-   "AI and digital initiatives"
+   "Consumer aspirations and consumption propensity",
+   "Digital and AI initiatives",
+   "Sustainability"
   ]
  }
 }

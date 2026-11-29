@@ -167,36 +167,36 @@
   "symbol": "TRENT",
   "industry": "Consumer Services",
   "name": "Trent Limited",
-  "oneLiner": "Operates popular retail concepts including Westside, Zudio, and Star, specializing in fashion, lifestyle, and food & grocery.",
+  "oneLiner": "Trent operates a growing portfolio of retail concepts including Westside, Zudio, and Star, focusing on fashion and grocery.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
-   {
-    "t": "Retail expansion",
-    "kind": "pos"
-   },
-   {
-    "t": "Value fashion growth",
-    "kind": "pos"
-   },
    {
     "t": "Organised retail formalisation",
     "kind": "pos"
    },
    {
-    "t": "Macroeconomic conditions",
+    "t": "Store footprint expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong own brands",
+    "kind": "pos"
+   },
+   {
+    "t": "Supply chain inflation",
     "kind": "neg"
    },
    {
-    "t": "Supply chain disruptions",
-    "kind": "neg"
+    "t": "Geopolitical uncertainties",
+    "kind": "neu"
    },
    {
-    "t": "Structural cost optimisation",
+    "t": "Digital and AI initiatives",
     "kind": "pos"
    }
   ],
-  "savedAt": 1795977982194,
+  "savedAt": 1795978675789,
   "engine": "google:gemini-3.5-flash-lite",
   "file": "TRENT"
  }

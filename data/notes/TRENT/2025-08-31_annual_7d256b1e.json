@@ -1,50 +1,57 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
  "kind": "annual",
  "q": "FY25",
  "filed": "2025-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
  "note": {
-  "summary": "Trent Limited reported strong consolidated financial performance for FY25, with Total Income reaching ₹17,353.17 Crore and profit before tax and exceptional items growing by 56% year-on-year to ₹2,076.62 Crore. The company operates across retail and related segments through various subsidiaries, joint ventures, and associates like Inditex Trent and Trent Hypermarket.",
-  "business": "Retail and consumer services, spanning fashion, hypermarkets, and wholesale trading through subsidiaries, joint ventures, and associates.",
+  "summary": "Trent Limited reported strong consolidated financial performance for FY25, with Total Income reaching ₹17,353.17 Cr, marking a 37% growth over FY24. The company experienced improvements in profitability ratios, operating efficiency, and scale efficiencies during the year.",
+  "business": "Consumer services and retail business operating through various subsidiaries, joint ventures, and associates, focusing on lifestyle, fashion, hypermarket, and grocery retailing.",
   "plants": "",
   "numbers": [
    {
-    "metric": "Total Income",
-    "value": "17,353.17 Crore",
-    "period": "FY25"
+    "metric": "Revenue from operations / Total Income",
+    "value": "₹17,353.17 Cr",
+    "period": "FY25 (consolidated)"
    },
    {
-    "metric": "Total Income",
-    "value": "12,664.38 Crore",
-    "period": "FY24"
+    "metric": "Revenue from operations / Total Income",
+    "value": "₹12,664.38 Cr",
+    "period": "FY24 (consolidated)"
    },
    {
-    "metric": "Other Expenses",
-    "value": "3,451.66 Crore",
-    "period": "FY25"
+    "metric": "EBITDA / Operating Profit",
+    "value": "₹1,926.20 Cr",
+    "period": "FY25 (consolidated)"
    },
    {
-    "metric": "Other Expenses",
-    "value": "2,521.02 Crore",
-    "period": "FY24"
+    "metric": "EBITDA / Operating Profit",
+    "value": "₹1,248.71 Cr",
+    "period": "FY24 (consolidated)"
    },
    {
-    "metric": "Profit Before Tax and Exceptional Items",
-    "value": "2,076.62 Crore",
-    "period": "FY25"
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1,534.41 Cr",
+    "period": "FY25 (consolidated)"
    },
    {
-    "metric": "Profit Before Tax and Exceptional Items",
-    "value": "1,329.97 Crore",
-    "period": "FY24"
+    "metric": "Profit after tax (PAT)",
+    "value": "₹1,477.46 Cr",
+    "period": "FY24 (consolidated)"
    }
   ],
-  "segments": [],
+  "segments": [
+   {
+    "name": "Sole Reportable Segment",
+    "comment": "Revenues, total expenses and net profit represent the sole reportable segment reviewed by the Chief Operating Decision Maker."
+   }
+  ],
   "guidance": [],
   "launches": [],
-  "exits": [],
+  "exits": [
+   "Sold the property in the name of Lakme Limited (which has changed its name to Trent Limited)"
+  ],
   "capex": "",
   "orderBook": "",
   "demand": "",
@@ -52,17 +59,25 @@
   "customers": [],
   "competitors": [],
   "suppliers": [],
-  "partners": [],
-  "risks": [
-   "Market Risk",
-   "Interest Rate Risk",
-   "Currency Risk",
-   "Equity Price Risk",
-   "Commodity Risk",
-   "Credit Risk",
-   "Liquidity Risk",
-   "Other Price Risk"
+  "partners": [
+   "Inditex Trent India Private Limited",
+   "Massimo Dutti India Private Limited",
+   "Trent Hypermarket Private Limited",
+   "Trent MAS Fashion Private Limited"
   ],
-  "themes": []
+  "risks": [
+   "Market risk",
+   "Credit risk",
+   "Liquidity risk",
+   "Equity risk",
+   "Currency risk",
+   "Interest rate risk",
+   "Other price risk"
+  ],
+  "themes": [
+   "Consolidated Financial Highlights",
+   "Subsidiaries and Joint Ventures",
+   "Financial Ratios"
+  ]
  }
 }

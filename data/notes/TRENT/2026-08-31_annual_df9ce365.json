@@ -1,54 +1,49 @@
 {
- "v": 2,
+ "v": 3,
  "key": "https://nsearchives.nseindia.in/annual_reports/AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
  "kind": "annual",
  "q": "FY26",
  "filed": "2026-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
  "note": {
-  "summary": "Trent Limited operates in the consumer services sector, focusing on retail sales through physical and online channels. For FY26, the company reported consolidated revenue of 20,189.05 crore and demonstrated strong operational metrics with 1,286 stores.",
-  "business": "Retail sales through physical and online channels encompassing apparel, non-apparel, footwear, and innerwear categories.",
-  "plants": "",
+  "summary": "Trent reported solid financial performance for FY26 with consolidated total income reaching ₹20,189.05 Cr and standalone revenue from operations at ₹19,701 Cr. The company operates an extensive retail network with 1,286 stores, experiencing strong traction in emerging categories like footwear and innerwear.",
+  "business": "Consumer services and retail operations encompassing apparel, footwear, innerwear, and grocery.",
+  "plants": "1,286 Stores, 17.7 Million+ sq. ft. Retail Area",
   "numbers": [
    {
-    "metric": "Revenue from Operations",
-    "value": "19,701 Crore",
-    "period": "FY26"
-   },
-   {
-    "metric": "Profit before tax and exceptional items",
-    "value": "2,537.33 Crore",
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹19,701 Cr",
     "period": "FY26"
    },
    {
     "metric": "Total Income (Consolidated)",
-    "value": "20,189.05 Crore",
+    "value": "₹20,189.05 Cr",
     "period": "FY26"
    },
    {
-    "metric": "Total Expense",
-    "value": "17,930.36 Crore",
+    "metric": "Total Income (Consolidated)",
+    "value": "₹17,353.17 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit Before Tax and Exceptional Items (Standalone)",
+    "value": "₹2,537.33 Cr",
     "period": "FY26"
    },
    {
-    "metric": "Stores",
-    "value": "1,286 Stores",
-    "period": "FY26"
-   },
-   {
-    "metric": "Retail Area",
-    "value": "17.7 Million+ sq. ft.",
-    "period": "FY26"
+    "metric": "Profit Before Tax and Exceptional Items (Standalone)",
+    "value": "₹2,076.62 Cr",
+    "period": "FY25"
    }
   ],
   "segments": [
    {
-    "name": "Apparel",
-    "comment": "Accounts for 86.05% of turnover"
+    "name": "Footwear",
+    "comment": "Emerging category witnessing strong customer traction; market valued at ~₹1.04 Lakh Crore in FY26."
    },
    {
-    "name": "Non-Apparel",
-    "comment": "Accounts for 13.95% of turnover"
+    "name": "Innerwear",
+    "comment": "Emerging category with strong growth opportunities; market valued at ~₹84,000 Crore in FY26."
    }
   ],
   "guidance": [],
@@ -56,14 +51,19 @@
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Footwear and innerwear are emerging categories witnessing strong customer traction.",
-  "margins": "",
-  "customers": [],
+  "demand": "Strong customer traction in footwear and innerwear categories.",
+  "margins": "Operating Margin (Operating profit/Net Sales) at 11.88% for FY26 (11.29% in FY25); Net Profit Margin at 9.99% for FY26 (9.51% in FY25).",
+  "customers": [
+   "120 Million+ Customers Served"
+  ],
   "competitors": [],
   "suppliers": [
    "440+ Supplier Partners"
   ],
-  "partners": [],
+  "partners": [
+   "Inditex",
+   "Massimo Dutti"
+  ],
   "risks": [
    "Market risk",
    "Credit risk",

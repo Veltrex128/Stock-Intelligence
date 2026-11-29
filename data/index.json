@@ -122,16 +122,16 @@
   "symbol": "TRENT",
   "industry": "Consumer Services",
   "name": "Trent Limited",
-  "oneLiner": "Trent Limited operates leading fashion, lifestyle, and food & grocery retail concepts across physical and online channels in India and internationally.",
+  "oneLiner": "Trent Limited operates leading retail concepts spanning fashion, lifestyle, beauty, and food & grocery across physical and online channels.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Retail Expansion",
+    "t": "Retail expansion",
     "kind": "pos"
    },
    {
-    "t": "Value Fashion Growth",
+    "t": "Value fashion growth",
     "kind": "pos"
    },
    {
@@ -139,23 +139,19 @@
     "kind": "pos"
    },
    {
-    "t": "Structural Cost Optimisation",
+    "t": "Structural cost optimisation",
     "kind": "pos"
    },
    {
-    "t": "Macroeconomic Conditions",
+    "t": "Macroeconomic headwinds",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical Uncertainties",
+    "t": "Geopolitical supply risks",
     "kind": "neg"
-   },
-   {
-    "t": "Digital Initiatives",
-    "kind": "pos"
    }
   ],
-  "savedAt": 1795976473908,
+  "savedAt": 1795976891119,
   "engine": "google:gemini-3.5-flash-lite",
   "file": "TRENT"
  }

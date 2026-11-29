@@ -1,0 +1,167 @@
+{
+ "v": 3,
+ "key": "seq:106854533",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-10",
+ "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_10112026224806_ALL_Earning_callCV_Transcript_Signed.pdf",
+ "note": {
+  "summary": "Aegis Logistics and Aegis Vopak Terminals reported record-breaking financial results for H1 FY27, with consolidated PAT doubling year-on-year driven by strong performance across both Liquid and Gas divisions. Management highlighted capacity expansions, robust distribution volume growth, and strategic milestones including the commissioning of an LPG bottling plant at JNPT and ITOCHU Corporation's stake acquisition in Aegis Terminal Pipavav Limited.",
+  "business": "Oils, Gas and Consumable Fuels sector; operates in liquid storage, LPG gas distribution, sourcing, and ammonia handling.",
+  "plants": "JNPT liquid storage capacity of 101,900 cubic meters; newly commissioned LPG bottling plant at JNPT with an annual capacity of 35,000 metric tons; total liquid segment storage capacity of 2 million CBM.",
+  "numbers": [
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹4,570 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹1,184 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Profit After Tax (PAT)",
+    "value": "₹866 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Earnings Per Share (EPS)",
+    "value": "₹21.23",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹2,213 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹456 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Profit After Tax (PAT)",
+    "value": "₹321 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 Earnings Per Share (EPS)",
+    "value": "₹7.42",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Liquid Division Revenue",
+    "value": "₹366 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Liquid Division EBITDA",
+    "value": "₹284 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 Gas Division EBITDA",
+    "value": "₹900 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "AVTL Q2 FY27 Revenue",
+    "value": "₹271 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AVTL Q2 FY27 EBITDA",
+    "value": "₹212 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AVTL Q2 FY27 Profit After Tax (PAT)",
+    "value": "₹96 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "AVTL H1 FY27 Revenue",
+    "value": "₹505 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "AVTL H1 FY27 EBITDA",
+    "value": "₹392 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "AVTL H1 FY27 Profit After Tax (PAT)",
+    "value": "₹166 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "AVTL H1 FY27 EPS",
+    "value": "₹1.38",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Q2 FY27 LPG EBITDA",
+    "value": "₹309.25 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 AVTL Liquid Revenue",
+    "value": "₹187 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 AVTL Liquid EBITDA",
+    "value": "₹147 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Division",
+    "comment": "Delivered highest performance ever in H1 with revenues of ₹366 Cr and EBITDA of ₹284 Cr representing a 78% margin; well-diversified, stable, and cash-generating."
+   },
+   {
+    "name": "Gas Division",
+    "comment": "Exceptional performance with highest ever first half EBITDA of ₹900 Cr, up 137% year-on-year."
+   },
+   {
+    "name": "Distribution Business",
+    "comment": "Volumes up 25% in Q2 and 54% in H1 year-on-year, reaching 2.41 lakh metric tons in Q2 and 5.18 lakh metric tons in H1."
+   },
+   {
+    "name": "Sourcing Business",
+    "comment": "Volumes were lower during the year due to some contracts expiring."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Liquid segment EBITDA realization",
+    "target": "₹3,000 per CBM"
+   }
+  ],
+  "launches": [
+   "LPG bottling plant at JNPT with an annual capacity of 35,000 metric tons commissioned on October 15, 2026"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong existing demand and customer interest supporting rapid ramp-up of new capacity.",
+  "margins": "Liquid division margins at 78%; AVTL EBITDA margins expanded to 78.6% in Q2 FY27 and 77.7% in H1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "ITOCHU Corporation"
+  ],
+  "risks": [
+   "Geopolitical issues and global uncertainty"
+  ],
+  "themes": [
+   "Record financial performance",
+   "Capacity expansion",
+   "Strategic partnership with ITOCHU Corporation",
+   "Ammonia value chain expansion"
+  ]
+ }
+}

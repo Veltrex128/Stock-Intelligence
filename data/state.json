@@ -452,5 +452,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T20:01:03+00:00"
+ },
+ "AEGISLOG": {
+  "seen": {
+   "seq:106854533": "2026-11-10_transcript_fab95bbf.json",
+   "seq:106819541": "2026-10-16_presentation_9e144dd4.json",
+   "seq:106749628": "2026-08-19_transcript_1851d8c7.json",
+   "seq:106729581": "2026-08-06_presentation_74615ef6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29783_AEGISLOG_2025_2026_A_5716643_14072026160822.pdf": "2026-08-31_annual_f0929e35.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27053_AEGISLOG_2024_2025_A_21072025190223.pdf": "2025-08-31_annual_ac5cff31.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24218_AEGISLOG_2023_2024_28062024161311.pdf": "2024-08-31_annual_eda18732.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T20:02:11+00:00"
  }
 }

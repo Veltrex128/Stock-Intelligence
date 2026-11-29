@@ -1,0 +1,151 @@
+{
+ "v": 3,
+ "key": "seq:106749628",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-19",
+ "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_19082026152402_ALL_EarningsCallTranscript_Q1FY27_Signed.pdf",
+ "note": {
+  "summary": "Aegis Logistics delivered a record Q1 FY27, with profit after tax surging 212% year-on-year to ₹545 Cr and normalized EBITDA rising 184% to ₹727 Cr. Growth was driven by robust performance in both the Liquids and Gas Distribution divisions, with distribution volumes growing 91% year-on-year.",
+  "business": "Oil, Gas and Consumable Fuels sector company engaged in liquid storage, LPG sourcing, storage, and distribution, as well as expanding into ammonia distribution.",
+  "plants": [
+   {
+    "name": "Mumbai Port",
+    "capacity": "334,000 cubic meters liquid storage and 21,000 metric tons static LPG storage"
+   },
+   {
+    "name": "JNPA Port",
+    "capacity": "101,900 cubic meters liquid storage (with major expansion underway of 318,100 cubic meters additional liquid storage, 77,236 metric tons LPG capacity, and an LPG bottling plant of 35,000 metric tons annual capacity)"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Profit after tax",
+    "value": "₹545 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹175 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Normalized EBITDA",
+    "value": "₹727 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Normalized EBITDA",
+    "value": "₹256 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,357 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Earnings per share",
+    "value": "₹13.80",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Earnings per share",
+    "value": "₹3.74",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "LPG segment EBITDA",
+    "value": "₹591 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Liquid segment revenue",
+    "value": "₹178 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Liquid segment EBITDA",
+    "value": "₹136 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Distribution business volume",
+    "value": "2.77 lakh metric tons",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Logistics throughput volumes",
+    "value": "1.124 million metric tons",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total capital outlay for JNPA expansion",
+    "value": "₹1,675 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Cash on stand-alone basis",
+    "value": "₹2,700 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Cash on SEAL",
+    "value": "₹410 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Cash on Aegis Gas (packed cylinder)",
+    "value": "₹840 Cr",
+    "period": ""
+   },
+   {
+    "metric": "Cash on Aegis International",
+    "value": "₹306 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquids",
+    "comment": "Delivered highest ever Q1 EBITDA performance, recording 5 consecutive quarters of EBITDA growth."
+   },
+   {
+    "name": "LPG",
+    "comment": "Sourcing volumes remained stable with 1% YoY growth; distribution business grew 91% YoY in volumes."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Logistics volume growth",
+    "target": "Around 25% worst-case scenario growth benchmark"
+   },
+   {
+    "item": "Distribution volume growth rate",
+    "target": "Closer to 50%"
+   }
+  ],
+  "launches": [
+   "Ammonia distribution to industrial customers"
+  ],
+  "exits": [],
+  "capex": "Cumulative capex to reach approximately $1.2 billion in this fiscal year, with a capex pipeline of approximately $5 billion through financial year 2030-31.",
+  "orderBook": "",
+  "demand": "Robust demand across customer segments in the gas distribution business.",
+  "margins": "Higher volumes and better margins contributed to operational performance.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "ITOCHU Corporation"
+  ],
+  "risks": [
+   "Geopolitical challenges and disruptions arising from global war-led uncertainties."
+  ],
+  "themes": [
+   "Record financial performance",
+   "Capacity expansion at JNPA Port",
+   "Strategic partnership with ITOCHU Corporation"
+  ]
+ }
+}

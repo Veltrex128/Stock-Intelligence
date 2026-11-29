@@ -1,0 +1,72 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27053_AEGISLOG_2024_2025_A_21072025190223.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27053_AEGISLOG_2024_2025_A_21072025190223.pdf",
+ "note": {
+  "summary": "Aegis Logistics Limited provides logistics and distribution services for oil, gas, and consumable fuels, operating liquid and gas terminal divisions. In FY25, the group achieved robust profit growth driven by increased LPG distribution volumes and new liquid tankage capacities.",
+  "business": "The company and its subsidiaries operate in the oil, gas, and consumable fuels sector, specifically focusing on liquid logistics and gas/LPG terminal operations, storage, and distribution.",
+  "plants": "Facilities located at Mangalore, Kandla, Mumbai, Kochi, Haldia, and a newly commissioned facility at JNPA.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹6,763.79 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,045.92 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,120.21 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹993.62 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹787.41 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹672.20 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Terminal Division",
+    "comment": "Liquid terminalling revenues reached ₹649.77 Cr with an EBITDA of ₹498.33 Cr, driven by better capacity utilization at Mangalore, Kandla, Mumbai, Kochi, and Haldia."
+   },
+   {
+    "name": "Gas Terminal Division",
+    "comment": "Gas division revenue was ₹6,114.03 Cr, lower due to decreased sourcing volumes, though LPG logistics continued to witness an increase in throughput handled."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Demand for LPG continues to increase as the Government of India encourages its use in lieu of dirtier fuels such as kerosene, biomass, and coal, increasing demand for import terminalling capacity.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Oil Gas & Consumable Fuels",
+   "LPG Distribution",
+   "Liquid Logistics"
+  ]
+ }
+}

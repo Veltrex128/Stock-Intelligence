@@ -1105,6 +1105,43 @@
   "file": "ADVENZYMES"
  },
  {
+  "symbol": "AEGISLOG",
+  "industry": "Oil Gas & Consumable Fuels",
+  "name": "Aegis Logistics Limited",
+  "oneLiner": "Leading integrated oil, gas, and chemical logistics company operating across liquid storage, LPG sourcing, and gas distribution in India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Record financial performance",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic partnership with ITOCHU",
+    "kind": "pos"
+   },
+   {
+    "t": "Ammonia value chain expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical and global risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Project GATI",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795982540282,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "AEGISLOG"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

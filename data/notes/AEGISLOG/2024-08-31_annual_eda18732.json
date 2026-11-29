@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24218_AEGISLOG_2023_2024_28062024161311.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24218_AEGISLOG_2023_2024_28062024161311.pdf",
+ "note": {
+  "summary": "Aegis Logistics Limited operates in the oil, gas, and consumable fuels sector, focusing on liquid logistics and gas (LPG) terminals. In FY24, the company experienced robust profit growth driven by increased LPG distribution volumes and liquid tankage capacity additions at ports such as Mangalore, Kandla, Kochi, and Haldia.",
+  "business": "LPG and liquid logistics, terminalling, storage, and distribution of oil, gas, and chemical products.",
+  "plants": "Terminals located at Mangalore, Kandla, Kochi, and Haldia (including AVTL Kandla LPG terminal and NMPT/AVTL terminal).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹7,045.92 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹8,627.21 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹993.62 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹815.07 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹672.20 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹510.70 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Logistics Division",
+    "comment": "Terminalling revenues were ₹549.37 Cr; EBITDA was ₹395.80 Cr. Boosted by capacity additions at Mangalore, Kandla, Kochi, and Haldia."
+   },
+   {
+    "name": "Gas Division",
+    "comment": "EBITDA was ₹6,496.56 Cr (or referenced via segment results/volumes, with 61% of total EBITDA split to LPG)."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "AVTL Kandla LPG terminal"
+  ],
+  "exits": [],
+  "capex": "₹216.87 Cr (Standalone total capital expenditure for FY24)",
+  "orderBook": "",
+  "demand": "Rising demand from domestic segment and industrial use of LPG substituting dirty fuels, supported by solutions like Magna.",
+  "margins": "Operating Profit Margin: 14.10% in FY24 vs 9.45% in FY23; Net Profit Margin: 9.54% in FY24 vs 5.92% in FY23.",
+  "customers": [
+   "Customer 1 (contributed 13.64% of standalone revenue in FY24, and 17.47% in FY23)"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Credit risk",
+   "Liquidity risk",
+   "Market risk including currency risk and interest rate risk"
+  ],
+  "themes": [
+   "Capacity expansion",
+   "Product mix improvement",
+   "LPG distribution growth",
+   "Acquisitions of liquid terminals"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29783_AEGISLOG_2025_2026_A_5716643_14072026160822.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29783_AEGISLOG_2025_2026_A_5716643_14072026160822.pdf",
+ "note": {
+  "summary": "Aegis Logistics Limited reported strong financial performance for FY2026, driven by record-breaking volumes in both the gas and liquid logistics divisions. Consolidated revenue from operations increased to ₹8,333.21 Cr, while profitability and key operational ratios saw significant improvements.",
+  "business": "Aegis Group captures the complete logistics value chain from sourcing and terminalling to the national distribution of LPG, alongside liquid logistics and terminalling services for oil products and chemicals.",
+  "plants": "Mumbai terminals (functions at full capacity)",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹8,333.21 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹6,763.79 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹1,126.59 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA (Consolidated)",
+    "value": "₹667.45 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹943.55 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax (Standalone)",
+    "value": "₹529.00 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹4,491.54 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Standalone)",
+    "value": "₹2,976.78 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquid Logistics Division",
+    "comment": "Liquid terminalling revenues stood at ₹643.91 crores with an EBITDA of ₹472.35 crores."
+   },
+   {
+    "name": "Gas Division",
+    "comment": "Recorded total revenues of ₹7,689.29 crores and an EBITDA of ₹1,126.59 crores driven by highest-ever volumes in logistics/throughput and distribution sub-segments."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Good potential as India's import of oil products and chemicals increase in line with economic growth.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Classification of Non-Convertible Debentures (NCDs) as current maturities of long-term borrowings affecting the current ratio."
+  ],
+  "themes": [
+   "Oil Gas & Consumable Fuels"
+  ]
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "symbol": "AEGISLOG",
+ "industry": "Oil Gas & Consumable Fuels",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795982540282,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-10",
+   "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_10112026224806_ALL_Earning_callCV_Transcript_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-16",
+   "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_16102026001641_Aegis_Logistics_Corporate_presentation_Oct26.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29783_AEGISLOG_2025_2026_A_5716643_14072026160822.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_19082026152402_ALL_EarningsCallTranscript_Q1FY27_Signed.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-06",
+   "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_06082026191616_Aegis_Investor_Deck__Q1_FY27_Final.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27053_AEGISLOG_2024_2025_A_21072025190223.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24218_AEGISLOG_2023_2024_28062024161311.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AEGISLOG",
+  "name": "Aegis Logistics Limited",
+  "sector": "Oil Gas & Consumable Fuels · Oil Storage & Transportation",
+  "oneLiner": "Leading integrated oil, gas, and chemical logistics company operating across liquid storage, LPG sourcing, and gas distribution in India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "H1 FY27 Revenue",
+    "value": "₹4,570 Cr",
+    "sub": "Consolidated H1"
+   },
+   {
+    "label": "H1 FY27 EBITDA",
+    "value": "₹1,184 Cr",
+    "sub": "Consolidated H1"
+   },
+   {
+    "label": "H1 FY27 PAT",
+    "value": "₹866 Cr",
+    "sub": "Consolidated H1"
+   },
+   {
+    "label": "H1 FY27 EPS",
+    "value": "₹21.23",
+    "sub": "Consolidated H1"
+   }
+  ],
+  "model": {
+   "summary": "Aegis Logistics operates an integrated logistics and distribution model focusing on liquid storage and gas (LPG, ammonia) terminalling across key gateway ports in India. The company generates steady, high-margin cash flows from third-party liquid terminalling and expands rapidly through its gas distribution and sourcing verticals. Strategic expansions, capacity additions at ports like JNPT and Pipavav, and partnerships drive its scaling infrastructure model.",
+   "howMoney": "Earnings are derived from liquid storage rental and handling charges, LPG sourcing and throughput fees, autogas retailing, packed LPG cylinder distribution, and industrial gas/ammonia distribution margins.",
+   "customers": "Households, commercial establishments, industrial users, auto LPG users, oil companies, and commodity traders.",
+   "moat": "Strategic terminal infrastructure at major Indian gateway ports, long-term customer relationships, port-linked land monopolies, and an integrated supply chain from import sourcing to last-mile distribution."
+  },
+  "segments": [
+   {
+    "name": "Liquid Division",
+    "offerings": "Third-party liquid logistics, chemical storage, petroleum, lubricants, and vegetable oils storage",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Delivered highest performance ever in H1 with revenues of ₹366 Cr and EBITDA of ₹284 Cr representing a 78% margin."
+   },
+   {
+    "name": "Gas Division",
+    "offerings": "LPG sourcing, third-party gas logistics, industrial distribution products, auto gas retailing, packed LPG, and ammonia storage/distribution",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Recorded highest ever first half EBITDA of ₹900 Cr, up 137% year-on-year."
+   },
+   {
+    "name": "Distribution Business",
+    "offerings": "Auto LPG, commercial, and industrial packed/bulk LPG distribution",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Volumes up 25% in Q2 and 54% in H1 year-on-year, reaching 2.41 lakh metric tons in Q2 and 5.18 lakh metric tons in H1."
+   },
+   {
+    "name": "Sourcing Business",
+    "offerings": "Bulk LPG and gas sourcing services",
+    "sharePct": 0,
+    "trend": "down",
+    "note": "Volumes were lower during the year due to some contracts expiring."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Sourcing",
+    "what": "Procuring bulk LPG, liquid chemicals, and ammonia from international markets",
+    "role": "in-house",
+    "players": "Global energy suppliers and traders"
+   },
+   {
+    "stage": "Port Terminals & Storage",
+    "what": "Receiving and storing products via gateway port terminals (Kandla, Pipavav, Mumbai, JNPT, Haldia, Kochi, Mangaluru)",
+    "role": "in-house",
+    "players": "Aegis Logistics, Aegis Vopak Terminals (AVTL)"
+   },
+   {
+    "stage": "Handling & Bottling",
+    "what": "Liquid handling and LPG bottling operations (e.g., JNPT bottling plant)",
+    "role": "in-house",
+    "players": "Aegis Logistics"
+   },
+   {
+    "stage": "Logistics & Transport",
+    "what": "Primary and secondary movement of bulk and packed gas/liquids to distribution hubs",
+    "role": "in-house",
+    "players": "Aegis Logistics fleet and third-party transporters"
+   },
+   {
+    "stage": "Wholesale & Distribution",
+    "what": "Supplying industrial, commercial, and autogas customers with LPG and ammonia",
+    "role": "in-house",
+    "players": "Aegis Gas and regional distributors"
+   },
+   {
+    "stage": "End Consumer",
+    "what": "Final consumption by households, industrial plants, and vehicles",
+    "role": "not present",
+    "players": "Households, commercial entities, industrial users, and auto LPG users"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "International energy and chemical producers",
+    "Global commodity traders"
+   ],
+   "customers": [
+    "Households",
+    "Commercial establishments",
+    "Industrial users",
+    "Auto LPG users",
+    "Oil companies and traders"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic and regional liquid/gas storage operators",
+     "note": "Competes on port terminal availability and logistics efficiency"
+    }
+   ],
+   "partners": [
+    "ITOCHU Corporation",
+    "Vopak"
+   ],
+   "regulators": [
+    "Ministry of Petroleum and Natural Gas (MoPNG)",
+    "Port Authorities (JNPT, Mumbai Port, etc.)",
+    "PESO (Petroleum and Explosives Safety Organization)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Record financial performance",
+    "kind": "pos"
+   },
+   {
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Strategic partnership with ITOCHU",
+    "kind": "pos"
+   },
+   {
+    "t": "Ammonia value chain expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical and global risks",
+    "kind": "neg"
+   },
+   {
+    "t": "Project GATI",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 7045.9,
+    "ebitda": 993.6,
+    "pat": 672.2,
+    "ebitdaMargin": 14.1,
+    "highlights": [
+     "Robust profit growth driven by increased LPG distribution volumes and liquid tankage capacity additions at Mangalore, Kandla, Kochi, and Haldia",
+     "Commissioning of the AVTL Kandla LPG terminal"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 6763.8,
+    "ebitda": 667.5,
+    "pat": 787.4,
+    "ebitdaMargin": 9.9,
+    "highlights": [
+     "Liquid terminalling revenues reached ₹649.77 Cr with an EBITDA of ₹498.33 Cr",
+     "Gas division revenue was ₹6,114.03 Cr with lower sourcing volumes offset by increasing LPG logistics throughput"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 8333.2,
+    "ebitda": 1126.6,
+    "pat": 943.5,
+    "ebitdaMargin": 13.5,
+    "highlights": [
+     "Record-breaking volumes in both gas and liquid logistics divisions",
+     "Liquid terminalling revenues stood at ₹643.91 crores with an EBITDA of ₹472.35 crores",
+     "Gas division recorded total revenues of ₹7,689.29 crores and an EBITDA of ₹1,126.59 crores"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Predominantly domestic liquid terminalling and baseline gas sourcing",
+    "to": "Integrated logistics play spanning liquid storage, massive LPG distribution volume growth, and expansion into ammonia value chains via Pipavav",
+    "why": "Strategic infrastructure scaling under Project GATI and partnerships such as ITOCHU Corporation acquiring a stake in Aegis Terminal Pipavav"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "AVTL Kandla LPG terminal",
+    "detail": "New terminal capacity added to support gas division logistics"
+   },
+   {
+    "fy": "FY27",
+    "item": "Pipavav ammonia terminal",
+    "detail": "Commissioned in August 2026, India's first independent ammonia storage terminal"
+   },
+   {
+    "fy": "FY27",
+    "item": "LPG bottling plant at JNPT",
+    "detail": "Annual capacity of 35,000 metric tons commissioned on October 15, 2026"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Liquid Logistics Division",
+    "why": "Delivered consecutive quarters of record-breaking revenues and high EBITDA margins (around 78%) driven by well-diversified and stable cash-generating assets."
+   },
+   {
+    "item": "Gas Distribution Business",
+    "why": "Achieved massive volume growth (e.g., 54% YoY in H1 FY27 and 91% YoY in Q1 FY27) propelled by strong demand across consumer and industrial segments."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Sourcing Business",
+    "why": "Volumes were lower during the year due to some contracts expiring."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Record financial performance",
+    "said": "Consolidated PAT doubled year-on-year in H1 FY27 driven by strong performance in Liquid and Gas divisions.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity expansion at JNPA Port and Pipavav",
+    "said": "Major expansions underway including 318,100 CBM additional liquid storage and 77,236 MT LPG capacity.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Strategic partnership with ITOCHU Corporation",
+    "said": "ITOCHU Corporation acquired a stake in Aegis Terminal Pipavav Limited.",
+    "status": "new"
+   },
+   {
+    "theme": "Ammonia value chain expansion",
+    "said": "Commissioned India's first independent ammonia storage terminal at Pipavav in August 2026.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Liquid segment EBITDA realization",
+    "target": "₹3,000 per CBM",
+    "delivery": "pending"
+   },
+   {
+    "item": "Logistics volume growth",
+    "target": "Around 25% worst-case scenario growth benchmark",
+    "delivery": "met"
+   },
+   {
+    "item": "Distribution volume growth rate",
+    "target": "Closer to 50%",
+    "delivery": "met"
+   },
+   {
+    "item": "Tristar Holdings Limited acquisition completion",
+    "target": "Q4 FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Cumulative capex to reach approximately $1.2 billion in this fiscal year, with a capex pipeline of approximately $5 billion through financial year 2030-31 (including ₹1,675 Cr for JNPA expansion).",
+   "balanceSheet": "Robust cash reserves including ₹2,700 Cr on stand-alone, ₹410 Cr on SEAL, ₹840 Cr on Aegis Gas, and ₹306 Cr on Aegis International.",
+   "dividends": "",
+   "mna": "Proposed major acquisition of Tristar Holdings Limited expected in Q4 FY27 with an equity consideration of US$ 809 mn."
+  },
+  "watch": [
+   {
+    "metric": "Gas Distribution Volume Growth",
+    "why": "Key driver of top-line expansion and high-margin growth in the gas division."
+   },
+   {
+    "metric": "JNPT and Pipavav Capacity Ramp-up",
+    "why": "Ensures timely monetization of recent greenfield and brownfield infrastructure investments."
+   },
+   {
+    "metric": "Tristar Acquisition Progress",
+    "why": "Major pending M&A milestone scheduled for Q4 FY27 that will impact future balance sheet and earnings profile."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Geopolitical issues and global war-led uncertainties affecting logistics and sourcing volumes",
+    "sev": "high"
+   },
+   {
+    "risk": "Classification of Non-Convertible Debentures (NCDs) as current maturities affecting current ratios",
+    "sev": "med"
+   },
+   {
+    "risk": "Industry competition and fluctuations in international markets",
+    "sev": "med"
+   }
+  ],
+  "bull": "Aegis Logistics is positioned as India's leading integrated oil, gas, and chemical logistics provider, backed by high-margin liquid operations (78% margins), rapid expansion in LPG and ammonia terminalling/distribution, robust cash balances, and a multi-billion dollar capex pipeline complemented by strategic global partnerships like ITOCHU and the upcoming Tristar acquisition.",
+  "bear": "The company remains vulnerable to international geopolitical disruptions, expiring sourcing contracts, and currency and interest rate market risks, alongside execution risks associated with its aggressive $5 billion long-term capex and acquisition pipeline.",
+  "basis": "This report was built by an AI model from 7 filings including annual reports, investor presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

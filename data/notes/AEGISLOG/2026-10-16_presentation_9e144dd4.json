@@ -1,0 +1,122 @@
+{
+ "v": 3,
+ "key": "seq:106819541",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-16",
+ "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_16102026001641_Aegis_Logistics_Corporate_presentation_Oct26.pdf",
+ "note": {
+  "summary": "Aegis Logistics Limited presented its Q2 FY27 investor presentation, highlighting its integrated oil, gas, and chemical logistics business, consistent financial growth, and a proposed major acquisition of Tristar Holdings Limited expected in Q4 FY27. The company operates across two complementary segments—Liquids and Gas—with extensive terminal infrastructure across key Indian ports.",
+  "business": "India’s leading integrated oil, gas & chemical logistics company operating across two complementary segments: Liquids (third-party liquid logistics, chemical storage, petroleum, lubricants, vegetable oils) and Gas (LPG sourcing, third-party gas logistics, industrial distribution products, auto gas retailing, packed LPG, and ammonia storage/distribution).",
+  "plants": "Liquid storage capacity of 2.5 mnKL (including 0.5 mnKL upcoming capacity as of August 10, 2026). Gas static capacity of 4,10,800 MT (including upcoming capacity for LPG and ammonia, with 129 kMT for LPG and 36 kMT for ammonia). Key port locations include Kandla, Pipavav, Mumbai, JNPT, Haldia, Kochi, and Mangaluru. Pipavav ammonia terminal commissioned in August 2026 (India's first independent ammonia storage terminal).",
+  "numbers": [
+   {
+    "metric": "FY26 Financials Revenue",
+    "value": "₹1,599 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY24 Revenue",
+    "value": "₹1,007 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "FY25 Revenue",
+    "value": "₹1,173 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY26 Normalized EBITDA",
+    "value": "₹1,433 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY24 Normalized EBITDA",
+    "value": "₹861 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "FY25 Normalized EBITDA",
+    "value": "₹989 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Q1FY27 Revenue",
+    "value": "₹2,357 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY26 Revenue",
+    "value": "₹1,719 Cr",
+    "period": "Q1FY26"
+   },
+   {
+    "metric": "Q1FY27 Normalized EBITDA",
+    "value": "₹727 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY26 Normalized EBITDA",
+    "value": "₹256 Cr",
+    "period": "Q1FY26"
+   },
+   {
+    "metric": "Q1FY27 Profit After Tax",
+    "value": "₹545 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Q1FY26 Profit After Tax",
+    "value": "₹175 Cr",
+    "period": "Q1FY26"
+   },
+   {
+    "metric": "Tristar Acquisition Equity Consideration",
+    "value": "US$ 809 mn",
+    "period": "Q4 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquids",
+    "comment": "Third party liquid logistics, sourcing, handling and other service charges, pass-through income for sourcing, and storage of petroleum products, chemicals, lubricants, and vegetable oils."
+   },
+   {
+    "name": "Gas",
+    "comment": "Third party gas logistics, industrial distribution products, auto gas retailing, packed LPG, ammonia distribution, and retail margin for gas distribution."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Tristar Holdings Limited acquisition completion",
+    "target": "Q4 FY27"
+   }
+  ],
+  "launches": [
+   "Pipavav ammonia terminal (Commissioned in August 2026, India's first independent ammonia storage terminal)"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Growing demand across LPG, bulk chemicals, and ammonia supported by widening LPG demand-supply shortfall, rise in non-urea fertilizers, and potential long-term growth in green hydrogen/ammonia.",
+  "margins": "",
+  "customers": [
+   "Households",
+   "Commercial",
+   "Industry",
+   "Auto LPG users",
+   "Oil companies and traders"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "ITOCHU (10% stake in Aegis Terminal Pipavav Ltd.)"
+  ],
+  "risks": [],
+  "themes": [
+   "Energy Transition",
+   "Greenfield and Brownfield Expansions",
+   "Mergers & Acquisitions"
+  ]
+ }
+}

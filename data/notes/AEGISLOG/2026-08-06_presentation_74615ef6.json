@@ -1,0 +1,126 @@
+{
+ "v": 3,
+ "key": "seq:106729581",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-06",
+ "url": "https://nsearchives.nseindia.in/corporate/AEGISCHEM_06082026191616_Aegis_Investor_Deck__Q1_FY27_Final.pdf",
+ "note": {
+  "summary": "Aegis Logistics reported its Q1 FY27 financial results with consolidated revenue of ₹2,357 Cr and normalized EBITDA of ₹727 Cr, representing a strong 184% growth year-on-year. The performance was driven by record contributions from both the Liquids and Gas divisions, alongside robust LPG distribution volumes.",
+  "business": "Aegis Logistics Limited stores and distributes bulk liquids and gases (such as LPG), offering third-party liquid and gas logistics, gas sourcing, EPC services, and an autogas, commercial, and industrial distribution network.",
+  "plants": "Storage terminals located at key gateway ports including Mumbai, Haldia, Pipavav, Kandla, Mangalore, Kochi, and JNPT, featuring refrigerated and pressurized gas terminals.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue",
+    "value": "₹2,357 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Revenue",
+    "value": "₹1,719 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Normalised EBITDA",
+    "value": "₹727 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Normalised EBITDA",
+    "value": "₹256 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Profit After Tax (PAT)",
+    "value": "₹545 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Profit After Tax (PAT)",
+    "value": "₹175 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Liquid Division EBITDA",
+    "value": "₹136 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Liquid Division EBITDA",
+    "value": "₹106 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Gas Division EBITDA",
+    "value": "₹591 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY26 Gas Division EBITDA",
+    "value": "₹149 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "FY26 Revenue",
+    "value": "₹8,333 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 Revenue",
+    "value": "₹6,764 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY26 Normalised EBITDA",
+    "value": "₹1,599 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 Normalised EBITDA",
+    "value": "₹1,173 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "FY26 Profit After Tax",
+    "value": "₹1,107 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "FY25 Profit After Tax",
+    "value": "₹788 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Liquids Division",
+    "comment": "Reported highest ever Q1 revenue & EBITDA, marking 5 consecutive quarters of growth in EBITDA."
+   },
+   {
+    "name": "Gas Division",
+    "comment": "Recorded highest ever EBITDA with a 296% increase YoY, driven by stable logistics & sourcing volume and highest ever volume & margins in distribution."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Itochu"
+  ],
+  "risks": [
+   "Performance of the Indian economy and international markets",
+   "Industry competition",
+   "Geopolitical conflicts affecting logistics and sourcing volumes"
+  ],
+  "themes": [
+   "Project GATI: Gateway Access to India"
+  ]
+ }
+}

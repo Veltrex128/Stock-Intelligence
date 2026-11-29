@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf",
+ "note": {
+  "summary": "Apollo Hospitals Enterprise Limited is a leading integrated healthcare provider in India, operating a vast network of hospitals, pharmacies, and digital health platforms. In FY26, the company achieved strong financial growth, driven by its healthcare services, digital health initiatives, and an extensive pharmacy retail network.",
+  "business": "Integrated healthcare ecosystem including hospital services, pharmacy distribution, diagnostics, primary care, and digital health platforms (Apollo 24|7).",
+  "plants": "Operates a network of 7,289 physical pharmacy outlets and multiple hospitals; specific plant capacities are not disclosed.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹25,229 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹21,794 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,769 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,022 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,003 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,505 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "comment": "Includes hospital operations, diagnostics, and primary care."
+   },
+   {
+    "name": "Apollo HealthCo",
+    "comment": "Includes digital health platform (Apollo 24|7) and pharmacy distribution."
+   },
+   {
+    "name": "Apollo Health and Lifestyle (AHLL)",
+    "comment": "Focuses on specialty care and lifestyle-related health services."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "New labs",
+   "Network expansion in primary care"
+  ],
+  "exits": [],
+  "capex": "Not explicitly stated as a total figure, but mentions investment in advanced medical technologies and digital platforms.",
+  "orderBook": null,
+  "demand": "Driven by lifestyle diseases including cardiac care, oncology, neurosciences, and orthopaedics.",
+  "margins": "Consolidated EBITDA margin of 14.9% and PAT margin of 7.9% for FY26.",
+  "customers": [
+   "Self-pay patients",
+   "Insurance patients",
+   "International patients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Challenging global environment",
+   "Inactivity and lifestyle-related health risks"
+  ],
+  "themes": [
+   "Digital health transformation",
+   "AI-enabled clinical governance",
+   "Omni-channel healthcare delivery",
+   "ESG integration"
+  ]
+ }
+}

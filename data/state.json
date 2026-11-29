@@ -734,5 +734,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T22:10:57+00:00"
+ },
+ "APOLLOHOSP": {
+  "seen": {
+   "seq:106854639": "2026-11-11_transcript_bac92d65.json",
+   "seq:106845324": "2026-11-04_presentation_d6d1e41c.json",
+   "seq:106845128": "2026-11-04_press_dd3125d0.json",
+   "seq:106749918": "2026-08-19_transcript_01b164ac.json",
+   "seq:106740394": "2026-08-12_presentation_d3b56332.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf": "2026-08-31_annual_97535f0c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf": "2025-08-31_annual_69c2fa3c.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf": "2024-08-31_annual_1ae5d8f7.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T22:12:44+00:00"
  }
 }

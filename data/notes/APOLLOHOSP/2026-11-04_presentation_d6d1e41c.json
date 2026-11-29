@@ -1,0 +1,81 @@
+{
+ "v": 3,
+ "key": "seq:106845324",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_04112026184717_SE_Investors_Presentation.pdf",
+ "note": {
+  "summary": "Apollo Hospitals reported a strong H1 FY27 with consolidated revenue of ₹14,547 Cr and EBITDA of ₹2,268 Cr. The company achieved a significant milestone with its digital health segment turning cash positive for the first time, while continuing to expand its hospital bed capacity.",
+  "business": "Apollo Hospitals Enterprise Ltd is a healthcare provider operating hospitals, diagnostic centers, pharmacies, and digital health platforms.",
+  "plants": "The company operates 48 hospitals with 8,522 operating beds as of Q2 FY27, with a planned expansion to ~13,800 beds.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,615 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,191 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹630 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Consolidated Revenue",
+    "value": "₹14,547 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "comment": "Includes hospital operations; revenue grew 23% YoY in Q2 FY27."
+   },
+   {
+    "name": "Diagnostics & Retail Health",
+    "comment": "Includes diagnostic labs and collection centers."
+   },
+   {
+    "name": "Digital Health & Pharmacy Distribution",
+    "comment": "Includes Apollo 24|7 and pharmacy distribution; digital segment turned EBITDA positive."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "CMA 750K Accel",
+   "TPMT",
+   "NUDT",
+   "Metanephrines",
+   "Meningioma prognostic FISH panel",
+   "CYP3A5 genotyping",
+   "Allergy comprehensive panel"
+  ],
+  "exits": [
+   "Transfer of stake in ASPL and AFCPL to Kids Clinic India Limited"
+  ],
+  "capex": "Total project cost for expansion is ~₹1,115 Cr, with a balance of ~₹710 Cr to be spent.",
+  "orderBook": "",
+  "demand": "Strong growth in specialties including Oncology (28%), Gastro (27%), Cardiac and Ortho (20%), and Urology (26%).",
+  "margins": "Consolidated EBITDA margin of 15.6% for H1 FY27.",
+  "customers": [
+   "Self Pay",
+   "Insurance",
+   "PSU & Govt"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Digital transformation",
+   "Omni-channel growth",
+   "Hospital capacity expansion",
+   "Diagnostics network scaling"
+  ]
+ }
+}

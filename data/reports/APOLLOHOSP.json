@@ -1,0 +1,349 @@
+{
+ "symbol": "APOLLOHOSP",
+ "industry": "Healthcare",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795990398501,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-11",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_11112026095054_transcript_let.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_04112026184717_SE_Investors_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_04112026181106_SE_Communication_04112026_s.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30779_APOLLOHOSP_2025_2026_U_16736806_28082026154612.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-19",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_19082026180025_transcript_Q1FY27.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-12",
+   "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_12082026213756_investor_presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "APOLLOHOSP",
+  "name": "Apollo Hospitals Enterprise Limited",
+  "sector": "Healthcare · Healthcare Services",
+  "oneLiner": "Integrated healthcare provider operating hospitals, diagnostic centers, pharmacies, and the digital health platform Apollo 24|7.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹7,615 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated EBITDA",
+    "value": "₹1,191 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated PAT",
+    "value": "₹630 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating Beds",
+    "value": "8,522",
+    "sub": "As of Q2 FY27"
+   },
+   {
+    "label": "Healthcare Services EBITDA Margin",
+    "value": "24%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Apollo Hospitals is a leading integrated healthcare provider in India, operating a vast network of hospitals, diagnostic centers, and retail pharmacies. The company leverages an omni-channel strategy, integrating physical hospital infrastructure with its digital platform, Apollo 24|7. Growth is driven by high-demand specialties like Oncology and Cardiology, alongside aggressive bed capacity expansion.",
+   "howMoney": "Revenue is generated through hospital-based medical services, diagnostic testing, pharmacy distribution (offline and digital), and primary care clinics.",
+   "customers": "Self-pay patients, insurance-covered patients, international patients, and PSU/Government entities.",
+   "moat": "Strong brand equity, extensive pan-India physical footprint, integrated digital-to-hospital patient journey, and leadership in high-acuity specialty care."
+  },
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "offerings": "Hospital operations, specialty care (Oncology, Gastro, Cardiac, Ortho, Urology)",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Revenue grew 23% YoY in Q2 FY27."
+   },
+   {
+    "name": "Apollo HealthCo",
+    "offerings": "Digital health platform (Apollo 24|7), pharmacy distribution",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Digital segment turned EBITDA positive for the first time in Q2 FY27."
+   },
+   {
+    "name": "Apollo Health and Lifestyle Limited (AHLL)",
+    "offerings": "Diagnostics, primary care clinics, Spectra specialty care",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Revenue grew 20% YoY in Q2 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Procurement",
+    "what": "Medical equipment, pharmaceuticals, and consumables",
+    "role": "in-house",
+    "players": "Global medical device manufacturers, pharmaceutical distributors"
+   },
+   {
+    "stage": "Primary Care",
+    "what": "Clinics and diagnostic collection centers",
+    "role": "in-house",
+    "players": "Apollo clinics, diagnostic labs"
+   },
+   {
+    "stage": "Digital Access",
+    "what": "Apollo 24|7 platform for consultations and pharmacy",
+    "role": "in-house",
+    "players": "Apollo 24|7"
+   },
+   {
+    "stage": "Hospital Care",
+    "what": "In-patient and out-patient specialty medical services",
+    "role": "in-house",
+    "players": "Apollo Hospitals network"
+   },
+   {
+    "stage": "Pharmacy Distribution",
+    "what": "Retail pharmacy network",
+    "role": "in-house",
+    "players": "Apollo Pharmacy"
+   },
+   {
+    "stage": "End Customer",
+    "what": "Patient care delivery",
+    "role": "in-house",
+    "players": "Self-pay, Insurance, International patients"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Medical device manufacturers",
+    "Pharmaceutical companies"
+   ],
+   "customers": [
+    "Self-pay patients",
+    "Insurance providers",
+    "International patients",
+    "PSU & Government"
+   ],
+   "competitors": [
+    {
+     "name": "Urban healthcare providers",
+     "note": "General competition in metropolitan markets"
+    },
+    {
+     "name": "Maternity healthcare entrants",
+     "note": "Niche competition in specialty segments"
+    }
+   ],
+   "partners": [
+    "Keimed"
+   ],
+   "regulators": [
+    "Ministry of Health and Family Welfare",
+    "State Medical Councils"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Digital health transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Hospital capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Omni-channel growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Manpower cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Pre-operative expenses",
+    "kind": "neg"
+   },
+   {
+    "t": "Intensifying competition",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 19059.2,
+    "ebitda": 2390.7,
+    "pat": 935.0,
+    "ebitdaMargin": 12.5,
+    "highlights": [
+     "Network expansion of 489 pharmacy stores",
+     "Strong growth in digital health and pharmacy distribution"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 21794.0,
+    "ebitda": 3022.0,
+    "pat": 1505.0,
+    "ebitdaMargin": 13.9,
+    "highlights": [
+     "Increased patient volumes",
+     "Expansion of retail pharmacy network to 6,626 stores"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 25229.0,
+    "ebitda": 3769.0,
+    "pat": 2003.0,
+    "ebitdaMargin": 14.9,
+    "highlights": [
+     "Digital health transformation",
+     "AI-enabled clinical governance"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional hospital-centric model",
+    "to": "Integrated omni-channel healthcare ecosystem",
+    "why": "Strategic focus on digital-to-hospital patient journey via Apollo 24|7"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Diagnostic Panels",
+    "detail": "CMA 750K Accel, TPMT, NUDT, Metanephrines, Meningioma prognostic FISH panel, CYP3A5 genotyping, Allergy comprehensive panel"
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "ASPL and AFCPL",
+    "detail": "Divestment of stake in Apollo Specialty Hospitals Private Limited and Apollo Fertility Centre Private Limited to Kids Clinic India Limited"
+   }
+  ],
+  "winners": [
+   {
+    "item": "Oncology and Gastro specialties",
+    "why": "Strong demand with 28% and 27% YoY growth respectively in Q2 FY27"
+   },
+   {
+    "item": "Digital Health segment",
+    "why": "Turned EBITDA positive for the first time in Q2 FY27"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "New hospital units",
+    "why": "Impacted by pre-operative expenses and ramp-up phases"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Digital transformation",
+    "said": "Apollo 24|7 integration and AI-led consultations driving patient acquisition",
+    "status": "recurring"
+   },
+   {
+    "theme": "Hospital capacity expansion",
+    "said": "Plan to add ~5,800 beds over five years",
+    "status": "recurring"
+   },
+   {
+    "theme": "Diagnostics network scaling",
+    "said": "Aggressive expansion of collection centers and labs",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annualized Revenue Run Rate",
+    "target": "₹25,000 Cr by Q4 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "6.5% - 7.0% by Q4 FY27",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,115 Cr project cost for current expansion with ₹710 Cr balance remaining",
+   "balanceSheet": "Strong focus on scaling physical and digital assets",
+   "dividends": "null",
+   "mna": "Divestment of ASPL and AFCPL stakes"
+  },
+  "watch": [
+   {
+    "metric": "Occupancy rates",
+    "why": "Key driver for hospital profitability"
+   },
+   {
+    "metric": "Digital segment profitability",
+    "why": "Sustainability of cash-positive status"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Manpower cost inflation",
+    "sev": "med"
+   },
+   {
+    "risk": "Intensifying competition from new entrants",
+    "sev": "med"
+   }
+  ],
+  "bull": "Leadership in integrated healthcare with a scalable digital platform (Apollo 24|7) and aggressive bed expansion program.",
+  "bear": "High capital intensity of hospital expansion and potential margin pressure from new unit pre-operative costs.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

@@ -1923,6 +1923,43 @@
   "file": "APARINDS"
  },
  {
+  "symbol": "APOLLOHOSP",
+  "industry": "Healthcare",
+  "name": "Apollo Hospitals Enterprise Limited",
+  "oneLiner": "Integrated healthcare provider operating hospitals, diagnostic centers, pharmacies, and the digital health platform Apollo 24|7.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Digital health transformation",
+    "kind": "pos"
+   },
+   {
+    "t": "Hospital capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Omni-channel growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Manpower cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Pre-operative expenses",
+    "kind": "neg"
+   },
+   {
+    "t": "Intensifying competition",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795990398501,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "APOLLOHOSP"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

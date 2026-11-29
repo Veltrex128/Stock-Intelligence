@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "seq:106845128",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_04112026181106_SE_Communication_04112026_s.pdf",
+ "note": {
+  "summary": "Apollo Hospitals reported strong Q2 FY27 performance with consolidated revenue growing 23% YoY to ₹7,615 Cr and PAT rising 32% to ₹630 Cr. Growth was driven by robust volumes in key specialties like Oncology and Cardiology, alongside expansion in hospital capacity and pharmacy networks.",
+  "business": "Apollo Hospitals Enterprise Limited is a healthcare provider operating hospitals, pharmacies, diagnostic centers, and digital health platforms.",
+  "plants": "The company is executing an expansion program to add ~5,800 beds over five years. Current ramp-up operations include facilities in Pune (Swargate, ~400 beds), Hyderabad (Financial District, ~400 beds), Delhi (Defence Colony, ~30 beds), Kolkata (Sonarpur, ~265 beds), and Bengaluru (Sarjapur, ~185 beds). A new ~470-bed facility in Gurugram is expected in Q3 FY27.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,615 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,191 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹630 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Healthcare Services Revenue",
+    "value": "₹3,900 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Apollo Health and Lifestyle Limited Revenue",
+    "value": "₹429 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Apollo HealthCo Revenue",
+    "value": "₹3,286 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "comment": "Revenue grew 23% YoY to ₹3,900 Cr with 24% EBITDA margin."
+   },
+   {
+    "name": "Apollo Health and Lifestyle Limited (AHLL)",
+    "comment": "Revenue grew 20% YoY to ₹429 Cr; Diagnostics revenue at ₹227 Cr and Spectra revenue at ₹84 Cr."
+   },
+   {
+    "name": "Apollo HealthCo",
+    "comment": "Revenue grew 23% YoY to ₹3,286 Cr."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Bed expansion",
+    "target": "Add ~5,800 beds over the next five years"
+   }
+  ],
+  "launches": [],
+  "exits": [
+   "Divestment of stake in Apollo Specialty Hospitals Private Limited (ASPL) and Apollo Fertility Centre Private Limited (AFCPL) to Kids Clinic India Limited"
+  ],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand in Oncology (28% growth), Gastro (27%), Cardiac and Ortho (20%), and Urology (26%).",
+  "margins": "Consolidated EBITDA margin at 16%; Healthcare Services EBITDA margin at 24%; AHLL EBITDA margin at 14%.",
+  "customers": [
+   "International patients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Hospital expansion",
+   "Digital health (Apollo 24/7)",
+   "Pharmacy network growth",
+   "International patient services"
+  ]
+ }
+}

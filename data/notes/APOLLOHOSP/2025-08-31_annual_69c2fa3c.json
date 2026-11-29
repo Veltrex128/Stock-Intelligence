@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27311_APOLLOHOSP_2024_2025_A_06082025194352.pdf",
+ "note": {
+  "summary": "Apollo Hospitals Enterprise Limited is a leading integrated healthcare provider in India, operating across hospitals, pharmacies, and digital health services. The company has demonstrated strong financial growth in FY25, driven by increased patient volumes and the expansion of its retail pharmacy network.",
+  "business": "Apollo Hospitals operates as an integrated healthcare provider with segments in hospitals, clinics (AHLL), and pharmacy distribution (Healthco). It provides comprehensive medical services including specialty care, diagnostics, and digital health solutions.",
+  "plants": "The company operates a network of 6,626 retail pharmacy stores as of FY25.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹21,794 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹19,059.2 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,021.9 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,390.7 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,505.2 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹935 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Hospitals",
+    "comment": "Includes specialty care services; revenue grew 13% in FY25."
+   },
+   {
+    "name": "AHLL",
+    "comment": "Apollo Health and Lifestyle Limited, covering primary care and diagnostics; revenue grew 14% in FY25."
+   },
+   {
+    "name": "Healthco",
+    "comment": "Pharmacy distribution business; revenue grew 16% in FY25."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by rising per capita income, urbanization, and an increasing prevalence of non-communicable diseases and co-morbidities.",
+  "margins": "Consolidated EBITDA margin was 13.9% in FY25 compared to 12.5% in FY24.",
+  "customers": [
+   "Self-pay patients",
+   "Insurance-covered patients"
+  ],
+  "competitors": [
+   "New entrants in maternity healthcare",
+   "Various urban healthcare providers"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Overcapacity in urban areas",
+   "Intensifying competition from lower-priced newcomers",
+   "Managing clinical outcomes and patient satisfaction"
+  ],
+  "themes": [
+   "Digital health adoption",
+   "Preventive healthcare strategies",
+   "Expansion of retail pharmacy network"
+  ]
+ }
+}

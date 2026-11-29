@@ -1,0 +1,85 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24870_APOLLOHOSP_2023_2024_08082024153312.pdf",
+ "note": {
+  "summary": "Apollo Hospitals Enterprise Limited is a leading Indian healthcare provider operating a network of hospitals, pharmacies, and diagnostic centers. The company reported strong growth in FY24, driven by increased patient volumes and expansion of its pharmacy and diagnostic networks.",
+  "business": "Apollo Hospitals provides integrated healthcare services including hospital-based medical care, diagnostic services, primary care clinics, and pharmacy distribution (both offline and digital/24x7).",
+  "plants": "The company operates a network of 6,030 pharmacy stores as of FY24, having added 489 stores during the year.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹19,059.2 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹16,612.5 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,390.7 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,049.6 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹935 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹844.4 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "comment": "Hospital-based medical services."
+   },
+   {
+    "name": "Retail Health & Diagnostics",
+    "comment": "Includes clinics, cradle, and diagnostic centers."
+   },
+   {
+    "name": "Digital Health & Pharmacy distribution",
+    "comment": "Includes offline pharmacy, online pharmacy, and 24/7 digital services."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,136.8 Cr total, comprising ₹1,013.9 Cr for Hospitals, ₹98.4 Cr for AHLL, and ₹24.5 Cr for HealthCo.",
+  "orderBook": null,
+  "demand": "Driven by rising per capita income, urbanization, and increased healthcare awareness.",
+  "margins": "Operating Profit Margin (EBITDA) was 12.54% in FY24 compared to 12.34% in FY23.",
+  "customers": [
+   "Self-pay patients",
+   "Insurance-covered patients"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Global economic slowdown",
+   "Tighter monetary policies",
+   "Inflationary pressures",
+   "Rupee depreciation",
+   "Elevated commodity prices"
+  ],
+  "themes": [
+   "Digital adoption",
+   "Network expansion",
+   "Urbanization"
+  ]
+ }
+}

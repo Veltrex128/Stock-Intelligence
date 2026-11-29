@@ -1,0 +1,92 @@
+{
+ "v": 3,
+ "key": "seq:106740394",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-12",
+ "url": "https://nsearchives.nseindia.in/corporate/APOLLOHOSP_12082026213756_investor_presentation.pdf",
+ "note": {
+  "summary": "Apollo Hospitals reported a strong Q1 FY27 with consolidated revenue growing 21% to ₹7,044 Cr and PAT increasing 34% to ₹581 Cr. The company continues to scale its digital-to-hospital journey through Apollo 24|7 while expanding its physical footprint in healthcare services and diagnostics.",
+  "business": "Apollo Hospitals Enterprise Limited is an integrated healthcare provider operating hospitals, pharmacies, diagnostic centers, primary care clinics, and a digital omni-channel healthcare platform.",
+  "plants": "The company operates 48 hospitals with 8,352 operating beds as of Q1 FY27.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue",
+    "value": "₹7,044 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,092 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹581 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Healthcare Services Revenue",
+    "value": "₹3,567 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Average Revenue per In-Patient",
+    "value": "₹1.87 Lakh",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Healthcare Services",
+    "comment": "Includes hospital operations with 70% occupancy and 13% growth in IP discharges."
+   },
+   {
+    "name": "Apollo HealthCo",
+    "comment": "Digital and offline pharmacy distribution business; revenue grew 22% YoY."
+   },
+   {
+    "name": "AHLL (Apollo Health and Lifestyle Ltd)",
+    "comment": "Includes primary care, diagnostics, and specialty care clinics."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annualized Revenue Run Rate",
+    "target": "₹25,000 Cr by Q4 FY27"
+   },
+   {
+    "item": "EBITDA Margin",
+    "target": "6.5% - 7.0% by Q4 FY27"
+   }
+  ],
+  "launches": [
+   "5 new hospitals commissioned in last two quarters",
+   "17 Primary Care partners added",
+   "5 Dialysis centres added",
+   "2 HLMs added",
+   "188 Collection Centers added"
+  ],
+  "exits": [],
+  "capex": "₹1,205 Cr (CWIP toward new projects)",
+  "orderBook": "",
+  "demand": "Strong demand in healthcare services with 13% volume growth and 8% growth in average revenue per in-patient.",
+  "margins": "Consolidated EBITDA margin of 15.5%; Healthcare Services EBITDA margin of 24.2%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Keimed"
+  ],
+  "risks": [
+   "New units pre-operative expenses",
+   "Digital cash losses",
+   "Manpower cost inflation"
+  ],
+  "themes": [
+   "AI-led consultations and insurance growth",
+   "Predictive analytics for care navigation",
+   "Digital-to-hospital patient journey integration"
+  ]
+ }
+}

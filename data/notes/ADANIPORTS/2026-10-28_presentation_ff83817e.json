@@ -1,0 +1,140 @@
+{
+ "v": 3,
+ "key": "seq:106831809",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/rkbhagia_28102026124435_IntimationofPRandIP.pdf",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited (APSEZ) reported strong Q2 and H1 FY27 financial performance, with Q2 revenue up 24% YoY to ₹11,340 Cr and EBITDA up 23% to ₹6,807 Cr. Driven by robust growth, the company upgraded its FY27 revenue, EBITDA, and capex guidance. Key strategic developments included securing a 30-year concession for Paradip Port berths and inaugurating Phase II of the Colombo terminal.",
+  "business": "Operates and develops ports, logistics, marine services, and SEZ infrastructure, offering domestic and international port terminals and freight networks.",
+  "plants": "Domestic ports and terminals include Mundra, Hazira, Dahej, Tuna, Dhamra, Kattupalli, Mormugao, Krishnapatnam, Karaikal, Gangavaram, Vizhinjam, and Gopalpur, with domestic port portfolio capacity expanding to 671 MMT. International locations include Australia, Colombo, Tanzania, and Haifa.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Revenue",
+    "value": "₹11,340 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Revenue",
+    "value": "₹9,167 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹6,807 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹5,550 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PBT",
+    "value": "₹4,466 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹3,682 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 FY27 Revenue",
+    "value": "₹22,161 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹13,347 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PBT",
+    "value": "₹8,773 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹7,332 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Gross Debt",
+    "value": "₹57,717 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash Balance",
+    "value": "₹12,502 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Debt / EBITDA",
+    "value": "1.8x",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic ports",
+    "comment": "Revenue ₹7,177 Cr, EBITDA ₹5,201 Cr in Q2 FY27; EBITDA margin best-in-class at 72.5%."
+   },
+   {
+    "name": "International ports",
+    "comment": "Revenue ₹1,839 Cr, EBITDA ₹878 Cr in Q2 FY27; sharp jump driven by higher margin Australia and Colombo operations."
+   },
+   {
+    "name": "Logistics",
+    "comment": "Revenue ₹1,273 Cr, EBITDA ₹237 Cr in Q2 FY27."
+   },
+   {
+    "name": "Marine",
+    "comment": "Revenue ₹1,007 Cr, EBITDA ₹447 Cr in Q2 FY27."
+   },
+   {
+    "name": "Port development & SEZ",
+    "comment": "Revenue ₹44 Cr, EBITDA ₹44 Cr in Q2 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 Revenue (Revised)",
+    "target": "₹44,000-46,000 Cr (14%-19% YoY growth)"
+   },
+   {
+    "item": "FY27 EBITDA (Revised)",
+    "target": "₹26,000-27,000 Cr (14%-18% YoY growth)"
+   },
+   {
+    "item": "FY27 Capex (Revised)",
+    "target": "₹15,000-17,000 Cr"
+   },
+   {
+    "item": "Net debt / EBITDA policy",
+    "target": "Up to 2.5x"
+   }
+  ],
+  "launches": [
+   "Paradip Port's CQ-I and CQ-II dry bulk berths (30-year concession secured)",
+   "Colombo terminal Phase II expansion (doubling capacity to 3.2 Mn TEUs)"
+  ],
+  "exits": [],
+  "capex": "₹15,000 Cr - ₹17,000 Cr",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Port Infrastructure",
+   "Logistics Expansion",
+   "International Operations",
+   "Guidance Upgrade"
+  ]
+ }
+}

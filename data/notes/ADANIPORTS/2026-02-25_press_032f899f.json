@@ -1,0 +1,51 @@
+{
+ "v": 3,
+ "key": "seq:106544096",
+ "kind": "press",
+ "q": "Q3 FY26",
+ "filed": "2026-02-25",
+ "url": "https://nsearchives.nseindia.in/corporate/rkbhagia_25022026061030_APSEZSEinitmation.pdf",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited announced the early results of its cash tender offers for its outstanding 4.00% Senior Notes due 2027 and 3.10% Senior Notes due 2031. As of the early tender date of February 24, 2026, the company received valid tenders of US$101,584,000 for the 2027 notes and US$95,360,000 for the 2031 notes.",
+  "business": "Operates ports and special economic zones.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "4.0% Notes Tendered",
+    "value": "US$101,584,000",
+    "period": "As of Feb 24, 2026"
+   },
+   {
+    "metric": "3.10% Notes Tendered",
+    "value": "US$95,360,000",
+    "period": "As of Feb 24, 2026"
+   },
+   {
+    "metric": "4.0% Notes Maximum Acceptance Amount",
+    "value": "US$345,137,000",
+    "period": "Q3 FY26"
+   },
+   {
+    "metric": "3.10% Notes Maximum Acceptance Amount",
+    "value": "US$150,000,000",
+    "period": "Q3 FY26"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Debt Tender Offer"
+  ]
+ }
+}

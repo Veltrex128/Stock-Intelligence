@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24045_ADANIPORTS_2023_2024_28052024213002.zip",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24045_ADANIPORTS_2023_2024_28052024213002.zip",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited reported robust consolidated financial performance for FY24, driven by a 28% increase in operating revenue to ₹26,711 Cr and significant growth across its domestic ports and logistics businesses. The company achieved a 24% growth in EBITDA to ₹15,864 Cr and a 50% growth in PAT to ₹8,104 Cr, alongside a 24% increase in overall cargo volumes to 420 MMT.",
+  "business": "The company operates ports, handling dry cargo, containers, and liquid & gas (including crude), and provides logistics services including rail transport, bulk GPWIS, warehousing, MMLPs, and agri silos.",
+  "plants": "Ports in the portfolio include Mundra Port (handled 179.58 MMT, crossed 7.4 million TEUs), Tuna Port (9.73 MMT), Hazira Port (26.40 MMT), Dighi Port (0.55 MMT), Goa terminal (4.59 MMT), Karaikal Port (12.28 MMT), Ennore container terminal (12.95 MMT), Kattupalli Port (11.93 MMT), Krishnapatnam Port (59.21 MMT), Gangavaram Port (37.24 MMT), and Dhamra Port (42.81 MMT). Warehousing space increased to ~2.4 million sq. ft.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹26,710.56 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹20,851.91 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹15,864 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹8,103.99 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,390.85 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Ports Business",
+    "comment": "Maintained industry-leading EBITDA margin of 71%; revenue grew by 30%."
+   },
+   {
+    "name": "Logistics Business",
+    "comment": "Maintained industry-leading EBITDA margin of 26%; revenue grew by 19% to ₹2,079 crore."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Dhamra LNG Terminal (JV with TOTAL Energies) commenced commercial operations"
+  ],
+  "exits": [],
+  "capex": "₹7,416 crore",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "MSC",
+   "TOTAL Energies"
+  ],
+  "risks": [],
+  "themes": []
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "v": 3,
+ "key": "seq:106715044",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-29",
+ "url": "https://nsearchives.nseindia.in/corporate/rkbhagia_29072026124451_IntimationofPRandIP.pdf",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited (APSEZ) reported strong Q1 FY27 performance with consolidated revenue of ₹10,821 Cr and EBITDA of ₹1,6541 Cr, growing 19% YoY. Growth was driven by robust cargo volumes, higher realizations, and expansion across domestic and international ports.",
+  "business": "Operates ports, logistics, marine services, and port development & SEZ operations globally and domestically.",
+  "plants": "Operating ports and terminals including Mundra, Dahej, Hazira, Dighi, Tuna, Goa, Krishnapatnam, Kattupalli, Karaikal, Vizhinjam, Dhamra, Gangavaram, and Gopalpur.",
+  "numbers": [
+   {
+    "metric": "Q1 FY27 Revenue",
+    "value": "₹10,821 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 EBITDA",
+    "value": "₹6,541 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Q1 FY27 Profit After Tax",
+    "value": "₹3,650 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Domestic ports revenue Q1 FY27",
+    "value": "₹6,964 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "International ports revenue Q1 FY27",
+    "value": "₹1,747 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Logistics revenue Q1 FY27",
+    "value": "₹1,173 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Marine revenue Q1 FY27",
+    "value": "₹901 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Port development & SEZ revenue Q1 FY27",
+    "value": "₹36 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "FY27 Revenue Guidance",
+    "value": "₹43,000-45,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "FY27 EBITDA Guidance",
+    "value": "₹25,000-26,000 Cr",
+    "period": "FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic ports",
+    "comment": "Revenue grew 12% YoY driven by cargo volume growth (115.3 MMT in Q1 FY27), superior product mix and higher realization."
+   },
+   {
+    "name": "International ports",
+    "comment": "Revenue grew 80% YoY with cargo handled at 22.8 MMT; sharp jump in EBITDA driven by higher margin Australia and Colombo operations."
+   },
+   {
+    "name": "Logistics",
+    "comment": "Revenue stood at ₹1,173 Cr and EBITDA at ₹219 Cr."
+   },
+   {
+    "name": "Marine",
+    "comment": "Revenue grew 67% YoY to ₹901 Cr driven by vessel additions."
+   },
+   {
+    "name": "Port development & SEZ",
+    "comment": "Revenue declined 85% YoY to ₹36 Cr as land monetization is episodic by nature."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue",
+    "target": "₹43,000-45,000 Cr"
+   },
+   {
+    "item": "EBITDA",
+    "target": "₹25,000-26,000 Cr"
+   },
+   {
+    "item": "Net debt to EBITDA",
+    "target": "Up to 2.5x"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Direct beneficiary of India's GDP growth led by industrialization, infrastructure, energy, and agriculture, along with China+1 manufacturing capex and IMEC corridor development.",
+  "margins": "Consolidated EBITDA margin of 60% in Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Mediterranean Shipping Company (MSC) group’s terminal arm, Terminal Investment Limited (TiL)"
+  ],
+  "risks": [],
+  "themes": [
+   "Ports",
+   "Logistics",
+   "International Expansion",
+   "Energy Transition"
+  ]
+ }
+}

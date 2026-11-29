@@ -1,0 +1,105 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26467_ADANIPORTS_2024_2025_A_30052025204446.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26467_ADANIPORTS_2024_2025_A_30052025204446.pdf",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited (APSEZ) reported a robust performance in FY25, with consolidated revenue, EBITDA, and net profit increasing by 16%, 20%, and 37% respectively, surpassing guidance. The company achieved an unprecedented domestic market share of 27% and expanded its logistics, warehousing, and international port operations.",
+  "business": "Port operations, logistics, marine services, and special economic zone (SEZ) development.",
+  "plants": "Warehousing capacity increased to 3.1 million sq. ft.; Agri silo capacity stood at 1.2 MMT with construction underway to reach 4 MMT; MMLP count stands at 12. Fleet of 46 vessels operated by Adani Harbour Services Ltd. Rakes count increased to 132.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations (Consolidated)",
+    "value": "₹30,475.33 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations (Consolidated)",
+    "value": "₹26,710.56 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit for the Year (Consolidated)",
+    "value": "₹11,061.26 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit for the Year (Consolidated)",
+    "value": "₹8,103.99 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹7,910.69 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations (Standalone)",
+    "value": "₹6,806.66 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit for the Year (Standalone)",
+    "value": "₹2,457.15 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit for the Year (Standalone)",
+    "value": "₹1,738.35 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹19,025 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic Ports",
+    "comment": "Revenue of ₹22,740 crore and EBITDA of ₹16,503 crore; achieved 73% EBITDA margin."
+   },
+   {
+    "name": "International Ports",
+    "comment": "Revenue of ₹3,380 crore and EBITDA of ₹464 crore."
+   },
+   {
+    "name": "Marine",
+    "comment": "Revenue of ₹1,144 crore and EBITDA of ₹604 crore."
+   },
+   {
+    "name": "SEZ & Port Development",
+    "comment": "Revenue of ₹933 crore and EBITDA of ₹812 crore."
+   },
+   {
+    "name": "Logistics",
+    "comment": "Revenue of ₹2,881 crore and EBITDA of ₹642 crore; handled 0.64 Mn TEUs container volumes and 21.97 MMT bulk cargo."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Trucking Management Solution (TMS)",
+   "International Freight Network services",
+   "Strategic Command Centre in Ahmedabad"
+  ],
+  "exits": [],
+  "capex": "Order placed for 8 tugs with Cochin Shipyard for ₹450 crore under Make in India initiative.",
+  "orderBook": "",
+  "demand": "Major growth seen in container, POL, edible oil, and food grains.",
+  "margins": "Domestic ports EBITDA margin of 73%; consolidated operating profit margin of 61%; consolidated net profit margin of 36%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Sustainability risks evaluated via Sustainability Risk Matrix for suppliers covering ESG, HR, and techno-commercial criteria."
+  ],
+  "themes": [
+   "Make in India",
+   "Infrastructure Development",
+   "Logistics Expansion"
+  ]
+ }
+}

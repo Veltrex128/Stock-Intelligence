@@ -1,0 +1,116 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29300_ADANIPORTS_2025_2026_A_28945093_29052026225149.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29300_ADANIPORTS_2025_2026_A_28945093_29052026225149.pdf",
+ "note": {
+  "summary": "Adani Ports and Special Economic Zone Limited reported consolidated revenue from operations of ₹38,735.77 crore for FY26, alongside an EBITDA of ₹22,851 crore and a Profit after tax of ₹12,782.03 crore. The company demonstrated strong performance across domestic and international ports, marine services, and logistics segments, while outlining ambitious long-term growth targets for 2031.",
+  "business": "Port development, operations, SEZ, marine services, and logistics operations.",
+  "plants": "Mundra and various non-Mundra ports; total volume handled 500.8 MMT in FY26.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹38,735.77 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹30,475.33 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹22,851 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹19,025 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹12,782.03 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹11,061.26 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹15,320 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹8,049 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Domestic ports",
+    "comment": "Major revenue and EBITDA contributor, including Mundra and non-Mundra ports"
+   },
+   {
+    "name": "International ports",
+    "comment": "Ports outside India handled cargo volumes and contributed to consolidated revenue and EBITDA"
+   },
+   {
+    "name": "Marine services",
+    "comment": "Provided marine-related services with significant revenue and EBITDA contributions"
+   },
+   {
+    "name": "Logistics",
+    "comment": "Includes rail container volume, GPWIS, trucking, and other logistics services"
+   },
+   {
+    "name": "Port development & SEZ",
+    "comment": "Special Economic Zone and port development activities"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue for FY27",
+    "target": "₹43,000-45,000 crore (11-16% increase)"
+   },
+   {
+    "item": "EBITDA for FY27",
+    "target": "₹25,000-26,000 crore (9-14% increase)"
+   },
+   {
+    "item": "Revenue by 2031",
+    "target": "Exceed ₹90,000 crore"
+   },
+   {
+    "item": "EBITDA by 2031",
+    "target": "Exceed ₹50,000 crore"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹15,320 Cr for FY26",
+  "orderBook": "",
+  "demand": "Underpinned by structural demand drivers and evolving trade and logistics dynamics",
+  "margins": "Operating margin 59% in FY26, Net profit margin 33% in FY26",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Human rights risks across supply base and labour practices",
+   "Foreign exchange and derivative risks",
+   "Financing and interest rate risks"
+  ],
+  "themes": [
+   "Growth trajectory",
+   "Operational efficiencies",
+   "Margin enhancement",
+   "Low-friction organisation"
+  ]
+ }
+}

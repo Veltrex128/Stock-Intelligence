@@ -690,6 +690,43 @@
   "file": "ADANIGREEN"
  },
  {
+  "symbol": "ADANIPORTS",
+  "industry": "Services",
+  "name": "Adani Ports and Special Economic Zone Limited",
+  "oneLiner": "Operates and develops domestic and international port terminals, logistics, marine services, and SEZ infrastructure.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Port Infrastructure Leader",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong Margin Profile",
+    "kind": "pos"
+   },
+   {
+    "t": "International Expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Guidance Upgrade",
+    "kind": "pos"
+   },
+   {
+    "t": "Foreign Exchange Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Financing & Debt Risks",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1795981464393,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ADANIPORTS"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

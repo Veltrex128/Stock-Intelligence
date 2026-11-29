@@ -312,5 +312,19 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:42:21+00:00"
+ },
+ "ADANIPORTS": {
+  "seen": {
+   "seq:106850786": "2026-11-06_transcript_8b1691ef.json",
+   "seq:106831809": "2026-10-28_presentation_ff83817e.json",
+   "seq:106721308": "2026-08-03_transcript_6794a810.json",
+   "seq:106715044": "2026-07-29_presentation_6989082d.json",
+   "seq:106544096": "2026-02-25_press_032f899f.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29300_ADANIPORTS_2025_2026_A_28945093_29052026225149.pdf": "2026-08-31_annual_684a769b.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_26467_ADANIPORTS_2024_2025_A_30052025204446.pdf": "2025-08-31_annual_016068b6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24045_ADANIPORTS_2023_2024_28052024213002.zip": "2024-08-31_annual_5db9dc6f.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:44:15+00:00"
  }
 }

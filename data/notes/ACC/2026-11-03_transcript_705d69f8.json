@@ -1,0 +1,172 @@
+{
+ "v": 3,
+ "key": "seq:106842208",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ACC_1_03112026172336_ACC_Transcript_03112026.pdf",
+ "note": {
+  "summary": "Ambuja Cements delivered a resilient Q2 FY27 performance, growing trade volume by 8.6% Y-o-Y and increasing its premium product share to 37%, despite elevated fuel and logistics costs. The company announced 14 major expansion projects to add approximately 30 million tons of cement and 10.3 million tons of clinker capacity. Management remains confident of achieving volume growth ahead of the industry in H2 FY27, supported by a strong balance sheet and debt-free status with cash and cash equivalents of ₹1,070 Cr.",
+  "business": "Manufacture and sale of cement, ready-mix concrete, and related construction materials.",
+  "plants": [
+   {
+    "name": "Dahej",
+    "capacity": "Commissioned in Q2 FY27"
+   },
+   {
+    "name": "Salai Banwa",
+    "capacity": "Commissioned in Q2 FY27"
+   },
+   {
+    "name": "Kalamboli",
+    "capacity": "Commissioned in Q2 FY27"
+   }
+  ],
+  "numbers": [
+   {
+    "metric": "Trade volume growth Y-o-Y",
+    "value": "8.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Trade share percentage",
+    "value": "74%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Premium product share of trade sales",
+    "value": "37%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Share of blended cement",
+    "value": "82%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cement sales volume",
+    "value": "16.5 million metric ton",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹9,197 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,271 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "14%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA per metric ton",
+    "value": "₹770",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹236 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net worth",
+    "value": "₹72,238 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash and cash equivalents",
+    "value": "₹1,070 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Ready-mix concrete quarterly volume",
+    "value": "1.07 million cubic meters",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capacity utilization exit target",
+    "value": "75%",
+    "period": "FY27 end"
+   },
+   {
+    "metric": "Capacity utilization",
+    "value": "61%-62%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capex guidance for the year",
+    "value": "₹6,000 Cr to ₹7,000 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Capex guidance for subsequent years",
+    "value": "₹7,000 Cr to ₹7,500 Cr",
+    "period": "FY28 and FY29"
+   },
+   {
+    "metric": "Fly ash revenue",
+    "value": "₹25 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "North",
+    "comment": "Led on EBITDA and total volume growth Y-o-Y; trade volumes increased 13% Y-o-Y."
+   },
+   {
+    "name": "Central",
+    "comment": "Delivered second highest regional EBITDA alongside 9% growth in trade volumes."
+   },
+   {
+    "name": "West",
+    "comment": "Recorded 14% trade volume growth and most resilient overall EBITDA performance."
+   },
+   {
+    "name": "East",
+    "comment": "Maintained trade volumes broadly in line with last year."
+   },
+   {
+    "name": "South",
+    "comment": "Grew trade volumes by 13% Y-o-Y and delivered strong sequential volume recovery."
+   },
+   {
+    "name": "Ready-Mix Concrete",
+    "comment": "Achieved quarterly volume of 1.07 million cubic meters, up 19% Y-o-Y with ~125 plants."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Industry demand",
+    "target": "6% to 7% for full fiscal year FY27"
+   },
+   {
+    "item": "Volume growth",
+    "target": "Ahead of the industry in H2 FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹6,000 Cr to ₹7,000 Cr for FY27; ₹7,000 Cr to ₹7,500 Cr per year for FY28 and FY29; 14 expansion projects to add ~30 million tons of cement and 10.3 million tons of clinker capacity.",
+  "orderBook": "",
+  "demand": "Industry demand expected at around 6% to 7% for full fiscal year FY27; first half demand was around 8%.",
+  "margins": "EBITDA margin of almost 14% in Q2 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated fuel and logistics costs"
+  ],
+  "themes": [
+   "Expansion and Capex",
+   "Trade and Premium Mix",
+   "Corporate Restructuring and Merger"
+  ]
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "v": 3,
+ "key": "seq:106722829",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-03",
+ "url": "https://nsearchives.nseindia.in/corporate/ACC_1_03082026200652_ACC_Transcript_Revised.pdf",
+ "note": {
+  "summary": "ACC reported its Q1 FY27 results, emphasizing profitable growth through an increased share of trade sales, premiumization, and strict cost control. The company achieved a net operating cost reduction to ₹4,241 per metric ton and targets an 8% volume growth for the financial year. Management is prioritizing high-value trade volumes over low-margin non-trade sales to drive EBITDA improvement and operational efficiency.",
+  "business": "Manufactures and sells construction materials, specifically cement (including blended and premium cement) and ready-mix concrete (RMC).",
+  "plants": [],
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹9,500 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Operating EBITDA",
+    "value": "₹1,589 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "16.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA per ton",
+    "value": "₹931",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹660 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net worth",
+    "value": "₹72,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Net operating cost",
+    "value": "₹4,241 PMT",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Clinker factor",
+    "value": "64%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Share of blended cement",
+    "value": "85%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "RMC EBITDA",
+    "value": "₹33 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capex",
+    "value": "₹6,500 Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Green power share",
+    "value": "34%",
+    "period": ""
+   },
+   {
+    "metric": "Green power target",
+    "value": "60%",
+    "period": "FY28"
+   },
+   {
+    "metric": "Green power capacity target",
+    "value": "1,122 megawatt",
+    "period": "FY28"
+   }
+  ],
+  "segments": [
+   {
+    "name": "North",
+    "comment": "Grew 2% in trade volumes Y-o-Y with sharper reduction in lower-margin non-trade volumes."
+   },
+   {
+    "name": "Central",
+    "comment": "Stronger market with higher proportion of premium cement, enabling higher EBITDA margins and improved blended cement share."
+   },
+   {
+    "name": "West",
+    "comment": "Well-balanced between trade and non-trade; key markets Mumbai and Gujarat are stronger on higher margins of non-trade volumes."
+   },
+   {
+    "name": "East",
+    "comment": "Sustained trade volumes and maintained healthy EBITDA margins."
+   },
+   {
+    "name": "South",
+    "comment": "Consciously reduced lower-margin volumes while increasing channel network and focusing on trade volumes."
+   },
+   {
+    "name": "Ready-Mix Concrete (RMC)",
+    "comment": "Reported an EBITDA of about ₹33 crores for the quarter."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Net operating cost",
+    "target": "₹4,250 per ton for the financial year"
+   },
+   {
+    "item": "Volume growth",
+    "target": "8% growth targeting for this financial year"
+   },
+   {
+    "item": "Green power share",
+    "target": "60% by FY28"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹6,500 Cr",
+  "orderBook": "",
+  "demand": "Long-term demand fundamentals remain compelling, supported by infrastructure development, urbanization, industrialization, logistics investments, and housing demand.",
+  "margins": "EBITDA margin improved by 331 basis points to 16.7%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Profitable growth",
+   "Structural cost leadership",
+   "Value over volume",
+   "Green energy transition"
+  ]
+ }
+}

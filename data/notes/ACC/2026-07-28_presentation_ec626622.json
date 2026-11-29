@@ -1,0 +1,90 @@
+{
+ "v": 3,
+ "key": "seq:106713534",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ACC_1_28072026144746_ACC_Investor_Presentation.pdf",
+ "note": {
+  "summary": "ACC, part of the Ambuja Cements and Adani portfolio, reported its Q1 FY27 performance with a consolidated revenue from operations of ₹9,500 Cr and an EBITDA of ₹1,589 Cr. The company continues to focus on cost optimization, achieving a cost reduction of ₹206 PMT sequentially, and expanding its cement capacity toward its FY27 targets.",
+  "business": "Manufacture and sale of cement and construction materials",
+  "plants": "Cement capacity stood at 109 MTPA as on 30th June 2026, expected to increase to 119 MTPA by FY27. Trial production commenced at Dahej (1.2 MTPA), Salai Banwa (2.4 MTPA), Bathinda (1.2 MTPA), and Jodhpur (2 MTPA). Kalamboli (1 MTPA) and Warisaliganj (2.4 MTPA) trials in Q2; Maratha clinker line (4 MTPA) to be commissioned in 2027. Ametha plant recognized with the British Safety Council International Safety Award 2026.",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue from Operations",
+    "value": "₹9,500 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Consolidated Operating EBITDA",
+    "value": "₹1,589 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin",
+    "value": "16.7%",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Sales Volume",
+    "value": "17.1 MnT",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "EBITDA PMT",
+    "value": "₹931/Ton",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹6,328 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹935 Cr",
+    "period": "Q1FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹504 Cr",
+    "period": "Q1FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Cement Capacity",
+    "target": "119 MTPA by FY27"
+   },
+   {
+    "item": "Cost PMT",
+    "target": "₹4,250 PMT for FY27 E"
+   },
+   {
+    "item": "Cost PMT",
+    "target": "₹4,000 PMT for FY28 E"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated EBITDA margin at 16.7% in Q1FY27",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Headwinds from West Asia conflict"
+  ],
+  "themes": [
+   "Cost Reduction",
+   "Digitalisation",
+   "Market Leadership",
+   "Balance Sheet Strength",
+   "ESG"
+  ]
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26474_ACC_2024_2025_A_31052025181613.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26474_ACC_2024_2025_A_31052025181613.pdf",
+ "note": {
+  "summary": "ACC Limited is a prominent construction materials company in India, specializing in cement and ready-mixed concrete (RMX). For FY 2024-25, the company reported a consolidated revenue from operations of ₹21,762 Cr and a Profit After Tax of ₹2,402 Cr.",
+  "business": "Manufacture and sale of cement, ready-mixed concrete (RMX), and related construction materials and value-added solutions.",
+  "plants": "Plants include Gagal Plant (Bilaspur District, Himachal Pradesh), Jamul Plant (Durg District, Chhattisgarh), Tikaria Plant (Amethi District, Uttar Pradesh), Kymore Plant (Katni District, Madhya Pradesh), Lakheri Plant (Bundi District, Rajasthan), Chanda Plant (Chandrapur and mines in Yavatmal District, Maharashtra), Bargarh Plant (Bargarh District, Odisha), Chaibasa Plant (West Singhbhum District, Jharkhand), Sindri Plant (Dhanbad District, Jharkhand), Damodhar Plant (Purulia District, West Bengal), Kudithini Plant (Bellary District, Karnataka), Thondebhavi Plant (Chikkaballapur District, Karnataka), Wadi Plant (Kalburgi District, Karnataka), and Madukkarai Plant (Coimbatore District, Tamil Nadu). Capacity not specifically detailed in totals.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹21,762 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹19,959 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,134 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,555 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,402 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,335 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Achieved highest ever sales volume of 42.2 million tonnes (production volume 29.5 MMT)."
+   },
+   {
+    "name": "Ready-Mixed Concrete (RMX)",
+    "comment": "Generated revenue of ₹1,380 Cr with sales volume of 28.6 lakhs m3 in FY 2024-25."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "ACC ECOMaxX",
+   "ACC Coolcrete",
+   "ACC Bagcrete"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "Consolidated operating EBITDA margin at 14.1% (RMX EBITDA margin at 14.4%)",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Cost Efficiency",
+   "ESG",
+   "Strategic Market Expansion",
+   "Water Conservation"
+  ]
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "symbol": "ACC",
+ "industry": "Construction Materials",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795979771610,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_03112026172336_ACC_Transcript_03112026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-29",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_29102026145142_ACC_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29311_ACC_2025_2026_A_13715005_30052026180728.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_03082026200652_ACC_Transcript_Revised.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_28072026144746_ACC_Investor_Presentation.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY26",
+   "filed": "2025-11-14",
+   "url": "https://nsearchives.nseindia.in/corporate/ACC_1_14112025084932_Cover_Letter.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_26474_ACC_2024_2025_A_31052025181613.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24051_ACC_2023_2024_29052024174559.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ACC",
+  "name": "ACC Limited",
+  "sector": "Materials · Construction Materials",
+  "oneLiner": "Manufactures and sells cement, ready-mix concrete, and related construction materials as part of the Adani portfolio.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Consolidated Revenue",
+    "value": "₹9,197 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Operating EBITDA",
+    "value": "₹1,271 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Cement Sales Volume",
+    "value": "16.5 MnT",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Premium Product Share",
+    "value": "37%",
+    "sub": "of trade sales, Q2 FY27"
+   },
+   {
+    "label": "Trade Volume Growth",
+    "value": "8.6%",
+    "sub": "Y-o-Y, Q2 FY27"
+   },
+   {
+    "label": "Cash and Cash Equivalents",
+    "value": "₹1,070 Cr",
+    "sub": "As of Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "ACC Limited is a premier Indian construction materials company engaged in the manufacturing and sale of cement, ready-mix concrete (RMX), and value-added solutions. The company operates nationwide through an extensive network of manufacturing plants, grinding units, and ~125 RMX plants. Backed by the Adani portfolio, ACC focuses on structural cost leadership, green energy transition, and value-driven trade volumes.",
+   "howMoney": "Revenues are generated primarily through the volume-based sale of blended and premium cement, clinker, ready-mix concrete, and waste management services via Geoclean.",
+   "customers": "Individual home builders, real estate developers, infrastructure contractors, and industrial clients across India.",
+   "moat": "Extensive national manufacturing footprint, strong brand legacy, growing share of high-margin premium products, robust balance sheet with debt-free status, and expanding green power integration."
+  },
+  "segments": [
+   {
+    "name": "Cement",
+    "offerings": "Blended cement, premium cement, ordinary portland cement, and clinker including products like ACC ECOMaxX, ACC Coolcrete, and ACC Bagcrete",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Trade share stands at 74% and blended cement share at 82%."
+   },
+   {
+    "name": "Ready-Mix Concrete (RMX)",
+    "offerings": "Customized concrete solutions and ready-mix concrete through ~125 plants",
+    "sharePct": 0,
+    "trend": "up",
+    "note": "Achieved quarterly volume of 1.07 million cubic meters in Q2 FY27."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Mining limestone, sourcing fly ash, slag, coal, and petcoke",
+    "role": "in-house",
+    "players": "Captive mines in Yavatmal, limestone quarries"
+   },
+   {
+    "stage": "Clinker Production",
+    "what": "Processing raw materials into clinker at kilns like Ametha and Maratha",
+    "role": "in-house",
+    "players": "ACC manufacturing plants"
+   },
+   {
+    "stage": "Cement Grinding & Blending",
+    "what": "Grinding clinker with additives to produce blended and premium cement at plants like Dahej, Salai Banwa, and Kalamboli",
+    "role": "in-house",
+    "players": "ACC grinding and integrated units"
+   },
+   {
+    "stage": "Ready-Mix Concrete Processing",
+    "what": "Batching and mixing concrete solutions for construction and infrastructure",
+    "role": "in-house",
+    "players": "ACC RMX plants (~125 locations)"
+   },
+   {
+    "stage": "Logistics & Distribution",
+    "what": "Transporting cement and concrete via road and rail networks to distributors and sites",
+    "role": "partner",
+    "players": "Third-party logistics providers and transport partners"
+   },
+   {
+    "stage": "Sales & End Customer Delivery",
+    "what": "Selling through trade and non-trade channels to individual home builders and contractors",
+    "role": "in-house",
+    "players": "ACC dealer and distributor network"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Coal and petcoke suppliers",
+    "Captive limestone mine operators"
+   ],
+   "customers": [
+    "Individual home builders",
+    "Real estate developers",
+    "Infrastructure contractors",
+    "Industrial clients"
+   ],
+   "competitors": [
+    {
+     "name": "UltraTech Cement",
+     "note": "Leading domestic cement manufacturer"
+    },
+    {
+     "name": "Ambuja Cements",
+     "note": "Group company / peer in Adani portfolio"
+    },
+    {
+     "name": "Shree Cement",
+     "note": "Major pan-India cement producer"
+    },
+    {
+     "name": "Dalmia Bharat",
+     "note": "Key regional and national player"
+    }
+   ],
+   "partners": [
+    "Logistics and freight providers",
+    "Geoclean waste management partners"
+   ],
+   "regulators": [
+    "Ministry of Environment, Forest and Climate Change",
+    "Bureau of Indian Standards (BIS)",
+    "Competition Commission of India (CCI)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Expansion and Capex",
+    "kind": "pos"
+   },
+   {
+    "t": "Trade and Premium Mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Reduction Journey",
+    "kind": "pos"
+   },
+   {
+    "t": "Green Energy Transition",
+    "kind": "pos"
+   },
+   {
+    "t": "Elevated Fuel Costs",
+    "kind": "neg"
+   },
+   {
+    "t": "Logistics Cost Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Balance Sheet Strength",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY23",
+    "highlights": [],
+    "revenue": 22210.0,
+    "ebitda": null,
+    "pat": 869.9,
+    "ebitdaMargin": null
+   },
+   {
+    "fy": "FY24",
+    "revenue": 21920.0,
+    "ebitda": 3061.0,
+    "pat": 2335.0,
+    "ebitdaMargin": 14.0,
+    "highlights": [
+     "Successful integration of Asian Concretes and Cements",
+     "Commissioned Ametha cement plant",
+     "Driven by cost rationalisation and lower power and fuel costs"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 25962.0,
+    "ebitda": 2950.2,
+    "pat": 2402.0,
+    "ebitdaMargin": 11.4,
+    "highlights": [
+     "Achieved highest ever sales volume of 42.2 million tonnes",
+     "RMX revenue reached ₹1,380 Cr",
+     "Maintained solid operating performance"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Chasing aggregate volumes indiscriminately",
+    "to": "Prioritizing value-added trade volumes and premiumization",
+    "why": "To drive higher EBITDA improvements, structural cost efficiencies, and protect margins against cost volatility."
+   },
+   {
+    "from": "Conventional power sourcing",
+    "to": "Rapid transition toward green energy (target 60% by FY28)",
+    "why": "To structurally lower power and fuel costs and meet ESG/net-zero targets."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "Ametha Cement Plant",
+    "detail": "Commercial production of clinker and cement at Ametha, Madhya Pradesh."
+   },
+   {
+    "fy": "FY25",
+    "item": "ACC ECOMaxX, ACC Coolcrete, ACC Bagcrete",
+    "detail": "Specialized construction materials and value-added concrete solutions."
+   },
+   {
+    "fy": "FY26",
+    "item": "TNFD-aligned formal disclosures",
+    "detail": "First in Indian cement industry to adopt Taskforce on Nature-related Financial Disclosures recommendations."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "",
+    "item": "",
+    "detail": ""
+   }
+  ],
+  "winners": [
+   {
+    "item": "Trade and Premium Cement Mix",
+    "why": "Trade share at 74% and premium product share at 37% of trade sales in Q2 FY27, driving stable realizations."
+   },
+   {
+    "item": "Ready-Mix Concrete (RMX) Segment",
+    "why": "Consistent volume and EBITDA expansion (RMX EBITDA reached ₹300 Cr in FY26, ~125 plants active by Q2 FY27)."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-Trade Cement Volumes",
+    "why": "Consciously scaled back in various regions (like North and South) to prioritize higher-margin trade volumes."
+   },
+   {
+    "item": "Operating Margins under Cost Pressures",
+    "why": "Hit by elevated fuel, petcoke, coal, and logistics costs in Q2 FY27."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Expansion and Capex",
+    "said": "14 major expansion projects underway to add ~30 million tons of cement and 10.3 million tons of clinker capacity.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Cost Reduction Journey",
+    "said": "Net operating cost targeted at ₹4,250 per ton for FY27 and ₹4,000 per ton by FY28.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Green Power Transition",
+    "said": "Green power share target set at 60% with 1,122 MW capacity by FY28.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Digitalisation",
+    "said": "Leveraging digital initiatives to optimize plant operations and supply chain.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Industry demand",
+    "target": "6% to 7% for full fiscal year FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Volume growth",
+    "target": "Ahead of the industry in H2 FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Net operating cost",
+    "target": "₹4,250 per ton for the financial year FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "Green power share",
+    "target": "60% by FY28",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹6,000 Cr to ₹7,000 Cr for FY27; ₹7,000 Cr to ₹7,500 Cr per year for FY28 and FY29.",
+   "balanceSheet": "Strong balance sheet, debt-free status with cash and cash equivalents of ₹1,070 Cr and net worth of ₹72,238 Cr in Q2 FY27.",
+   "dividends": "",
+   "mna": "Integration of Asian Concretes and Cements; expanding footprint via organic and inorganic routes under Adani Cement."
+  },
+  "watch": [
+   {
+    "metric": "Capacity Utilization",
+    "why": "Exit target of 75% by FY27 end against current 61%-62% levels."
+   },
+   {
+    "metric": "Net Operating Cost per Ton",
+    "why": "Critical to hit the ₹4,250 PMT target in FY27 and ₹4,000 PMT in FY28 to offset fuel and logistics inflation."
+   },
+   {
+    "metric": "Green Power Share",
+    "why": "Tracking progress toward the 60% green power target by FY28."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Elevated fuel, petcoke, coal, and logistics costs",
+    "sev": "high"
+   },
+   {
+    "risk": "Headwinds from geopolitical conflicts (e.g., West Asia) impacting energy prices",
+    "sev": "med"
+   },
+   {
+    "risk": "Climate change physical risks and tightening environmental regulations",
+    "sev": "med"
+   }
+  ],
+  "bull": "Aggressive capacity expansion to 113.5+ MTPA backed by a debt-free balance sheet, strong focus on premiumization (37% share), and structural cost reduction through green energy transition can drive significant operating leverage as industry demand picks up.",
+  "bear": "Persistent spikes in fuel and logistics costs could compress EBITDA margins further, while intense competitive intensity may limit pricing power during capacity ramp-ups.",
+  "basis": "This report was built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

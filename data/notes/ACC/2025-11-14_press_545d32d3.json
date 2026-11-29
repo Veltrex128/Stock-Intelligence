@@ -1,0 +1,50 @@
+{
+ "v": 3,
+ "key": "seq:106443389",
+ "kind": "press",
+ "q": "Q2 FY26",
+ "filed": "2025-11-14",
+ "url": "https://nsearchives.nseindia.in/corporate/ACC_1_14112025084932_Cover_Letter.pdf",
+ "note": {
+  "summary": "ACC Limited announced that Adani Cement has become the first in the Indian cement industry to adopt Taskforce on Nature-related Financial Disclosures (TNFD) recommendations. TNFD-aligned formal disclosures will commence from FY26.",
+  "business": "Construction materials and cement manufacturing, offered through brands like Ambuja Cements and ACC as part of Adani Cement.",
+  "plants": "Adani Cement has ~107 MTPA of installed capacity across its subsidiaries including ACC Limited, Sanghi Industries Limited, and Orient Cement Limited.",
+  "numbers": [],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "AFR use by FY28",
+    "target": "30%"
+   },
+   {
+    "item": "Green power share by FY28",
+    "target": "60%"
+   }
+  ],
+  "launches": [
+   "TNFD-aligned formal disclosures commencing from FY26"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Changes in market conditions",
+   "Economic developments",
+   "Regulatory requirements",
+   "Industry dynamics",
+   "Unforeseen circumstances"
+  ],
+  "themes": [
+   "ESG",
+   "TNFD Adoption",
+   "Sustainability",
+   "Net Zero"
+  ]
+ }
+}

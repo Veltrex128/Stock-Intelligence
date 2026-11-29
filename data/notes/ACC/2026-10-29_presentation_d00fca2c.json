@@ -1,0 +1,102 @@
+{
+ "v": 3,
+ "key": "seq:106834173",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/ACC_1_29102026145142_ACC_Investor_Presentation.pdf",
+ "note": {
+  "summary": "Ambuja Cements reported its Q2 FY27 performance with a consolidated revenue of ₹9,197 Cr and an EBITDA of ₹1,271 Cr, reflecting margin pressures from elevated fuel and logistics costs. Cement capacity reached 113.5 MTPA following recent greenfield and brownfield expansions, supported by ongoing cost-reduction and digitalization initiatives.",
+  "business": "Manufacture and supply of cement and construction materials with a national footprint in India.",
+  "plants": "Current cement capacity is 113.5 MTPA; recent commissioning in Q2 includes Dahej (1.2 MTPA), Salai Banwa (2.4 MTPA), and Kalamboli (1.0 MTPA); H2 FY27 ramp-ups include Bathinda (1.2 MTPA) and Jodhpur Penna (2.0 MTPA); expected H2 commissioning includes Warisaliganj (2.4 MTPA).",
+  "numbers": [
+   {
+    "metric": "Consolidated Revenue from Operations",
+    "value": "₹9,197 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA",
+    "value": "₹1,271 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA Margin",
+    "value": "13.8%",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Consolidated Reported PAT",
+    "value": "₹236 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Consolidated Normalised PAT",
+    "value": "₹300 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Cement Volume",
+    "value": "16.5 MnT",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Standalone Revenue from Operations",
+    "value": "₹6,121 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Standalone EBITDA",
+    "value": "₹746 Cr",
+    "period": "Q2FY27"
+   },
+   {
+    "metric": "Standalone Reported PAT",
+    "value": "₹114 Cr",
+    "period": "Q2FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Trade share at 74%, blended cement at 82%, and premium cement at 37% of trade sales."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Cost target (per tonne)",
+    "target": "₹4,250 by FY27"
+   },
+   {
+    "item": "Cost target (per tonne)",
+    "target": "₹4,000 by FY28"
+   },
+   {
+    "item": "Premium cement sale",
+    "target": "40% of trade sale"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Volumes are expected to grow ahead of the industry in H2 FY27.",
+  "margins": "EBITDA margin stood at 13.8% in Q2 FY27, constrained by elevated fuel and logistics costs.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Elevated fuel and logistics costs",
+   "Higher petcoke and coal prices",
+   "Constrained coal availability",
+   "Increased diesel and packaging costs"
+  ],
+  "themes": [
+   "Cost Reduction Journey",
+   "Digitalisation",
+   "Market Leadership",
+   "Balance Sheet Strength"
+  ]
+ }
+}

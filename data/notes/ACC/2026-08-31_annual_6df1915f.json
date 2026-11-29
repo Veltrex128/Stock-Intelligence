@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29311_ACC_2025_2026_A_13715005_30052026180728.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29311_ACC_2025_2026_A_13715005_30052026180728.pdf",
+ "note": {
+  "summary": "ACC Limited provides construction materials including cement and ready-mix concrete (RMX). The company reported consolidated revenue from operations of ₹25,962 Cr for FY25-26, compared to ₹21,920 Cr for FY24-25. Key strategic initiatives include cost efficiencies, such as a 1% year-on-year reduction in raw material costs per tonne of cement.",
+  "business": "Manufacture and sale of construction materials, specifically cement and ready-mix concrete (RMX)",
+  "plants": "Ametha and Kymore plants mentioned",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹25,962 Cr",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Revenue from operations (Consolidated)",
+    "value": "₹21,920 Cr",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Operating EBITDA (Consolidated)",
+    "value": "₹2,950.2 Cr",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Operating EBITDA (Consolidated)",
+    "value": "₹3,061 Cr",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "Revenue from Operations (RMX Business)",
+    "value": "₹1,936 Cr",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Revenue from Operations (RMX Business)",
+    "value": "₹1,382 Cr",
+    "period": "FY 2024-25"
+   },
+   {
+    "metric": "EBITDA (RMX Business)",
+    "value": "₹300 Cr",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "EBITDA (RMX Business)",
+    "value": "₹188 Cr",
+    "period": "FY 2024-25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Cement sales volume reached 43.9 MMT in FY 2025-26 compared to 39.0 MMT in FY 2024-25."
+   },
+   {
+    "name": "RMX (Ready-Mix Concrete)",
+    "comment": "RMX sales volume reached 38.5 lakh m3 in FY 2025-26 compared to 28.6 lakh m3 in FY 2024-25."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": []
+ }
+}

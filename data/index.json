@@ -78,6 +78,47 @@
   "file": "ABB"
  },
  {
+  "symbol": "ACC",
+  "industry": "Construction Materials",
+  "name": "ACC Limited",
+  "oneLiner": "Manufactures and sells cement, ready-mix concrete, and related construction materials as part of the Adani portfolio.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Expansion and Capex",
+    "kind": "pos"
+   },
+   {
+    "t": "Trade and Premium Mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Reduction Journey",
+    "kind": "pos"
+   },
+   {
+    "t": "Green Energy Transition",
+    "kind": "pos"
+   },
+   {
+    "t": "Elevated Fuel Costs",
+    "kind": "neg"
+   },
+   {
+    "t": "Logistics Cost Pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Balance Sheet Strength",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795979771610,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ACC"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24051_ACC_2023_2024_29052024174559.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24051_ACC_2023_2024_29052024174559.pdf",
+ "note": {
+  "summary": "ACC Limited is a prominent Indian construction materials company engaged in the manufacturing of cement and ready-mixed concrete. During FY24, the company successfully integrated Asian Concretes and Cements, commissioned its Ametha cement plant, and achieved strong financial performance driven by cost rationalisation and lower power and fuel costs.",
+  "business": "Manufacture and sale of cement, clinker, and ready-mixed concrete (RMX), along with waste management services through its arm Geoclean.",
+  "plants": "Ametha Cement Plant (Madhya Pradesh) with 3.3 MTPA clinker and 1 MTPA cement capacity; Asian Concretes and Cements Pvt Ltd plants with 2.8 MTPA cement capacity; upcoming brownfield cement grinding unit at Sindri, Jharkhand (1.6 MTPA); greenfield cement grinding unit at Salai Banwa, Uttar Pradesh (2.4 MTPA); total captive power plant capacity of 315 MW.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹19,952.23 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹22,209.97 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹3,555 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹2,124.24 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹869.91 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Cement",
+    "comment": "Core segment involving production and sale of clinker and various types of cement."
+   },
+   {
+    "name": "Ready-Mixed Concrete (RMX)",
+    "comment": "Provides customized concrete solutions, generating ₹1,289 Cr in revenue for FY24."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Commercial production of clinker and cement at Ametha Cement Plant, Madhya Pradesh"
+  ],
+  "exits": [],
+  "capex": "Targeted capacity expansions via new plants, debottlenecking, brownfield expansion at Sindri (1.6 MTPA), and greenfield expansion at Salai Banwa (2.4 MTPA).",
+  "orderBook": "",
+  "demand": "Cement demand projected to grow at a CAGR of 8-9% driven by housing, real estate sector (estimated at 13.8% of GDP by FY 2033-34), and infrastructure.",
+  "margins": "Operating EBITDA margin of 15.3% (and overall reported EBITDA margin of 17.4%) for FY24.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Climate change physical risks including flooding, temperature rise, and water stress",
+   "Emerging and potential regulatory risks",
+   "Market risks including interest rate, currency, and commodity price risks"
+  ],
+  "themes": [
+   "Cost rationalisation",
+   "Capacity expansion",
+   "Green power consumption",
+   "Waste co-processing via Geoclean"
+  ]
+ }
+}

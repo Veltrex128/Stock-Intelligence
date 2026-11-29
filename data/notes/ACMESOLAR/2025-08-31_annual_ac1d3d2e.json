@@ -1,0 +1,76 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29174_ACMESOLAR_2024_2025_U_18047587_28102025195122.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29174_ACMESOLAR_2024_2025_U_18047587_28102025195122.pdf",
+ "note": {
+  "summary": "ACME Solar Holdings reported total revenue of ₹1,575.24 Cr (₹14,051.31 Cr from operations) in FY25, a 32.3% increase over FY24 when adjusted for asset divestment. The company operates a pan-India renewable portfolio with 2,540 MW operational capacity as of March 31, 2025, and maintains a strong focus on capital management, debt refinancing, and advanced tech integration like SCADA and robotic cleaning.",
+  "business": "Renewable energy power generation focusing on solar and other renewable energy sources across India.",
+  "plants": "Pan-India presence across 11 states with 44 projects (operational + under construction). Total operational capacity of 2,540 MW as of 31st March 2025 (plus 350 MW commissioned post-March 31, 2025, reaching 2,890 MW). Includes Rajasthan (1,950 MW across 8 projects, representing >75% of operational portfolio), Andhra Pradesh (160 MW, 5 projects), Telangana (230 MW, 6 projects), Uttar Pradesh (30 MW, 1 project), Bihar (25 MW, 2 projects), Madhya Pradesh (25 MW, 1 project), Odisha (25 MW, 1 project), Chhattisgarh (30 MW, 1 project), Punjab (30 MW, 1 project), Gujarat (15 MW, 1 project), and Karnataka (20 MW, 1 project).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,405.13 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,319.25 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,405.54 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,236.17 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹250.82 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹697.78 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Power Generation - Renewable Energy",
+    "comment": "Generation and supply of electricity through solar and other renewable energy assets."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Operational Net Debt/Run-rate EBITDA ceiling cap",
+    "target": "5.5x"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Driven by emerging factors such as Electric Vehicles (EVs), data centres, and heat pumps, alongside rapid economic expansion in India.",
+  "margins": "Operating profit margin of 89.2% in FY25 (84.3% in FY24); Net profit margin of 15.9% in FY25 (47.6% in FY24, which was high due to asset divestment considerations).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Interest rate volatility",
+   "Delay in recoveries from state discoms (e.g., Andhra Pradesh discom dues)"
+  ],
+  "themes": [
+   "Renewable Energy",
+   "IPO Fund Raise and Debt Refinancing",
+   "Digitalisation and Automation (SCADA, Robotic Cleaning)"
+  ]
+ }
+}

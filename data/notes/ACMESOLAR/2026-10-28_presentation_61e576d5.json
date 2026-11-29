@@ -1,0 +1,156 @@
+{
+ "v": 3,
+ "key": "seq:106833223",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ACMECS_28102026212157_IntimationInvstPresnt.pdf",
+ "note": {
+  "summary": "ACME Solar Holdings reported strong financial and operational performance for Q2 FY27, driven by BESS and RE capacity additions, with total revenue reaching ₹1,007 Cr and PAT increasing to ₹269 Cr. The company achieved key milestones including signing 430 MW of FDRE PPAs, commissioning ~2.1 GWh of BESS during the quarter, and upgrading its CRISIL rating to AA-/Positive.",
+  "business": "Renewable energy power generation and Battery Energy Storage Systems (BESS) operations.",
+  "plants": "Rajasthan-based operational assets with 2,281 MW AC capacity; wind operational assets with 150 MW contracted capacity.",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 Total Revenue",
+    "value": "₹1,007 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Total Revenue",
+    "value": "₹601 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Total Revenue",
+    "value": "₹1,961 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Total Revenue",
+    "value": "₹1,185 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 EBITDA",
+    "value": "₹874 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 EBITDA",
+    "value": "₹534 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 EBITDA",
+    "value": "₹1,704 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 EBITDA",
+    "value": "₹1,065 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 PAT",
+    "value": "₹269 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 PAT",
+    "value": "₹115 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 PAT",
+    "value": "₹504 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 PAT",
+    "value": "₹246 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Q2 FY27 Cash PAT",
+    "value": "₹441 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY26 Cash PAT",
+    "value": "₹228 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "H1 FY27 Cash PAT",
+    "value": "₹831 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 FY26 Cash PAT",
+    "value": "₹482 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Asset Base",
+    "value": "₹28,462 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Debt",
+    "value": "₹15,945 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹8,361 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "TTM EBITDA",
+    "value": "₹2,904 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "RE Portfolio",
+    "comment": "EBITDA margin of 90.8% in Q2 FY27 and 89.6% in H1 FY27."
+   },
+   {
+    "name": "BESS",
+    "comment": "EBITDA margin of 78.3% (or 78%) in Q2 FY27 and 80.1% in H1 FY27."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 cumulative BESS commissioning",
+    "target": "12+ GWh"
+   },
+   {
+    "item": "2030 RE target",
+    "target": "15 GW generation capacity"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "4,310 MW of UC contracted PPA signed capacity entailing ~17 GWh BESS installations; PPAs signed for 7.3 GW representing 87% of total portfolio capacity.",
+  "demand": "",
+  "margins": "Blended EBITDA margin of 86.7% for Q2 FY27 and 86.9% for H1 FY27.",
+  "customers": [
+   "GUVNL",
+   "Central Offtakers",
+   "State & Other Offtakers"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Renewable Energy",
+   "BESS Integration",
+   "Capacity Expansion",
+   "Financial Growth"
+  ]
+ }
+}

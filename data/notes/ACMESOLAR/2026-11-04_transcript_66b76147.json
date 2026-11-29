@@ -1,0 +1,129 @@
+{
+ "v": 3,
+ "key": "seq:106845498",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-04",
+ "url": "https://nsearchives.nseindia.in/corporate/ACMECS_04112026191833_intimation04112026m.pdf",
+ "note": {
+  "summary": "ACME Solar reported a total revenue of ₹1,007 Cr, up 67.5% year-on-year, and an EBITDA of ₹874 Cr for Q2 FY27, driven by short-term peak power BESS operations and renewable capacity additions. Profit after tax rose 133.5% year-on-year to ₹269 Cr, with the company progressing strongly on commissioning, PPA signings, and short-term BESS contracting.",
+  "business": "Power generation and renewable energy company focusing on solar, BESS (Battery Energy Storage Systems), FDRE, and hybrid projects.",
+  "plants": "1.9 gigawatt of partially commissioned capacity through solar and BESS commissioning.",
+  "numbers": [
+   {
+    "metric": "Total revenue",
+    "value": "₹1,007 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹874 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Blended EBITDA margin",
+    "value": "86.7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Renewable generation EBITDA margin",
+    "value": "90.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "BESS operations EBITDA margin",
+    "value": "78.3%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Profit after tax (PAT)",
+    "value": "₹269 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT margin",
+    "value": "26.7%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Asset base",
+    "value": "₹28,462 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Short-term BESS contracted revenue",
+    "value": "₹1,600 Cr",
+    "period": "FY27 partial sale"
+   },
+   {
+    "metric": "Short-term BESS contracted revenue",
+    "value": "₹1,500 Cr",
+    "period": "FY28 partial sale"
+   },
+   {
+    "metric": "CUF",
+    "value": "27.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Power generation",
+    "value": "1,840 million units",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Capex spent",
+    "value": "₹6,500 Cr",
+    "period": "FY27 till date"
+   },
+   {
+    "metric": "Operational debt book",
+    "value": "₹15,000 Cr",
+    "period": ""
+   }
+  ],
+  "segments": [
+   {
+    "name": "Renewable Generation",
+    "comment": "Contributed 90.8% to the blended EBITDA margin."
+   },
+   {
+    "name": "BESS Operations",
+    "comment": "Contributed 78.3% to the blended EBITDA margin, driven by short-term peak power BESS operations."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Capacity commissioning target",
+    "target": "1.5 gigawatt"
+   },
+   {
+    "item": "H2 FY27 capex",
+    "target": "Similar or higher amount than H1 FY27 spend"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹6,500 crores spent already in FY27 till date (₹3,500 crores capitalized and ₹3,000 crores CWIP), with higher amounts expected in H2 FY27.",
+  "orderBook": "Overall PPA signed portfolio at 92% out of the total contracted portfolio of 8,370 megawatts.",
+  "demand": "Incremental demand coming from data centers, green ammonia, and multiple other demand areas, alongside state demand through the DEEP portal.",
+  "margins": "Blended EBITDA margin of 86.7% for Q2 FY27.",
+  "customers": [
+   "NTPC",
+   "SECI",
+   "State governments"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Transmission delays",
+   "Input price volatility (lithium carbonate, copper, and Chinese export taxes)"
+  ],
+  "themes": [
+   "BESS operations",
+   "Renewable capacity additions",
+   "PPA signing",
+   "Short-term peak power contracting"
+  ]
+ }
+}

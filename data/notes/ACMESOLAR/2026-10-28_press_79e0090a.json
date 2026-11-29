@@ -1,0 +1,164 @@
+{
+ "v": 3,
+ "key": "seq:106833219",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-28",
+ "url": "https://nsearchives.nseindia.in/corporate/ACMECS_28102026211656_IntimationPR.pdf",
+ "note": {
+  "summary": "ACME Solar Holdings Limited reported strong financial results for Q2 FY27, with total revenue of ₹1,007 Cr (up 67.5% YoY), EBITDA of ₹874 Cr (up 63.6% YoY), and PAT of ₹269 Cr (up 133.5% YoY). The growth was primarily driven by BESS and RE capacity additions, alongside a milestone in BESS commissioning reaching ~5.2 GWh.",
+  "business": "Leading integrated renewable energy player with a diversified contracted portfolio spanning Solar, BESS, FDRE, Hybrid and Wind solutions, featuring an in-house EPC and O&M division.",
+  "plants": "Operational capacity of ~3,123 MW and 5.24 GWh of BESS capacity; partial commissioning of ~1.9 GW projects enabled by commissioned BESS and solar.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹1,007 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Total Revenue",
+    "value": "₹601 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹874 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹534 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹269 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹115 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Cash PAT",
+    "value": "₹441 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Cash PAT",
+    "value": "₹228 Cr",
+    "period": "Q2 FY26"
+   },
+   {
+    "metric": "Total Revenue",
+    "value": "₹1,961 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Total Revenue",
+    "value": "₹1,185 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,704 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,065 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹504 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹246 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Cash PAT",
+    "value": "₹831 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Cash PAT",
+    "value": "₹482 Cr",
+    "period": "H1 FY26"
+   },
+   {
+    "metric": "Short-term BESS contracts revenue lock-in",
+    "value": "₹1,600+ Cr",
+    "period": "FY27"
+   },
+   {
+    "metric": "Short-term BESS contracts revenue lock-in",
+    "value": "₹1,500+ Cr",
+    "period": "FY28"
+   },
+   {
+    "metric": "Debt tied up",
+    "value": "₹9,100 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "FY27 cumulative BESS commissioning",
+    "target": "12+ GWh (upgraded from 10 GWh)"
+   },
+   {
+    "item": "2030 RE target",
+    "target": "15 GW generation capacity (upgraded from 10 GW)"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "Total UC contracted PPA signed capacity of 4,310 MW entailing ~17 GWh BESS installations; PPAs signed for 7.3 GW representing 87% of total portfolio capacity.",
+  "demand": "",
+  "margins": "EBITDA Margin: 86.7% for Q2 FY27 (88.8% for Q2 FY26), 86.9% for H1 FY27 (89.8% for H1 FY26). PAT Margin: 26.7% for Q2 FY27 (19.1% for Q2 FY26), 25.7% for H1 FY27 (20.7% for H1 FY26).",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "CATL",
+   "Hithium",
+   "Ganfeng Li Energy",
+   "Trina",
+   "CLOU"
+  ],
+  "partners": [
+   "JPMorgan Chase Bank",
+   "IIFCL",
+   "REC",
+   "PFC",
+   "IREDA"
+  ],
+  "risks": [
+   "Fluctuations in earnings",
+   "Competitive intensity",
+   "Pricing environment in the market",
+   "Economic conditions affecting demand and supply",
+   "Change in input costs",
+   "Ability to maintain and manage key supply chain sources",
+   "New or changed priorities of trade",
+   "Significant changes in political stability in India and globally",
+   "Government regulations and taxation",
+   "Climatic conditions",
+   "Natural calamity",
+   "Litigation"
+  ],
+  "themes": [
+   "Battery Energy Storage Systems (BESS)",
+   "Renewable Energy",
+   "Firm and Dispatchable Renewable Energy (FDRE)",
+   "Green Hydrogen/Molecules",
+   "Data Centers"
+  ]
+ }
+}

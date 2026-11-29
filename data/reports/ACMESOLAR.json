@@ -1,0 +1,339 @@
+{
+ "symbol": "ACMESOLAR",
+ "industry": "Power",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795979855455,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-04",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_04112026191833_intimation04112026m.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_28102026212157_IntimationInvstPresnt.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-28",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_28102026211656_IntimationPR.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31312_ACMESOLAR_2025_2026_A_11589161_03092026203353.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-04",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_04082026222646_Intimation04082026.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-30",
+   "url": "https://nsearchives.nseindia.in/corporate/ACMECS_30072026181027_intimation30072026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29174_ACMESOLAR_2024_2025_U_18047587_28102025195122.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "ACMESOLAR",
+  "name": "ACME Solar Holdings Limited",
+  "sector": "Utilities · Power",
+  "oneLiner": "A renewable energy power generation company focusing on solar, BESS, FDRE, and hybrid projects across India.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Total Revenue",
+    "value": "₹1,007 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹874 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹269 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Blended EBITDA Margin",
+    "value": "86.7%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Asset Base",
+    "value": "₹28,462 Cr",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "ACME Solar Holdings Limited generates and supplies electricity through a diversified portfolio of renewable energy assets including solar, wind, and Battery Energy Storage Systems (BESS). The company captures value through long-term Power Purchase Agreements (PPAs) with central and state off-takers as well as short-term peak power BESS operations. Backed by an in-house EPC and O&M division, it scales capacity across multiple Indian states while scaling high-margin storage solutions.",
+   "howMoney": "Revenues are earned through long-term and short-term electricity supply agreements, peak power BESS operations, and renewable power generation sold to utilities and corporate consumers.",
+   "customers": "NTPC, SECI, GUVNL, State governments, and various state distribution companies (discoms).",
+   "moat": "A large-scale diversified portfolio across 11 states with integrated in-house EPC and O&M capabilities, extensive BESS integration (~5.24 GWh capacity), and long-term locked-in contracts."
+  },
+  "segments": [
+   {
+    "name": "Renewable Generation",
+    "offerings": "Solar, wind, and hybrid power generation",
+    "sharePct": 90.8,
+    "trend": "up",
+    "note": "Contributed 90.8% to the blended EBITDA margin in Q2 FY27."
+   },
+   {
+    "name": "BESS Operations",
+    "offerings": "Battery Energy Storage Systems for peak power supply and energy storage",
+    "sharePct": 78.3,
+    "trend": "up",
+    "note": "Contributed 78.3% to blended EBITDA margin, driven by short-term peak power BESS operations."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Materials & Components",
+    "what": "Sourcing of battery cells, lithium carbonate, copper, and solar modules",
+    "role": "partner",
+    "players": "CATL, Hithium, Ganfeng Li Energy, Trina, CLOU"
+   },
+   {
+    "stage": "Engineering, Procurement & Construction (EPC)",
+    "what": "Design and construction of solar plants, wind farms, and BESS installations",
+    "role": "in-house",
+    "players": "ACME Solar in-house EPC division"
+   },
+   {
+    "stage": "Power Generation",
+    "what": "Generation of electricity from solar, wind, and hybrid assets",
+    "role": "in-house",
+    "players": "ACME Solar operational plants"
+   },
+   {
+    "stage": "Energy Storage & Management",
+    "what": "Peak power storage and dispatch using BESS facilities",
+    "role": "in-house",
+    "players": "ACME Suryodaya BESS facility"
+   },
+   {
+    "stage": "Transmission & Substation",
+    "what": "Evacuation of power through transmission lines and sub-stations",
+    "role": "partner",
+    "players": "State and Central transmission utilities"
+   },
+   {
+    "stage": "Power Distribution & Offtake",
+    "what": "Sale of electricity via long-term PPAs and short-term peak contracts",
+    "role": "partner",
+    "players": "NTPC, SECI, GUVNL, State Discoms"
+   },
+   {
+    "stage": "Operations & Maintenance (O&M)",
+    "what": "Plant maintenance, SCADA monitoring, and robotic cleaning",
+    "role": "in-house",
+    "players": "ACME Solar O&M division"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "CATL",
+    "Hithium",
+    "Ganfeng Li Energy",
+    "Trina",
+    "CLOU"
+   ],
+   "customers": [
+    "NTPC",
+    "SECI",
+    "GUVNL",
+    "Central Offtakers",
+    "State & Other Offtakers"
+   ],
+   "competitors": [],
+   "partners": [
+    "JPMorgan Chase Bank",
+    "IIFCL",
+    "REC",
+    "PFC",
+    "IREDA"
+   ],
+   "regulators": [
+    "SEBI",
+    "Central and State Electricity Regulatory Commissions"
+   ]
+  },
+  "tags": [
+   {
+    "t": "BESS Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Renewable Capacity Additions",
+    "kind": "pos"
+   },
+   {
+    "t": "Peak Power Contracting",
+    "kind": "pos"
+   },
+   {
+    "t": "Transmission Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Input Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Discom Dues Recovery",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 1319.2,
+    "ebitda": 1236.2,
+    "pat": 697.8,
+    "ebitdaMargin": 93.7,
+    "highlights": [
+     "High net profit margin of 47.6% driven by asset divestment considerations"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1405.1,
+    "ebitda": 1405.5,
+    "pat": 250.8,
+    "ebitdaMargin": 100.0,
+    "highlights": [
+     "Revenue from operations grew to ₹1,405.13 Cr",
+     "Operational capacity reached 2,540 MW across 11 states"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2023.4,
+    "ebitda": 2265.0,
+    "pat": 497.9,
+    "ebitdaMargin": 111.9,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹2,023.38 Cr",
+     "PAT increased to ₹497.89 Cr",
+     "Expanded into BESS and wind projects alongside solar"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Traditional solar power generation focus",
+    "to": "Diversified renewables incorporating BESS, FDRE, hybrid, and wind solutions",
+    "why": "To capture peak power demand and address grid intermittency while securing higher-margin short-term power contracts"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Battery Energy Storage Systems (BESS)",
+    "detail": "Integrated large-scale BESS installations alongside solar portfolio"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Renewable Generation Portfolio",
+    "why": "Consistently delivered high EBITDA margins around 88% to 91%"
+   },
+   {
+    "item": "Short-term BESS peak power operations",
+    "why": "Drove substantial revenue acceleration and strong profitability in FY27"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "State discom recoveries",
+    "why": "Historical payment delays from entities such as Andhra Pradesh discoms"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "BESS operations",
+    "said": "Scaling battery storage capacity to capture peak power demand and lucrative short-term contracts",
+    "status": "recurring"
+   },
+   {
+    "theme": "Transmission delays",
+    "said": "Timely availability of substations and transmission lines remains a key logistical watchpoint",
+    "status": "recurring"
+   },
+   {
+    "theme": "Data center and green ammonia demand",
+    "said": "Incremental power demand is accelerating from emerging sectors like data centers and green hydrogen/ammonia",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "FY27 cumulative BESS commissioning",
+    "target": "12+ GWh",
+    "delivery": "pending"
+   },
+   {
+    "item": "2030 RE target",
+    "target": "15 GW generation capacity",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "₹6,500 Cr spent in FY27 till date (H1 FY27), with full-year FY27 capex guidance expected between ₹15,000 Cr and ₹20,000 Cr.",
+   "balanceSheet": "Operational debt book at ₹15,000 Cr; net debt of ₹15,945 Cr with an asset base of ₹28,462 Cr as of Q2 FY27.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "BESS commissioning progress",
+    "why": "Critical driver of peak power revenues and high EBITDA margins"
+   },
+   {
+    "metric": "PPA signing conversion",
+    "why": "Ensures future revenue visibility for the under-construction pipeline"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Transmission and substation delays",
+    "sev": "high"
+   },
+   {
+    "risk": "Input price volatility (lithium carbonate, copper, and Chinese export taxes)",
+    "sev": "med"
+   },
+   {
+    "risk": "Delay in recoveries from state discoms",
+    "sev": "med"
+   }
+  ],
+  "bull": "Rapid scaling of high-margin BESS operations and firm dispatchable renewable energy (FDRE) positions ACME Solar to capture booming power demand from data centers and green hydrogen, supported by a strong order book and robust operating margins above 85%.",
+  "bear": "Heavy reliance on capital expenditure and debt funding, combined with supply chain vulnerabilities for battery components and potential transmission bottlenecks, could pressure cash flows if execution slows or discom payments stall.",
+  "basis": "Built by an AI model from 7 filings (transcript Q2 FY27, presentation Q2 FY27, press Q2 FY27, transcript Q1 FY27, presentation Q1 FY27, annual FY26, annual FY25).",
+  "confidence": "high"
+ }
+}

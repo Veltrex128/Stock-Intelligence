@@ -119,6 +119,43 @@
   "file": "ACC"
  },
  {
+  "symbol": "ACMESOLAR",
+  "industry": "Power",
+  "name": "ACME Solar Holdings Limited",
+  "oneLiner": "A renewable energy power generation company focusing on solar, BESS, FDRE, and hybrid projects across India.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "BESS Integration",
+    "kind": "pos"
+   },
+   {
+    "t": "Renewable Capacity Additions",
+    "kind": "pos"
+   },
+   {
+    "t": "Peak Power Contracting",
+    "kind": "pos"
+   },
+   {
+    "t": "Transmission Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Input Price Volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "Discom Dues Recovery",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1795979855455,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "ACMESOLAR"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

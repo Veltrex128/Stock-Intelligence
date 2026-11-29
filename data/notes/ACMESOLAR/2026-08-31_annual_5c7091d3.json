@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31312_ACMESOLAR_2025_2026_A_11589161_03092026203353.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31312_ACMESOLAR_2025_2026_A_11589161_03092026203353.pdf",
+ "note": {
+  "summary": "ACME Solar Holdings Limited is a renewable energy generation company operating across multiple states in India with a portfolio of solar, wind, and BESS projects. For FY26, the company reported consolidated revenue from operations of ₹2,023.38 Cr and a profit after tax of ₹497.89 Cr.",
+  "business": "Renewables energy generation",
+  "plants": "11 States with 8,070 MW of projects (operational + under construction) including BESS installations of 20 GWh (upgraded guidance as of 31st July 2026; 17 GWh as of 31st March 2026); pan-India operational capacity of 2,982 MW + 3.6 GWh BESS across 15,000+ acres project footprint; operational breakdown includes solar (2,250 MW across 9 projects, etc.), wind, and BESS installations.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,023.38 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,405.13 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹2,265.04 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,405.54 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹497.89 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹250.82 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Renewables energy generation",
+    "comment": "Includes solar, wind, and BESS installations"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "BESS Installations",
+    "target": "20 GWh"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [],
+  "themes": [
+   "Renewable Energy",
+   "Solar Power",
+   "Battery Energy Storage Systems (BESS)"
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "v": 3,
+ "key": "seq:106725310",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-04",
+ "url": "https://nsearchives.nseindia.in/corporate/ACMECS_04082026222646_Intimation04082026.pdf",
+ "note": {
+  "summary": "ACME Solar reported its highest ever quarterly revenue of ₹954 Cr and EBITDA of ₹831 Cr in Q1 FY27, driven by higher CUF, BESS operations, and renewable capacity additions. Profit after tax reached ₹235 Cr. The company upgraded its full-year FY27 capex guidance to between ₹15,000 Cr and ₹20,000 Cr.",
+  "business": "Renewable energy power generation and Battery Energy Storage System (BESS) operations.",
+  "plants": "ACME Suryodaya BESS facility; total portfolio stands at 8,070 megawatts with around 20 gigawatt hour of battery storage.",
+  "numbers": [
+   {
+    "metric": "Total Revenue",
+    "value": "₹954 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹831 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Total EBITDA Margin",
+    "value": "87%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Renewable Energy Portfolio EBITDA Margin",
+    "value": "88%-89%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "BESS Business EBITDA Margin",
+    "value": "82%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax (PAT)",
+    "value": "₹235 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Asset Base",
+    "value": "₹25,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Capital Expenditure",
+    "value": "₹3,000 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "BESS Power Sales Revenue",
+    "value": "₹226 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Short-Term BESS Contracts Revenue Locked",
+    "value": "₹1,400 Cr",
+    "period": "Partial FY27"
+   },
+   {
+    "metric": "Capacity Utilization Factor (CUF)",
+    "value": "30.9%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Power Generation",
+    "value": "2020 million units",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Renewable Energy Portfolio",
+    "comment": "Delivered an EBITDA margin of around 88%-89%."
+   },
+   {
+    "name": "BESS Operations",
+    "comment": "Recorded a margin of approximately 82%; cost of power purchased for charging batteries is accounted in operating expenses."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Full Year Capex",
+    "target": "₹15,000 Cr to ₹20,000 Cr for FY27"
+   },
+   {
+    "item": "Renewable Energy Generation Capacity Commissioning",
+    "target": "1.5 gigawatt for FY27"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹3,000 Cr incurred in Q1 FY27; ₹15,000 Cr to ₹20,000 Cr expected for full year FY27",
+  "orderBook": "",
+  "demand": "Aggregate electricity demand during Q1 grew 8.8% year-on-year to 485 billion units; peak power demand reached an all-time high of 271 gigawatt.",
+  "margins": "Total EBITDA margin around 87%; renewable portfolio 88%-89%; BESS business 82%; clean core EBITDA margin excluding BESS at approximately 91%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "CATL",
+   "Hithium"
+  ],
+  "partners": [],
+  "risks": [
+   "Timely availability of substation and transmission lines",
+   "Fluctuations in power demand normalization and hydropower availability"
+  ],
+  "themes": [
+   "Renewable energy expansion",
+   "Battery Energy Storage System (BESS) scaling",
+   "FDRE and hybrid PPA growth"
+  ]
+ }
+}

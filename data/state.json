@@ -103,5 +103,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T19:16:03+00:00"
+ },
+ "ACMESOLAR": {
+  "seen": {
+   "seq:106845498": "2026-11-04_transcript_66b76147.json",
+   "seq:106833223": "2026-10-28_presentation_61e576d5.json",
+   "seq:106833219": "2026-10-28_press_79e0090a.json",
+   "seq:106725310": "2026-08-04_transcript_3065fd36.json",
+   "seq:106717715": "2026-07-30_presentation_e2c1faa6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31312_ACMESOLAR_2025_2026_A_11589161_03092026203353.pdf": "2026-08-31_annual_5c7091d3.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29174_ACMESOLAR_2024_2025_U_18047587_28102025195122.pdf": "2025-08-31_annual_ac1d3d2e.json"
+  },
+  "fails": {},
+  "checked": "2026-11-29T19:17:28+00:00"
  }
 }

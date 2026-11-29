@@ -1,0 +1,109 @@
+{
+ "v": 2,
+ "key": "seq:106728381",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-06",
+ "url": "https://nsearchives.nseindia.in/corporate/TRENT_06082026134112_InvestorPresentation06082026Q1FY27.pdf",
+ "note": {
+  "summary": "Trent Limited reported its Q1 FY27 financial results with standalone revenue from operations at ₹5,666 crore and consolidated revenue at ₹5,755 crore. The company operates lifestyle and grocery retail concepts including Westside, Zudio, Samoh, Burnt Toast, and Star, with a total retail footprint of over 18 million sq. ft. across fashion brands.",
+  "business": "Retail operations focusing on fashion, lifestyle, food, and grocery through concepts such as Westside, Zudio, Samoh, Burnt Toast, and Star.",
+  "plants": "Not applicable",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue from operations",
+    "value": "₹ 5,666 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹ 5,755 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Op. EBIT",
+    "value": "₹ 732 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Op. EBIT",
+    "value": "₹ 724 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹ 532 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹ 518 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone Op. EBITDA",
+    "value": "₹ 847 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Op. EBITDA",
+    "value": "₹ 848 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Westside Store Count",
+    "value": "301",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Zudio Store Count",
+    "value": "982",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Star Store Count",
+    "value": "86",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Westside",
+    "comment": "301 stores as of 30th June 2026, featuring Westside connect and Wesness experiences."
+   },
+   {
+    "name": "Zudio",
+    "comment": "982 stores as of 30th June 2026, including 7 stores in the UAE and Zudio SIS stores."
+   },
+   {
+    "name": "Star",
+    "comment": "Food and grocery business with 86 stores across 12 cities."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Burnt Toast",
+   "Samoh"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Like-for-like growth for the fashion portfolio in Q1FY27 was in the low single digits.",
+  "margins": "Standalone Op. EBIT Margin is 12.9% for Q1 FY27 and PAT Margin is 9.4% for Q1 FY27.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Tata Neu"
+  ],
+  "risks": [
+   "Uncertainties emanating from geo-political events",
+   "Disruptions in the Middle East and second-order effects on supply chain, commodity prices, and inflation"
+  ],
+  "themes": [
+   "Resource Efficient",
+   "Responsible by Design",
+   "People Conscious"
+  ]
+ }
+}

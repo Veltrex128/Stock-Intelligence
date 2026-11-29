@@ -1,0 +1,144 @@
+{
+ "v": 2,
+ "key": "seq:106834466",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-29",
+ "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026162053_PressReleaseOct2026.pdf",
+ "note": {
+  "summary": "Trent Limited announced its Q2 and H1 FY27 financial results, reporting a standalone revenue of ₹5,788 crore for Q2 FY27, representing a 23% YoY growth. The company achieved an operating EBITDA of ₹791 crore (37% YoY growth) and a PAT of ₹490 crore for the quarter.",
+  "business": "Operates a portfolio of retail concepts including Westside (fashion retail), Zudio (value fashion), and Star (food and grocery supermarket).",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue from operations",
+    "value": "₹5,788 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Revenue from operations YoY growth",
+    "value": "23%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Operating EBITDA",
+    "value": "₹791 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Operating EBITDA YoY growth",
+    "value": "37%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹490 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone PAT YoY growth",
+    "value": "9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone H1 Revenue from operations",
+    "value": "₹11,454 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone H1 Operating EBITDA",
+    "value": "₹1,638 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone H1 PAT",
+    "value": "₹1,021 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue from operations",
+    "value": "₹5,873 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue from operations YoY growth",
+    "value": "22%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Operating EBITDA",
+    "value": "₹785 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹468 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated H1 Revenue",
+    "value": "₹11,628 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated H1 Operating EBITDA",
+    "value": "₹1,633 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated H1 PAT",
+    "value": "₹986 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Operating EBIT margin",
+    "value": "11.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Star revenues growth",
+    "value": "Over 20%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Fashion (Westside, Zudio, etc.)",
+    "comment": "Operates over 1300 large-box fashion stores across 339 cities. Emerging categories contributed over 21% of revenues."
+   },
+   {
+    "name": "Star (Food and Grocery)",
+    "comment": "Revenues grew by over 20% with own brands contributing over 74% of revenues. Total of 87 stores across 13 cities."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "1000th Zudio Store opened",
+   "10 Westside stores opened in Q2FY27",
+   "19 Zudio stores opened in Q2FY27",
+   "1 new Star store opened in Q2FY27"
+  ],
+  "exits": [
+   "2 Zudio stores consolidated in Q2FY27"
+  ],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust consumer sentiment despite inflationary backdrop; emerging categories and online channels witnessing strong traction.",
+  "margins": "Gross margin profile of Westside and Zudio remains stable; operating EBIT margin for Q2 FY27 was 11.6%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Tata Neu platform"
+  ],
+  "risks": [
+   "Evolving competitive landscape",
+   "Macroeconomic conditions affecting demand/supply"
+  ],
+  "themes": [
+   "Retail expansion",
+   "Value fashion growth",
+   "Food and grocery scaling"
+  ]
+ }
+}

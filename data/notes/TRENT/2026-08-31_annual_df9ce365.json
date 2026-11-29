@@ -1,0 +1,81 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29305_TRENT_2025_2026_A_21152615_30052026111245.pdf",
+ "note": {
+  "summary": "Trent Limited operates in the consumer services sector, focusing on retail sales through physical and online channels. For FY26, the company reported consolidated revenue of 20,189.05 crore and demonstrated strong operational metrics with 1,286 stores.",
+  "business": "Retail sales through physical and online channels encompassing apparel, non-apparel, footwear, and innerwear categories.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "19,701 Crore",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit before tax and exceptional items",
+    "value": "2,537.33 Crore",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Income (Consolidated)",
+    "value": "20,189.05 Crore",
+    "period": "FY26"
+   },
+   {
+    "metric": "Total Expense",
+    "value": "17,930.36 Crore",
+    "period": "FY26"
+   },
+   {
+    "metric": "Stores",
+    "value": "1,286 Stores",
+    "period": "FY26"
+   },
+   {
+    "metric": "Retail Area",
+    "value": "17.7 Million+ sq. ft.",
+    "period": "FY26"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Apparel",
+    "comment": "Accounts for 86.05% of turnover"
+   },
+   {
+    "name": "Non-Apparel",
+    "comment": "Accounts for 13.95% of turnover"
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Footwear and innerwear are emerging categories witnessing strong customer traction.",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [
+   "440+ Supplier Partners"
+  ],
+  "partners": [],
+  "risks": [
+   "Market risk",
+   "Credit risk",
+   "Liquidity risk",
+   "Equity risk",
+   "Currency risk",
+   "Interest rate risk",
+   "Other price risk"
+  ],
+  "themes": [
+   "Retail expansion",
+   "Robust governance"
+  ]
+ }
+}

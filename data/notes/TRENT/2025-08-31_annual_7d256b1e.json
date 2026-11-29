@@ -1,0 +1,68 @@
+{
+ "v": 2,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_26543_TRENT_2024_2025_A_11062025214523.pdf",
+ "note": {
+  "summary": "Trent Limited reported strong consolidated financial performance for FY25, with Total Income reaching ₹17,353.17 Crore and profit before tax and exceptional items growing by 56% year-on-year to ₹2,076.62 Crore. The company operates across retail and related segments through various subsidiaries, joint ventures, and associates like Inditex Trent and Trent Hypermarket.",
+  "business": "Retail and consumer services, spanning fashion, hypermarkets, and wholesale trading through subsidiaries, joint ventures, and associates.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Total Income",
+    "value": "17,353.17 Crore",
+    "period": "FY25"
+   },
+   {
+    "metric": "Total Income",
+    "value": "12,664.38 Crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "Other Expenses",
+    "value": "3,451.66 Crore",
+    "period": "FY25"
+   },
+   {
+    "metric": "Other Expenses",
+    "value": "2,521.02 Crore",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit Before Tax and Exceptional Items",
+    "value": "2,076.62 Crore",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit Before Tax and Exceptional Items",
+    "value": "1,329.97 Crore",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market Risk",
+   "Interest Rate Risk",
+   "Currency Risk",
+   "Equity Price Risk",
+   "Commodity Risk",
+   "Credit Risk",
+   "Liquidity Risk",
+   "Other Price Risk"
+  ],
+  "themes": []
+ }
+}

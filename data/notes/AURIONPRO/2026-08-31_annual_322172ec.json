@@ -1,0 +1,75 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31479_AURIONPRO_2025_2026_A_26673886_05092026122608.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31479_AURIONPRO_2025_2026_A_26673886_05092026122608.pdf",
+ "note": {
+  "summary": "Aurionpro Solutions Limited is a technology company providing solutions in the banking, fintech, and transit sectors. The company reported strong consolidated growth in FY26, driven by its Banking & Fintech and Tech Innovation Group (TIG) segments.",
+  "business": "Aurionpro provides software products and services, focusing on Banking & Fintech and the Tech Innovation Group (TIG) which includes transit and smart city solutions.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,411 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,173 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹282 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹242 Cr",
+    "period": "FY25 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹212 Cr",
+    "period": "FY26 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹188 Cr",
+    "period": "FY25 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking & Fintech",
+    "comment": "Recorded revenues of ₹751 Cr, reflecting 19% growth."
+   },
+   {
+    "name": "Tech Innovation Group (TIG)",
+    "comment": "Contributed ₹660 Cr, reflecting 26% growth."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "The demand environment across key segments remains encouraging.",
+  "margins": "EBITDA margin maintained at around 20%; Net Profit margin maintained at around 15%.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Volatile environment",
+   "Increase in borrowings"
+  ],
+  "themes": [
+   "Digital Transformation",
+   "Fintech",
+   "Transit Technology"
+  ]
+ }
+}

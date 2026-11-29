@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106721740",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-03",
+ "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_03082026132013_ASL_Earnings_Call_Covering_sd.pdf",
+ "note": {
+  "summary": "Aurionpro reported Q1 FY27 revenue of ₹358 Cr, reflecting a 6.3% year-on-year growth, with profitability impacted by R&D investments and a shift toward data center projects. Management expects revenue conversion and growth to accelerate through the year, particularly in H2, driven by strong demand in data centers and banking software.",
+  "business": "Aurionpro is an information technology company providing solutions in banking, fintech, transit, and data center infrastructure.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹358 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Banking and FinTech Revenue",
+    "value": "₹200 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "TIG Revenue",
+    "value": "₹157 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹61 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹45 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking and FinTech",
+    "comment": "Grew 5% year-on-year; remains a high-margin business."
+   },
+   {
+    "name": "TIG (Technology Infrastructure Group)",
+    "comment": "Grew 8.4% year-on-year; includes data center business."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Data Center Business Growth",
+    "target": "50-100%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Not specified",
+  "orderBook": "Remains healthy, though conversion to revenue is slower than historical trajectories due to project complexity.",
+  "demand": "Strong demand in data centers (AI infrastructure super cycle), transaction banking in Southeast Asia and MEA, and transit.",
+  "margins": "Q1 EBITDA margin was 17%; impacted by R&D spending and a data center-heavy revenue mix.",
+  "customers": [],
+  "competitors": [
+   "Visa",
+   "MasterCard"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Geopolitical situation in the Middle East",
+   "Longer conversion cycles for large projects",
+   "Margin pressure from R&D investments"
+  ],
+  "themes": [
+   "AI infrastructure super cycle",
+   "Data center expansion",
+   "Cash conversion focus",
+   "Project governance"
+  ]
+ }
+}

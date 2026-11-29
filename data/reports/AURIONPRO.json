@@ -1,0 +1,352 @@
+{
+ "symbol": "AURIONPRO",
+ "industry": "Information Technology",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1795992409697,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_05112026153420_ASL_Earnings_Call_Transcript_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-01",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_01112026142000_ASL_Q2_Investor_Presentation_SD.pdf"
+  },
+  {
+   "kind": "press",
+   "q": "Q2 FY27",
+   "filed": "2026-10-31",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_31102026202131_ASL_Press_Release_Q2FY27_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31479_AURIONPRO_2025_2026_A_26673886_05092026122608.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-03",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_03082026132013_ASL_Earnings_Call_Covering_sd.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-07-28",
+   "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_28072026154935_Investor_Presentation_July_2026_sd.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28688_AURIONPRO_2024_2025_A_6969512_05092025210436.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25742_AURIONPRO_2023_2024_0409202420033.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "AURIONPRO",
+  "name": "Aurionpro Solutions Limited",
+  "sector": "Information Technology · Software & IT Services",
+  "oneLiner": "Global enterprise technology provider specializing in banking software, fintech, smart transit infrastructure, and mission-critical data center services.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue",
+    "value": "₹415 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "EBITDA",
+    "value": "₹71 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "PAT",
+    "value": "₹50 Cr",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹2,050 Cr",
+    "sub": "As of Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "17.2%",
+    "sub": "Q2 FY27"
+   }
+  ],
+  "model": {
+   "summary": "Aurionpro operates as a domain-led technology firm providing intellectual property-based solutions across banking, fintech, and smart infrastructure. The company is currently scaling its data center business to capture the AI infrastructure super cycle while transitioning its banking product suite toward AI-native platforms. It maintains a balanced revenue mix between software licensing/services and infrastructure engineering.",
+   "howMoney": "Revenue is generated through software licensing, implementation services for banking/fintech platforms, and engineering/managed services for transit and data center infrastructure projects.",
+   "customers": "Serves over 350 global institutions including public sector banks, private banks, transit authorities, and insurance payment platforms.",
+   "moat": "Deep domain expertise in mission-critical banking and transit systems, combined with a proprietary IP portfolio and established long-term relationships with large public and private sector clients."
+  },
+  "segments": [
+   {
+    "name": "Banking and Fintech",
+    "offerings": "Integro Suite, iCashpro, Fintra, AuroDigi, Auropay, Aurioncredit, Verdict, Infinity OS",
+    "sharePct": 48,
+    "trend": "up",
+    "note": "Focusing on AI-native banking and lending platforms; transitioning from product build-out to revenue generation."
+   },
+   {
+    "name": "Technology Innovation Group (TIG)",
+    "offerings": "Data center infrastructure, automated fare collection (AFC), transit payment solutions, security kiosks",
+    "sharePct": 52,
+    "trend": "up",
+    "note": "Includes high-growth data center business and smart mobility infrastructure; currently the largest CAPEX cycle."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and IP Development",
+    "what": "Software and AI platform creation",
+    "role": "in-house",
+    "players": "Aurionpro Engineering Teams"
+   },
+   {
+    "stage": "Data Center Engineering",
+    "what": "Design, fabrication, and assembly",
+    "role": "in-house",
+    "players": "Bhiwandi Facility"
+   },
+   {
+    "stage": "System Integration",
+    "what": "Deployment of banking and transit software",
+    "role": "in-house",
+    "players": "Aurionpro Implementation Teams"
+   },
+   {
+    "stage": "Managed Services",
+    "what": "Ongoing maintenance and cloud support",
+    "role": "in-house",
+    "players": "Aurionpro Support Teams"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Final deployment to banks and transit authorities",
+    "role": "not present",
+    "players": "SBI, MMRDA, IRCTC, GMR"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Hardware and component vendors for data centers"
+   ],
+   "customers": [
+    "State Bank of India (SBI)",
+    "Ujjivan Small Finance Bank",
+    "CSB Bank",
+    "Bank of Ceylon",
+    "MMRDA",
+    "IRCTC",
+    "GMR",
+    "Matkahuolto"
+   ],
+   "competitors": [
+    {
+     "name": "Visa",
+     "note": "Competes in payment technology space"
+    },
+    {
+     "name": "Mastercard",
+     "note": "Competes in payment technology space"
+    }
+   ],
+   "partners": [
+    "Mastercard"
+   ],
+   "regulators": [
+    "RBI",
+    "SEBI"
+   ]
+  },
+  "tags": [
+   {
+    "t": "AI-native banking",
+    "kind": "pos"
+   },
+   {
+    "t": "Data center expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Smart transit infrastructure",
+    "kind": "pos"
+   },
+   {
+    "t": "Input cost pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Global economic uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational leverage",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 887.5,
+    "ebitda": 193.5,
+    "pat": 142.9,
+    "ebitdaMargin": 21.8,
+    "highlights": [
+     "Strong growth in banking and fintech",
+     "Strategic investments in product development"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 1173.0,
+    "ebitda": 242.0,
+    "pat": 188.0,
+    "ebitdaMargin": 20.6,
+    "highlights": [
+     "Four consecutive years of over 30% revenue growth",
+     "Focus on mission-critical fintech and AI solutions"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 1411.0,
+    "ebitda": 282.0,
+    "pat": 212.0,
+    "ebitdaMargin": 20.0,
+    "highlights": [
+     "Strong consolidated growth in Banking & Fintech and TIG segments",
+     "Maintained robust net profit margins"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Product build-out phase",
+    "to": "Revenue generation and scaling",
+    "why": "Maturation of banking and fintech product suites"
+   },
+   {
+    "from": "General IT services",
+    "to": "AI-native banking and data center infrastructure",
+    "why": "Capitalizing on the AI infrastructure super cycle"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY27",
+    "item": "Trade finance offering",
+    "detail": "New banking product"
+   },
+   {
+    "fy": "FY27",
+    "item": "Arya.AI enterprise data center solutions",
+    "detail": "AI-ready infrastructure"
+   },
+   {
+    "fy": "FY27",
+    "item": "Verdict",
+    "detail": "AI-native onboarding platform"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Data Center Business",
+    "why": "High demand in AI infrastructure super cycle with 70-80% growth expected"
+   },
+   {
+    "item": "Banking & Fintech",
+    "why": "Core domain-led IPs and scalable products like Integro and iCashpro"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Project conversion cycles",
+    "why": "Slower than historical trajectories due to project complexity"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "AI-native banking/infrastructure",
+    "said": "Focus on AI-ready data centers and AI-native banking stack",
+    "status": "new"
+   },
+   {
+    "theme": "Operational leverage",
+    "said": "Focus on margin maintenance despite revenue growth",
+    "status": "recurring"
+   },
+   {
+    "theme": "Digital transformation",
+    "said": "Core driver of business across segments",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "17%-18%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Data Center Growth",
+    "target": "50-100%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Significant investment in data center capacity build-out",
+   "balanceSheet": "Increase in borrowings noted in FY26",
+   "dividends": "",
+   "mna": "Strategic acquisitions used for growth in prior years"
+  },
+  "watch": [
+   {
+    "metric": "OCF-to-EBITDA",
+    "why": "Targeting 60-70% conversion"
+   },
+   {
+    "metric": "Order Book",
+    "why": "Currently ₹2,050 Cr; key indicator of future revenue visibility"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Input cost pressures",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitical/Global business uncertainty",
+    "sev": "high"
+   },
+   {
+    "risk": "Longer conversion cycles for large projects",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book and leadership in high-growth AI-ready data center infrastructure and banking software.",
+  "bear": "Margin compression due to R&D intensity and potential slowdown in project conversion cycles.",
+  "basis": "Built by an AI model from 8 filings.",
+  "confidence": "high"
+ }
+}

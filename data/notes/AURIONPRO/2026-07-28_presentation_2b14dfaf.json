@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "seq:106713632",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_28072026154935_Investor_Presentation_July_2026_sd.pdf",
+ "note": {
+  "summary": "Aurionpro is a technology company providing banking, fintech, and smart infrastructure solutions. In Q1 FY27, the company reported revenue of ₹358 Cr and secured a significant $33M+ contract with a US-based digital insurance payments platform.",
+  "business": "Aurionpro provides enterprise technology solutions, including banking software (Integro, iCashpro, Fintra, AuroDigi, Auropay), AI-native lending platforms, and smart transit/data center infrastructure.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹358 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹61 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹45 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROCE",
+    "value": "12.8%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "ROE",
+    "value": "10.1%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking & Fintech",
+    "comment": "Contributed 56% of revenue in Q1 FY27."
+   },
+   {
+    "name": "Tech Innovation Group (TIG)",
+    "comment": "Contributed 44% of revenue in Q1 FY27."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹1,950 Cr",
+  "demand": "High demand for sovereign mobility infrastructure, mission-critical cloud/data center capacity, and corporate banking upgrades.",
+  "margins": "EBITDA margin 17.2%, PAT margin 12.6% for Q1 FY27.",
+  "customers": [
+   "Leading US-based digital insurance payments platform",
+   "Leading Public Sector Bank (India)",
+   "CSB Bank",
+   "Leading Singapore-headquartered bank"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Competition",
+   "Ability to implement strategy",
+   "Technological changes",
+   "Market risks"
+  ],
+  "themes": [
+   "AI-first architecture",
+   "Banking Software 2.0",
+   "Data Center infrastructure",
+   "Smart Transit",
+   "Global expansion"
+  ]
+ }
+}

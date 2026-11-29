@@ -1,0 +1,78 @@
+{
+ "v": 3,
+ "key": "seq:106838580",
+ "kind": "press",
+ "q": "Q2 FY27",
+ "filed": "2026-10-31",
+ "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_31102026202131_ASL_Press_Release_Q2FY27_sd.pdf",
+ "note": {
+  "summary": "Aurionpro reported its highest-ever quarterly revenue of ₹415 Cr in Q2 FY27, representing a 16.0% YoY growth. The company maintains a robust order book of ₹2,050 Cr and is expanding its footprint in banking, fintech, and smart mobility sectors globally.",
+  "business": "Global enterprise technology leader providing domain-led IPs and scalable products across banking, fintech, smart mobility, and data centre infrastructure.",
+  "plants": "Dedicated data centre infrastructure facility in Bhiwandi, Mumbai for warehousing, fabrication, and assembly.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹415 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹71 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹50 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking and Fintech",
+    "comment": "Revenue of ₹201 Cr (48% of total revenue)."
+   },
+   {
+    "name": "Technology Innovation Group (TIG)",
+    "comment": "Revenue of ₹214 Cr (52% of total revenue)."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Verdict (AI-native onboarding platform)",
+   "Infinity OS",
+   "Security Check-In Kiosk for airports"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹2,050 Cr",
+  "demand": "Strong demand for AI-native banking stack, Automated Fare Collection (AFC) solutions, and AI-ready data centre infrastructure.",
+  "margins": "EBITDA margin of 17.2% and PAT margin of 12.1% for Q2 FY27.",
+  "customers": [
+   "Ujjivan Small Finance Bank",
+   "Bank of Ceylon",
+   "State Bank of India (SBI)",
+   "InfraRisk",
+   "Integro Retail",
+   "MMRDA",
+   "IRCTC",
+   "Mastercard",
+   "Matkahuolto",
+   "GMR"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "Mastercard"
+  ],
+  "risks": [
+   "Industry headwinds",
+   "Input cost pressures"
+  ],
+  "themes": [
+   "AI-native banking",
+   "Smart Mobility",
+   "Bits to atoms strategy",
+   "AI-ready data centres"
+  ]
+ }
+}

@@ -2585,6 +2585,43 @@
   "file": "ATUL"
  },
  {
+  "symbol": "AURIONPRO",
+  "industry": "Information Technology",
+  "name": "Aurionpro Solutions Limited",
+  "oneLiner": "Global enterprise technology provider specializing in banking software, fintech, smart transit infrastructure, and mission-critical data center services.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "AI-native banking",
+    "kind": "pos"
+   },
+   {
+    "t": "Data center expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Smart transit infrastructure",
+    "kind": "pos"
+   },
+   {
+    "t": "Input cost pressures",
+    "kind": "neg"
+   },
+   {
+    "t": "Global economic uncertainty",
+    "kind": "neg"
+   },
+   {
+    "t": "Operational leverage",
+    "kind": "pos"
+   }
+  ],
+  "savedAt": 1795992409697,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "AURIONPRO"
+ },
+ {
   "symbol": "AZAD",
   "industry": "Capital Goods",
   "name": "Azad Engineering Ltd",

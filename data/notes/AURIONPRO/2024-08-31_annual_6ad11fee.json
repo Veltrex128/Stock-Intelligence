@@ -1,0 +1,83 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25742_AURIONPRO_2023_2024_0409202420033.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25742_AURIONPRO_2023_2024_0409202420033.pdf",
+ "note": {
+  "summary": "Aurionpro Solutions is an information technology company providing software and fintech solutions. The company experienced strong financial growth in FY24, driven by strategic investments in product development and key partnerships in the banking and transit sectors.",
+  "business": "Aurionpro Solutions provides software products and services, primarily focusing on banking, fintech, and transit payment technologies.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹887.47 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹659.33 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹193.47 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹145.05 Cr",
+    "period": "FY23 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹142.93 Cr",
+    "period": "FY24 consolidated"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹101.89 Cr",
+    "period": "FY23 consolidated"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking & Fintech",
+    "comment": "Experienced robust growth, transitioning from product buildouts to aggressive market targeting."
+   },
+   {
+    "name": "Transit Payment",
+    "comment": "Part of the TIG segment, showing promising growth trends."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": null,
+  "orderBook": null,
+  "demand": "Strong demand for banking and fintech offerings.",
+  "margins": "EBITDA margin of 21.8% and Net Profit margin of 16.1% for FY24.",
+  "customers": [
+   "State Bank of India"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic risk",
+   "Systemic risk",
+   "Technology related risk",
+   "Financial risk",
+   "Operational risk",
+   "Foreign currency rate risk",
+   "Interest rate risk",
+   "Other price risks"
+  ],
+  "themes": [
+   "Digital transformation",
+   "Fintech innovation",
+   "Transit payment modernization"
+  ]
+ }
+}

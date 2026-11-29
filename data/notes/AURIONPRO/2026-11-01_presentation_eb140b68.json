@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106838784",
+ "kind": "presentation",
+ "q": "Q2 FY27",
+ "filed": "2026-11-01",
+ "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_01112026142000_ASL_Q2_Investor_Presentation_SD.pdf",
+ "note": {
+  "summary": "Aurionpro Solutions is an IT company specializing in banking, fintech, and smart transit infrastructure. The company reported a 16% YoY revenue growth in Q2 FY27, driven by strong demand for its digital banking platforms and data center infrastructure services.",
+  "business": "Aurionpro provides enterprise technology solutions, including banking and fintech software (iCashpro, Integro, AuroDigi), AI-driven credit platforms (Arya.AI), and smart transit infrastructure solutions.",
+  "plants": "The company operates in the data center infrastructure space, focusing on design, engineering, and managed services for mission-critical cloud and data center capacity.",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹415 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹71 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹50 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Revenue",
+    "value": "₹773 Cr",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking & Fintech",
+    "comment": "Core offerings include Integro Suite, iCashpro, Fintra, AuroDigi, and Auropay."
+   },
+   {
+    "name": "Smart Transit & Data Centers",
+    "comment": "Focuses on automated fare collection, transit payment solutions, and data center infrastructure."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Arya.AI enterprise data center solutions",
+   "Integro Retail",
+   "Aurioncredit"
+  ],
+  "exits": [],
+  "capex": null,
+  "orderBook": "₹2,050 Cr",
+  "demand": "High demand for sovereign mobility infrastructure and mission-critical cloud/data center capacity.",
+  "margins": "EBITDA margin of 17.2% for Q2 FY27.",
+  "customers": [
+   "Leading Public Sector Bank (India)",
+   "CSB Bank",
+   "Leading Singapore-Headquartered Bank",
+   "Matkahuolto"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Performance of Indian and international economies",
+   "Competition",
+   "Technological implementation risks",
+   "Market exposure"
+  ],
+  "themes": [
+   "AI-native banking",
+   "Digital transformation",
+   "Smart transit infrastructure",
+   "Data center expansion"
+  ]
+ }
+}

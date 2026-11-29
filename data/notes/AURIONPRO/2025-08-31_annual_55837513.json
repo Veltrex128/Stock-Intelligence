@@ -1,0 +1,80 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28688_AURIONPRO_2024_2025_A_6969512_05092025210436.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28688_AURIONPRO_2024_2025_A_6969512_05092025210436.pdf",
+ "note": {
+  "summary": "Aurionpro Solutions is a technology company providing mission-critical fintech and AI solutions to over 350 institutions globally. The company has achieved four consecutive years of over 30% revenue growth, driven by strategic acquisitions, innovation, and expansion into new geographies.",
+  "business": "Aurionpro provides fintech, AI, and transit technology solutions, serving as a partner for mission-critical technology requirements for financial and other institutions.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹1,173 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹887 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹242 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹193 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹188 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹143 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Fintech and AI",
+    "comment": "Core focus area involving mission-critical technology solutions for financial institutions."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "The company invested approximately 9% of its revenues in Research & Development.",
+  "orderBook": null,
+  "demand": "Balanced growth across geographies and segments.",
+  "margins": "EBITDA margin was 20.6% in FY25 compared to 21.8% in FY24.",
+  "customers": [
+   "Over 350 institutions"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Strategic risks",
+   "Systemic risks",
+   "Technology-related risks",
+   "Financial risks",
+   "Operational risks",
+   "Foreign currency rate risk",
+   "Interest rate risk",
+   "Cyber security risks"
+  ],
+  "themes": [
+   "Fintech",
+   "Artificial Intelligence",
+   "Digital Transformation",
+   "Transit Technology"
+  ]
+ }
+}

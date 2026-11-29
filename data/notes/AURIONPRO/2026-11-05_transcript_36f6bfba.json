@@ -1,0 +1,77 @@
+{
+ "v": 3,
+ "key": "seq:106847196",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-05",
+ "url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_05112026153420_ASL_Earnings_Call_Transcript_sd.pdf",
+ "note": {
+  "summary": "Aurionpro reported a strong Q2 FY27 with revenue of ₹415 Cr, marking a 16% growth sequentially and year-on-year. The company is focusing on scaling its data center business and banking/fintech product offerings, maintaining an EBITDA margin of 17.2% while managing significant R&D investments.",
+  "business": "Information Technology company providing banking and fintech products, transit solutions, and data center services.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue",
+    "value": "₹415 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹71 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹50 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Banking and Fintech",
+    "comment": "Product build-out phase is lightening, allowing capacity to be diverted to revenue generation."
+   },
+   {
+    "name": "Data Center",
+    "comment": "Accelerating growth, expected to grow 70%-80% or more this year; currently the largest CAPEX cycle."
+   },
+   {
+    "name": "Transit",
+    "comment": "Margins are trending up and expected to continue improving."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "17%-18% band for FY27 and FY28"
+   },
+   {
+    "item": "OCF-to-EBITDA",
+    "target": "60%-70%"
+   }
+  ],
+  "launches": [
+   "Trade finance offering"
+  ],
+  "exits": [],
+  "capex": "Significant investment in data center capacity build-out.",
+  "orderBook": "More than ₹2,000 Cr",
+  "demand": "Strong momentum building in H2; data center business experiencing high demand.",
+  "margins": "17.2% EBITDA margin; expects to maintain current levels due to business mix changes despite revenue growth.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Input cost pressures",
+   "Working capital requirements",
+   "Uncertainty in global business environment"
+  ],
+  "themes": [
+   "Vision 2030",
+   "Generational technology shift",
+   "Product innovation",
+   "Operational leverage"
+  ]
+ }
+}

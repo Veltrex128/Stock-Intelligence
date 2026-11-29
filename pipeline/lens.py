@@ -402,7 +402,7 @@ PART_A = ('{"symbol":"","name":"full company name","sector":"sector · industry"
           '"valueChain":[{"stage":"","what":"","role":"in-house|partner|outsourced|not present","players":""}],'
           '"ecosystem":{"suppliers":[""],"customers":[""],"competitors":[{"name":"","note":""}],"partners":[""],"regulators":[""]},'
           '"tags":[{"t":"2-4 words","kind":"pos|neu|neg"}]}')
-PART_B = ('{"asOfQuarter":"","years":[{"fy":"FY24","revenue":0,"ebitda":0,"pat":0,"ebitdaMargin":0,"highlights":[""]}],'
+PART_B = ('{"asOfQuarter":"","years":[{"fy":"FY24","revenue":null,"ebitda":null,"pat":null,"ebitdaMargin":null,"highlights":[""]}],'
           '"shifts":[{"from":"","to":"","why":""}],"launched":[{"fy":"","item":"","detail":""}],"exited":[{"fy":"","item":"","detail":""}],'
           '"winners":[{"item":"","why":""}],"laggards":[{"item":"","why":""}],"concall":[{"theme":"","said":"","status":"new|recurring|faded"}],'
           '"guidance":[{"item":"","target":"","delivery":"met|missed|pending|n/a"}],"capital":{"capex":"","balanceSheet":"","dividends":"","mna":""},'
@@ -504,6 +504,10 @@ def process(sym, ind, nse, ai, state, today, force=False):
     a = ai.json(pa, 4096)
     b = ai.json(pb, 4096)
     a["symbol"] = sym
+    for y in b.get("years") or []:
+        for k in ("revenue", "ebitda", "pat", "ebitdaMargin"):
+            if not isinstance(y.get(k), (int, float)) or y.get(k) == 0:
+                y[k] = None
     a["asOfQuarter"] = b["asOfQuarter"] = q or a.get("asOfQuarter", "")
     rep = {"symbol": sym, "industry": ind, "engine": "google:" + ai.model, "recipe": RECIPE, "savedAt": int(time.time() * 1000),
            "quarter": q, "docsUsed": [{"kind": c["kind"], "q": c.get("q", ""), "filed": c.get("filed", ""), "url": c.get("url", "")} for c in use],

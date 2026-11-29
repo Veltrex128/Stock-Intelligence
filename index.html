@@ -222,7 +222,7 @@ const REPCACHE={};
 async function loadReport(s){
   if(!IDX[s])return null;const k=s+'@'+IDX[s].savedAt;if(REPCACHE[k])return REPCACHE[k];
   try{const r=await (await fetch('data/reports/'+encodeURIComponent(fileOf(s))+'.json?v='+IDX[s].savedAt)).json();
-    const out={a:r.a||{},b:r.b||{},savedAt:r.savedAt,engine:r.engine,links:arr(r.docsUsed),docsUsed:arr(r.docsUsed).map(d=>`${d.kind} ${d.q||''}`.trim())};REPCACHE[k]=out;return out}catch(_){return null}}
+    (r.b?.years||[]).forEach(y=>['revenue','ebitda','pat','ebitdaMargin'].forEach(k=>{if(!y[k])y[k]=null}));const out={a:r.a||{},b:r.b||{},savedAt:r.savedAt,engine:r.engine,links:arr(r.docsUsed),docsUsed:arr(r.docsUsed).map(d=>`${d.kind} ${d.q||''}`.trim())};REPCACHE[k]=out;return out}catch(_){return null}}
 /* ---------- home: sectors ---------- */
 let SEC=null;try{SEC=localStorage.getItem('cl-sector')}catch(_){}
 const RPT={};let rptBusy=false;

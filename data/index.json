@@ -723,37 +723,45 @@
   "symbol": "ADANIENT",
   "industry": "Metals & Mining",
   "name": "Adani Enterprises Limited",
-  "oneLiner": "Adani Enterprises operates as the flagship business incubator of the Adani Group, focusing on infrastructure, core platforms, and primary industries.",
+  "oneLiner": "Adani Group's flagship incubator running airports, solar manufacturing, data centers, roads, copper, mining services and other primary industries.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Infrastructure Growth",
+    "t": "Airport growth",
     "kind": "pos"
    },
    {
-    "t": "Green Energy Transition",
+    "t": "Solar capacity ramp",
     "kind": "pos"
    },
    {
-    "t": "Capacity Ramp-up",
+    "t": "Data center buildout",
     "kind": "pos"
    },
    {
-    "t": "Global Fuel Volatility",
+    "t": "Contracted EBITDA mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Copper ramp-up",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Fuel cost pressure",
     "kind": "neg"
    },
    {
-    "t": "Value Unlocking",
-    "kind": "pos"
-   },
-   {
-    "t": "High Capital Intensity",
-    "kind": "neu"
+    "t": "Q1 FY27 net loss",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795981264400,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012836368,
+  "engine": "claude:sonnet",
   "file": "ADANIENT"
  },
  {

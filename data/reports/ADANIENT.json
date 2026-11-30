@@ -1,10 +1,10 @@
 {
  "symbol": "ADANIENT",
  "industry": "Metals & Mining",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981264400,
+ "savedAt": 1796012836368,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,171 +59,202 @@
  "a": {
   "symbol": "ADANIENT",
   "name": "Adani Enterprises Limited",
-  "sector": "Metals & Mining · Diversified Infrastructure",
-  "oneLiner": "Adani Enterprises operates as the flagship business incubator of the Adani Group, focusing on infrastructure, core platforms, and primary industries.",
+  "sector": "Metals & Mining · Diversified infrastructure incubator",
+  "oneLiner": "Adani Group's flagship incubator running airports, solar manufacturing, data centers, roads, copper, mining services and other primary industries.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Total Income (Q1 FY27)",
+    "label": "Q1 FY27 Total Income",
     "value": "₹33,546 Cr",
-    "sub": "Up 50% YoY"
+    "sub": "Up 50% YoY from ₹22,437 Cr"
    },
    {
-    "label": "EBITDA (Q1 FY27)",
+    "label": "Q1 FY27 EBITDA",
     "value": "₹5,642 Cr",
-    "sub": "Up 49% YoY"
+    "sub": "Up 49% YoY from ₹3,786 Cr"
    },
    {
-    "label": "Consolidated Net Debt / Equity",
-    "value": "0.70x",
-    "sub": "H1-27"
+    "label": "FY26 Consolidated EBITDA",
+    "value": "₹16,464 Cr",
+    "sub": "FY25: ₹16,722 Cr; 80% from mature, contracted businesses"
    },
    {
-    "label": "Airports Total Income (Q2 FY27)",
+    "label": "Q2 FY27 Airports Total Income",
     "value": "₹3,786 Cr",
-    "sub": "AAHL"
+    "sub": "Up from ₹3,167 Cr in Q2 FY26"
    },
    {
-    "label": "New Energy Module Capacity",
-    "value": "10.0 GW",
-    "sub": "ANIL including TopCon"
+    "label": "Net Debt / Equity",
+    "value": "0.70x",
+    "sub": "Consolidated, H1 FY27"
    },
    {
-    "label": "Data Center Operational Capacity",
-    "value": "94.6 MW",
-    "sub": "Adani ConneX across Pune, Noida, Chennai, Hyderabad"
+    "label": "QIP Raised",
+    "value": "₹15,000 Cr",
+    "sub": "July 2026"
    }
   ],
   "model": {
-   "summary": "Adani Enterprises Limited serves as a premier business incubator, scaling ventures in core infrastructure, transport, logistics, and primary industries. The company generates substantial value by nurturing high-growth sectors through execution expertise and transitioning them into mature, contracted platforms. Its balanced portfolio includes airports, data centers, solar manufacturing, roads, and mining services.",
-   "howMoney": "Revenues are derived from long-term contracted mining services, aero and non-aero airport operations, toll collections from highways, sale of solar photovoltaic modules and cells, copper smelting, and data center colocation services.",
-   "customers": "A diverse customer base comprising commercial airlines, hyperscale technology companies, domestic and international energy providers, steel and cement manufacturers, and government/transport authorities.",
-   "moat": "Unmatched infrastructure incubation capabilities in India, massive scale across solar manufacturing and airport operations, and strong long-term contracts providing high visibility and stable cash flows."
+   "summary": "Adani Enterprises is the Adani Group's incubator. It builds businesses and scales them into infrastructure and utility platforms. Its mature, long-term contracted businesses, such as airports, roads and mining services, generate about 80% of EBITDA. Newer platforms include solar manufacturing (ANIL), AdaniConneX data centers, copper and PVC. The company funds growth through internal cash flows, a ₹15,000 Cr QIP and large capex (₹35,900 Cr noted for FY26).",
+   "howMoney": "Airport aero and non-aero revenue, toll collections on roads, mining services contracts, sales of solar modules, copper products and trading, and data center capacity leases to hyperscalers.",
+   "customers": "Airlines and passengers, road users, hyperscale data center customers, domestic solar buyers and export offtakers, steel and cement users, and copper product buyers.",
+   "moat": "Scale, a portfolio of long-term contracted infrastructure assets, and integrated platforms across airports, solar, mining and copper. Group access to capital and strong credit ratings also help."
   },
   "segments": [
    {
     "name": "Airports (AAHL)",
-    "offerings": "Aero and non-aero airport operations (including Navi Mumbai Airport)",
-    "sharePct": 0,
+    "offerings": "Operation and development of airports, including Navi Mumbai Airport, with aero and non-aero services",
+    "sharePct": null,
     "trend": "up",
-    "note": "Aero and non-aero revenues delivered robust YoY growth of 9% and 57% respectively in Q2-27."
+    "note": "Q1 FY27 EBITDA was ₹1,633 Cr, up 49% YoY. Q2 FY27 aero revenue rose 9% and non-aero 57%. Navi Mumbai international operations began on 15 July 2026."
    },
    {
     "name": "New Energy Ecosystem (ANIL)",
-    "offerings": "Solar PV modules (TopCon and MonoPerc), cells, ingots, and wafers",
-    "sharePct": 0,
+    "offerings": "Solar modules (TopCon and MonoPerc), cells, ingots and wafers",
+    "sharePct": null,
     "trend": "up",
-    "note": "Total module capacity reached 10.0 GW following the commissioning of a new 4.3 GW TopCon line in September 2026."
+    "note": "Module capacity is 10 GW, with a 4.3 GW TopCon line commissioned in September 2026. Q1 FY27 income was ₹3,937 Cr, down 2% YoY, and EBITDA was ₹972 Cr after a one-off duty payment."
    },
    {
-    "name": "Data Center (Adani ConneX)",
-    "offerings": "Hyperscale and retail data center colocation services",
-    "sharePct": 0,
+    "name": "Data Centers (AdaniConneX)",
+    "offerings": "Hyperscale and colocation data centers in Pune, Noida, Chennai, Hyderabad, Navi Mumbai and Vizag",
+    "sharePct": null,
     "trend": "up",
-    "note": "Operational capacity stands at 94.6 MW across Pune, Noida, Chennai, and Hyderabad with cumulative tied-up capacity exceeding 1.2 GW."
+    "note": "Operational capacity is 94.6 MW and tied-up capacity is 1.2+ GW. The target is a 3 GW platform by 2031."
+   },
+   {
+    "name": "Roads",
+    "offerings": "Road projects, including the Ganga Expressway",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Toll collections on the Ganga Expressway began on 15 May 2026."
    },
    {
     "name": "Copper",
-    "offerings": "Copper smelting and refining products",
-    "sharePct": 0,
+    "offerings": "Copper smelting and refining at Mundra, Gujarat (500 KTPA)",
+    "sharePct": null,
     "trend": "up",
-    "note": "Mundra complex operating with 500 KTPA capacity, contributing steady EBITDA."
+    "note": "Q1 FY27 EBITDA was ₹749 Cr, with utilisation rising to 52%."
    },
    {
-    "name": "Adani Natural Resources",
-    "offerings": "End-to-end mining services, statutory approvals, land acquisition, beneficiation, and transportation",
-    "sharePct": 0,
+    "name": "Mining Services (Adani Natural Resources)",
+    "offerings": "Statutory approvals, land acquisition, mining, beneficiation and transport, including the Dhirauli Mine in Madhya Pradesh",
+    "sharePct": null,
+    "trend": "up",
+    "note": "A long-term contracted services business. The Dhirauli Mine contract was operationalised in Q1 FY27."
+   },
+   {
+    "name": "Primary Industry: Metals, IRM and Others",
+    "offerings": "Metals, integrated resource management, a 1 MMTPA PVC plant (under construction) and other commodity activities",
+    "sharePct": null,
     "trend": "flat",
-    "note": "Long-term contracted services including the operationalized Dhirauli Mine in Madhya Pradesh."
+    "note": "The PVC plant is under construction. The company sold a 50% stake in Kutch Copper Tubes and ended its power trading business."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of silicon wafers, copper concentrate, and mining inputs",
+    "stage": "Raw materials and resources",
+    "what": "Coal and mineral mining, copper concentrate, polysilicon and other inputs",
     "role": "in-house",
-    "players": "Global mining and material suppliers"
+    "players": "Adani Natural Resources, mine contracts such as Dhirauli"
    },
    {
-    "stage": "Manufacturing & Processing",
-    "what": "Solar module/cell fabrication at ANIL and copper smelting at Mundra",
+    "stage": "Processing and beneficiation",
+    "what": "Beneficiation, copper smelting and refining",
     "role": "in-house",
-    "players": "Adani New Industries Limited (ANIL), Kutch Copper"
+    "players": "Mundra copper complex, 500 KTPA"
    },
    {
-    "stage": "Infrastructure Development",
-    "what": "Construction of airports, highways (Ganga Expressway), and data centers",
+    "stage": "Manufacturing",
+    "what": "Solar ingots, wafers, cells and modules, and PVC",
     "role": "in-house",
-    "players": "AAHL, Adani ConneX, Adani Road Transport"
+    "players": "ANIL at Mundra, with 10 GW modules and 4 GW cells"
    },
    {
-    "stage": "Logistics & Transport",
-    "what": "Airport passenger handling, toll road operations, and coal/mineral transport",
+    "stage": "Logistics and transport",
+    "what": "Mine-to-market transport and road and airport connectivity",
     "role": "in-house",
-    "players": "Adani Airports, Adani Natural Resources"
+    "players": "Ganga Expressway, mining logistics"
    },
    {
-    "stage": "End Customer Delivery",
-    "what": "Colocation services for tech giants, power supply to grid, and transport services for travelers",
+    "stage": "Infrastructure platforms",
+    "what": "Airports, data centers and toll roads",
     "role": "in-house",
-    "players": "Airlines, Hyperscalers, Industrial and Retail Consumers"
+    "players": "AAHL, AdaniConneX, road SPVs"
+   },
+   {
+    "stage": "Distribution and offtake",
+    "what": "Sales of modules, copper and mined output",
+    "role": "in-house",
+    "players": "Domestic solar buyers, export offtakers, steel and cement users"
+   },
+   {
+    "stage": "End customers",
+    "what": "Passengers, airlines, hyperscalers, industry and utilities",
+    "role": "in-house",
+    "players": "Airlines, hyperscale cloud customers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Global raw material and equipment providers for solar and copper",
-    "Technology and IT equipment vendors for data centers"
+    "Coal and mineral mine owners (mining services contracts)",
+    "Copper concentrate suppliers",
+    "Polysilicon and solar input suppliers"
    ],
    "customers": [
-    "Commercial airlines",
-    "Hyperscale tech enterprises",
-    "Steel and cement manufacturers",
-    "Retail and commercial travelers"
+    "Airlines and airport passengers",
+    "Hyperscale data center customers",
+    "Domestic solar buyers and export offtakers",
+    "Steel and cement industries",
+    "Toll road users"
    ],
-   "competitors": [
-    {
-     "name": "Domestic and International Solar Manufacturers",
-     "note": "Competing in solar PV modules and cells space"
-    },
-    {
-     "name": "Other Airport Operators and Infrastructure Developers",
-     "note": "Competing for passenger traffic and concessions"
-    }
-   ],
+   "competitors": [],
    "partners": [
-    "EdgeConneX (Adani ConneX joint venture)",
-    "Various joint venture entities across infrastructure projects"
+    "Adani New Industries Limited",
+    "AdaniConneX",
+    "Adani Airport Holdings Limited",
+    "Mine owners under mining service contracts"
    ],
    "regulators": [
-    "Ministry of Civil Aviation",
-    "SEBI",
-    "Environmental and statutory mining authorities"
+    "Airport and civil aviation authorities",
+    "Ministry of Mines and statutory mining approvals",
+    "Customs and duty authorities",
+    "US OFAC (settlement noted in Q1 FY27)",
+    "SEBI"
    ]
   },
   "tags": [
    {
-    "t": "Infrastructure Growth",
+    "t": "Airport growth",
     "kind": "pos"
    },
    {
-    "t": "Green Energy Transition",
+    "t": "Solar capacity ramp",
     "kind": "pos"
    },
    {
-    "t": "Capacity Ramp-up",
+    "t": "Data center buildout",
     "kind": "pos"
    },
    {
-    "t": "Global Fuel Volatility",
+    "t": "Contracted EBITDA mix",
+    "kind": "pos"
+   },
+   {
+    "t": "Copper ramp-up",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Fuel cost pressure",
     "kind": "neg"
    },
    {
-    "t": "Value Unlocking",
-    "kind": "pos"
-   },
-   {
-    "t": "High Capital Intensity",
-    "kind": "neu"
+    "t": "Q1 FY27 net loss",
+    "kind": "neg"
    }
   ]
  },
@@ -237,8 +268,10 @@
     "pat": 3335.3,
     "ebitdaMargin": 13.7,
     "highlights": [
-     "Expanded footprint in airports, roads, and green energy incubation",
-     "Robust equity raising and asset incubation model continuation"
+     "Revenue ₹96,421 Cr and EBITDA ₹13,237 Cr (as restated in the FY25 annual report comparatives)",
+     "PAT ₹3,335 Cr",
+     "Annual report lists a wide range of subsidiaries and JVs across metals, mining, trading, infrastructure, renewables and media",
+     "Exited Quintillion Business Media Limited"
     ]
    },
    {
@@ -248,8 +281,11 @@
     "pat": 7099.0,
     "ebitdaMargin": 16.7,
     "highlights": [
-     "Consolidated revenue crossed ₹97,800 Cr",
-     "Strong EBITDA growth driven by core infrastructure platforms"
+     "Revenue ₹97,895 Cr, up about 1.5% on FY24",
+     "EBITDA up about 25% to ₹16,489 Cr",
+     "PAT more than doubled to ₹8,005 Cr",
+     "Portfolio covers metals, mining, solar manufacturing (Mundra Solar PV, Mundra Solar Energy), defence systems, roads, airports and media",
+     "The FY26 report quotes FY25 comparatives of ₹1,00,365 Cr revenue, ₹16,722 Cr EBITDA and ₹7,099 Cr PAT attributable to shareholders. These are on a different basis from the FY25 report."
     ]
    },
    {
@@ -259,132 +295,237 @@
     "pat": 9339.0,
     "ebitdaMargin": 16.0,
     "highlights": [
-     "Transitioned to a core infrastructure-led model with 80% EBITDA from mature contracted businesses",
-     "AAHL full-year EBITDA jumped 55% to ₹5,394 Cr"
+     "Revenue ₹1,02,943 Cr, up about 2.6% on the FY25 comparative of ₹1,00,365 Cr",
+     "EBITDA ₹16,464 Cr, slightly lower than the FY25 comparative of ₹16,722 Cr",
+     "PAT attributable to shareholders ₹9,339 Cr, against ₹7,099 Cr for FY25",
+     "Airports (AAHL) EBITDA up 55% to ₹5,394 Cr",
+     "80% of EBITDA now comes from mature, long-term and contracted businesses",
+     "Capex of ₹35,900 Cr",
+     "Standalone PAT of ₹11,378 Cr"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Trading and primary resource-heavy business model",
-    "to": "Core infrastructure-led platform with 80% EBITDA from mature, contracted businesses",
-    "why": "Strategic pivot to long-term predictable cash flows across airports, roads, data centers, and renewable ecosystems."
+    "from": "Diversified trading, mining and metals conglomerate",
+    "to": "Infrastructure-led incubator, with 80% of EBITDA from mature, contracted businesses",
+    "why": "Airports, roads, mining services and the new energy ecosystem now carry the earnings, according to the FY26 annual report."
+   },
+   {
+    "from": "Solar manufacturing at an early stage",
+    "to": "Module capacity of 10 GW, with cell and ingot-wafer lines being added",
+    "why": "Adani New Industries added a 1.7 GW module line in June 2026 and a 4.3 GW TopCon line from September 2026."
+   },
+   {
+    "from": "Airports as an operating business",
+    "to": "Airports with Navi Mumbai international operations",
+    "why": "Navi Mumbai began international operations on 15 July 2026, and airport EBITDA is growing fast."
+   },
+   {
+    "from": "Data centres as a small, early-stage business",
+    "to": "Data centres at 94.6 MW operational and 1.2+ GW tied up",
+    "why": "AdaniConneX added a 240 MW Navi Mumbai order, with a 3 GW platform targeted by 2031."
    }
   ],
   "launched": [
    {
-    "fy": "FY24",
-    "item": "Quintillion Business Media Limited",
-    "detail": "Media incubation and expansion"
+    "fy": "FY26",
+    "item": "Copper smelter and refinery, Mundra (500 KTPA)",
+    "detail": "Under construction in FY26. Copper EBITDA reached ₹749 Cr in Q1 FY27 at 52% utilisation."
    },
    {
     "fy": "FY26",
-    "item": "Navi Mumbai Project & Ganga Expressway",
-    "detail": "Major transport and infrastructure construction and tolling projects"
+    "item": "PVC plant (1 MMTPA)",
+    "detail": "Under construction."
    },
    {
     "fy": "FY26",
-    "item": "Copper & PVC Plant construction",
-    "detail": "Mundra copper plant 500 KTPA and 1 MMTPA PVC plant development"
+    "item": "Hydrogen truck initiative by Adani Natural Resources",
+    "detail": "Groundbreaking initiative."
    },
    {
     "fy": "FY27",
-    "item": "TopCon Solar Module Line",
-    "detail": "ANIL commissioned new module line of 4.3 GW taking total capacity to 10 GW"
+    "item": "Ganga Expressway tolling",
+    "detail": "Toll collection began on 15 May 2026."
+   },
+   {
+    "fy": "FY27",
+    "item": "Navi Mumbai Airport international operations",
+    "detail": "Started on 15 July 2026."
+   },
+   {
+    "fy": "FY27",
+    "item": "1.7 GW module line (ANIL)",
+    "detail": "Commissioned in June 2026. Total module capacity reached 5.7 GW."
+   },
+   {
+    "fy": "FY27",
+    "item": "4.3 GW TopCon module line (ANIL)",
+    "detail": "Commissioned from September 2026. Total module capacity is now 10 GW."
+   },
+   {
+    "fy": "FY27",
+    "item": "Dhirauli Mine mining service contract, Madhya Pradesh",
+    "detail": "Operationalised in Q1 FY27."
    }
   ],
   "exited": [
    {
-    "fy": "FY26",
-    "item": "Kutch Copper Tubes Limited",
-    "detail": "Divestment of 50% stake"
+    "fy": "FY24",
+    "item": "Quintillion Business Media Limited",
+    "detail": "Listed as an exit in the FY24 annual report."
    },
    {
     "fy": "FY26",
-    "item": "World Plate Collective Cuisines Limited",
-    "detail": "Divestment of 25% stake by AAHL"
+    "item": "50% stake in Kutch Copper Tubes Limited",
+    "detail": "Divested."
    },
    {
     "fy": "FY26",
-    "item": "Power Trading Business",
-    "detail": "Discontinuation of power trading vertical"
+    "item": "25% stake in World Plate Collective Cuisines Limited (by AAHL)",
+    "detail": "Divested."
+   },
+   {
+    "fy": "FY26",
+    "item": "Power trading business",
+    "detail": "Discontinued."
    }
   ],
   "winners": [
    {
-    "item": "Adani Airport Holdings Limited (AAHL)",
-    "why": "Delivered massive EBITDA growth (55% YoY in FY26) backed by strong aero and non-aero revenue surges."
+    "item": "Airports (AAHL)",
+    "why": "FY26 EBITDA rose 55% to ₹5,394 Cr. Q1 FY27 EBITDA rose 49% to ₹1,633 Cr, and Q2 FY27 total income rose to ₹3,786 Cr from ₹3,167 Cr. Non-aero revenue grew 57% in Q2."
    },
    {
-    "type": "",
-    "item": "Copper Business & New Energy Ecosystem",
-    "why": "Mundra copper plant and solar manufacturing scaled rapidly, capturing robust domestic demand."
+    "item": "Data centres (AdaniConneX)",
+    "why": "Capacity of 94.6 MW is operational, with 1.2+ GW tied up and a 400 MW hyperscale order in Vizag."
+   },
+   {
+    "item": "Copper",
+    "why": "Q1 FY27 EBITDA was ₹749 Cr, and utilisation rose to 52%."
    }
   ],
   "laggards": [
    {
-    "item": "New Energy Ecosystem Q1 FY27",
-    "why": "Impacted temporarily by non-recurring duty payments affecting segmental margins."
+    "item": "New Energy Ecosystem (solar)",
+    "why": "Q1 FY27 total income fell 2% YoY to ₹3,937 Cr, and a non-recurring duty payment hurt EBITDA of ₹972 Cr."
+   },
+   {
+    "item": "Consolidated profitability in Q1 FY27",
+    "why": "PAT was -₹1,160 Cr despite PBT of ₹1,295 Cr excluding the OFAC settlement. Higher fuel costs and Navi Mumbai depreciation also weighed."
+   },
+   {
+    "item": "Standalone revenue",
+    "why": "FY26 standalone revenue fell to ₹23,056 Cr from ₹26,709 Cr."
    }
   ],
   "concall": [
    {
-    "theme": "Infrastructure-led core transition",
-    "said": "80% of EBITDA generated from mature, long-term, and contracted businesses.",
+    "theme": "Airport growth and Navi Mumbai ramp-up",
+    "said": "International operations began in July 2026. Aero revenue grew 9% and non-aero 57% in Q2 FY27, with 8 new routes and 4 new airlines added.",
+    "status": "new"
+   },
+   {
+    "theme": "Data centre scale-up",
+    "said": "The company is committed to a 3 GW platform by 2031, with a 240 MW Navi Mumbai order taking tied-up capacity to 1.2+ GW.",
     "status": "recurring"
    },
    {
-    "theme": "Green Energy Expansion (ANIL)",
-    "said": "Scaling solar module capacities up to 10 GW with advanced TopCon technology.",
+    "theme": "Solar module capacity and demand",
+    "said": "Domestic demand fully absorbs export offtake for Adani modules. Capacity reached 10 GW.",
     "status": "recurring"
    },
    {
-    "theme": "Data Center Growth",
-    "said": "Committed to building a sustainable 3 GW data center platform by 2031 with AdaniConneX.",
+    "theme": "Fuel costs and global volatility",
+    "said": "Higher fuel prices raised operating costs in Q1 FY27.",
+    "status": "new"
+   },
+   {
+    "theme": "Funding and credit ratings",
+    "said": "A ₹15,000 Cr QIP was raised in July 2026, and the company reported strong credit ratings. Net debt/equity was 0.70x in H1 FY27.",
     "status": "new"
    }
   ],
   "guidance": [
    {
-    "item": "Emission intensity reduction",
-    "target": "45% reduction by 2030 against FY21-22 base year",
+    "item": "Data centre platform",
+    "target": "3 GW by 2031",
     "delivery": "pending"
    },
    {
-    "item": "Data Center Platform",
-    "target": "3GW sustainable platform by 2031",
+    "item": "Copper smelter (500 KTPA)",
+    "target": "Construction in FY26, with utilisation ramping",
+    "delivery": "pending"
+   },
+   {
+    "item": "PVC plant (1 MMTPA)",
+    "target": "Under construction",
+    "delivery": "pending"
+   },
+   {
+    "item": "Emission intensity reduction",
+    "target": "45% by 2030 against the FY21-22 base",
+    "delivery": "pending"
+   },
+   {
+    "item": "Renewable electricity share",
+    "target": "50% by 2030",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹35,900 crore incurred in FY26 across infrastructure and incubation assets",
-   "balanceSheet": "Consolidated Net Debt to Equity ratio at 0.70x as of H1 FY27; raised ₹15,000 Cr via QIP in July 2026",
-   "dividends": "Maintained capital deployment focus toward high-growth infrastructure rather than immediate payouts",
-   "mna": "Strategic divestment of non-core stakes like Kutch Copper Tubes and World Plate Cuisines"
+   "capex": "₹35,900 Cr in FY26, directed at the Navi Mumbai airport, Ganga Expressway, the 500 KTPA copper plant, the 1 MMTPA PVC plant, solar manufacturing and data centres.",
+   "balanceSheet": "Consolidated net debt/equity was 0.70x in H1 FY27. A ₹15,000 Cr QIP was raised in July 2026. The company reports strong credit ratings.",
+   "dividends": "",
+   "mna": "Divested 50% of Kutch Copper Tubes, 25% of World Plate Collective Cuisines (by AAHL) and Quintillion Business Media. Discontinued power trading."
   },
   "watch": [
    {
-    "metric": "Net Debt to Equity Ratio",
-    "why": "Crucial for tracking leverage during intensive infrastructure and incubation cycles."
+    "metric": "Airport EBITDA and Navi Mumbai ramp-up",
+    "why": "Airports are the largest earnings driver."
    },
    {
-    "metric": "Airport Passenger Volumes & Non-Aero Yields",
-    "why": "Driver of cash generation for AAHL."
+    "metric": "Copper utilisation (52% in Q1 FY27)",
+    "why": "Utilisation sets how fast the ₹749 Cr EBITDA scales."
+   },
+   {
+    "metric": "Solar module utilisation and realisations",
+    "why": "Capacity has more than tripled to 10 GW, but income was down 2% YoY in Q1."
+   },
+   {
+    "metric": "Data centre MW handed over",
+    "why": "The company has 94.6 MW operational against 1.2+ GW tied up."
+   },
+   {
+    "metric": "Net debt/equity and PAT conversion",
+    "why": "Q1 FY27 PAT was negative, and capex is heavy."
    }
   ],
   "risks": [
    {
-    "risk": "Higher operating costs due to global fuel price volatility",
+    "risk": "Heavy capex execution and funding across airports, copper, PVC, solar and data centres",
+    "sev": "high"
+   },
+   {
+    "risk": "Legal and regulatory exposure, including the OFAC settlement",
+    "sev": "high"
+   },
+   {
+    "risk": "Fuel price volatility and higher operating costs",
     "sev": "med"
    },
    {
-    "risk": "Regulatory and statutory clearances for large-scale mining and infrastructure assets",
+    "risk": "Solar duty changes and pricing pressure",
+    "sev": "med"
+   },
+   {
+    "risk": "Higher depreciation and interest as projects are capitalised",
     "sev": "med"
    }
   ],
-  "bull": "Adani Enterprises operates as India's premier infrastructure incubator, successfully spinning off high-growth cash-generating monopolies in airports, data centers, roads, and green energy with strong credit metrics and ₹15,000 Cr QIP backing.",
-  "bear": "High capital intensity, execution risks on mega-projects like the Ganga Expressway and massive data center rollouts, and exposure to global commodity and fuel price volatility.",
-  "basis": "This report was built by an AI model from 8 filings including annual reports, quarterly press releases, and earnings transcripts of Adani Enterprises Limited.",
-  "confidence": "high"
+  "bull": "About 80% of EBITDA comes from contracted, mature infrastructure businesses. Airports are compounding at about 50%. Data centres and solar are scaling up, and copper is ramping at the Mundra complex. The ₹15,000 Cr QIP and a 0.70x net debt/equity ratio give funding headroom.",
+  "bear": "Revenue has grown slowly, from ₹96,421 Cr in FY24 to ₹1,02,943 Cr in FY26, and EBITDA was flat in FY26. Q1 FY27 PAT was -₹1,160 Cr. Capex of ₹35,900 Cr strains the balance sheet, depreciation is rising, and legal matters and solar duty add uncertainty.",
+  "basis": "Built by an AI model from 8 filings: the FY24, FY25 and FY26 annual reports, Q1 and Q2 FY27 presentations, the Q1 FY27 press release and two earnings-call transcript notices. The FY24 figures come from the comparatives in the FY25 report. The FY25 figures are the originally reported ones, and the FY26 report quotes different FY25 comparatives. The notes do not include the transcript contents themselves.",
+  "confidence": "medium"
  }
 }

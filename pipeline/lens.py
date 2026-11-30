@@ -690,14 +690,23 @@ def process(sym, ind, nse, ai, state, today, force=False):
             st["fails"][d["key"]] = st["fails"].get(d["key"], 0) + 1
             log(f"    ! {d['kind']} {d['url'][-60:]}: {e}")
     st["checked"] = now_iso()
-    rpath = os.path.join(DATA, "reports", sym_dir(sym) + ".json")
-    old = load(rpath, None)
+    old = load(os.path.join(DATA, "reports", sym_dir(sym) + ".json"), None)
     if not new and old and old.get("recipe") == RECIPE and not force:
         return "no new filings"
+    if old and str(old.get("engine", "")).startswith("claude") and not force:
+        q = qtext_max(pick_notes(load_notes(sym))[0])
+        if qnum(q) <= qnum(old.get("quarter", "")):
+            return "kept the Claude-written report (no newer quarter yet)"
+    return write_report(sym, ind, ai, old)
+
+def load_notes(sym):
+    ndir = os.path.join(DATA, "notes", sym_dir(sym))
     notes = [load(os.path.join(ndir, f), None) for f in sorted(os.listdir(ndir))] if os.path.isdir(ndir) else []
-    notes = [n for n in notes if n and n.get("v") == NOTE_VERSION]
-    # latest per kind (one per quarter / year)
-    notes.sort(key=lambda c: c.get("filed", ""), reverse=True)
+    return [n for n in notes if n and n.get("v") == NOTE_VERSION]
+
+def pick_notes(notes):
+    """Latest notes per kind (one per quarter / year), plus all notes."""
+    notes = sorted(notes, key=lambda c: c.get("filed", ""), reverse=True)
     use, got = [], {}
     for c in notes:
         g = got.setdefault(c["kind"], [])
@@ -705,16 +714,21 @@ def process(sym, ind, nse, ai, state, today, force=False):
             continue
         g.append(c.get("q"))
         use.append(c)
+    return use, notes
+
+def write_report(sym, ind, ai, old=None, claude_only=False):
+    """Write the report from the saved notes. claude_only: skip (return None) unless Claude writes it."""
+    use, notes = pick_notes(load_notes(sym))
     if not use:
         return "no readable filings"
     q = qtext_max(use)
-    if old and old.get("engine") == "claude" and qnum(q) <= qnum(old.get("quarter", "")) and not force:
-        return "kept the Claude-written report (no newer quarter yet)"
     pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
     got = CLAUDE.write(pa, pb) if CLAUDE else None
     if got:
         a, b = got
         engine = "claude:" + CLAUDE.model
+    elif claude_only:
+        return None
     else:
         a = ai.json(pa, 4096, report=True)
         b = ai.json(pb, 4096, report=True)
@@ -725,8 +739,39 @@ def process(sym, ind, nse, ai, state, today, force=False):
     rep = {"symbol": sym, "industry": ind, "engine": engine, "notesModel": "google", "recipe": RECIPE, "savedAt": int(time.time() * 1000),
            "quarter": q, "docsUsed": [{"kind": c["kind"], "q": c.get("q", ""), "filed": c.get("filed", ""), "url": c.get("url", "")} for c in use],
            "a": a, "b": b}
-    dump(rpath, rep)
-    return f"report saved, covers {q or '?'}"
+    dump(os.path.join(DATA, "reports", sym_dir(sym) + ".json"), rep)
+    return f"report saved, covers {q or '?'}" + (" (rewritten by Claude)" if claude_only else "")
+
+def rewrite_old_reports(universe, ai, limit):
+    """Rewrite reports a Google model wrote, using Claude and the saved notes (no downloads, no Google calls)."""
+    inds = dict(universe)
+    olds = []
+    for sym, _ in universe:
+        r = load(os.path.join(DATA, "reports", sym_dir(sym) + ".json"), None)
+        if r and not str(r.get("engine", "")).startswith("claude") and load_notes(sym):
+            olds.append((r.get("savedAt") or 0, sym))
+    olds.sort()  # oldest first
+    if not olds or limit <= 0 or not (CLAUDE and CLAUDE.can_take()):
+        return 0, len(olds)
+    log(f"Rewriting older reports with Claude: {len(olds)} waiting, up to {limit} this run")
+    done = 0
+    for _, sym in olds:
+        if done >= limit or not CLAUDE.can_take():
+            break
+        log(f"[rewrite] {sym}")
+        try:
+            res = write_report(sym, inds.get(sym, ""), ai, claude_only=True)
+        except Exception as e:
+            log(f"    ! {e}")
+            continue
+        if res is None:
+            break  # Claude hit its limit; the rest wait for the next run
+        log(f"    {res}")
+        if res.startswith("report saved"):
+            done += 1
+            write_index(universe)
+            commit_push(f"Research: {sym} rewritten by Claude")
+    return done, len(olds) - done
 
 def write_index(universe):
     idx = []
@@ -799,8 +844,11 @@ def main():
     repair_reports()
     global CLAUDE
     CLAUDE = ClaudeWriter()
-    nse = NSE()
     status = load(os.path.join(DATA, "status.json"), {})
+    rw_limit = int(os.environ.get("LENS_REWRITE_MAX", str(CLAUDE.max)))
+    rewritten, waiting = rewrite_old_reports(universe, ai, rw_limit)
+    status.update({"claudeRewritesThisRun": rewritten, "oldReportsWaiting": waiting})
+    nse = NSE()
     done, errors, stop = 0, [], ""
     for i, sym in enumerate(todo, 1):
         if (time.time() - t0) / 60 > a.minutes:

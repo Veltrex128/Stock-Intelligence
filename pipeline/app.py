@@ -531,6 +531,10 @@ class H(BaseHTTPRequestHandler):
                 return self._send(200, f.read(), "text/html; charset=utf-8")
         if p == "/api/state":
             return self._send(200, snapshot())
+        if p == "/api/universe":
+            rep = {x["symbol"]: x.get("engine", "") for x in load(os.path.join(DATA, "index.json"), [])}
+            return self._send(200, [{"s": sym, "i": ind, "done": sym in rep, "eng": rep.get(sym, ""),
+                                     "checked": STATE.get(sym, {}).get("checked", "")} for sym, ind in universe()])
         if p == "/api/models":
             return self._send(200, agy_models())
         # the Stock Intelligence site itself, with the local data (also under /site/ for old links)

@@ -71,6 +71,12 @@ details summary{cursor:pointer;font-weight:650}
 .embed header{position:static;background:transparent;border:0;backdrop-filter:none}
 .embed h1,.embed .noembed{display:none}
 .embed main{padding-top:4px}
+.pk{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.pk label{display:flex;align-items:center;gap:8px;margin:0;padding:6px 10px;border-bottom:1px solid #f1f2f4;font-size:13px;color:var(--ink);font-weight:500;cursor:pointer}
+.pk label:hover{background:#f9fafb}
+.pk input{width:auto;margin:0}
+.pk .ind{color:var(--mute);font-size:12px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk .ok{font-size:11px;color:var(--ok);font-weight:700}
 </style>
 </head>
 <body>
@@ -78,7 +84,7 @@ details summary{cursor:pointer;font-weight:650}
   <h1>Stock Intelligence <small>local runner</small></h1>
   <span id="chip" class="chip"><i></i><span>stopped</span></span>
   <div class="sp"></div>
-  <button id="bStart" class="pri" onclick="act('start')">Start</button>
+  <button id="bStart" class="pri" onclick="startSelected()">Start</button>
   <button id="bPause" onclick="act('pause')">Pause</button>
   <button id="bStop" onclick="act('stop')">Stop</button>
   <button onclick="publish()" title="Commit the notes and reports and push them to GitHub">Publish to GitHub</button>
@@ -113,7 +119,27 @@ details summary{cursor:pointer;font-weight:650}
     </div>
     <div class="grid" style="align-content:start">
       <div class="card">
-        <details open><summary>Settings</summary>
+        <div style="display:flex;justify-content:space-between;align-items:center"><b>Stocks to run</b><span class="note" style="margin:0" id="pkCount"></span></div>
+        <div class="row2" style="margin-top:8px">
+          <input type="search" id="pkQ" placeholder="Search symbol or sector">
+          <select id="pkSec"><option value="">All sectors</option></select>
+        </div>
+        <div class="tabs" style="margin:8px 0 6px">
+          <button onclick="pkShow='all';drawPk()" id="pk-all">All</button>
+          <button onclick="pkShow='todo';drawPk()" id="pk-todo">Not analysed</button>
+          <button onclick="pkShow='done';drawPk()" id="pk-done">Analysed</button>
+          <button onclick="pkShow='sel';drawPk()" id="pk-sel">Selected</button>
+        </div>
+        <div class="pk" id="pkList"></div>
+        <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap">
+          <button onclick="pkAll(true)">Select shown</button>
+          <button onclick="pkAll(false)">Clear shown</button>
+          <button class="pri" id="pkStart" onclick="startSelected()">Start selected</button>
+        </div>
+        <div class="note">Nothing selected = every company that is due. Selected stocks are run even if checked recently.</div>
+      </div>
+      <div class="card">
+        <details><summary>Settings</summary>
           <div class="row2">
             <div><label>Antigravity model</label><select id="agyModel"><option value="">agy default</option></select></div>
             <div><label>Thinking</label><select id="agyEffort"><option value="low">Low (fewest tokens)</option><option value="medium">Medium</option><option value="high">High</option></select></div>
@@ -132,10 +158,6 @@ details summary{cursor:pointer;font-weight:650}
           <div class="row2">
             <div><label>Which companies</label><select id="scope"><option value="due">Not checked in the last 7 days</option><option value="all">All, even if checked recently</option></select></div>
             <div><label>Auto-publish every N companies</label><input id="autoPublishEvery" type="number" min="0" placeholder="0 = off"></div>
-          </div>
-          <div class="row2">
-            <div><label>Only this sector (optional)</label><input id="sector" placeholder="e.g. Telecommunication"></div>
-            <div><label>Only these symbols (optional)</label><input id="symbols" placeholder="DIXON,TRENT"></div>
           </div>
           <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
             <button class="pri" onclick="saveSettings()">Save settings</button>
@@ -188,7 +210,8 @@ function render(){
   $('readWho').textContent='Antigravity'+(set.agyModel?' · '+set.agyModel:'')+' · '+set.agyEffort+' thinking';
   $('writeWho').textContent=set.writers.split(',').map(n=>NAMES[n]||n).join(', then ');
   $('eng').innerHTML=Object.entries(S.engines).map(([k,v])=>`<span class="${v.installed?'y':'n'}">${NAMES[k]}: ${v.installed?'installed':'missing'}</span>`).join('');
-  if(!loaded){for(const k of ['agyEffort','writers','ahead','cooldownMin','scope','autoPublishEvery','sector','symbols'])$(k).value=set[k]??'';
+  if(!loaded){for(const k of ['agyEffort','writers','ahead','cooldownMin','scope','autoPublishEvery'])$(k).value=set[k]??'';
+    SEL=new Set((set.symbols||'').split(',').map(x=>x.trim()).filter(Boolean));drawPk();
     if(set.agyModel){if(![...$('agyModel').options].some(o=>o.value===set.agyModel))$('agyModel').add(new Option(set.agyModel,set.agyModel));$('agyModel').value=set.agyModel}
     loaded=true}
   const counts={};S.rows.forEach(r=>counts[r.stage]=(counts[r.stage]||0)+1);
@@ -198,7 +221,7 @@ function render(){
 }
 async function poll(){try{S=await api('/api/state');render()}catch(e){$('err').style.display='block';$('err').textContent='The runner is not responding. Is "bash local/run.sh" still open in Terminal?'}setTimeout(poll,1500)}
 async function act(a){S=await api('/api/'+a,{});render()}
-async function saveSettings(){const b={};for(const k of ['agyModel','agyEffort','writers','scope','sector','symbols'])b[k]=$(k).value;for(const k of ['ahead','cooldownMin','autoPublishEvery'])b[k]=+$(k).value||0;
+async function saveSettings(){const b={};for(const k of ['agyModel','agyEffort','writers','scope'])b[k]=$(k).value;b.symbols=[...SEL].join(',');b.sector='';for(const k of ['ahead','cooldownMin','autoPublishEvery'])b[k]=+$(k).value||0;
   S=await api('/api/settings',b);$('setMsg').textContent='Saved. '+(S.run.state!=='stopped'?'They apply to the next run.':'');render()}
 async function loadModels(){$('setMsg').textContent='Asking agy for its models…';const r=await api('/api/models');const sel=$('agyModel'),cur=sel.value;
   sel.innerHTML='<option value="">agy default</option>'+r.models.map(m=>`<option>${esc(m)}</option>`).join('');sel.value=cur;
@@ -207,7 +230,22 @@ async function testEngines(b){b.disabled=true;$('engMsg').textContent='Sending a
   $('engMsg').innerHTML=Object.entries(r).map(([k,v])=>`${NAMES[k]}: ${esc(v)}`).join('<br>');b.disabled=false}
 async function publish(){$('setMsg').textContent='';const r=await api('/api/publish',{});alert(r.msg)}
 async function reset(){if(!confirm('Fresh start: move all current notes and reports aside (to work/archive-…) and analyse every company again?\n\nNothing is deleted. If you publish afterwards, the website will only show the companies done in the new run.'))return;
-  const r=await api('/api/reset',{});alert(r.msg);loaded=false}
+  const r=await api('/api/reset',{});alert(r.msg);loaded=false;loadU()}
+let U=[],SEL=new Set(),pkShow='all';
+function pkRows(){const q=$('pkQ').value.trim().toLowerCase(),sec=$('pkSec').value;
+  return U.filter(x=>(!sec||x.i===sec)&&(!q||x.s.toLowerCase().includes(q)||x.i.toLowerCase().includes(q))&&(pkShow==='all'||(pkShow==='todo'&&!x.done)||(pkShow==='done'&&x.done)||(pkShow==='sel'&&SEL.has(x.s))))}
+function drawPk(){const R=pkRows(),sc=$('pkList').scrollTop;
+  $('pkList').innerHTML=R.map(x=>`<label><input type="checkbox" data-s="${esc(x.s)}" ${SEL.has(x.s)?'checked':''}><b>${esc(x.s)}</b><span class="ind">${esc(x.i)}</span>${x.done?'<span class="ok">✓</span>':''}</label>`).join('')||'<div class="note" style="padding:10px">No stocks match.</div>';
+  ['all','todo','done','sel'].forEach(k=>$('pk-'+k).classList.toggle('on',pkShow===k));
+  $('pkCount').textContent=SEL.size?SEL.size+' selected':'none selected (all due)';
+  $('pkStart').textContent=SEL.size?`Start selected (${SEL.size})`:'Start all due';$('pkList').scrollTop=sc}
+async function loadU(){U=await api('/api/universe');const secs=[...new Set(U.map(x=>x.i))].sort();$('pkSec').innerHTML='<option value="">All sectors</option>'+secs.map(s=>`<option>${esc(s)}</option>`).join('');drawPk()}
+$('pkList').addEventListener('change',e=>{const c=e.target.closest('input[data-s]');if(!c)return;c.checked?SEL.add(c.dataset.s):SEL.delete(c.dataset.s);$('pkCount').textContent=SEL.size+' selected';$('pkStart').textContent=SEL.size?`Start selected (${SEL.size})`:'Start all due'});
+$('pkQ').addEventListener('input',drawPk);$('pkSec').addEventListener('change',drawPk);
+function pkAll(on){pkRows().forEach(x=>on?SEL.add(x.s):SEL.delete(x.s));drawPk()}
+async function startSelected(){if(S&&S.run.state==='paused')return act('start');if(S&&S.run.state==='running'){alert('A run is already going. Stop it first to start a new selection.');return}
+  await api('/api/settings',{symbols:[...SEL].join(','),sector:''});await act('start')}
+loadU();setInterval(()=>{if(S&&S.run.state==='running')loadU()},60000);
 poll();
 </script>
 </body>

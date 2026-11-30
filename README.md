@@ -25,15 +25,18 @@ AI-extracted research; not investment advice. Check figures against the linked f
 ## Running on your Mac (uses your Claude, ChatGPT and Google AI Pro plans)
 
 ```bash
-git clone https://github.com/Veltrex128/Stock-Intelligence.git ~/Stock-Intelligence
-cd ~/Stock-Intelligence
 bash local/setup.sh      # once: Python venv, claude + codex CLIs, checks for agy
-bash local/run.sh        # each time you want a run (default: up to 10 hours)
+bash local/run.sh        # opens the dashboard at http://localhost:8765 - press Start
 ```
 
-- Filings are read by Antigravity CLI (`agy`, Google AI Pro). When it runs out for the day the run stops, and the next run carries on from that company.
-- Reports are written by Claude (Claude Pro) while it has room, then by Codex (ChatGPT) for the rest of the run.
-- Change the order with `LENS_READERS=agy,codex` / `LENS_WRITERS=claude,codex`, and pick models with `LENS_CODEX_MODEL` / `LENS_AGY_MODEL`.
-- Each company's PDFs go to `work/pdfs/<SYMBOL>/` and are deleted as soon as that company is done. Only the notes and reports are kept, and they're pushed to GitHub after every company.
-- While a run on your Mac is active, the scheduled GitHub runs skip themselves, so the two never do the same work. After a Mac run stops, GitHub resumes within 3 hours (`LENS_SKIP_IF_LOCAL_HOURS`).
-- The AI tools run in an empty `work/cli` folder with no tools (Claude), a read-only sandbox (Codex) and `--sandbox` (agy). Your logins stay on your Mac and never go into the repo.
+The dashboard runs three stages at the same time, each on a different company:
+
+1. **Download**: NSE filings go to `work/pdfs/<SYMBOL>/` and the text is pulled out (free). This stage stays up to *Download ahead* companies (default 10) in front of the reader.
+2. **Read**: Antigravity (`agy`, Google AI Pro) reads all of a company's new documents in **one request** and turns them into notes in `data/notes/<SYMBOL>/`. That company's PDFs are then deleted.
+3. **Write**: Claude (Pro) writes the report, or ChatGPT (Codex) when Claude is out. Reports go to `data/reports/<SYMBOL>.json`.
+
+- **Plan limits:** when a plan's limit is hit, that stage waits (default 20 min) and tries again.
+- **Stop and resume:** Stop keeps everything. The next Start carries on, beginning with any companies that were downloaded but not yet read.
+- **Publishing:** nothing goes to GitHub until you press **Publish to GitHub**, or set *Auto-publish every N companies*. Use **Preview site** to see the website with your local data.
+- **Fresh start:** moves the current notes and reports to `work/archive-<time>/`. Nothing is deleted.
+- **Safety:** the AI tools run in an empty `work/cli` folder with no tools (Claude), a read-only sandbox (Codex) and `--sandbox` (agy). Your logins stay on your Mac.

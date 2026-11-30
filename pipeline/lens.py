@@ -573,10 +573,18 @@ class AgyCLI(CLIEngine):
         super().__init__("agy", "LENS_AGY_MODEL")
 
     def run(self, prompt):
+        self.model = os.environ.get("LENS_AGY_MODEL", "").strip()
+        effort = os.environ.get("LENS_AGY_EFFORT", "low").strip()
         args = [self.bin, "-p", prompt, "--output-format", "json", "--sandbox"] + (["--model", self.model] if self.model else [])
-        code, out, err = self._call(args)
+        if effort and not getattr(self, "no_effort", False):
+            args += ["--effort", effort]
+        code, out, err = self._call(args, timeout=900)
+        if code != 0 and re.search(r"unknown (?:flag|option).*effort|effort.*(?:unknown|invalid)", err, re.I):
+            self.no_effort = True
+            return self.run(prompt)
         if code != 0 and re.search(r"unknown (?:flag|option).*sandbox|sandbox.*(?:unknown|not supported)", err, re.I):
             self.ok = False
+            self.broken = True
             raise Limit("agy does not support --sandbox here, so it is not used")
         try:
             env = json.loads(out)
@@ -690,6 +698,18 @@ class Router:
             raise RuntimeError(f"no usable answer ({last})")  # the document's problem, not the engines'
         raise Unavailable(f"no engine could take the job ({last})")
 
+    def revive(self):
+        """Give engines that hit a limit another chance (plan limits reset every few hours)."""
+        for n, e in self.eng.items():
+            if n == "claude":
+                if CLAUDE and CLAUDE.bin:
+                    CLAUDE.ok = True
+            elif n == "api":
+                e.ok = e.ai is not None
+            elif not getattr(e, "broken", False):
+                e.ok = bool(e.bin)
+        self.fails = {}
+
     def json(self, prompt, max_out=4096, report=False):
         return self._try(self.writers if report else self.readers, lambda n: self._ask(n, prompt, max_out, report))
 
@@ -734,6 +754,23 @@ RULES = ("Use ONLY the information given. Indian fiscal years (Apr-Mar). Express
 def note_prompt(sym, ind, d, text):
     return (f"You extract facts from filings of Indian listed companies. {RULES}\n\nCompany: {sym} ({ind}). Document: {d['kind']}, "
             f"period {d.get('q') or 'unknown'}, filed {d['filed']}.\n{FOCUS.get(d['kind'], '')}\n\nJSON shape:\n{NOTE_SHAPE}\n\nTEXT:\n{text}")
+
+def company_read_prompt(sym, ind, docs):
+    """One request that turns all of a company's new documents into notes (saves the per-request overhead)."""
+    parts = []
+    for i, d in enumerate(docs, 1):
+        parts.append(f"=== DOCUMENT {i}: {d['kind']}, period {d.get('q') or 'unknown'}, filed {d['filed']} ===\n"
+                     f"{FOCUS.get(d['kind'], '')}\nTEXT:\n{d['text']}")
+    return (f"You extract facts from filings of Indian listed companies. {RULES}\n\nCompany: {sym} ({ind}). Below are {len(docs)} documents. "
+            f"Make one note per document, in the same order, each in this shape:\n{NOTE_SHAPE}\n\n"
+            f'Answer with ONE JSON object: {{"notes":[{{"doc":1, ...note...}}, {{"doc":2, ...}}]}} with exactly {len(docs)} notes.\n\n'
+            + "\n\n".join(parts))
+
+def doc_text(pages, kind):
+    if kind == "annual":
+        story, pl = annual_sections(pages)
+        return (("PROFIT AND LOSS STATEMENT (amounts as printed; note the unit, e.g. ₹ lakh / million / crore): " + pl[:5000] + "\n\nNARRATIVE: ") if pl else "") + condense(story, 12000)
+    return condense(" ".join(pages), 10000)
 
 def report_prompts(sym, ind, q, data, n):
     head = (f"You are an Indian equity research analyst. Build a company report from research notes extracted from the company's own filings. "

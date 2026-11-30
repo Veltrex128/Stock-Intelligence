@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Stock Intelligence · Local runner</title>
+<style>
+:root{color-scheme:light;--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#667085;--line:#e4e7ec;--acc:#2f5bea;--ok:#12805c;--warn:#b54708;--bad:#c4320a;--soft:#eef2ff}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:12px;height:60px}
+h1{font-size:17px;margin:0;font-weight:650;letter-spacing:-.01em}
+h1 small{font-weight:500;color:var(--mute);margin-left:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#f2f4f7;color:var(--mute)}
+.chip i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.chip.running{background:#e7f6ef;color:var(--ok)}.chip.paused{background:#fff4e5;color:var(--warn)}
+.sp{flex:1}
+button,.btn{font:inherit;font-weight:600;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 13px;border-radius:8px;cursor:pointer;text-decoration:none;white-space:nowrap}
+button:hover,.btn:hover{border-color:#c9ced6}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.danger{color:var(--bad)}
+button:disabled{opacity:.45;cursor:default}
+main{padding:20px 0 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.grid{display:grid;gap:14px}
+.prog{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.big{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.big span{font-size:15px;color:var(--mute);font-weight:500}
+.stat b{display:block;font-size:17px}.stat{color:var(--mute);font-size:12px}
+.bar{height:8px;background:#eef0f3;border-radius:99px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:99px;transition:width .6s}
+.flow{display:grid;grid-template-columns:1fr 28px 1fr 28px 1fr;align-items:stretch;margin-top:14px}
+.arrow{display:flex;align-items:center;justify-content:center;color:#98a2b3;font-size:18px}
+.stage h3{margin:0 0 2px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);display:flex;justify-content:space-between}
+.stage .who{font-size:12px;color:var(--mute);margin-bottom:10px}
+.stage .sym{font-size:19px;font-weight:700;min-height:26px}
+.stage .what{color:var(--ink);min-height:40px;font-size:13px}
+.stage.active{border-color:#b9c8fb;box-shadow:0 0 0 3px var(--soft)}
+.stage.wait{border-color:#f6d3a5;background:#fffaf3}
+.cnt{font-weight:700;color:var(--ink);text-transform:none;letter-spacing:0}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:6px;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.25}}
+.two{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin-top:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;color:var(--mute);font-weight:600;font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+td{padding:6px 8px;border-bottom:1px solid #f1f2f4;vertical-align:top}
+td.m{color:var(--mute);max-width:330px}
+.tbl{max-height:520px;overflow:auto}
+.pill{font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:#f2f4f7;color:var(--mute);white-space:nowrap}
+.pill.downloading,.pill.reading,.pill.writing{background:var(--soft);color:var(--acc)}
+.pill.downloaded,.pill.read,.pill.checking{background:#f4f3ff;color:#5925dc}
+.pill.done{background:#e7f6ef;color:var(--ok)}.pill.failed{background:#fef3f2;color:var(--bad)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.tabs button{padding:4px 10px;font-size:12px}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+input,select{font:inherit;border:1px solid var(--line);border-radius:8px;padding:6px 9px;background:#fff;width:100%}
+label{display:block;font-size:12px;color:var(--mute);font-weight:600;margin:10px 0 4px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.log{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#0f1115;color:#d0d5dd;border-radius:10px;padding:10px 12px;height:260px;overflow:auto;white-space:pre-wrap}
+.eng{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.eng span{font-size:12px;padding:3px 9px;border-radius:8px;background:#f2f4f7}
+.eng .y{background:#e7f6ef;color:var(--ok)}.eng .n{background:#fef3f2;color:var(--bad)}
+.note{font-size:12px;color:var(--mute);margin-top:8px}
+.msg{margin-top:8px;font-size:12px;color:var(--ok)}
+details summary{cursor:pointer;font-weight:650}
+.err{background:#fef3f2;color:var(--bad);border:1px solid #fecdca;border-radius:10px;padding:8px 12px;margin-bottom:12px;display:none}
+@media(max-width:860px){.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:24px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <h1>Stock Intelligence <small>local runner</small></h1>
+  <span id="chip" class="chip"><i></i><span>stopped</span></span>
+  <div class="sp"></div>
+  <button id="bStart" class="pri" onclick="act('start')">Start</button>
+  <button id="bPause" onclick="act('pause')">Pause</button>
+  <button id="bStop" onclick="act('stop')">Stop</button>
+  <button onclick="publish()" title="Commit the notes and reports and push them to GitHub">Publish to GitHub</button>
+  <a class="btn" href="/site/" target="_blank">Preview site ↗</a>
+</div></header>
+
+<main class="wrap">
+  <div id="err" class="err"></div>
+  <div class="card">
+    <div class="prog">
+      <div class="big"><span id="done">0</span> <span>of <b id="total">0</b> companies this run</span></div>
+      <div class="stat"><b id="rate">–</b>per hour</div>
+      <div class="stat"><b id="eta">–</b>time left</div>
+      <div class="stat"><b id="failed">0</b>failed</div>
+      <div class="stat"><b id="analysed">0</b>reports in total (of <span id="uni">0</span>)</div>
+    </div>
+    <div class="bar"><i id="barI" style="width:0"></i></div>
+    <div class="flow">
+      <div class="card stage" id="s-download"><h3>1 · Download <span class="cnt"></span></h3><div class="who">NSE filings → text (free)</div><div class="sym"></div><div class="what"></div></div>
+      <div class="arrow">→</div>
+      <div class="card stage" id="s-read"><h3>2 · Read <span class="cnt"></span></h3><div class="who" id="readWho">Antigravity · one request per company</div><div class="sym"></div><div class="what"></div></div>
+      <div class="arrow">→</div>
+      <div class="card stage" id="s-write"><h3>3 · Write <span class="cnt"></span></h3><div class="who" id="writeWho">Claude, then ChatGPT</div><div class="sym"></div><div class="what"></div></div>
+    </div>
+    <div class="note">The three stages work on different companies at the same time. PDFs are deleted as soon as a company has been read.</div>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <div class="tabs" id="tabs"></div>
+      <div class="tbl"><table><thead><tr><th>Company</th><th>Stage</th><th>Files</th><th>Written by</th><th>Details</th></tr></thead><tbody id="tb"></tbody></table></div>
+    </div>
+    <div class="grid" style="align-content:start">
+      <div class="card">
+        <details open><summary>Settings</summary>
+          <div class="row2">
+            <div><label>Antigravity model</label><select id="agyModel"><option value="">agy default</option></select></div>
+            <div><label>Thinking</label><select id="agyEffort"><option value="low">Low (fewest tokens)</option><option value="medium">Medium</option><option value="high">High</option></select></div>
+          </div>
+          <label>Report writer</label>
+          <select id="writers">
+            <option value="claude,codex">Claude, then ChatGPT when Claude is out</option>
+            <option value="codex,claude">ChatGPT, then Claude</option>
+            <option value="claude">Claude only</option>
+            <option value="codex">ChatGPT only</option>
+          </select>
+          <div class="row2">
+            <div><label>Download ahead (companies)</label><input id="ahead" type="number" min="1" max="50"></div>
+            <div><label>Wait when a limit is hit (min)</label><input id="cooldownMin" type="number" min="1" max="300"></div>
+          </div>
+          <div class="row2">
+            <div><label>Which companies</label><select id="scope"><option value="due">Not checked in the last 7 days</option><option value="all">All, even if checked recently</option></select></div>
+            <div><label>Auto-publish every N companies</label><input id="autoPublishEvery" type="number" min="0" placeholder="0 = off"></div>
+          </div>
+          <div class="row2">
+            <div><label>Only this sector (optional)</label><input id="sector" placeholder="e.g. Telecommunication"></div>
+            <div><label>Only these symbols (optional)</label><input id="symbols" placeholder="DIXON,TRENT"></div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+            <button class="pri" onclick="saveSettings()">Save settings</button>
+            <button onclick="loadModels()">Load Antigravity models</button>
+          </div>
+          <div class="msg" id="setMsg"></div>
+          <div class="note">Settings apply when a run starts.</div>
+        </details>
+      </div>
+      <div class="card">
+        <b>AI tools on this Mac</b>
+        <div class="eng" id="eng"></div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+          <button onclick="testEngines(this)">Test logins</button>
+          <button class="danger" onclick="reset()">Fresh start…</button>
+        </div>
+        <div class="msg" id="engMsg"></div>
+      </div>
+      <div class="card"><b>Activity</b><div class="log" id="log" style="margin-top:8px"></div></div>
+    </div>
+  </div>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+let S=null, tab='all', loaded=false;
+const STAGES=['all','queued','downloading','downloaded','reading','read','writing','done','failed'];
+const NAMES={agy:'Antigravity',claude:'Claude',codex:'ChatGPT (Codex)'};
+async function api(p,body){const r=await fetch(p,{method:body===undefined?'GET':'POST',headers:{'Content-Type':'application/json'},body:body===undefined?undefined:JSON.stringify(body)});return r.json()}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function mins(m){if(m==null)return'–';if(m<60)return m+' min';const h=Math.floor(m/60);return h<48?h+' h '+(m%60)+' m':Math.round(h/24)+' days'}
+function eng(e){return !e?'':e.startsWith('claude')?'Claude':e.startsWith('codex')?'ChatGPT':e.startsWith('agy')?'Antigravity':e.startsWith('google')?'Gemini API':e}
+function render(){
+  if(!S)return;
+  const st=S.run.state;$('chip').className='chip '+st;$('chip').lastChild.textContent=st;
+  $('bStart').textContent=st==='paused'?'Resume':'Start';$('bStart').disabled=st==='running';$('bPause').disabled=st!=='running';$('bStop').disabled=st==='stopped';
+  $('err').style.display=S.run.error?'block':'none';$('err').textContent=S.run.error||'';
+  $('done').textContent=S.done;$('total').textContent=S.total;$('failed').textContent=S.failed;
+  $('rate').textContent=S.perHour??'–';$('eta').textContent=mins(S.etaMin);$('analysed').textContent=S.analysed;$('uni').textContent=S.universe;
+  $('barI').style.width=(S.total?100*S.done/S.total:0)+'%';
+  for(const k of ['download','read','write']){
+    const g=S.stages[k],el=$('s-'+k),waiting=g.waitUntil&&g.waitUntil>S.now;
+    el.classList.toggle('active',!!g.sym&&!waiting);el.classList.toggle('wait',!!waiting);
+    el.querySelector('.cnt').textContent=g.done+' done';
+    el.querySelector('.sym').innerHTML=g.sym?'<span class="pulse"></span>'+esc(g.sym):'';
+    el.querySelector('.what').textContent=(g.what||'')+(waiting?' · retry in '+Math.ceil((g.waitUntil-S.now)/60)+' min':'');
+  }
+  const set=S.settings;
+  $('readWho').textContent='Antigravity'+(set.agyModel?' · '+set.agyModel:'')+' · '+set.agyEffort+' thinking';
+  $('writeWho').textContent=set.writers.split(',').map(n=>NAMES[n]||n).join(', then ');
+  $('eng').innerHTML=Object.entries(S.engines).map(([k,v])=>`<span class="${v.installed?'y':'n'}">${NAMES[k]}: ${v.installed?'installed':'missing'}</span>`).join('');
+  if(!loaded){for(const k of ['agyEffort','writers','ahead','cooldownMin','scope','autoPublishEvery','sector','symbols'])$(k).value=set[k]??'';
+    if(set.agyModel){if(![...$('agyModel').options].some(o=>o.value===set.agyModel))$('agyModel').add(new Option(set.agyModel,set.agyModel));$('agyModel').value=set.agyModel}
+    loaded=true}
+  const counts={};S.rows.forEach(r=>counts[r.stage]=(counts[r.stage]||0)+1);
+  $('tabs').innerHTML=STAGES.filter(s=>s==='all'||counts[s]).map(s=>`<button class="${tab===s?'on':''}" onclick="tab='${s}';render()">${s} ${s==='all'?S.rows.length:counts[s]}</button>`).join('');
+  $('tb').innerHTML=S.rows.filter(r=>tab==='all'||r.stage===tab).slice(0,400).map(r=>`<tr><td><b>${esc(r.sym)}</b></td><td><span class="pill ${r.stage}">${r.stage}</span></td><td>${r.docs?(r.new+' new / '+r.docs):''}</td><td>${esc(eng(r.engine))}</td><td class="m">${esc(r.msg)}</td></tr>`).join('');
+  const L=$('log'),atEnd=L.scrollTop+L.clientHeight>=L.scrollHeight-20;L.textContent=S.log.join('\n');if(atEnd)L.scrollTop=L.scrollHeight;
+}
+async function poll(){try{S=await api('/api/state');render()}catch(e){$('err').style.display='block';$('err').textContent='The runner is not responding. Is "bash local/run.sh" still open in Terminal?'}setTimeout(poll,1500)}
+async function act(a){S=await api('/api/'+a,{});render()}
+async function saveSettings(){const b={};for(const k of ['agyModel','agyEffort','writers','scope','sector','symbols'])b[k]=$(k).value;for(const k of ['ahead','cooldownMin','autoPublishEvery'])b[k]=+$(k).value||0;
+  S=await api('/api/settings',b);$('setMsg').textContent='Saved. '+(S.run.state!=='stopped'?'They apply to the next run.':'');render()}
+async function loadModels(){$('setMsg').textContent='Asking agy for its models…';const r=await api('/api/models');const sel=$('agyModel'),cur=sel.value;
+  sel.innerHTML='<option value="">agy default</option>'+r.models.map(m=>`<option>${esc(m)}</option>`).join('');sel.value=cur;
+  $('setMsg').textContent=r.models.length?r.models.length+' models found. For reading filings pick a Flash model with Low thinking.':'Could not list models: '+r.raw}
+async function testEngines(b){b.disabled=true;$('engMsg').textContent='Sending a tiny request to each tool (up to a minute)…';const r=await api('/api/test',{});
+  $('engMsg').innerHTML=Object.entries(r).map(([k,v])=>`${NAMES[k]}: ${esc(v)}`).join('<br>');b.disabled=false}
+async function publish(){$('setMsg').textContent='';const r=await api('/api/publish',{});alert(r.msg)}
+async function reset(){if(!confirm('Fresh start: move all current notes and reports aside (to work/archive-…) and analyse every company again?\n\nNothing is deleted. If you publish afterwards, the website will only show the companies done in the new run.'))return;
+  const r=await api('/api/reset',{});alert(r.msg);loaded=false}
+poll();
+</script>
+</body>
+</html>

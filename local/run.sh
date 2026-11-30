@@ -1,18 +1,12 @@
 #!/bin/bash
-# Run the research pipeline on your Mac and push results to GitHub.
-#   bash local/run.sh            # up to 10 hours
-#   bash local/run.sh 120        # up to 2 hours
-#   bash local/run.sh 60 DIXON,TRENT
-# PDFs are downloaded to work/pdfs/<SYMBOL>/ and deleted as soon as that company is done.
+# Start the Stock Intelligence runner and open its dashboard (http://localhost:8765).
+#   bash local/run.sh          # opens the dashboard; press Start there
+#   bash local/run.sh --start  # starts the run straight away
+# Keep this Terminal window open while it runs. Ctrl-C stops it (progress is kept).
 cd "$(dirname "$0")/.." || exit 1
 [ -x .venv/bin/python ] || { echo "Run  bash local/setup.sh  first."; exit 1; }
-MIN="${1:-600}"; SYMS="${2:-}"
-git pull --rebase -X theirs -q || { echo "git pull failed - fix that first (see README)"; exit 1; }
-export LENS_LOCAL=1 LENS_COMMIT=1
-ARGS=(--local --minutes "$MIN"); [ -n "$SYMS" ] && ARGS+=(--symbols "$SYMS")
-# caffeinate keeps the Mac awake while this runs (plug in the charger; don't close the lid)
-caffeinate -i .venv/bin/python pipeline/lens.py "${ARGS[@]}"
-git add data
-git diff --cached --quiet || git commit -qm "Research: local run $(date '+%Y-%m-%d %H:%M')"
-for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
-echo "Saved to GitHub. The site updates in a minute or two."
+export PATH="$HOME/.local/bin:$PATH"   # where agy installs itself
+git pull --rebase -X theirs -q 2>/dev/null || echo "(could not pull from GitHub - carrying on with what is here)"
+( sleep 2; open "http://localhost:8765" ) &
+# caffeinate keeps the Mac awake while the runner is open (keep the charger in, lid open)
+exec caffeinate -i .venv/bin/python pipeline/app.py "$@"

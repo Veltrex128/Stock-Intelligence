@@ -20,6 +20,7 @@ else
 fi
 command -v claude >/dev/null && ok "claude installed" || no "claude not installed"
 command -v codex  >/dev/null && ok "codex installed"  || no "codex not installed"
+export PATH="$HOME/.local/bin:$PATH"
 command -v agy    >/dev/null && ok "agy (Antigravity CLI) installed" || no "agy not installed - see https://antigravity.google/docs/cli (Installation & Auth)"
 
 echo
@@ -28,4 +29,4 @@ echo "     claude        then type /login, pick your Claude Pro account, then /e
 echo "     codex login   pick 'Sign in with ChatGPT'"
 echo "     agy           sign in with the Google account that has AI Pro, then exit"
 echo
-echo "Then start a run with:   bash local/run.sh"
+echo "Then open the dashboard with:   bash local/run.sh"

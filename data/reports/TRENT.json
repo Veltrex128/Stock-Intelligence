@@ -1,10 +1,10 @@
 {
  "symbol": "TRENT",
  "industry": "Consumer Services",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "google:gemini-3.1-flash-lite",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795978675789,
+ "savedAt": 1796011444360,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -48,18 +48,18 @@
   "symbol": "TRENT",
   "name": "Trent Limited",
   "sector": "Consumer Services · Retail",
-  "oneLiner": "Trent operates a growing portfolio of retail concepts including Westside, Zudio, and Star, focusing on fashion and grocery.",
+  "oneLiner": "Trent Limited operates extensive fashion and grocery retail concepts including Westside, Zudio, and Star.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
     "label": "Standalone Revenue from Operations",
     "value": "₹5,788 Cr",
-    "sub": "Q2 FY27 YoY +23%"
+    "sub": "Q2 FY27, up 23% YoY"
    },
    {
     "label": "Standalone Operating EBITDA",
     "value": "₹791 Cr",
-    "sub": "Q2 FY27 YoY +37%"
+    "sub": "Q2 FY27"
    },
    {
     "label": "Standalone PAT",
@@ -78,71 +78,64 @@
    }
   ],
   "model": {
-   "summary": "Trent operates leading retail concepts spanning fashion, lifestyle, and food and grocery. The company drives growth through continuous store network expansion, particularly in value fashion under Zudio and department stores under Westside, supported by strong private label offerings and emerging categories like footwear, innerwear, and beauty. Monetization is achieved via direct retail sales across physical stores and online channels.",
-   "howMoney": "Revenues are generated through direct-to-consumer retail sales of apparel, footwear, beauty products, innerwear, and food and groceries across large-box stores, supermarkets, and digital platforms.",
-   "customers": "Over 120 million customers served across 339 cities via various retail concepts.",
-   "moat": "Strong brand equity in value and departmental fashion through proprietary labels, deep supplier integration, rapid store expansion model, and scale efficiencies."
+   "summary": "Trent Limited is a leading Indian retail enterprise focusing on lifestyle, fashion, and grocery formats. The company drives growth through continuous retail expansion, scaling up its prominent concepts like Westside and Zudio, and penetrating emerging lifestyle categories. It leverages an extensive store network across hundreds of cities supported by robust supply chain and vendor partnerships.",
+   "howMoney": "Revenues are primarily generated via direct retail sales of apparel, footwear, innerwear, beauty & personal care, and grocery products through company-operated physical stores (Westside, Zudio, Star) and online channels.",
+   "customers": "120 Million+ customers served across over 339 cities in India and the UAE.",
+   "moat": "Strong proprietary brands, rapid store footprint scaling, deep supplier relationships with over 440 partners, and efficient supply chain operations."
   },
   "segments": [
    {
     "name": "Westside",
-    "offerings": "Fashion concept, apparel, lifestyle products",
-    "sharePct": 0,
+    "offerings": "Fashion concept featuring apparel, lifestyle products, and online retail offerings",
+    "sharePct": 0.0,
     "trend": "up",
-    "note": "Operated 311 stores with over 7.46 Mn sq. ft. retail area across 98 cities in Q2 FY27."
+    "note": "Operated 311 stores across 98 cities with 7.46 Mn+ sq. ft. retail area in Q2 FY27."
    },
    {
     "name": "Zudio",
-    "offerings": "Value fashion apparel and lifestyle",
-    "sharePct": 0,
+    "offerings": "Value fashion retail concept",
+    "sharePct": 0.0,
     "trend": "up",
-    "note": "Crossed 1,000 stores milestone, operating 1,006 stores with 1.52 Mn sq. ft. retail area across 13 cities in Q2 FY27."
+    "note": "Crossed 1,000 stores, operating 1,006 stores across 13 cities including UAE in Q2 FY27."
    },
    {
     "name": "Star",
-    "offerings": "Food and grocery supermarkets",
-    "sharePct": 0,
+    "offerings": "Food and grocery supermarket retail business",
+    "sharePct": 0.0,
     "trend": "up",
-    "note": "Witnessed revenue growth over 20% in Q2 FY27, operating 87 stores across 13 cities."
-   },
-   {
-    "name": "Other emerging categories & concepts",
-    "offerings": "Samoh, Burnt Toast, YNG designer collection, beauty & personal care, innerwear, footwear",
-    "sharePct": 0,
-    "trend": "up",
-    "note": "Emerging lifestyle categories contributed over 21% of revenues."
+    "note": "Revenues growing over 20% with 87 stores across 13 cities in Q2 FY27."
    }
   ],
   "valueChain": [
    {
-    "stage": "Sourcing and Raw Materials",
-    "what": "Procurement of fabrics, raw materials, and finished goods from suppliers",
+    "stage": "Sourcing and Procurement",
+    "what": "Sourcing garments, fabrics, and groceries from external suppliers and vendors",
     "role": "partner",
     "players": "440+ Supplier Partners"
    },
    {
-    "stage": "Design and Product Development",
-    "what": "Creation of proprietary labels, fashion concepts, and collections like YNG, Samoh, and Burnt Toast",
-    "role": "in-house",
-    "players": "Trent Design Teams"
-   },
-   {
     "stage": "Warehousing and Logistics",
-    "what": "Inventory distribution across centralized facilities and retail store networks",
+    "what": "Managing inventory storage and distribution to retail stores",
     "role": "in-house",
-    "players": "Trent Distribution Centres"
+    "players": "Distribution centres and retail supply chain network"
    },
    {
     "stage": "Retail Store Operations",
-    "what": "Management of large-box fashion stores, supermarkets, and lifestyle concepts",
+    "what": "Managing large-box fashion stores, supermarkets, and lifestyle concepts",
     "role": "in-house",
-    "players": "Westside, Zudio, Star"
+    "players": "Westside, Zudio, Star, Samoh, Burnt Toast"
    },
    {
-    "stage": "End Customer Delivery",
-    "what": "Omnichannel sales, online delivery, and physical checkout for consumers",
+    "stage": "Digital and Online Sales",
+    "what": "Omnichannel distribution and e-commerce transactions",
+    "role": "partner",
+    "players": "Tata Neu"
+   },
+   {
+    "stage": "End Consumer Delivery",
+    "what": "Selling directly to retail consumers in stores and online",
     "role": "in-house",
-    "players": "Tata Neu, Westside online, Direct Retail"
+    "players": "120 Million+ Customers"
    }
   ],
   "ecosystem": {
@@ -150,12 +143,12 @@
     "440+ Supplier Partners"
    ],
    "customers": [
-    "120 Million+ Customers"
+    "120 Million+ Customers Served"
    ],
    "competitors": [
     {
-     "name": "Other organised fashion and grocery retailers in India",
-     "note": "Competing for retail footprint, mall space, and consumer discretionary wallet share."
+     "name": "Other organized fashion and grocery retailers",
+     "note": "Competing in the Indian retail and apparel space."
     }
    ],
    "partners": [
@@ -165,34 +158,33 @@
     "MAS"
    ],
    "regulators": [
-    "Ministry of Corporate Affairs",
-    "Government of India and statutory authorities"
+    "Government of India and statutory regulatory bodies"
    ]
   },
   "tags": [
    {
-    "t": "Organised retail formalisation",
+    "t": "Organised fashion retail formalisation",
     "kind": "pos"
    },
    {
-    "t": "Store footprint expansion",
+    "t": "Consumer aspirations consumption propensity",
     "kind": "pos"
    },
    {
-    "t": "Strong own brands",
+    "t": "Store footprint growth",
     "kind": "pos"
    },
    {
-    "t": "Supply chain inflation",
+    "t": "Own brands growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Economic supply demand conditions",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical uncertainties",
-    "kind": "neu"
-   },
-   {
-    "t": "Digital and AI initiatives",
-    "kind": "pos"
+    "t": "Geopolitical commodity price risks",
+    "kind": "neg"
    }
   ]
  },
@@ -206,8 +198,8 @@
     "pat": 1477.5,
     "ebitdaMargin": 9.9,
     "highlights": [
-     "Strong consolidated growth in revenue and PAT compared to FY23",
-     "Expansion of retail footprint across lifestyle and grocery formats"
+     "Significant increase in revenue and profit compared to FY23",
+     "Strong performance in lifestyle, fashion, and grocery segments"
     ]
    },
    {
@@ -217,8 +209,8 @@
     "pat": 1534.4,
     "ebitdaMargin": 11.1,
     "highlights": [
-     "Total Income reached ₹17,353.17 Cr, up 37% over FY24",
-     "Improvements in operating efficiency and scale efficiencies"
+     "37% growth in total income over FY24",
+     "Improvements in profitability ratios and scale efficiencies"
     ]
    },
    {
@@ -226,113 +218,113 @@
     "revenue": 20189.0,
     "ebitda": null,
     "pat": null,
-    "ebitdaMargin": null
+    "ebitdaMargin": 11.88,
+    "highlights": [
+     "Consolidated total income reached ₹20,189 Cr",
+     "Strong traction in emerging categories like footwear and innerwear"
+    ]
    }
   ],
   "shifts": [
    {
-    "from": "Reliance on core apparel offerings",
-    "to": "Diversification into emerging categories like footwear, innerwear, beauty & personal care",
-    "why": "To capture a larger share of the lifestyle market and leverage customer traction"
+    "from": "Traditional retail focus",
+    "to": "Aggressive expansion of value fashion (Zudio) and emerging lifestyle categories",
+    "why": "To capture consumer aspirations and formalise organised fashion retail"
    }
   ],
   "launched": [
    {
     "fy": "FY27",
     "item": "Burnt Toast",
-    "detail": "New concept added to the lifestyle portfolio"
+    "detail": "New fashion/lifestyle concept"
    },
    {
     "fy": "FY27",
     "item": "Samoh",
-    "detail": "New fashion concept offering designer collections"
+    "detail": "New fashion concept"
    },
    {
     "fy": "FY27",
-    "item": "YNG",
-    "detail": "New designer collection launched under the fashion concepts"
+    "item": "YNG designer collection",
+    "detail": "New collection launch"
    }
   ],
   "exited": [
    {
     "fy": "FY25",
-    "item": "Lakme Limited property",
-    "detail": "Sold the property in the name of Lakme Limited (which changed its name to Trent Limited)"
+    "item": "Property in the name of Lakme Limited",
+    "detail": "Sold property asset"
    }
   ],
   "winners": [
    {
     "item": "Zudio",
-    "why": "Rapid store expansion crossing the milestone of 1,000 stores with strong demand in value fashion"
+    "why": "Rapid store expansion crossing 1,000 stores milestone"
    },
    {
-    "y": "Westside",
-    "why": "Consistent performer in large-box fashion retail with solid multi-city presence"
+    "item": "Emerging Categories (Footwear/Innerwear)",
+    "why": "Strong customer traction and contribution to over 21% of revenues"
    }
   ],
   "laggards": [
    {
-    "item": "Like-for-Like Fashion Growth",
-    "why": "Moderated to low single digits to mid-single digits in recent quarters"
+    "item": "Fashion portfolio like-for-like growth",
+    "why": "Growth moderated to low-to-mid single digits in recent quarters"
    }
   ],
   "concall": [
    {
     "theme": "Organised fashion retail formalisation",
-    "said": "Capturing market share from unorganised retail through aggressive store expansion.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Consumer aspirations and consumption propensity",
-    "said": "Solid traction and robust consumer sentiment despite inflationary backdrop.",
+    "said": "Focus on capturing market share through store footprint growth",
     "status": "recurring"
    },
    {
     "theme": "Digital and AI initiatives",
-    "said": "Leveraging technology platforms like Tata Neu and internal digital capabilities.",
+    "said": "Integration of technology in retail operations",
     "status": "new"
+   },
+   {
+    "theme": "Middle East supply chain disruption",
+    "said": "Impact on commodity prices and inflation",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "New store openings trajectory",
-    "target": "Expected to remain broadly consistent on an annual basis in line with the outlook shared by the Chairman.",
+    "item": "New store openings",
+    "target": "Broadly consistent on an annual basis",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "Ongoing capital allocation towards rapid store footprint expansion across Zudio, Westside, and Star formats",
-   "balanceSheet": "Maintained sound liquidity and capital structure with minimal financial risk",
-   "dividends": "Regular dividend payouts as per company policy",
-   "mna": "None highlighted in recent periods"
+   "capex": "Continued investment in retail store network and distribution centres",
+   "balanceSheet": "Robust with focus on scale efficiencies",
+   "dividends": "",
+   "mna": "Partnerships with Inditex, Massimo Dutti, and MAS"
   },
   "watch": [
    {
-    "metric": "Like-for-like (LFL) growth",
-    "why": "Key indicator of same-store sales performance amid fluctuating consumer demand"
+    "metric": "Like-for-like growth",
+    "why": "Indicator of underlying demand health in fashion portfolio"
    },
    {
-    "metric": "Store addition velocity",
-    "why": "Pace of scaling Zudio and Westside footprint across cities"
+    "metric": "Zudio store count",
+    "why": "Key driver of revenue growth and market penetration"
    }
   ],
   "risks": [
    {
-    "risk": "Economic conditions affecting demand/supply and price conditions",
+    "risk": "Economic conditions affecting demand/supply and inflation",
     "sev": "high"
    },
    {
-    "risk": "Disruptions in the Middle East and second-order effect on supply chain and commodity prices",
+    "risk": "Geopolitical events and supply chain disruptions",
     "sev": "med"
-   },
-   {
-    "risk": "Government regulations, laws, statutes, and judicial pronouncements",
-    "sev": "low"
    }
   ],
-  "bull": "Aggressive expansion of the Zudio and Westside store networks combined with rapid scaling of emerging categories like footwear and innerwear provides strong top-line visibility and market share gains in organised retail.",
-  "bear": "Slowing like-for-like store growth coupled with external macro headwinds, inflation, and supply chain vulnerabilities could pressure operating margins.",
-  "basis": "Built by an AI model from 6 filings including annual reports (FY24, FY25, FY26) and quarterly updates (Q1 FY27, Q2 FY27).",
+  "bull": "Continued dominance in value fashion through Zudio and successful scaling of emerging lifestyle categories.",
+  "bear": "Slowing like-for-like growth in core fashion and potential margin pressure from inflationary input costs.",
+  "basis": "Built by an AI model from 6 filings.",
   "confidence": "high"
  }
 }

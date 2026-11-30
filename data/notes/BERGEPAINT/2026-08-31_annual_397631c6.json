@@ -6,82 +6,82 @@
  "filed": "2026-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_29940_BERGEPAINT_2025_2026_A_11187068_21072026184258.pdf",
  "note": {
-  "summary": "Berger Paints is a leading Indian paint manufacturer that navigated a competitive market in FY26 by focusing on premium offerings, distribution expansion, and innovation. Despite volume growth of 7.7%, the company faced pricing pressures and a challenging operating environment, resulting in a slight decline in net profit.",
-  "business": "Berger Paints manufactures and sells a wide range of decorative and industrial paints, coatings, and construction chemicals.",
-  "plants": "The company operates 30+ paint manufacturing facilities with a total capacity of 1.4 million KL-MT.",
+  "summary": "Berger Paints reported consolidated revenue from operations of ₹11,880 Cr for FY26, achieving a volume growth of 7.7% despite heightened competition and input cost pressures. The company maintained a robust balance sheet with zero long-term debt and proposed a dividend of ₹4.00 per share.",
+  "business": "Manufacture and distribution of paints, decorative coatings, industrial coatings, protective coatings, automotive coatings, construction chemicals, textures, and tile adhesives.",
+  "plants": "30+ Paint manufacturing facilities, Total paint capacity 1.4 Mn KL-MT, Production volume 8,23,382 KL-MT",
   "numbers": [
    {
     "metric": "Revenue from operations",
     "value": "₹11,880 Cr",
-    "period": "FY26 (Consolidated)"
+    "period": "FY26"
    },
    {
     "metric": "Revenue from operations",
     "value": "₹11,545 Cr",
-    "period": "FY25 (Consolidated)"
+    "period": "FY25"
    },
    {
     "metric": "EBITDA",
     "value": "₹1,940 Cr",
-    "period": "FY26 (Consolidated)"
-   },
-   {
-    "metric": "EBITDA",
-    "value": "null",
-    "period": "FY25 (Consolidated)"
+    "period": "FY26"
    },
    {
     "metric": "Profit after tax",
     "value": "₹1,128 Cr",
-    "period": "FY26 (Consolidated)"
+    "period": "FY26"
    },
    {
     "metric": "Profit after tax",
     "value": "₹1,183 Cr",
-    "period": "FY25 (Consolidated)"
+    "period": "FY25"
+   },
+   {
+    "metric": "Capital expenditure",
+    "value": "₹518 Cr",
+    "period": "FY26"
    }
   ],
   "segments": [
    {
-    "name": "Decorative",
-    "comment": "Recorded 7.7% volume growth and 3% value growth."
+    "name": "Decorative segment",
+    "comment": "Recorded volume growth of 7.7% and value growth of 3% on a consolidated basis; driven by construction chemicals, textures, tile adhesives, and Kolor Plus emulsion."
    },
    {
-    "name": "Industrial",
-    "comment": "Revenue grew 2.4%, contributing 18% of consolidated sales; includes protective, automotive, and general industrial coatings."
+    "name": "Industrial segment",
+    "comment": "Contributed 18% of consolidated sales with a 2.4% revenue growth; included protective coatings, automotive coatings (supported by OEM demand in two-wheelers, commercial vehicles, and EVs), and general industrial coatings."
    }
   ],
   "guidance": [],
   "launches": [
-   "Kolor Plus (premium emulsion segment)"
+   "Kolor Plus"
   ],
   "exits": [],
   "capex": "₹518 Cr",
   "orderBook": "",
-  "demand": "Healthy OEM demand across two-wheelers, commercial vehicles, and the EV segment.",
-  "margins": "EBITDA margins held broadly in line with FY25.",
+  "demand": "Healthy OEM demand across two-wheelers, commercial vehicles, and EVs; decorative segment impacted by extended monsoon and price adjustments.",
+  "margins": "EBITDA margins held broadly in line with FY25 through disciplined cost management.",
   "customers": [
-   "OEMs (two-wheelers, commercial vehicles, EV manufacturers)"
+   "Two-wheeler OEMs",
+   "Commercial vehicle OEMs",
+   "EV OEMs",
+   "Dealers and distributors"
   ],
   "competitors": [
-   "New well-capitalised entrants",
+   "Well-capitalized new entrants",
    "Regional brands"
   ],
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Ongoing conflict in West Asia",
-   "Input cost volatility",
-   "Intensified competition",
-   "Market volatility",
-   "Pricing pressures"
+   "Ongoing conflict in West Asia and its potential influence on input costs",
+   "Heightened competition from new entrants and regional brand aggression",
+   "Market risks including interest rate, currency, commodity, and liquidity risks"
   ],
   "themes": [
-   "Sustainability",
-   "Innovation",
+   "Market expansion",
+   "Premium offerings",
    "Distribution expansion",
-   "Premiumization",
-   "Construction chemicals growth"
+   "Sustainability"
   ]
  }
 }

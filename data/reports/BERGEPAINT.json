@@ -1,0 +1,360 @@
+{
+ "symbol": "BERGEPAINT",
+ "industry": "Consumer Durables",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1796002474448,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06112026164518_transcripts.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q2 FY27",
+   "filed": "2026-11-05",
+   "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_05112026150332_InvestorPresentationFinal051126.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29940_BERGEPAINT_2025_2026_A_11187068_21072026184258.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-08-06",
+   "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06082026171052_TranscriptofEarningscall050826.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q1 FY27",
+   "filed": "2026-08-05",
+   "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_05082026152737_EarningscallQ1FY27Finalletter.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29146_BERGEPAINT_2024_2025_A_23672571_26092025182605.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24606_BERGEPAINT_2023_2024_20072024175535.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BERGEPAINT",
+  "name": "Berger Paints India Limited",
+  "sector": "Consumer Durables · Paints & Coatings",
+  "oneLiner": "Manufacturer and distributor of decorative and industrial paints, coatings, waterproofing, and home care products.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Standalone Revenue Growth",
+    "value": "11.9%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Revenue Growth",
+    "value": "13.2%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Standalone Volume Growth",
+    "value": "3.0%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Standalone Gross Margin",
+    "value": "36.6%",
+    "sub": "Q2 FY27"
+   },
+   {
+    "label": "Consolidated Cash Surplus",
+    "value": "₹1,424 Cr",
+    "sub": "June 2026"
+   }
+  ],
+  "model": {
+   "summary": "Berger Paints is a leading Indian paint manufacturer operating through an extensive network of plants, tinting machines, and retail stores. The company generates revenue by producing and distributing a wide array of decorative coatings, automotive paints, and industrial protective solutions. Profitability is influenced by raw material price fluctuations, calibrated price increases, and strategic brand investments like the Rang Bana Rahe campaign.",
+   "howMoney": "Monetizes through the sale of decorative paints, industrial coatings, automotive finishes, and construction chemicals via a robust dealer and distributor network.",
+   "customers": "Dealers, distributors, retail consumers, two-wheeler OEMs, commercial vehicle OEMs, and EV manufacturers.",
+   "moat": "Strong brand equity, extensive retail distribution network, diverse product portfolio ranging from decorative to specialized industrial coatings, and expanding manufacturing capabilities."
+  },
+  "segments": [
+   {
+    "name": "Decorative Business",
+    "offerings": "Interior and exterior emulsions, Putty, Textures, Enamels, Kolor Plus, DampShield, Roof coolant seal, HomeShield products.",
+    "sharePct": 82,
+    "trend": "up",
+    "note": "Double-digit value growth driven by price growth; eastern markets affected by extended rains."
+   },
+   {
+    "name": "Industrial & Protective Business",
+    "offerings": "Protective coatings, General industrial coatings, Powder coatings, Automotive coatings for two-wheelers, commercial vehicles, and EVs.",
+    "sharePct": 18,
+    "trend": "up",
+    "note": "Robust volume and value growth across business lines; automotive segment outperformed driven by buoyant two-wheeler demand."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material Procurement",
+    "what": "Sourcing crude derivatives, pigments, binders, and solvents subject to raw material inflation.",
+    "role": "in-house",
+    "players": "Global chemical and petrochemical suppliers"
+   },
+   {
+    "stage": "Manufacturing & Plant Production",
+    "what": "Formulating paints, coatings, putties, and construction chemicals across 30+ manufacturing facilities including Hindukur plant.",
+    "role": "in-house",
+    "players": "Berger Paints, Meeta Plantations Pvt. Limited"
+   },
+   {
+    "stage": "Distribution & Logistics",
+    "what": "Transporting products to depots, stockists, and tinting machine installations across 1,900+ stores.",
+    "role": "in-house",
+    "players": "Logistics partners and distributors"
+   },
+   {
+    "stage": "Marketing & Advertising",
+    "what": "Executing campaigns like 'Rang bana rahe' to drive retail demand and brand visibility.",
+    "role": "in-house",
+    "players": "Advertising agencies and media channels"
+   },
+   {
+    "stage": "Retail & OEM Sales",
+    "what": "Selling to end-consumers via dealer networks and supplying directly to automotive and industrial OEMs.",
+    "role": "partner",
+    "players": "Dealers, distributors, two-wheeler OEMs, commercial vehicle OEMs, EV OEMs"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Global petrochemical and chemical providers"
+   ],
+   "customers": [
+    "Retail consumers",
+    "Dealers and distributors",
+    "Two-wheeler OEMs",
+    "Commercial vehicle OEMs",
+    "EV OEMs"
+   ],
+   "competitors": [
+    {
+     "name": "Asian Paints",
+     "note": "Primary market competitor in the decorative and industrial paint space."
+    },
+    {
+     "name": "Well-capitalized new entrants",
+     "note": "Increasing competitive intensity in the retail segment."
+    },
+    {
+     "name": "Regional brands",
+     "note": "Engaging in price aggression."
+    }
+   ],
+   "partners": [
+    "Authorized dealers",
+    "Tinting machine operators",
+    "Logistics service providers"
+   ],
+   "regulators": [
+    "Ministry of Corporate Affairs",
+    "SEBI",
+    "Environmental and Labor Authorities"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Margin Recovery",
+    "kind": "pos"
+   },
+   {
+    "t": "Raw Material Inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Festive Demand Boost",
+    "kind": "pos"
+   },
+   {
+    "t": "Cost Optimization",
+    "kind": "pos"
+   },
+   {
+    "t": "Intense Competition",
+    "kind": "neg"
+   },
+   {
+    "t": "Retail Expansion",
+    "kind": "pos"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 11199.0,
+    "ebitda": 1925.0,
+    "pat": 1170.0,
+    "ebitdaMargin": 17.2,
+    "highlights": [
+     "Consolidated revenue increased by 6% to ₹11,199 Cr",
+     "EBITDA grew significantly by 25% to ₹1,925 Cr driven by moderation in raw material prices",
+     "PAT increased by 36% to ₹1,170 Cr"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 11545.0,
+    "ebitda": 1951.0,
+    "pat": 1183.0,
+    "ebitdaMargin": 16.9,
+    "highlights": [
+     "Consolidated volume growth of 7.6% while value growth remained muted due to price reductions",
+     "EBITDA at ₹1,951 Cr and PAT at ₹1,183 Cr",
+     "Expanded market share to 20.3%"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 11880.0,
+    "ebitda": 1940.0,
+    "pat": 1128.0,
+    "ebitdaMargin": 16.3,
+    "highlights": [
+     "Consolidated revenue from operations reached ₹11,880 Cr with volume growth of 7.7%",
+     "Maintained robust balance sheet with zero long-term debt and proposed dividend of ₹4.00 per share",
+     "Capital expenditure stood at ₹518 Cr"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Lower raw material cost environment boosting margins in FY24",
+    "to": "Double-digit raw material inflation and high-cost inventory liquidation compressing gross margins in FY27",
+    "why": "Volatility in crude prices and global commodity pressures"
+   },
+   {
+    "from": "Muted value growth due to price cuts in FY25",
+    "to": "Calibrated price increases driving double-digit value growth alongside high single-digit volumes in FY27",
+    "why": "Need to pass on input cost inflation and restore operating margins"
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY26",
+    "item": "Kolor Plus",
+    "detail": "Interior emulsion introduced to drive volume growth in the decorative segment"
+   },
+   {
+    "fy": "FY27",
+    "item": "Roof coolant seal and Dam shield (DampShield)",
+    "detail": "Differentiated waterproofing and home care products outperforming in the market"
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Decorative Business / Kolor Plus",
+    "why": "Achieved highest growth in 12 quarters with 13.5% value growth in Q1 FY27 supported by exterior emulsions"
+   },
+   {
+    "item": "Automotive Coatings",
+    "why": "Outperformed with ~31% growth supported by buoyant two-wheeler and EV demand"
+   },
+   {
+    "item": "HomeShield and Waterproofing",
+    "why": "Specialized waterproofing and construction chemicals consistently outperformed baseline paint products"
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Price-sensitive categories (Putty, Textures, Enamel)",
+    "why": "Experienced de-growth due to demand moderation and extended rains in eastern markets"
+   },
+   {
+    "item": "Industrial segment gross margins",
+    "why": "Impacted by delayed price increases amidst raw material inflation"
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Margin Recovery",
+    "said": "Management expects margin recovery in Q3 and Q4 driven by calibrated price increases, softening crude prices, and strong festive demand",
+    "status": "recurring"
+   },
+   {
+    "theme": "Raw Material Inflation",
+    "said": "Double-digit raw material inflation and liquidation of high-cost inventory compressed quarterly gross margins",
+    "status": "recurring"
+   },
+   {
+    "theme": "Rang Bana Rahe Campaign",
+    "said": "Strategic advertising and promotional investment of ₹22 Cr impacted quarterly PBDIT margins in Q2 FY27",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA margin range",
+    "target": "15% to 17%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Gross margin normal operating range",
+    "target": "38% to 41%",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Disciplined capacity investments following the completion of the Hindukur plant expansion, with annual capex recorded at ₹518 Cr in FY26 and ₹429 Cr in FY25.",
+   "balanceSheet": "Robust balance sheet with zero long-term debt and consolidated cash surplus reaching ₹1,424 Cr by June 2026.",
+   "dividends": "Proposed dividend of ₹4.00 per share in FY26.",
+   "mna": "Not specified"
+  },
+  "watch": [
+   {
+    "metric": "Standalone and Consolidated Volume vs Value Growth",
+    "why": "To track pricing power absorption against raw material cost inflation"
+   },
+   {
+    "metric": "Gross Margin and PBDIT Margin Trajectory",
+    "why": "To monitor recovery towards the guided 15%-17% operating margin range"
+   },
+   {
+    "metric": "Festive Demand Realization",
+    "why": "To verify demand recovery post the late-Diwali shift from Q2 to Q3 FY27"
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Double-digit raw material inflation and crude price volatility",
+    "sev": "high"
+   },
+   {
+    "risk": "Intense competition from well-capitalized new entrants, aggressive dealer rebating, and regional brand aggression",
+    "sev": "high"
+   },
+   {
+    "risk": "Delayed price increases in the industrial segment impacting segment margins",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong market share gains, robust volume growth in automotive and protective coatings, successful traction in waterproofing and HomeShield segments, and pricing power recovery positioning the company for margin expansion.",
+  "bear": "Persistent raw material inflation, aggressive discounting and competition from new industry entrants compressing margins, and sluggish demand in price-sensitive segments like putty and textures.",
+  "basis": "This company report was built by an AI model from 7 filings including annual reports, quarterly presentations, and earnings transcripts.",
+  "confidence": "high"
+ }
+}

@@ -6,13 +6,13 @@
  "filed": "2026-11-05",
  "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_05112026150332_InvestorPresentationFinal051126.pdf",
  "note": {
-  "summary": "Berger Paints reported a strong Q2 FY27 with consolidated revenue growth of 13.2% and standalone revenue growth of 11.9%. Performance was driven by robust industrial business growth and decorative segment price increases, despite margin pressure from raw material inflation and increased advertising spend.",
-  "business": "Berger Paints India Limited is a leading paint and coating manufacturer, operating in both decorative and industrial segments.",
-  "plants": null,
+  "summary": "Berger Paints India Limited reported a consistent double-digit top-line growth for Q2 FY27, with standalone revenue up 11.9% and consolidated up 13.2%. Gross margins were impacted by double-digit raw material inflation and liquidation of high-cost inventory, while strategic investments in the Rang Bana Rahe campaign affected quarterly PBDIT margins.",
+  "business": "Manufacturer of decorative and industrial paints, coatings, putty, and textures.",
+  "plants": "null",
   "numbers": [
    {
-    "metric": "Standalone Revenue",
-    "value": "₹2,750.06 Cr",
+    "metric": "Standalone Revenue Growth",
+    "value": "11.9%",
     "period": "Q2 FY27"
    },
    {
@@ -21,54 +21,88 @@
     "period": "Q2 FY27"
    },
    {
-    "metric": "Standalone PBDIT",
-    "value": "₹397.54 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Standalone PAT",
-    "value": "₹163.31 Cr",
-    "period": "Q2 FY27"
-   },
-   {
-    "metric": "Retail Store Network",
-    "value": "2,000++",
+    "metric": "H1 Standalone Revenue Growth",
+    "value": "12.3%",
     "period": "H1 FY27"
    },
    {
-    "metric": "Tinting Machines",
-    "value": "4,800++",
+    "metric": "H1 Consolidated Revenue Growth",
+    "value": "12.5%",
     "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Volume Growth",
+    "value": "3.0%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone Value Growth",
+    "value": "11.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone PBDIT Growth",
+    "value": "-4.4%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated PBDIT Growth",
+    "value": "5.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "H1 Standalone Volume Growth",
+    "value": "5.6%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 Standalone Value Growth",
+    "value": "12.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "H1 Standalone PBDIT Growth",
+    "value": "6.1%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Rang Bana Rahe campaign investment",
+    "value": "₹22 Cr",
+    "period": "Q2 FY27"
    }
   ],
   "segments": [
    {
     "name": "Decorative Business",
-    "comment": "Near double-digit value growth driven by ~8% price growth; volume moderated due to festive shift to Q3."
+    "comment": "Near double digit value growth, driven by price growth ~8%; Eastern markets impacted due to extended rain; volume growth moderated as later Diwali shifted festive demand to Q3."
    },
    {
     "name": "Industrial Business",
-    "comment": "Robust volume and value growth across all business lines."
+    "comment": "Robust volume and value growth across business lines; gross margin was lower on YoY basis due to delayed price increases."
    }
   ],
   "guidance": [],
-  "launches": [],
+  "launches": [
+   "RKNS",
+   "DampShield"
+  ],
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Festive demand shifted to Q3 due to late Diwali; Eastern markets impacted by extended rain.",
-  "margins": "Gross margins impacted by double-digit raw material inflation and high-cost inventory liquidation; PBDIT margin compression contained despite ₹22 Cr investment in Rang Bana Rahe campaign.",
+  "demand": "Eastern markets impacted due to extended rain; volume growth moderated as later Diwali shifted festive demand to Q3; price-sensitive categories such as Putty, Textures and Enamel de-grew.",
+  "margins": "Gross margins impacted by double-digit RM inflation, liquidation of high-cost inventory and delayed price increases in the Industrial segment. Additional investment of ~₹22 crore in Rang Bana Rahe campaign impacted quarterly PBDIT margins.",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Double-digit raw material inflation",
+   "Double-digit RM inflation",
+   "Liquidation of high-cost inventory",
    "Delayed price increases in Industrial segment"
   ],
   "themes": [
    "Rang Bana Rahe campaign",
-   "Premiumization through RKNS and DampShield"
+   "Retail expansion"
   ]
  }
 }

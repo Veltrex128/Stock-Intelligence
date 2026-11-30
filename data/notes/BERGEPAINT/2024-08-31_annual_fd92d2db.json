@@ -1,0 +1,67 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24606_BERGEPAINT_2023_2024_20072024175535.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24606_BERGEPAINT_2023_2024_20072024175535.pdf",
+ "note": {
+  "summary": "Berger Paints reported a consolidated revenue of ₹11,199 Cr for FY 2023-24, representing a 6% increase over the previous year. EBITDA grew significantly by 25% to ₹1,925 Cr, driven by moderation in raw material prices and better procurement. Profit after tax also saw a strong increase of 36% to reach ₹1,170 Cr.",
+  "business": "Manufacture and sale of paints, coatings, and related products.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,199 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹10,567 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,925 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,538 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,170 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹860 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Robust demand, though volume growth slowed down a bit while remaining in double digits in FY 2023-24.",
+  "margins": "EBITDA margin stood at 17.7% in FY 2023-24 compared to 18.2% in FY 2022-23.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Market risk comprising interest rate risk, currency risk, and other price risk such as commodity risk",
+   "Credit risk from operating activities and financing activities",
+   "Commodity price risk without long-term hedging contracts"
+  ],
+  "themes": [
+   "Raw material price moderation",
+   "Market share expansion",
+   "Value and volume growth"
+  ]
+ }
+}

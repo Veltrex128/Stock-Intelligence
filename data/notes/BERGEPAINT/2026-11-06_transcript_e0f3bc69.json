@@ -6,77 +6,119 @@
  "filed": "2026-11-06",
  "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06112026164518_transcripts.pdf",
  "note": {
-  "summary": "Berger Paints reported a standalone revenue growth of 11.9% for Q2 FY27, though margins were pressured by raw material inflation and delayed price increases. The company remains optimistic about Q3 due to strong festive demand and ongoing cost-optimization initiatives to restore EBITDA margins to the 15-17% range.",
-  "business": "Manufacturer and seller of decorative and industrial paints, coatings, and related products.",
-  "plants": "Hindupur plant expansion completed.",
+  "summary": "Berger Paints reported Q2 FY27 standalone revenue growth of 11.9% and consolidated growth of 13.2%, while profitability was impacted by raw material inflation, delayed price hikes, and higher advertising spend. Management remains optimistic about margin recovery in Q3 and Q4 driven by calibrated price increases, softening crude prices, and strong festive season demand.",
+  "business": "Manufactures and distributes decorative and industrial paints, coatings, and home care products through standalone operations and various subsidiaries and joint ventures.",
+  "plants": "Hindukur plant expansion completed",
   "numbers": [
    {
-    "metric": "Standalone Revenue Growth",
+    "metric": "Standalone Revenue Growth (Q2 FY27)",
     "value": "11.9%",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Consolidated Revenue Growth",
+    "metric": "Consolidated Revenue Growth (Q2 FY27)",
     "value": "13.2%",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Standalone EBITDA Margin",
-    "value": "10.8%",
+    "metric": "Standalone H1 Revenue Growth",
+    "value": "12.3%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Consolidated H1 Revenue Growth",
+    "value": "12.5%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Volume Growth (Q2 FY27)",
+    "value": "3%",
     "period": "Q2 FY27"
    },
    {
-    "metric": "Consolidated EBITDA-to-sales ratio",
+    "metric": "Standalone H1 Volume Growth",
+    "value": "5.6%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Standalone Gross Margin",
+    "value": "36.6%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone H1 Gross Margin",
+    "value": "38.1%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA-to-Sales Ratio",
     "value": "14.4%",
     "period": "H1 FY27"
    },
    {
-    "metric": "Decorative Business Value Growth",
-    "value": "10%",
+    "metric": "Consolidated PBDIT Growth (Q2 FY27)",
+    "value": "5.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Rang bana rahe campaign investment impact",
+    "value": "₹22 Cr",
     "period": "Q2 FY27"
    }
   ],
   "segments": [
    {
-    "name": "Decorative",
-    "comment": "10% value growth; impacted by rain in Eastern markets and shift of Diwali to Q3."
+    "name": "Decorative business",
+    "comment": "Double-digit value growth driven by price growth of about 8%; eastern markets impacted by extended rains and delayed Diwali shift; differentiated products and home seal segments outperformed."
    },
    {
-    "name": "Industrial",
-    "comment": "Robust volume and value growth; automotive coatings grew 31%."
+    "name": "Industrial business",
+    "comment": "Robust volume and value growth across business lines; gross margins impacted by delayed price increases and raw material inflation."
+   },
+   {
+    "name": "Automotive coatings",
+    "comment": "Outperformed with about 31% growth supported by buoyant two-wheeler demand."
+   },
+   {
+    "name": "Protective coatings",
+    "comment": "Volumes remained strong with robust double-digit growth."
    }
   ],
   "guidance": [
    {
-    "item": "EBITDA Margin",
+    "item": "EBITDA margin range",
     "target": "15% to 17%"
+   },
+   {
+    "item": "Gross margin normal operating range",
+    "target": "38% to 41%"
    }
   ],
-  "launches": [],
+  "launches": [
+   "Roof coolant seal",
+   "Dam shield"
+  ],
   "exits": [],
-  "capex": "Disciplined capacity investment following the completion of the Hindupur plant expansion.",
+  "capex": "Disciplined capacity investments following the completion of the Hindukur plant expansion.",
   "orderBook": "",
-  "demand": "Strong festive demand in October; automotive segment showing buoyancy.",
-  "margins": "Compressed due to double-digit raw material inflation and delayed price increases.",
+  "demand": "Festive season demand shifted to Q3 due to late Diwali; October recorded highest sales growth in 25-30 months; two-wheeler automotive demand is buoyant.",
+  "margins": "Compressed due to double-digit raw material inflation, liquidation of high-cost inventory, delayed industrial price hikes, and ₹22 crore investment in the Rang bana rahe campaign.",
   "customers": [],
   "competitors": [
    "Asian Paints"
   ],
   "suppliers": [],
-  "partners": [
-   "Berger Becker",
-   "BNPA"
-  ],
+  "partners": [],
   "risks": [
-   "Raw material inflation",
-   "Crude oil price volatility",
-   "Competitive intensity from new entrants"
+   "Double-digit raw material inflation",
+   "Crude price volatility",
+   "Intense competition and aggressive dealer rebating"
   ],
   "themes": [
-   "Margin recovery",
-   "Cost optimization",
-   "Festive demand",
-   "Market share expansion in specific regions"
+   "Margin Recovery",
+   "Raw Material Inflation",
+   "Festive Demand Boost",
+   "Cost Optimization"
   ]
  }
 }

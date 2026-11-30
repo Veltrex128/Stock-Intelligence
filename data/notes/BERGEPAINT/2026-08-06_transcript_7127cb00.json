@@ -6,45 +6,55 @@
  "filed": "2026-08-06",
  "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06082026171052_TranscriptofEarningscall050826.pdf",
  "note": {
-  "summary": "Berger Paints reported strong Q1 FY27 performance with 12.7% standalone value growth and 8.4% volume growth. The decorative business outperformed with 13.5% value growth, while consolidated PBDIT margins expanded by 40 basis points.",
-  "business": "Berger Paints is a consumer durables company primarily engaged in the manufacturing and sale of paints, coatings, and construction chemicals.",
-  "plants": "",
+  "summary": "Berger Paints reported a strong Q1 FY27 with consolidated value growth of 12.7% and decorative business value growth reaching nearly 13.5%, achieving its highest growth in 12 quarters. Consolidated PBDIT margin expanded by 40 basis points year-on-year, and PAT increased by 29% (standalone PAT grew 26%). Management expects continued momentum and operating margins to remain within the guided range of 15% to 17%.",
+  "business": "Manufactures and sells paints, coatings, decorative products, construction chemicals, waterproofing items, and related products.",
+  "plants": [],
   "numbers": [
    {
-    "metric": "Standalone Value Growth",
+    "metric": "Standalone volume growth",
+    "value": "High single digits (approx 8.4%)",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Income from operations / Value growth (Consolidated)",
     "value": "12.7%",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Volume Growth",
-    "value": "8.4%",
-    "period": "Q1 FY27"
-   },
-   {
-    "metric": "Decorative Business Value Growth",
+    "metric": "Decorative business value growth",
     "value": "13.5%",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consolidated PBDIT Margin Expansion",
-    "value": "40 bps",
+    "metric": "Decorative business operating profit growth",
+    "value": "Nearly 20%",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Standalone PAT Growth",
+    "metric": "Consolidated PBDIT margin expansion",
+    "value": "40 basis points",
+    "period": "Q1 FY27 vs Q1 FY26"
+   },
+   {
+    "metric": "Standalone PAT increase",
     "value": "26%",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consolidated PAT Growth",
+    "metric": "Consolidated PAT increase",
     "value": "29%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Price increase impact",
+    "value": "About 5%",
     "period": "Q1 FY27"
    }
   ],
   "segments": [
    {
-    "name": "Decorative",
-    "comment": "Outperformed with 13.5% value growth and nearly 20% operating profit growth."
+    "name": "Decorative Business",
+    "comment": "Delivered highest growth in the last 12 quarters with 13.5% value growth, nearly 20% operating profit growth, and margin expansion."
    },
    {
     "name": "Protective GI and Powder Coatings",
@@ -53,16 +63,16 @@
    {
     "name": "Automotive Coatings",
     "comment": "Reported healthy double-digit value growth."
+   },
+   {
+    "name": "HomeShield and Wood Coatings",
+    "comment": "Delivered strong growth."
    }
   ],
   "guidance": [
    {
-    "item": "Operating Margins",
-    "target": "15% to 17%"
-   },
-   {
-    "item": "Q2 Volume Growth",
-    "target": "7.5% to 8%"
+    "item": "Operating margins",
+    "target": "Between 15% and 17%"
    }
   ],
   "launches": [
@@ -71,24 +81,21 @@
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Demand remains resilient with high single-digit volume growth despite price increases; decorative segment shows strong traction in premium products.",
-  "margins": "Consolidated PBDIT margin expanded by 40 bps; margins moderated slightly in some JVs due to input costs but are expected to remain within the 15-17% range.",
+  "demand": "Demand remains healthy, with volume growth remaining intact and price increases being successfully absorbed, leading to double-digit value growth.",
+  "margins": "Consolidated PBDIT margin expanded by 40 basis points year-on-year. Standalone operating margin was beyond 17% and consolidated was just short of 17% for the quarter.",
   "customers": [],
   "competitors": [
    "Asian Paints"
   ],
   "suppliers": [],
-  "partners": [
-   "BNPA Joint Venture"
-  ],
+  "partners": [],
   "risks": [
-   "Higher input costs",
-   "Inflationary pressures impacting volume growth"
+   "Higher input costs and inflation pressures affecting margins"
   ],
   "themes": [
-   "Premiumization",
-   "Margin expansion",
-   "Construction chemicals growth"
+   "Volume and Value Growth",
+   "Margin Expansion",
+   "Price Increases"
   ]
  }
 }

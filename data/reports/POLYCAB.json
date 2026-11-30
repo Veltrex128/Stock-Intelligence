@@ -223,10 +223,10 @@
   "years": [
    {
     "fy": "FY24",
-    "revenue": null,
-    "ebitda": null,
-    "pat": null,
-    "ebitdaMargin": null,
+    "revenue": 18039.4,
+    "ebitda": 2491.8,
+    "pat": 1802.9,
+    "ebitdaMargin": 13.8,
     "highlights": [
      "Consolidated revenue from operations grew 27.9% YoY from ₹14,107.78 Cr in FY23, driven by strong domestic volume growth in Wires & Cables.",
      "Wires & Cables revenue reached ₹15,900 Cr (88% of total sales) with EBIT margin at 13.7%.",
@@ -235,9 +235,9 @@
    },
    {
     "fy": "FY25",
-    "revenue": null,
+    "revenue": 22408.0,
     "ebitda": null,
-    "pat": null,
+    "pat": 2002.0,
     "ebitdaMargin": null,
     "highlights": [
      "Consolidated revenue grew 24.2% YoY driven by robust momentum in Wires & Cables and EPC; standalone PAT reached ₹2,001.96 Cr.",
@@ -247,7 +247,7 @@
    },
    {
     "fy": "FY26",
-    "revenue": null,
+    "revenue": 28884.0,
     "ebitda": null,
     "pat": null,
     "ebitdaMargin": null,

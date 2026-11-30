@@ -6,89 +6,113 @@
  "filed": "2026-08-05",
  "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_05082026152737_EarningscallQ1FY27Finalletter.pdf",
  "note": {
-  "summary": "Berger Paints India reported a strong Q1 FY27 with standalone revenue growth of 12.7% and PAT growth of 25.5%, driven by robust performance in the decorative segment. The company successfully implemented calibrated price increases to mitigate raw material inflation while expanding its retail footprint to over 1,900 stores.",
-  "business": "Berger Paints India Limited is a leading paint and coatings company engaged in the manufacturing and distribution of decorative and industrial paints, construction chemicals, and wood coatings.",
+  "summary": "Berger Paints India Limited reported its Q1 FY27 results with standalone revenue growing 12.7% YoY to ₹3,226.7 Cr and consolidated revenue growing 12.0% YoY to ₹3,583.8 Cr. Standalone and consolidated PAT increased by ~26% and ~29% YoY respectively, driven by outperformance in the decorative segment and calibrated price increases.",
+  "business": "Manufacture and distribution of paints, coatings, construction chemicals, and waterproofing products.",
   "plants": "null",
   "numbers": [
    {
-    "metric": "Standalone Total Income from Operations",
+    "metric": "Q1 FY27 Standalone Total Income from Operations",
     "value": "₹3,226.7 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Standalone PAT",
+    "metric": "Q1 FY26 Standalone Total Income from Operations",
+    "value": "₹2,862.6 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Standalone PAT",
     "value": "₹368.7 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consolidated Total Income from Operations",
+    "metric": "Q1 FY26 Standalone PAT",
+    "value": "₹293.8 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Consolidated Total Income from Operations",
     "value": "₹3,583.8 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consolidated PAT",
+    "metric": "Q1 FY26 Consolidated Total Income from Operations",
+    "value": "₹3,200.8 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Q1 FY27 Consolidated PAT",
     "value": "₹405.0 Cr",
     "period": "Q1 FY27"
    },
    {
-    "metric": "Consolidated Cash Surplus",
+    "metric": "Q1 FY26 Consolidated PAT",
+    "value": "₹315.0 Cr",
+    "period": "Q1 FY26"
+   },
+   {
+    "metric": "Consolidated Cash Surplus (June FY27)",
     "value": "₹1,424 Cr",
-    "period": "June FY27"
+    "period": "June 2026"
+   },
+   {
+    "metric": "Consolidated Cash Surplus (March FY26)",
+    "value": "₹1,198 Cr",
+    "period": "March 2026"
+   },
+   {
+    "metric": "Consolidated Cash Surplus (June FY26)",
+    "value": "₹992 Cr",
+    "period": "June 2025"
    }
   ],
   "segments": [
    {
-    "name": "Decorative",
-    "comment": "Outperformed with nearly mid-teen value growth and 20% operating profit growth."
+    "name": "Decorative Business",
+    "comment": "Nearly mid-teen value growth (~13.5%), nearly 20% operating profit growth, supported by exterior emulsions and Kolor Plus."
    },
    {
-    "name": "Industrial",
-    "comment": "Includes Protective, GI, and Powder Coatings; growth was relatively lower due to delayed price pass-throughs."
+    "name": "Protective, GI and Powder Coatings",
+    "comment": "Recorded relatively lower growth due to delayed price increases."
    },
    {
-    "name": "Construction Chemicals",
-    "comment": "Strong growth reported, specifically for Home Shield and Roof Kool & Seal products."
-   },
-   {
-    "name": "Wood Coatings",
-    "comment": "Reported strong double-digit volume growth."
+    "name": "Home Shield (Construction Chemicals) and Wood Coatings",
+    "comment": "Delivered strong growth and robust volume/value growth."
    }
   ],
   "guidance": [
    {
-    "item": "Revenue Growth",
-    "target": "Double-digit growth expected for FY27"
+    "item": "Double-digit revenue growth",
+    "target": "Expected to sustain supported by full-quarter impact of price increases in Q2, festive demand, and distribution expansion."
    },
    {
-    "item": "Operating Margins",
-    "target": "Expected to remain within the guided range"
+    "item": "Operating margins",
+    "target": "Expected to remain within the guided range."
    }
   ],
   "launches": [
-   "Kolor Plus interior emulsion"
+   "Kolor Plus interior emulsion",
+   "Roof Kool & Seal"
   ],
   "exits": [],
   "capex": "",
   "orderBook": "",
-  "demand": "Festive demand and rural sentiment supported by monsoon are expected to drive growth.",
-  "margins": "Consolidated PBDIT margin expanded by ~40 bps YoY.",
+  "demand": "Well progressing monsoon may support rural sentiment; festive demand expected.",
+  "margins": "Standalone gross margin at 39.3% in Q1 FY27; Consolidated PBDIT margin expanded by ~40 bps YoY.",
   "customers": [],
   "competitors": [],
   "suppliers": [],
-  "partners": [
-   "BNPA JV",
-   "Berger Becker JV"
-  ],
+  "partners": [],
   "risks": [
-   "Raw material inflation",
    "Crude oil price volatility",
    "Currency fluctuations",
-   "Geopolitical developments"
+   "Geopolitical developments",
+   "Elevated market competitiveness"
   ],
   "themes": [
-   "Premiumization",
-   "Distribution expansion",
-   "Construction chemicals growth"
+   "Volume growth in high single digits, value growth in double digits",
+   "Store footprint expanded to 1,900+ stores",
+   "Tinting machine installations crossed 2,100++"
   ]
  }
 }

@@ -1318,5 +1318,18 @@
   },
   "fails": {},
   "checked": "2026-11-29T23:41:05+00:00"
+ },
+ "BERGEPAINT": {
+  "seen": {
+   "seq:106850748": "2026-11-06_transcript_e0f3bc69.json",
+   "seq:106847083": "2026-11-05_presentation_7f0f071c.json",
+   "seq:106728976": "2026-08-06_transcript_7127cb00.json",
+   "seq:106726342": "2026-08-05_presentation_14af736d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29940_BERGEPAINT_2025_2026_A_11187068_21072026184258.pdf": "2026-08-31_annual_397631c6.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_29146_BERGEPAINT_2024_2025_A_23672571_26092025182605.pdf": "2025-08-31_annual_d8760827.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24606_BERGEPAINT_2023_2024_20072024175535.pdf": "2024-08-31_annual_fd92d2db.json"
+  },
+  "fails": {},
+  "checked": "2026-11-30T01:34:26+00:00"
  }
 }

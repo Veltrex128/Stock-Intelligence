@@ -6,53 +6,49 @@
  "filed": "2025-08-31",
  "url": "https://nsearchives.nseindia.in/annual_reports/AR_29146_BERGEPAINT_2024_2025_A_23672571_26092025182605.pdf",
  "note": {
-  "summary": "Berger Paints saw muted revenue growth in FY25 due to price reductions and softer consumer demand, despite a volume growth of 7.6%. The company successfully increased its market share to 20.3% and reported strong growth in its protective coatings segment.",
-  "business": "The company operates in the paints and coatings industry, providing products such as protective coatings, automotive coatings, tile adhesives, and admixtures.",
-  "plants": "",
+  "summary": "Berger Paints recorded a consolidated volume growth of 7.6% for FY25, though value growth remained muted due to price reductions and softer consumer demand. The company expanded its market share to 20.3% and maintained stable operations across protective coatings and automotive segments.",
+  "business": "Manufacture and distribution of paints, coatings, tile adhesives, admixtures, and related products.",
+  "plants": "Meeta Plantations Pvt. Limited",
   "numbers": [
    {
     "metric": "Revenue from operations",
-    "value": "₹11,545 Cr",
-    "period": "FY25 consolidated"
+    "period": "FY25",
+    "value": "₹11,545 Cr"
    },
    {
     "metric": "Revenue from operations",
-    "value": "₹11,199 Cr",
-    "period": "FY24 consolidated"
+    "period": "FY24",
+    "value": "₹11,199 Cr"
    },
    {
     "metric": "EBITDA",
-    "value": "₹1,951 Cr",
-    "period": "FY25 consolidated"
+    "period": "FY25",
+    "value": "₹1,951 Cr"
    },
    {
     "metric": "EBITDA",
-    "value": "₹1,925 Cr",
-    "period": "FY24 consolidated"
+    "period": "FY24",
+    "value": "₹1,925 Cr"
    },
    {
     "metric": "Profit after tax",
-    "value": "₹1,183 Cr",
-    "period": "FY25 consolidated"
+    "period": "FY25",
+    "value": "₹1,183 Cr"
    },
    {
     "metric": "Profit after tax",
-    "value": "₹1,170 Cr",
-    "period": "FY24 consolidated"
+    "period": "FY24",
+    "value": "₹1,170 Cr"
    }
   ],
   "segments": [
    {
     "name": "Protective coatings",
-    "comment": "delivered double-digit volume and value growth"
+    "comment": "Delivered double-digit volume and value growth"
    },
    {
-    "name": "Automotive",
-    "comment": "remained stable, with healthy operating margins"
-   },
-   {
-    "name": "Tile adhesive and admixtures",
-    "comment": "high volume, low value profitable products"
+    "name": "Automotive segment",
+    "comment": "Remained stable with healthy operating margins"
    }
   ],
   "guidance": [],
@@ -60,22 +56,20 @@
   "exits": [],
   "capex": "₹429 Cr",
   "orderBook": "",
-  "demand": "softer consumer demand",
-  "margins": "EBITDA margin was 16.9% in FY25 and 17.2% in FY24; Gross margin was 41.4% in FY25 and 40.7% in FY24.",
+  "demand": "Softer consumer demand",
+  "margins": "EBITDA margin at 16.9% in FY25",
   "customers": [],
   "competitors": [],
   "suppliers": [],
   "partners": [],
   "risks": [
-   "Foreign currency changes (USD, EURO, GBP, JPY, HRK, KS)",
+   "Foreign currency risk",
    "Commodity price risk",
    "Credit risk"
   ],
   "themes": [
-   "Sustainable growth",
-   "Environmental impact",
-   "Regulatory compliance",
-   "Social responsibilities"
+   "Market share expansion",
+   "Volume growth"
   ]
  }
 }

@@ -692,6 +692,14 @@ def main():
     else:
         todo = [s for s, i in universe if not a.sector or i.lower() == a.sector.lower()]
         todo.sort(key=lambda s: state.get(s, {}).get("checked", ""))  # never checked first, then oldest
+        # Companies already processed are re-checked for new filings only once a week
+        # (LENS_RECHECK_DAYS); never-processed companies are always due.
+        days = float(os.environ.get("LENS_RECHECK_DAYS", "7"))
+        cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat(timespec="seconds")
+        due = [s for s in todo if state.get(s, {}).get("checked", "") < cutoff or a.force]
+        if not due:
+            log(f"Nothing due: all {len(todo)} companies were checked within the last {days:g} days.")
+        todo = due
     ai = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000")))
     log(f"{len(todo)} companies queued | budget {a.minutes:.0f} min")
     repair_reports()

@@ -1,10 +1,10 @@
 {
  "symbol": "ACMESOLAR",
  "industry": "Power",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795979855455,
+ "savedAt": 1796012302632,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -53,100 +53,112 @@
  "a": {
   "symbol": "ACMESOLAR",
   "name": "ACME Solar Holdings Limited",
-  "sector": "Utilities · Power",
-  "oneLiner": "A renewable energy power generation company focusing on solar, BESS, FDRE, and hybrid projects across India.",
+  "sector": "Power · Renewable Energy Generation & Battery Storage",
+  "oneLiner": "Integrated renewable power producer with solar, wind, hybrid, FDRE and BESS assets, plus in-house EPC and O&M, selling power under long-term PPAs.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Total Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹1,007 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Up 67.5% YoY from ₹601 Cr; H1 FY27 ₹1,961 Cr"
    },
    {
-    "label": "EBITDA",
+    "label": "Q2 FY27 EBITDA",
     "value": "₹874 Cr",
-    "sub": "Q2 FY27"
+    "sub": "86.7% blended margin; RE 90.8%, BESS 78.3%"
    },
    {
-    "label": "Profit After Tax (PAT)",
+    "label": "Q2 FY27 PAT",
     "value": "₹269 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Up 133.5% YoY from ₹115 Cr; 26.7% margin"
    },
    {
-    "label": "Blended EBITDA Margin",
-    "value": "86.7%",
-    "sub": "Q2 FY27"
-   },
-   {
-    "label": "Asset Base",
+    "label": "Asset base",
     "value": "₹28,462 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Net debt ₹15,945 Cr; net worth ₹8,361 Cr"
+   },
+   {
+    "label": "PPA-signed portfolio",
+    "value": "7.3 GW",
+    "sub": "87% of total portfolio; 4,310 MW under construction with ~17 GWh BESS"
+   },
+   {
+    "label": "BESS commissioned",
+    "value": "~5.2 GWh",
+    "sub": "FY27 target 12+ GWh, raised from 10 GWh"
    }
   ],
   "model": {
-   "summary": "ACME Solar Holdings Limited generates and supplies electricity through a diversified portfolio of renewable energy assets including solar, wind, and Battery Energy Storage Systems (BESS). The company captures value through long-term Power Purchase Agreements (PPAs) with central and state off-takers as well as short-term peak power BESS operations. Backed by an in-house EPC and O&M division, it scales capacity across multiple Indian states while scaling high-margin storage solutions.",
-   "howMoney": "Revenues are earned through long-term and short-term electricity supply agreements, peak power BESS operations, and renewable power generation sold to utilities and corporate consumers.",
-   "customers": "NTPC, SECI, GUVNL, State governments, and various state distribution companies (discoms).",
-   "moat": "A large-scale diversified portfolio across 11 states with integrated in-house EPC and O&M capabilities, extensive BESS integration (~5.24 GWh capacity), and long-term locked-in contracts."
+   "summary": "ACME Solar develops, owns and operates renewable power assets across 11 Indian states. Its portfolio covers solar, wind, hybrid, FDRE and battery storage, with an in-house EPC and O&M division. Rajasthan holds most of the operating capacity. Growth now comes from adding BESS to RE projects and selling short-term peak power from batteries. The company targets 15 GW of RE generation capacity by 2030.",
+   "howMoney": "Sells electricity under long-term PPAs at fixed tariffs, with high-margin (~91%) RE generation. BESS earns from peak power sales and storage-linked PPAs, and short-term contracts have locked in ₹1,600 Cr for FY27 and ₹1,500 Cr for FY28. BESS charging power is booked as operating cost, so its margin is lower.",
+   "customers": "NTPC, SECI, GUVNL, other central and state offtakers and state governments. Demand is also coming from data centres and green ammonia/hydrogen.",
+   "moat": "Large contracted portfolio (87% PPA-signed), in-house EPC and O&M, supply ties with CATL and Hithium, access to low-cost debt from PFC, REC, IREDA and IIFCL, and an upgraded CRISIL rating of AA-/Positive."
   },
   "segments": [
    {
     "name": "Renewable Generation",
-    "offerings": "Solar, wind, and hybrid power generation",
-    "sharePct": 90.8,
+    "offerings": "Solar, wind, hybrid and FDRE power generation under long-term PPAs; Rajasthan assets of 2,281 MW AC; 150 MW wind contracted capacity",
+    "sharePct": null,
     "trend": "up",
-    "note": "Contributed 90.8% to the blended EBITDA margin in Q2 FY27."
+    "note": "Q2 FY27 EBITDA margin 90.8%; CUF 27.8%; generation 1,840 million units. The segment split of revenue is not disclosed."
    },
    {
     "name": "BESS Operations",
-    "offerings": "Battery Energy Storage Systems for peak power supply and energy storage",
-    "sharePct": 78.3,
+    "offerings": "Battery energy storage, short-term peak power sales, storage-linked PPAs; ACME Suryodaya BESS facility",
+    "sharePct": null,
     "trend": "up",
-    "note": "Contributed 78.3% to blended EBITDA margin, driven by short-term peak power BESS operations."
+    "note": "Q2 FY27 EBITDA margin 78.3% (82% in Q1 FY27). About 2.1 GWh commissioned in Q2 FY27. Q1 FY27 BESS power sales were ₹226 Cr."
+   },
+   {
+    "name": "EPC and O&M",
+    "offerings": "In-house engineering, procurement, construction, operations and maintenance for the company's own projects",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Mentioned as an in-house division. No separate financials are given."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Materials & Components",
-    "what": "Sourcing of battery cells, lithium carbonate, copper, and solar modules",
-    "role": "partner",
+    "stage": "Raw materials",
+    "what": "Lithium carbonate, copper and other inputs for cells and modules",
+    "role": "outsourced",
+    "players": "Input prices exposed to Chinese export taxes"
+   },
+   {
+    "stage": "Equipment manufacturing",
+    "what": "BESS cells and systems; solar modules",
+    "role": "outsourced",
     "players": "CATL, Hithium, Ganfeng Li Energy, Trina, CLOU"
    },
    {
-    "stage": "Engineering, Procurement & Construction (EPC)",
-    "what": "Design and construction of solar plants, wind farms, and BESS installations",
+    "stage": "Project development and land",
+    "what": "Land, approvals, transmission and PPA bids",
     "role": "in-house",
-    "players": "ACME Solar in-house EPC division"
+    "players": "ACME; over 15,000 acres of project footprint"
    },
    {
-    "stage": "Power Generation",
-    "what": "Generation of electricity from solar, wind, and hybrid assets",
+    "stage": "EPC and construction",
+    "what": "Building solar, wind and BESS plants and commissioning them",
     "role": "in-house",
-    "players": "ACME Solar operational plants"
+    "players": "ACME's EPC division"
    },
    {
-    "stage": "Energy Storage & Management",
-    "what": "Peak power storage and dispatch using BESS facilities",
-    "role": "in-house",
-    "players": "ACME Suryodaya BESS facility"
-   },
-   {
-    "stage": "Transmission & Substation",
-    "what": "Evacuation of power through transmission lines and sub-stations",
+    "stage": "Financing",
+    "what": "Project debt and refinancing",
     "role": "partner",
-    "players": "State and Central transmission utilities"
+    "players": "PFC, REC, IREDA, IIFCL, JPMorgan Chase Bank"
    },
    {
-    "stage": "Power Distribution & Offtake",
-    "what": "Sale of electricity via long-term PPAs and short-term peak contracts",
-    "role": "partner",
-    "players": "NTPC, SECI, GUVNL, State Discoms"
-   },
-   {
-    "stage": "Operations & Maintenance (O&M)",
-    "what": "Plant maintenance, SCADA monitoring, and robotic cleaning",
+    "stage": "Generation, storage and O&M",
+    "what": "Operating RE and BESS assets, with SCADA and robotic cleaning",
     "role": "in-house",
-    "players": "ACME Solar O&M division"
+    "players": "ACME"
+   },
+   {
+    "stage": "Offtake and transmission",
+    "what": "Power sold under PPAs to utilities; delivered over the grid",
+    "role": "partner",
+    "players": "NTPC, SECI, GUVNL, state discoms; DEEP portal for state demand"
    }
   ],
   "ecosystem": {
@@ -161,8 +173,8 @@
     "NTPC",
     "SECI",
     "GUVNL",
-    "Central Offtakers",
-    "State & Other Offtakers"
+    "Central offtakers",
+    "State governments and other offtakers"
    ],
    "competitors": [],
    "partners": [
@@ -173,33 +185,40 @@
     "IREDA"
    ],
    "regulators": [
-    "SEBI",
-    "Central and State Electricity Regulatory Commissions"
+    "SEBI"
    ]
   },
   "tags": [
    {
-    "t": "BESS Integration",
+    "t": "BESS scale-up",
     "kind": "pos"
    },
    {
-    "t": "Renewable Capacity Additions",
+    "t": "High EBITDA margins",
     "kind": "pos"
    },
    {
-    "t": "Peak Power Contracting",
+    "t": "Rating upgrade",
     "kind": "pos"
    },
    {
-    "t": "Transmission Delays",
+    "t": "FDRE PPA wins",
+    "kind": "pos"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Data centre demand",
+    "kind": "neu"
+   },
+   {
+    "t": "Transmission delays",
     "kind": "neg"
    },
    {
-    "t": "Input Price Volatility",
-    "kind": "neg"
-   },
-   {
-    "t": "Discom Dues Recovery",
+    "t": "Input cost volatility",
     "kind": "neg"
    }
   ]
@@ -214,7 +233,9 @@
     "pat": 697.8,
     "ebitdaMargin": 93.7,
     "highlights": [
-     "High net profit margin of 47.6% driven by asset divestment considerations"
+     "Revenue from operations ₹1,319 Cr, as quoted in the FY25 annual report as the prior-year comparative.",
+     "PAT of ₹698 Cr (net margin 47.6%) was inflated by an asset divestment, so it is not comparable with later years.",
+     "Operating profit margin 84.3%."
     ]
    },
    {
@@ -224,8 +245,10 @@
     "pat": 250.8,
     "ebitdaMargin": 100.0,
     "highlights": [
-     "Revenue from operations grew to ₹1,405.13 Cr",
-     "Operational capacity reached 2,540 MW across 11 states"
+     "Revenue from operations ₹1,405 Cr. Total revenue was ₹1,575 Cr, up 32.3% on FY24 when adjusted for the divestment.",
+     "Operational capacity 2,540 MW at 31 Mar 2025, and 350 MW more commissioned after year-end (about 2,890 MW). The portfolio had 44 projects in 11 states, with Rajasthan above 75% of operational MW.",
+     "PAT fell to ₹251 Cr (15.9% margin) on the high FY24 divestment base.",
+     "Themes were the IPO fund raise, debt refinancing, and SCADA and robotic-cleaning automation. The company set a cap of 5.5x on operational net debt to run-rate EBITDA."
     ]
    },
    {
@@ -235,105 +258,216 @@
     "pat": 497.9,
     "ebitdaMargin": 111.9,
     "highlights": [
-     "Consolidated revenue from operations reached ₹2,023.38 Cr",
-     "PAT increased to ₹497.89 Cr",
-     "Expanded into BESS and wind projects alongside solar"
+     "Revenue from operations ₹2,023 Cr, up about 44% on FY25. PAT ₹498 Cr, nearly double FY25.",
+     "The reported EBITDA of ₹2,265 Cr is higher than revenue from operations, so it probably includes other income. A margin is not computed.",
+     "Operational capacity 2,982 MW plus 3.6 GWh of BESS. The total portfolio is 8,070 MW across 11 states, with BESS guidance raised from 17 GWh to 20 GWh."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Traditional solar power generation focus",
-    "to": "Diversified renewables incorporating BESS, FDRE, hybrid, and wind solutions",
-    "why": "To capture peak power demand and address grid intermittency while securing higher-margin short-term power contracts"
+    "from": "Plain solar IPP with capacity concentrated in Rajasthan",
+    "to": "Integrated renewable platform with BESS, FDRE and hybrid projects",
+    "why": "BESS ran at about 5.2 GWh by Q2 FY27 against 3.6 GWh in FY26. Contracted FDRE and hybrid PPAs also grew, with 4,310 MW under construction tied to about 17 GWh of BESS."
+   },
+   {
+    "from": "Long-term PPA-only revenue",
+    "to": "Merchant and short-term peak-power BESS contracts alongside PPAs",
+    "why": "Short-term BESS contracts lock in ₹1,600+ Cr of revenue for FY27 and ₹1,500+ Cr for FY28."
+   },
+   {
+    "from": "Modest growth targets (10 GW by 2030, 10 GWh BESS in FY27)",
+    "to": "Higher targets (15 GW by 2030, 12+ GWh BESS in FY27)",
+    "why": "The company says strong commissioning and PPA wins, plus demand from data centres and green ammonia, justified the upgrade."
+   },
+   {
+    "from": "Balance sheet under pressure after IPO and refinancing (FY25)",
+    "to": "Heavy capex funded by debt, with a rating upgrade",
+    "why": "Net debt is ₹15,945 Cr. CRISIL upgraded the rating to AA-/Positive, and ₹9,100 Cr of debt was tied up."
    }
   ],
   "launched": [
    {
     "fy": "FY26",
-    "item": "Battery Energy Storage Systems (BESS)",
-    "detail": "Integrated large-scale BESS installations alongside solar portfolio"
-   }
-  ],
-  "exited": [],
-  "winners": [
-   {
-    "item": "Renewable Generation Portfolio",
-    "why": "Consistently delivered high EBITDA margins around 88% to 91%"
+    "item": "BESS operations at scale (about 3.6 GWh operational)",
+    "detail": "Standalone and co-located BESS began operating, including the ACME Suryodaya BESS facility."
    },
    {
-    "item": "Short-term BESS peak power operations",
-    "why": "Drove substantial revenue acceleration and strong profitability in FY27"
+    "fy": "FY27",
+    "item": "Short-term peak-power BESS contracting",
+    "detail": "BESS power sales revenue was ₹226 Cr in Q1 FY27. About 2.1 GWh of BESS was commissioned in Q2 FY27, taking the total to about 5.2 GWh."
+   },
+   {
+    "fy": "FY27",
+    "item": "FDRE PPAs",
+    "detail": "430 MW of FDRE PPAs were signed in Q2 FY27."
+   },
+   {
+    "fy": "FY25",
+    "item": "350 MW commissioned after year-end",
+    "detail": "Commissioned after 31 Mar 2025, taking operational capacity to about 2,890 MW."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY24",
+    "item": "Asset divestment",
+    "detail": "The sale boosted FY24 PAT, and FY25 growth was quoted on an adjusted basis. The notes do not name the asset."
+   }
+  ],
+  "winners": [
+   {
+    "item": "BESS and peak-power sales",
+    "why": "The BESS margin is about 78–82%. BESS drove the 67.5% YoY revenue rise in Q2 FY27."
+   },
+   {
+    "item": "Renewable generation portfolio",
+    "why": "EBITDA margin was 90.8% in Q2 FY27, and about 91% for the clean core excluding BESS in Q1 FY27."
+   },
+   {
+    "item": "Profitability",
+    "why": "Q2 FY27 PAT rose 133.5% YoY to ₹269 Cr. H1 FY27 PAT was ₹504 Cr against ₹246 Cr in H1 FY26."
    }
   ],
   "laggards": [
    {
-    "item": "State discom recoveries",
-    "why": "Historical payment delays from entities such as Andhra Pradesh discoms"
+    "item": "Blended EBITDA margin",
+    "why": "It slipped to 86.7% in Q2 FY27 from 88.8% a year earlier, as lower-margin BESS grows in the mix."
+   },
+   {
+    "item": "CUF",
+    "why": "CUF fell from 30.9% in Q1 FY27 to 27.8% in Q2 FY27, which is seasonal."
+   },
+   {
+    "item": "Leverage and discom dues",
+    "why": "Net debt is high at ₹15,945 Cr. The FY25 report flagged delayed recoveries from Andhra Pradesh discoms."
    }
   ],
   "concall": [
    {
-    "theme": "BESS operations",
-    "said": "Scaling battery storage capacity to capture peak power demand and lucrative short-term contracts",
-    "status": "recurring"
-   },
-   {
-    "theme": "Transmission delays",
-    "said": "Timely availability of substations and transmission lines remains a key logistical watchpoint",
-    "status": "recurring"
-   },
-   {
-    "theme": "Data center and green ammonia demand",
-    "said": "Incremental power demand is accelerating from emerging sectors like data centers and green hydrogen/ammonia",
+    "theme": "BESS scaling and short-term peak-power contracts",
+    "said": "₹1,600 Cr of FY27 and ₹1,500 Cr of FY28 revenue is locked in. Cumulative FY27 commissioning guidance was raised to 12+ GWh.",
     "status": "new"
+   },
+   {
+    "theme": "Capex and funding",
+    "said": "Q1 guidance was ₹15,000–20,000 Cr for FY27. ₹6,500 Cr was spent by Q2, and H2 spend is expected to be the same or higher.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Demand from data centres and green ammonia",
+    "said": "Incremental demand is coming from data centres, green ammonia, and state demand through the DEEP portal.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Transmission and substation delays",
+    "said": "Timely availability of substations and transmission lines is a risk to commissioning.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Input prices",
+    "said": "Lithium carbonate, copper and Chinese export taxes were raised as risks in Q2.",
+    "status": "new"
+   },
+   {
+    "theme": "IPO fund raise and refinancing",
+    "said": "This was the main theme of the FY25 annual report and has not featured in the FY27 calls.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "FY27 cumulative BESS commissioning",
-    "target": "12+ GWh",
+    "item": "FY27 BESS commissioning",
+    "target": "12+ GWh cumulative (raised from 10 GWh)",
     "delivery": "pending"
    },
    {
-    "item": "2030 RE target",
-    "target": "15 GW generation capacity",
+    "item": "2030 RE generation capacity",
+    "target": "15 GW (raised from 10 GW)",
     "delivery": "pending"
+   },
+   {
+    "item": "FY27 RE capacity commissioning",
+    "target": "1.5 GW",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 capex",
+    "target": "₹15,000–20,000 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "BESS installations in the portfolio",
+    "target": "20 GWh (up from 17 GWh)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Operational net debt / run-rate EBITDA cap",
+    "target": "5.5x",
+    "delivery": "n/a"
    }
   ],
   "capital": {
-   "capex": "₹6,500 Cr spent in FY27 till date (H1 FY27), with full-year FY27 capex guidance expected between ₹15,000 Cr and ₹20,000 Cr.",
-   "balanceSheet": "Operational debt book at ₹15,000 Cr; net debt of ₹15,945 Cr with an asset base of ₹28,462 Cr as of Q2 FY27.",
-   "dividends": "",
-   "mna": ""
+   "capex": "₹6,500 Cr spent in FY27 to date, of which ₹3,500 Cr is capitalised and ₹3,000 Cr is CWIP. H2 spend is expected to be the same or higher. The full-year guide is ₹15,000–20,000 Cr.",
+   "balanceSheet": "Asset base ₹28,462 Cr, net debt ₹15,945 Cr, net worth ₹8,361 Cr, TTM EBITDA ₹2,904 Cr. Operational debt book is about ₹15,000 Cr and ₹9,100 Cr of debt is tied up. Lenders include IIFCL, REC, PFC and IREDA. The rating was upgraded to CRISIL AA-/Positive.",
+   "dividends": "Not stated in the notes.",
+   "mna": "The FY24 asset divestment is the only transaction mentioned. No acquisitions are noted."
   },
   "watch": [
    {
-    "metric": "BESS commissioning progress",
-    "why": "Critical driver of peak power revenues and high EBITDA margins"
+    "metric": "BESS GWh commissioned vs 12+ GWh target",
+    "why": "This drives peak-power revenue and the FY27 guidance."
    },
    {
-    "metric": "PPA signing conversion",
-    "why": "Ensures future revenue visibility for the under-construction pipeline"
+    "metric": "Net debt / EBITDA",
+    "why": "It must stay under the 5.5x cap as capex rises to ₹15,000–20,000 Cr."
+   },
+   {
+    "metric": "Blended EBITDA margin and BESS mix",
+    "why": "The margin is diluting from 88.8% to 86.7%."
+   },
+   {
+    "metric": "PPA signed share",
+    "why": "87–92% of the portfolio is signed. This shows whether contracted growth can be locked in."
+   },
+   {
+    "metric": "CUF and generation",
+    "why": "CUF was 27.8% in Q2 and 30.9% in Q1. It is the volume driver."
+   },
+   {
+    "metric": "Discom receivables",
+    "why": "Delayed state discom payments, for example in Andhra Pradesh, would hit cash flow."
    }
   ],
   "risks": [
    {
-    "risk": "Transmission and substation delays",
+    "risk": "Execution: transmission and substation delays and the commissioning ramp",
     "sev": "high"
    },
    {
-    "risk": "Input price volatility (lithium carbonate, copper, and Chinese export taxes)",
+    "risk": "Leverage and interest-rate volatility with heavy debt-funded capex",
+    "sev": "high"
+   },
+   {
+    "risk": "BESS input costs and Chinese supply chain (CATL, Hithium) including export taxes",
     "sev": "med"
    },
    {
-    "risk": "Delay in recoveries from state discoms",
+    "risk": "Merchant or short-term BESS pricing and competition",
     "sev": "med"
+   },
+   {
+    "risk": "Discom payment delays and regulatory or tax changes",
+    "sev": "med"
+   },
+   {
+    "risk": "Climate and natural calamity effects on generation, and litigation",
+    "sev": "low"
    }
   ],
-  "bull": "Rapid scaling of high-margin BESS operations and firm dispatchable renewable energy (FDRE) positions ACME Solar to capture booming power demand from data centers and green hydrogen, supported by a strong order book and robust operating margins above 85%.",
-  "bear": "Heavy reliance on capital expenditure and debt funding, combined with supply chain vulnerabilities for battery components and potential transmission bottlenecks, could pressure cash flows if execution slows or discom payments stall.",
-  "basis": "Built by an AI model from 7 filings (transcript Q2 FY27, presentation Q2 FY27, press Q2 FY27, transcript Q1 FY27, presentation Q1 FY27, annual FY26, annual FY25).",
-  "confidence": "high"
+  "bull": "Revenue has grown from ₹1,319 Cr in FY24 to ₹2,023 Cr in FY26, and Q2 FY27 revenue was up 67.5% YoY. BESS scale-up is giving 78–82% margins, short-term contracts lock in ₹3,100 Cr over FY27–28, and 87–92% of the portfolio has signed PPAs. Targets have been raised (15 GW by 2030, 12+ GWh BESS) and the rating was upgraded to AA-/Positive.",
+  "bear": "Net debt of ₹15,945 Cr is rising with capex of ₹15,000–20,000 Cr. Blended margins are diluting as BESS grows, and short-term BESS revenue depends on peak-power prices. Commissioning relies on transmission readiness and Chinese supply chains. Reported PAT swings (FY24 ₹698 Cr, FY25 ₹251 Cr) show earnings can be uneven, and discom receivables are a concern.",
+  "basis": "Built by an AI model from 7 filings: the Q2 FY27 transcript, presentation and press release, the Q1 FY27 transcript and presentation, and the FY25 and FY26 annual reports. The FY24 figures are prior-year comparatives quoted in the FY25 report. The FY26 EBITDA exceeds revenue from operations, which looks like other income is included.",
+  "confidence": "medium"
  }
 }

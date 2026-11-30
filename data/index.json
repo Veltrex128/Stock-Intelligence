@@ -138,37 +138,45 @@
   "symbol": "ACMESOLAR",
   "industry": "Power",
   "name": "ACME Solar Holdings Limited",
-  "oneLiner": "A renewable energy power generation company focusing on solar, BESS, FDRE, and hybrid projects across India.",
+  "oneLiner": "Integrated renewable power producer with solar, wind, hybrid, FDRE and BESS assets, plus in-house EPC and O&M, selling power under long-term PPAs.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "BESS Integration",
+    "t": "BESS scale-up",
     "kind": "pos"
    },
    {
-    "t": "Renewable Capacity Additions",
+    "t": "High EBITDA margins",
     "kind": "pos"
    },
    {
-    "t": "Peak Power Contracting",
+    "t": "Rating upgrade",
     "kind": "pos"
    },
    {
-    "t": "Transmission Delays",
+    "t": "FDRE PPA wins",
+    "kind": "pos"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Data centre demand",
+    "kind": "neu"
+   },
+   {
+    "t": "Transmission delays",
     "kind": "neg"
    },
    {
-    "t": "Input Price Volatility",
-    "kind": "neg"
-   },
-   {
-    "t": "Discom Dues Recovery",
+    "t": "Input cost volatility",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795979855455,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012302632,
+  "engine": "claude:sonnet",
   "file": "ACMESOLAR"
  },
  {

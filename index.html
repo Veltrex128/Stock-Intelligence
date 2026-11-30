@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f6f5f1">
 <title>Company Lens</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,11 +14,11 @@
    PICTURE: home = sector board + movers + coverage meter + the 751-row tape; deep dive = segments, 3-year bars, value-chain strip
    COLOUR and TYPE: graphite ground, brass labels (from the user's card), green/red only for direction; Plex Sans, Plex Mono figures
    LAYOUT: top bar with two tabs; ruled bands; tables stack on phones */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#f6f5f1,#11141a);--panel:light-dark(#fff,#181c24);--line:light-dark(#dedad0,#272d38);
 --ink:light-dark(#15181e,#e9e7e1);--mute:light-dark(#5d6470,#9198a5);--brass:light-dark(#8a6a1c,#d8b35b);
 --up:light-dark(#137a43,#5ed28f);--dn:light-dark(#b3261e,#ff7a70);--blue:light-dark(#1f5fbf,#7fb0ff);--chip:light-dark(#f0ede4,#1f242e)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(18px,2.6vw,34px) max(4vw,16px);max-width:1240px;margin:0 auto}
@@ -227,7 +229,7 @@ async function loadReport(s){
 let SEC=null;try{SEC=localStorage.getItem('cl-sector')}catch(_){}
 const RPT={};let rptBusy=false;
 const symsIn=ind=>U.filter(x=>x[1]===ind).map(x=>x[0]);
-const engName=r=>{const e=String(r?.engine||'');return e.startsWith('google:')?'Gemma':e.startsWith('ollama')?'local AI':'Claude'};
+const engName=r=>{const e=String(r?.engine||'');return e.startsWith('google:gemma')?'Gemma':e.startsWith('google:gemini')?'Gemini':e.startsWith('google:')?'Google AI':e.startsWith('ollama')?'local AI':e?'Claude':'AI'};
 function pickDefault(){if(SEC&&INDS.includes(SEC))return SEC;
   return INDS.slice().sort((a,b)=>symsIn(b).filter(s=>IDX[s]).length-symsIn(a).filter(s=>IDX[s]).length||symsIn(b).length-symsIn(a).length)[0]}
 function drawCoverage(){
@@ -275,7 +277,7 @@ function drawPicker(){
   const hit=(s,extra)=>!t||s.toUpperCase().includes(t)||String(extra||'').toUpperCase().includes(t);
   const A=Object.values(IDX).filter(r=>hit(r.symbol,r.name)).sort((x,y)=>(y.savedAt||0)-(x.savedAt||0));
   const seen=new Set(Object.keys(IDX)),R=U.filter(([s,i])=>!seen.has(s)&&hit(s,i));
-  const eng=r=>String(r.engine||'').startsWith('ollama')?'local':'Claude';
+  const eng=r=>engName(r);
   $('#plist').innerHTML=`<h3>Analysed · ${A.length}</h3>`+(A.map(r=>`<button type="button" class="pi${r.symbol===cur?' on':''}" data-s="${esc(r.symbol)}"><b>${esc(r.symbol)}</b><span class="st ${status(r.symbol)}">${esc(r.quarter||'?')}</span><small>${esc(r.name||'')} · ${eng(r)}</small></button>`).join('')||'<p class="xs mute" style="margin:4px">None yet.</p>')
     +`<h3>Not analysed · ${R.length}</h3>`+R.map(([s,i])=>`<button type="button" class="pi${s===cur?' on':''}" data-s="${esc(s)}"><b>${esc(s)}</b><span></span><small>${esc(i)}</small></button>`).join('');
 }
@@ -285,7 +287,7 @@ const li=xs=>`<ul class="b">${arr(xs).map(x=>`<li>${esc(x)}</li>`).join('')}</ul
 function render(){
   const a=cur.a||{},b=cur.b||{};$('#nav').classList.remove('hide');
   const ys=arr(b.years),maxRev=Math.max(1,...ys.map(y=>num(y.revenue)||0)),maxPat=Math.max(1,...ys.map(y=>Math.abs(num(y.pat)||0)));
-  const e=String(cur.engine||''),who=e.startsWith('google:')?`Gemma (${e.slice(7)}, free)`:e.startsWith('ollama')?`Local AI (${e.slice(7)})`:'Claude';
+  const e=String(cur.engine||''),who=e.startsWith('google:')?`${e.slice(7)} (free Google model)`:e.startsWith('ollama')?`Local AI (${e.slice(7)})`:'Claude';
   const basis=arr(cur.docsUsed).length?`${who} · read ${cur.docsUsed.length} filing(s): ${cur.docsUsed.slice(0,4).join(', ')}${cur.docsUsed.length>4?'…':''}`:`From Claude's knowledge of filings to mid-2026; load new filings for later quarters.`;
   $('#rep').innerHTML=`
 <section class="band" id="d-overview">

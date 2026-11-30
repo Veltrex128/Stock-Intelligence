@@ -363,37 +363,45 @@
   "symbol": "AXISCADES",
   "industry": "Capital Goods",
   "name": "AXISCADES Technologies Limited",
-  "oneLiner": "AXISCADES provides technology solutions, engineering services, and manufacturing products focusing on defense, aerospace, electronics, semiconductor, and AI sectors.",
+  "oneLiner": "Technology and engineering company pivoting to defence systems, aerospace manufacturing, XiDA (electronics, semiconductor, AI) and space after divesting engineering services to Akkodis.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Defense Indigenization",
-    "kind": "pos"
-   },
-   {
-    "t": "Portfolio Restructuring",
+    "t": "Akkodis divestment",
     "kind": "neu"
    },
    {
-    "t": "Manufacturing Pivot",
+    "t": "Defence growth",
     "kind": "pos"
    },
    {
-    "t": "Cloud Wave Consolidation",
+    "t": "Power 930",
+    "kind": "neu"
+   },
+   {
+    "t": "XiDA high margins",
     "kind": "pos"
    },
    {
-    "t": "High Leverage Debt",
+    "t": "Debt reduction",
+    "kind": "pos"
+   },
+   {
+    "t": "ADD Solutions losses",
     "kind": "neg"
    },
    {
-    "t": "Loss-making Unit Exit",
+    "t": "Execution risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Space optionality",
     "kind": "neu"
    }
   ],
-  "savedAt": 1795980407261,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012528314,
+  "engine": "claude:sonnet",
   "file": "AXISCADES"
  },
  {

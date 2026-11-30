@@ -1,0 +1,140 @@
+{
+ "v": 3,
+ "key": "seq:106850530",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/ANILSHINDE_06112026155750_SEIntimationTranscript_sd.pdf",
+ "note": {
+  "summary": "Bharat Forge reported its highest-ever quarterly sales across export and domestic segments in Q2 FY27, with standalone revenues at ₹2,526 Cr and consolidated revenues at ₹4,870 Cr. Management expressed confidence in a stronger second half driven by demand across aerospace, industrial exports, semiconductors, commercial vehicles, and passenger cars, alongside ongoing restructuring in European operations (CDP).",
+  "business": "Automobile and Auto Components manufacturing, forging, castings, and defense products.",
+  "plants": "Baramati (adding 100,000 tons of forging capacity and large machining capacity)",
+  "numbers": [
+   {
+    "metric": "Q2 FY27 standalone revenues",
+    "value": "₹2,526 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 standalone EBITDA",
+    "value": "₹655 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 standalone EBITDA margin",
+    "value": "25.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 consolidated revenue",
+    "value": "₹4,870 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 consolidated EBITDA",
+    "value": "₹778 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Q2 FY27 consolidated EBITDA margin",
+    "value": "16%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "JS Auto Cast revenue",
+    "value": "₹220 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "JS Auto Cast EBITDA margin",
+    "value": "14.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated cash",
+    "value": "₹4,158 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "New orders received in H1 FY27",
+    "value": "₹2,100 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Defense unexecuted order book",
+    "value": "₹10,950 Cr",
+    "period": "As of September"
+   },
+   {
+    "metric": "Europe revenue",
+    "value": "₹931 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Europe EBITDA",
+    "value": "₹29 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "US revenue",
+    "value": "₹476 Cr",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "US EBITDA",
+    "value": "-₹6.7 Cr",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "India Manufacturing",
+    "comment": "Strong performance, supported by acquisitions like JS Auto Cast and K-Drive."
+   },
+   {
+    "name": "Exports",
+    "comment": "All-round improvement, especially in automotive, with highest revenue in export CV business."
+   },
+   {
+    "name": "Defense",
+    "comment": "Robust order book with healthy margins ranging between 20% to 25%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Annual revenue growth",
+    "target": "20% to 25%"
+   },
+   {
+    "item": "EBITDA margin accretion for India manufacturing",
+    "target": "200 bps to 250 bps"
+   }
+  ],
+  "launches": [
+   "Hybrid and electric solutions for customers"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹10,950 Cr (Defense unexecuted order book as of September)",
+  "demand": "Strong demand across aerospace, industrial exports, semiconductor space, commercial vehicles, and passenger car segments.",
+  "margins": "Standalone EBITDA margin at 25.9%; consolidated EBITDA margin at 16%; impacted by freight, energy, and input costs, with a lag in recovery.",
+  "customers": [
+   "Pratt & Whitney"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Escalating freight, energy, and input costs",
+   "Inflationary impact on margins",
+   "Operational hurdles and breakdowns in US steel and aluminum subsidiaries",
+   "Difficult operating environment in Europe"
+  ],
+  "themes": [
+   "Acquisition integration",
+   "Restructuring",
+   "Defense growth",
+   "Capacity expansion"
+  ]
+ }
+}

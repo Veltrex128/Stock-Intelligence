@@ -317,38 +317,46 @@
  {
   "symbol": "AWL",
   "industry": "Fast Moving Consumer Goods",
-  "name": "AWL Agri Business Limited",
-  "oneLiner": "A leading fast-moving consumer goods company in India operating in edible oils, packaged food products, and industry essentials.",
+  "name": "AWL Agri Business Limited (formerly Adani Wilmar Limited)",
+  "oneLiner": "India's leading edible oil and packaged food company (Fortune, Kohinoor, Tops) with an Industry Essentials arm in oleochemicals and specialty chemicals.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Food FMCG Scaling Up",
+    "t": "Food & FMCG scale-up",
     "kind": "pos"
    },
    {
-    "t": "Strong Volume Growth",
+    "t": "Oleochemicals growth",
     "kind": "pos"
    },
    {
-    "t": "Rural Demand Pressures",
+    "t": "Edible oil leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Thin margins",
     "kind": "neg"
    },
    {
-    "t": "High Food Inflation",
+    "t": "Rural demand pressure",
     "kind": "neg"
    },
    {
-    "t": "Oleochemicals Expansion",
-    "kind": "pos"
+    "t": "Commodity price volatility",
+    "kind": "neg"
    },
    {
-    "t": "Edible Oil Volatility",
+    "t": "High food inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Brand and channel expansion",
     "kind": "neu"
    }
   ],
-  "savedAt": 1795980330548,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012485516,
+  "engine": "claude:sonnet",
   "file": "AWL"
  },
  {

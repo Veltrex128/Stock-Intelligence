@@ -1,10 +1,10 @@
 {
  "symbol": "AWL",
  "industry": "Fast Moving Consumer Goods",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980330548,
+ "savedAt": 1796012485516,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -58,170 +58,178 @@
  ],
  "a": {
   "symbol": "AWL",
-  "name": "AWL Agri Business Limited",
-  "sector": "Fast Moving Consumer Goods · Packaged Foods & Edible Oils",
-  "oneLiner": "A leading fast-moving consumer goods company in India operating in edible oils, packaged food products, and industry essentials.",
+  "name": "AWL Agri Business Limited (formerly Adani Wilmar Limited)",
+  "sector": "Fast Moving Consumer Goods · Edible Oils, Packaged Foods & Industry Essentials",
+  "oneLiner": "India's leading edible oil and packaged food company (Fortune, Kohinoor, Tops) with an Industry Essentials arm in oleochemicals and specialty chemicals.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Consolidated Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹22,202 Cr",
-    "sub": "Q2 FY27, up 26% YoY"
+    "sub": "+26% YoY; underlying volume growth 14%"
    },
    {
-    "label": "Underlying Volume Growth",
-    "value": "14%",
-    "sub": "Q2 FY27"
-   },
-   {
-    "label": "Normalized Operating EBITDA",
+    "label": "Q2 FY27 normalized EBITDA",
     "value": "₹623 Cr",
-    "sub": "Q2 FY27"
+    "sub": "+11% YoY; PAT ₹239 Cr"
    },
    {
-    "label": "Food and FMCG Revenue",
+    "label": "Food & FMCG revenue",
     "value": "₹2,216 Cr",
-    "sub": "Q2 FY27, up 32% YoY"
+    "sub": "+32% YoY; EBITDA ₹71 Cr (3.2% margin)"
    },
    {
-    "label": "Profit After Tax",
-    "value": "₹239 Cr",
-    "sub": "Q2 FY27"
-   },
-   {
-    "label": "H1 FY27 Revenue",
+    "label": "H1 FY27 revenue",
     "value": "₹42,250 Cr",
-    "sub": "H1 FY27"
+    "sub": "Normalized EBITDA ₹1,347 Cr; PAT ₹591 Cr"
+   },
+   {
+    "label": "FY26 revenue",
+    "value": "₹74,731 Cr",
+    "sub": "Up from ₹63,672 Cr in FY25; PAT ₹1,045 Cr"
+   },
+   {
+    "label": "FY27 outlook",
+    "value": "₹85,000 Cr revenue",
+    "sub": "EBITDA expectation ₹2,600 Cr"
    }
   ],
   "model": {
-   "summary": "AWL Agri Business Limited is a major Indian FMCG company specializing in kitchen staples, edible oils, packaged food items, and industrial chemicals. The company operates an extensive manufacturing network across India including port-based refineries and integrated complexes, selling products under flagship brands like Fortune, Kohinoor, Madhur, and Tops. Growth is anchored by the aggressive scaling of its Food and FMCG segment alongside a steady core in edible oils and industry essentials.",
-   "howMoney": "Revenue is generated through the sale of branded and unbranded edible oils, wheat flour, rice, pulses, sugar, besan, soya nuggets, sauces, condiments, and oleochemicals to retail consumers through general trade and alternate channels, as well as institutional and industrial buyers.",
-   "customers": "Retail consumers across urban and rural markets in India, institutional buyers, HoReCa (Hotels, Restaurants, and Catering), and industrial customers requiring oleochemicals and specialty chemicals.",
-   "moat": "Scale advantages via India's largest single-location refinery in Mundra, an extensive supply chain with 24 manufacturing facilities across 11 states, a deep rural distribution reach, and powerful household brands like Fortune and Kohinoor."
+   "summary": "AWL refines, packs and sells edible oils and a widening range of staple foods and sauces under brands such as Fortune, Kohinoor and Tops. It also supplies oleochemicals and specialty chemicals to industry. The company is shifting from a commodity-heavy edible oil business towards higher-margin branded Food & FMCG, moving from tolling and contract operations to its own operations in food. It runs 24 manufacturing facilities in 11 states, including the Mundra refinery.",
+   "howMoney": "Margin per tonne on refined edible oils (guided ₹4,000–4,500/MT) and on Industry Essentials (₹3,000–3,500/MT guided; ₹4,300/MT in Q2). Branded Food & FMCG earns 3–4% EBITDA margins on staples, pulses, sauces and convenience foods. Edible oil makes up most of revenue.",
+   "customers": "Households via general trade, modern trade and alternate channels; HoReCa (hotels, restaurants, catering); industrial buyers of oleochemicals and specialty chemicals; exports.",
+   "moat": "Leading edible oil position (18.1% market share in FY26), strong Fortune and Kohinoor brands, large port-based refining scale (including the Mundra refinery), wide distribution including 30,000+ villages, and the Wilmar Group partnership."
   },
   "segments": [
    {
     "name": "Edible Oil",
-    "offerings": "Edible oils including palm, mustard, groundnut, cottonseed, olive oil, cold-pressed oils, and specialty fats.",
+    "offerings": "Fortune refined and domestic oils (palm, mustard, groundnut, cottonseed, soybean), yellow mustard oil, olive oil, cold-pressed mustard oil, specialty fats, castor oil",
     "sharePct": 77,
     "trend": "up",
-    "note": "Delivered strong performance with revenue reaching ₹17,067 Cr in Q2 FY27, up 23% YoY, driven by domestic oils."
+    "note": "Q2 FY27 revenue ₹17,067 Cr (+23% YoY), 1.1 MMT volume, about ₹4,100/MT EBITDA. FY26 revenue was ₹59,788 Cr."
    },
    {
     "name": "Food & FMCG",
-    "offerings": "Wheat flour (atta), rice, pulses, sugar (Madhur), besan, soya nugget, poha, pickles, noodles, sauces, condiments, chilly oil, multigrain choco, and no onion-no garlic tomato ketchup.",
+    "offerings": "Rice (Kohinoor), wheat flour/multigrain atta, pulses (Fortune Pulses), besan, sugar (Madhur), poha, soya nuggets, Tops sauces, ketchup, noodles, pickles, chilli oil, Multigrain Chocos, home and personal-care products",
     "sharePct": 10,
     "trend": "up",
-    "note": "Rapidly scaling segment crossing ₹2,216 Cr in quarterly revenue in Q2 FY27, growing 32% YoY."
+    "note": "Q2 FY27 revenue ₹2,216 Cr (+32% YoY), EBITDA ₹71 Cr (3.2%). Fortune Pulses at about ₹100 Cr a quarter, growing 40%+. HoReCa grew 22%. Madhur targets ₹700–800 Cr in FY27."
    },
    {
     "name": "Industry Essentials",
-    "offerings": "Oleochemicals and specialty chemicals.",
+    "offerings": "Oleochemicals, specialty chemicals, and other industry ingredients",
     "sharePct": 13,
     "trend": "up",
-    "note": "Generated ₹2,918 Cr in Q2 FY27, up 39% YoY, supported by oleochemicals and specialty chemicals accounting for 45% of segment revenue."
+    "note": "Q2 FY27 revenue ₹2,918 Cr (+39% YoY), volume 0.44 MMT, about ₹4,300/MT EBITDA. Oleochemicals and specialty chemicals are about 45% of segment revenue."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procuring crude edible oils, oilseeds, wheat, paddy, pulses, and chemicals globally and domestically.",
+    "stage": "Raw material sourcing",
+    "what": "Imports of crude palm and soft oils, plus domestic oilseeds, grains, pulses and sugar",
     "role": "in-house",
-    "players": "Global commodity suppliers, domestic farmers"
+    "players": "Wilmar Group (promoter and supply partner), global and domestic commodity suppliers, farmers and traders"
    },
    {
-    "stage": "Refining & Processing",
-    "what": "Refining edible oils and processing grains, pulses, and chemicals across port-based and inland facilities.",
+    "stage": "Refining and processing",
+    "what": "Port-based and integrated refineries and food complexes",
     "role": "in-house",
-    "players": "AWL (Mundra refinery, Gohana integrated facility, etc.)"
+    "players": "Mundra refinery (5,000 tons/day), Gohana integrated food plant (Haryana), 24 plants in 11 states; capacity over 6.0 million tonnes, about 60% utilised"
    },
    {
-    "stage": "Manufacturing & Packaging",
-    "what": "Converting processed commodities into branded consumer packages (Fortune, Kohinoor, Tops, Madhur) and industrial items.",
-    "role": "in-house",
-    "players": "AWL (24 manufacturing facilities, leased units)"
-   },
-   {
-    "stage": "Logistics & Distribution",
-    "what": "Transporting goods from manufacturing locations to regional hubs, general trade stockists, and alternate channels.",
-    "role": "in-house",
-    "players": "Third-party logistics providers, distribution network"
-   },
-   {
-    "stage": "Retail & End Customer Sales",
-    "what": "Selling packaged goods to end consumers via general trade, modern retail, e-commerce, and HoReCa partners.",
+    "stage": "Contract and tolling production",
+    "what": "Leased units and third-party manufacturing for some foods",
     "role": "partner",
-    "players": "General trade retailers, modern trade chains, e-commerce platforms, HoReCa customers"
+    "players": "50+ leased units; partners such as Shree Renuka Sugars for sugar"
+   },
+   {
+    "stage": "Specialty and chemical manufacturing",
+    "what": "Oleochemicals and specialty chemicals for industrial use",
+    "role": "in-house",
+    "players": "Industry Essentials plants, including a southern facility expanding specialty capacity"
+   },
+   {
+    "stage": "Branding and packaging",
+    "what": "Packed oils, staples, sauces and convenience foods",
+    "role": "in-house",
+    "players": "Fortune, Kohinoor, Tops (GD Foods), Madhur"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Distributors, wholesalers, modern trade and alternate channels, rural reach",
+    "role": "in-house",
+    "players": "General trade, modern trade, e-commerce and quick-commerce channels, HoReCa, export markets"
+   },
+   {
+    "stage": "End customer",
+    "what": "Households, institutional kitchens and industrial users",
+    "role": "in-house",
+    "players": "Consumers, HoReCa operators, FMCG and chemical manufacturers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Global commodity traders",
-    "Domestic agricultural producers",
-    "Chemical raw material providers"
+    "Wilmar Group (palm and other oils)",
+    "Global edible oil exporters (Indonesia, Malaysia and others)",
+    "Indian farmers and oilseed, grain and pulse traders",
+    "Shree Renuka Sugars (sugar)"
    ],
    "customers": [
-    "Retail consumers",
-    "HoReCa (Hotels, Restaurants, and Catering)",
-    "Industrial manufacturing clients"
+    "Retail households via general trade",
+    "Modern trade and alternate channels",
+    "HoReCa operators",
+    "Industrial buyers of oleochemicals and specialty chemicals",
+    "Export customers (including branded exports)"
    ],
    "competitors": [
     {
-     "name": "Patanjali Foods",
-     "note": "Competes in edible oils and packaged foods."
-    },
-    {
-     "name": "Emami Agrotech",
-     "note": "Competes in edible oils and branded food staples."
-    },
-    {
-     "name": "Marico",
-     "note": "Competes in edible oils and branded foods."
-    },
-    {
-     "name": "ITC",
-     "note": "Competes in packaged foods and staples."
-    },
-    {
-     "name": "Nestle India",
-     "note": "Competes in processed foods and condiments."
+     "name": "Other branded edible oil and packaged food companies",
+     "note": "Competition is intense in edible oils, staples and sauces. The notes name no competitors."
     }
    ],
    "partners": [
     "Wilmar Group",
     "Shree Renuka Sugars",
-    "GD Foods (Tops brand)"
+    "GD Foods (Tops)"
    ],
    "regulators": [
-    "Ministry of Consumer Affairs, Food and Public Distribution",
-    "Food Safety and Standards Authority of India (FSSAI)",
-    "Securities and Exchange Board of India (SEBI)"
+    "Indian edible oil import duty and trade policy authorities",
+    "Food safety regulators (FSSAI)",
+    "Tax authorities, including the Bangladesh minimum corporate tax rule",
+    "Environmental and chemical-sector regulators"
    ]
   },
   "tags": [
    {
-    "t": "Food FMCG Scaling Up",
+    "t": "Food & FMCG scale-up",
     "kind": "pos"
    },
    {
-    "t": "Strong Volume Growth",
+    "t": "Oleochemicals growth",
     "kind": "pos"
    },
    {
-    "t": "Rural Demand Pressures",
+    "t": "Edible oil leadership",
+    "kind": "pos"
+   },
+   {
+    "t": "Thin margins",
     "kind": "neg"
    },
    {
-    "t": "High Food Inflation",
+    "t": "Rural demand pressure",
     "kind": "neg"
    },
    {
-    "t": "Oleochemicals Expansion",
-    "kind": "pos"
+    "t": "Commodity price volatility",
+    "kind": "neg"
    },
    {
-    "t": "Edible Oil Volatility",
+    "t": "High food inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Brand and channel expansion",
     "kind": "neu"
    }
   ]
@@ -236,9 +244,9 @@
     "pat": 148.0,
     "ebitdaMargin": 2.2,
     "highlights": [
-     "Overall volume growth of 10% YoY across segments",
-     "Revenues declined due to lower commodity prices",
-     "Subdued H1 profitability due to high-cost inventory and hedge dis-alignment",
+     "Revenue fell from ₹58,185 Cr in FY23 to ₹51,262 Cr on lower commodity prices, while overall volume grew 10%",
+     "Edible Oil revenue ₹38,788 Cr (down 16%, volume +9%); Food & FMCG ₹4,994 Cr (up 23%, volume +16%); Industry Essentials ₹7,479 Cr (down 7%, volume +7%)",
+     "H1 profitability was subdued by high-cost inventory and hedge dis-alignment",
      "Rural reach expanded to over 30,000 villages"
     ]
    },
@@ -249,10 +257,10 @@
     "pat": 1226.0,
     "ebitdaMargin": 3.9,
     "highlights": [
-     "Surpassed ₹60,000 crore revenue milestone",
-     "Record operating EBITDA of ₹2,482 Cr",
-     "Edible oil volume growth of 10%",
-     "Invested ₹1,300 crore in integrated food facility in Gohana, Haryana"
+     "Revenue crossed ₹60,000 Cr, up about 24%, with record operating EBITDA of ₹2,482 Cr",
+     "Edible Oil ₹49,736 Cr with 10% volume growth; Food & FMCG ₹6,273 Cr; Industry Essentials ₹7,663 Cr (up 2%, volume down 5%)",
+     "Opened the ₹1,300 Cr integrated food facility in Gohana, Haryana, largely funded by IPO proceeds",
+     "Entered castor oil and launched smaller packs and festive kits"
     ]
    },
    {
@@ -262,170 +270,267 @@
     "pat": 1045.0,
     "ebitdaMargin": 3.1,
     "highlights": [
-     "Highest-ever annual revenue of ₹74,731 crore",
-     "Strong operating cash flow of ₹3,928 crore",
-     "Edible oil revenue reached ₹59,788 crore with 6% volume growth",
-     "Discontinued one-time G2G rice business"
+     "Highest-ever revenue of ₹74,731 Cr, up about 17%, but operational EBITDA fell about 6% and PAT fell about 15%",
+     "Edible Oil ₹59,788 Cr (volume +6% to 4.3 MMT, 18.1% market share); Food & FMCG ₹6,473 Cr (+3%, or +9% excluding the discontinued G2G rice business); Industry Essentials ₹8,470 Cr (volume +7%)",
+     "Operating cash flow rose to ₹3,928 Cr from ₹2,150 Cr; capex ₹833 Cr",
+     "24 manufacturing facilities, with refining utilisation of about 60%"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Edible oil dependent business",
-    "to": "Diversified Food and FMCG company",
-    "why": "Rapid scaling of the Food and FMCG segment, crossing ₹2,200 Cr in quarterly revenue by Q2 FY27."
+    "from": "Edible-oil-led commodity processor with earnings swinging on inventory and hedging",
+    "to": "Diversified Food & FMCG company with branded staples, sauces, sugar and pulses",
+    "why": "Food & FMCG revenue rose from ₹4,994 Cr in FY24 to ₹6,473 Cr in FY26. Q2 FY27 revenue was ₹2,216 Cr, up 32%. Management is moving from tolling to own operations in Food."
    },
    {
-    "from": "Contractual and tolling operations in food",
-    "to": "Own manufacturing operations",
-    "why": "Establishing large-scale integrated complexes such as the Gohana plant."
+    "from": "Volume-driven recovery from FY24 (lower prices, hedge issues)",
+    "to": "Higher revenue but flat-to-lower EBITDA and PAT in FY26",
+    "why": "Revenue grew 17% in FY26 while EBITDA fell from ₹2,482 Cr to ₹2,343 Cr. Q1–Q2 FY27 then showed a rebound."
+   },
+   {
+    "from": "Basic staples (rice, atta, pulses, sugar)",
+    "to": "Convenience, health and value-added products",
+    "why": "Launches include Tops sauces, noodles, pickles, chilli oil and multigrain chocos. Oleochemicals and specialty chemicals now contribute about 45% of Industry Essentials revenue, up from over 40% in Q1."
+   },
+   {
+    "from": "Small-town and rural distribution push (30,000 villages in FY24)",
+    "to": "Wider channel mix with general trade, alternate channels and HoReCa",
+    "why": "HoReCa grew 22% and its LTM revenue crossed ₹800 Cr. Branded exports are expanding."
    }
   ],
   "launched": [
    {
     "fy": "FY25",
     "item": "Castor oil segment entry",
-    "detail": "Expanded industry essentials portfolio"
+    "detail": "Added to the Edible Oil portfolio"
    },
    {
     "fy": "FY25",
     "item": "Smaller packs and festive kits",
-    "detail": "Targeted value-seeking and festive consumers"
+    "detail": "Aimed at wider reach and festive demand"
+   },
+   {
+    "fy": "FY27",
+    "item": "Madhur sugar portfolio",
+    "detail": "Partnered with Shree Renuka Sugars. FY27 revenue target ₹700–800 Cr"
+   },
+   {
+    "fy": "FY27",
+    "item": "Tops sauces and convenience food",
+    "detail": "Sold via GD Foods, with strong momentum in the quarter"
    },
    {
     "fy": "FY27",
     "item": "Fortune Pulses",
-    "detail": "Scaled rapidly, growing over 40% YoY"
-   },
-   {
-    "fy": "FY27",
-    "item": "Madhur (sugar portfolio addition)",
-    "detail": "Expanded sweetener footprint through partnership with Shree Renuka Sugars"
-   },
-   {
-    "fy": "FY27",
-    "item": "Tops range of sauces and convenience food",
-    "detail": "Added via GD Foods acquisition/integration"
+    "detail": "About ₹100 Cr revenue in Q2 FY27, growing over 40% YoY"
    },
    {
     "fy": "FY27",
     "item": "Chilly Oil, Multigrain Choco, No Onion-No Garlic Tomato Ketchup",
-    "detail": "New additions to health and convenience portfolio"
+    "detail": "Q2 FY27 presentation launches"
    },
    {
     "fy": "FY27",
     "item": "Fortune Yellow Mustard Oil, Olive Oil, Cold-Pressed Mustard Oil, Multigrain Atta",
-    "detail": "Expanded premium and healthy kitchen staples"
+    "detail": "Premium and health-oriented range extensions"
    }
   ],
   "exited": [
    {
     "fy": "FY26",
-    "item": "G2G rice business",
-    "detail": "Discontinued one-time government-to-government rice export business to focus on branded consumer portfolios"
+    "item": "One-time G2G (government-to-government) rice business",
+    "detail": "Discontinued, which held Food & FMCG growth to 3% (9% excluding it)"
    }
   ],
   "winners": [
    {
-    "item": "Food & FMCG Segment",
-    "why": "Consistent 30%+ quarterly revenue growth driven by brands like Fortune, Kohinoor, and Tops."
+    "item": "Food & FMCG (Fortune, Kohinoor, Tops, pulses)",
+    "why": "Revenue grew 32% in Q2 FY27 and 22% in Q1. Fortune Pulses grew over 40%."
    },
    {
-    "item": "Industry Essentials (Oleochemicals & Specialty Chemicals)",
-    "why": "Delivered robust volume growth and steady EBITDA per MT contributions, accounting for ~45% of segment revenue."
+    "item": "Industry Essentials (oleochemicals and specialty chemicals)",
+    "why": "Q2 FY27 revenue was up 39% and volume up 25–26%, at about ₹4,300 per MT EBITDA, above the ₹3,000–3,500 guide."
+   },
+   {
+    "item": "Edible oils, especially domestic oils",
+    "why": "Q2 FY27 revenue was up 23% on mustard, groundnut and cottonseed. Market share is 18.1%, and EBITDA is about ₹4,100 per MT, within guidance."
+   },
+   {
+    "item": "Cash generation",
+    "why": "Operating cash flow was ₹3,928 Cr in FY26 versus ₹2,150 Cr in FY25."
    }
   ],
   "laggards": [
    {
-    "item": "Edible Oil Volume Growth",
-    "why": "Operating in low single-digit volume growth periods due to maturity and volatile international commodity prices."
+    "item": "Food & FMCG margins",
+    "why": "Margin fell from 6% in Q1 FY27 to 3.2% in Q2 FY27, against a 3–4% guide."
+   },
+   {
+    "item": "Group profitability in FY26",
+    "why": "EBITDA and PAT fell despite record revenue."
+   },
+   {
+    "item": "Industry Essentials in FY25",
+    "why": "Volume fell 5% and revenue rose only 2%."
+   },
+   {
+    "item": "Capacity utilisation",
+    "why": "Refining utilisation is only about 60%."
+   },
+   {
+    "item": "Trade receivables",
+    "why": "₹8,500 Cr was quoted, with no period or comparison in the notes, which makes it a working-capital watch item."
    }
   ],
   "concall": [
    {
-    "theme": "Food and FMCG scaling up",
-    "said": "Food and FMCG is crossing ₹2,200 Cr in quarterly revenue with targeted 3% to 4% EBITDA margins.",
+    "theme": "Food & FMCG scale-up and margin band of 3–4%",
+    "said": "Revenue growth is guided at 18–20%, with margin in the 3–4% range. Fortune Pulses and the Kohinoor and Tops brands drive growth.",
     "status": "recurring"
    },
    {
-    "theme": "Oleochemicals and specialty chemicals growth",
-    "said": "Segment is scaling up nicely, contributing significantly to Industry Essentials profitability.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Branded exports expansion",
-    "said": "Expanding international reach and branded offerings across global markets.",
+    "theme": "Shift from tolling to own operations in Food",
+    "said": "Management described moving from contractual and tolling operations to own operations.",
     "status": "new"
+   },
+   {
+    "theme": "Oleochemicals and specialty chemicals scaling",
+    "said": "The business is 45% of Industry Essentials revenue and capacity is being expanded in the south.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Rural demand, rainfall deficit and food inflation",
+    "said": "Rainfall is 12–13% below normal, and over 30% below in Rajasthan, Haryana and Punjab. CPI is near 6%, with food inflation at 7–7.5%.",
+    "status": "new"
+   },
+   {
+    "theme": "Long-term 2030 targets",
+    "said": "₹100,000 Cr revenue and ₹4,000 Cr EBITDA by 2030, with steady-state capex of about ₹700 Cr a year.",
+    "status": "new"
+   },
+   {
+    "theme": "Hedging, inventory and commodity volatility",
+    "said": "High-cost inventory and hedge dis-alignment hurt FY24. By FY27 the discussion is about commodity volatility.",
+    "status": "faded"
+   },
+   {
+    "theme": "Rural reach expansion",
+    "said": "The target was 50,000 smaller towns by FY25. It is no longer a headline theme.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "Food and FMCG EBITDA margin",
-    "target": "3% to 4% for FY27",
+    "item": "Reach 50,000 rural towns by FY25",
+    "target": "50,000 towns by FY25",
+    "delivery": "n/a"
+   },
+   {
+    "item": "Food & FMCG revenue",
+    "target": "₹10,000 Cr by FY27",
     "delivery": "pending"
    },
    {
-    "item": "Edible oil volume growth",
-    "target": "Mid-single-digit",
+    "item": "Food & FMCG EBITDA margin",
+    "target": "3–4% for FY27",
     "delivery": "pending"
    },
    {
-    "item": "Full year volume growth",
-    "target": "8% to 9%",
+    "item": "Edible oil EBITDA per ton",
+    "target": "₹4,000–4,500 per MT",
+    "delivery": "met"
+   },
+   {
+    "item": "Industry Essentials EBITDA per MT",
+    "target": "₹3,000–3,500 per MT",
+    "delivery": "met"
+   },
+   {
+    "item": "Full-year volume growth",
+    "target": "8–9%",
     "delivery": "pending"
    },
    {
-    "item": "Food business ROCE",
-    "target": "25%+",
+    "item": "FY27 revenue and EBITDA expectation",
+    "target": "₹85,000 Cr revenue and ₹2,600 Cr EBITDA",
     "delivery": "pending"
    },
    {
-    "item": "Madhur Brand Full Year Revenue Target",
-    "target": "₹700 Cr - ₹800 Cr for FY27",
+    "item": "2030 ambition",
+    "target": "₹100,000 Cr revenue and ₹4,000 Cr EBITDA",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹833 Cr in FY26; steady-state annual capex modeled around ₹700 Cr; major prior investment includes ₹1,300 Cr in the Gohana integrated food facility.",
-   "balanceSheet": "Strong operating cash flow generation (₹3,928 Cr in FY26); trade receivables at ₹8,500 Cr.",
-   "dividends": "Not explicitly stated in details.",
-   "mna": "Leveraged strategic acquisitions and partnerships like GD Foods (Tops) and Shree Renuka Sugars (Madhur)."
+   "capex": "₹1,300 Cr went into the Gohana integrated food facility, mostly funded by IPO proceeds. FY26 capex was ₹833 Cr. Steady-state capex is about ₹700 Cr a year.",
+   "balanceSheet": "Operating cash flow was ₹3,928 Cr in FY26. Trade receivables of ₹8,500 Cr are quoted without a period. No debt figures are given in the notes.",
+   "dividends": "Not stated in the notes.",
+   "mna": "No acquisitions are stated. Tops (via GD Foods) and the Madhur sugar tie-up with Shree Renuka Sugars are named. Wilmar Group is the partner."
   },
   "watch": [
    {
-    "metric": "Food and FMCG Segment Margin",
-    "why": "Ensuring scale translates into sustained 3%-4% EBITDA margins."
+    "metric": "Food & FMCG EBITDA margin",
+    "why": "It fell from 6% to 3.2% in a quarter, and the guide is 3–4%."
    },
    {
-    "metric": "Rural Demand & Rainfall Deficits",
-    "why": "Rural pressures in regions like Rajasthan, Punjab, and Haryana could impact volume uptake."
+    "metric": "Underlying volume growth",
+    "why": "It was 18% in Q1 and 14% in Q2, against full-year guidance of 8–9%."
    },
    {
-    "metric": "Edible Oil EBITDA per MT",
-    "why": "Tracking real-time stability around the ₹4,000-₹4,500 target range."
+    "metric": "Edible oil EBITDA per MT",
+    "why": "Profit depends on it, and the guide is ₹4,000–4,500."
+   },
+   {
+    "metric": "Industry Essentials EBITDA per MT",
+    "why": "At about ₹4,300 it is above the guided ₹3,000–3,500, so it may normalise."
+   },
+   {
+    "metric": "Food & FMCG revenue run-rate",
+    "why": "The ₹10,000 Cr FY27 target needs about ₹5,000 Cr or more in H2, against ₹3,943 Cr in H1."
+   },
+   {
+    "metric": "Trade receivables and operating cash flow",
+    "why": "Working capital is heavy on a ₹85,000 Cr revenue base."
+   },
+   {
+    "metric": "Rural demand and monsoon",
+    "why": "The rainfall deficit may hurt volume."
    }
   ],
   "risks": [
    {
-    "risk": "Rainfall deficit impacting rural demand and wheat growing areas",
+    "risk": "Edible oil price and currency volatility, plus import dependence and policy changes",
     "sev": "high"
    },
    {
-    "risk": "High headline CPI and food inflation touching 7% to 7.5%",
-    "sev": "high"
-   },
-   {
-    "risk": "Minimum corporate tax on revenue of Bangladesh subsidiary impacting consolidated tax expense",
+    "risk": "Rural demand weakness from the rainfall deficit and food inflation near 6–7.5%",
     "sev": "med"
    },
    {
-    "risk": "Global edible oil price volatility and hedge dis-alignment",
+    "risk": "Thin margins (about 3%) leave little cushion against inventory or hedging mismatches",
     "sev": "high"
+   },
+   {
+    "risk": "Intense competition and changes in pricing and trade priorities",
+    "sev": "med"
+   },
+   {
+    "risk": "Minimum corporate tax on the Bangladesh subsidiary's revenue raises the consolidated tax charge",
+    "sev": "low"
+   },
+   {
+    "risk": "Regulatory changes and export restrictions",
+    "sev": "med"
+   },
+   {
+    "risk": "Execution on the Food margin and the ₹10,000 Cr Food & FMCG revenue target",
+    "sev": "med"
    }
   ],
-  "bull": "AWL is successfully transforming from a low-margin edible oil refiner into a diversified, high-growth Food & FMCG powerhouse. Backed by powerhouse brands like Fortune, Kohinoor, and Tops, the company continues to deliver double-digit underlying volume growth (14% in Q2 FY27) while expanding its high-margin value-added portfolio and industry essentials.",
-  "bear": "The company remains vulnerable to volatile international edible oil prices, commodity cycles, and input cost swings. Furthermore, persistent rural demand pressures, rainfall deficits in key agricultural states, and high food inflation could constrain urban-rural volume traction and compress operating margins.",
-  "basis": "This report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Revenue is growing fast (H1 FY27 ₹42,250 Cr). Q1 and Q2 FY27 operating EBITDA was ₹693 Cr and ₹623 Cr, so the H1 total is roughly ₹1,347–1,378 Cr. Food & FMCG is scaling with new brands, and oleochemicals lift Industry Essentials above its guide. Cash flow is strong, capex is modest at about ₹700 Cr a year, and the ₹85,000 Cr revenue and ₹2,600 Cr EBITDA FY27 expectation and 2030 targets point to higher earnings.",
+  "bear": "EBITDA margin is only about 3%, and FY26 profit fell while revenue grew. Food margin dropped from 6% to 3.2% in one quarter. Industry Essentials profit per MT is above guidance and may normalise. The rainfall deficit and food inflation threaten rural demand, and ₹8,500 Cr of receivables ties up working capital. Edible oil commodity swings can erase margin, and refining utilisation is about 60%.",
+  "basis": "Built by an AI model from 8 filings: Q2 FY27 transcript, presentation and press release, Q1 FY27 transcript and presentation, and annual reports for FY24, FY25 and FY26. FY24 EBITDA, PAT and margins come from FY25 prior-year comparatives. Margins are computed as EBITDA divided by revenue. Q2 FY27 normalised EBITDA is ₹623 Cr; H1 FY27 is ₹1,347 Cr in two filings and ₹1,378 Cr in the transcript.",
+  "confidence": "medium"
  }
 }

@@ -408,37 +408,45 @@
   "symbol": "AADHARHFC",
   "industry": "Financial Services",
   "name": "Aadhar Housing Finance Limited",
-  "oneLiner": "A retail-focused housing finance company providing small ticket mortgage loans to low-income and economically weaker segments in India.",
+  "oneLiner": "Low-income housing finance company offering 100% secured retail home loans and loans against property to EWS/LIG customers in Tier 2, Tier 3 and semi-urban markets.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Affordable Housing",
+    "t": "Affordable housing demand",
     "kind": "pos"
    },
    {
-    "t": "Disciplined Growth",
+    "t": "Stable asset quality",
     "kind": "pos"
    },
    {
-    "t": "Calibrated Risk Management",
-    "kind": "neu"
+    "t": "Strong capital adequacy",
+    "kind": "pos"
    },
    {
-    "t": "Increasing Competition",
+    "t": "Credit rating upgrade",
+    "kind": "pos"
+   },
+   {
+    "t": "PMAY-U 2.0 tailwind",
+    "kind": "pos"
+   },
+   {
+    "t": "Rising competition",
     "kind": "neg"
    },
    {
-    "t": "El Niño Weather Risk",
+    "t": "El Niño borrower stress",
     "kind": "neg"
    },
    {
-    "t": "Financial Inclusion",
-    "kind": "pos"
+    "t": "Risk-weight changes",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795980555636,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012566294,
+  "engine": "claude:sonnet",
   "file": "AADHARHFC"
  },
  {

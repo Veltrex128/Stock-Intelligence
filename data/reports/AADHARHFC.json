@@ -1,10 +1,10 @@
 {
  "symbol": "AADHARHFC",
  "industry": "Financial Services",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980555636,
+ "savedAt": 1796012566294,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -60,142 +60,155 @@
   "symbol": "AADHARHFC",
   "name": "Aadhar Housing Finance Limited",
   "sector": "Financial Services · Housing Finance",
-  "oneLiner": "A retail-focused housing finance company providing small ticket mortgage loans to low-income and economically weaker segments in India.",
+  "oneLiner": "Low-income housing finance company offering 100% secured retail home loans and loans against property to EWS/LIG customers in Tier 2, Tier 3 and semi-urban markets.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
     "label": "AUM",
     "value": "₹32,643 Cr",
-    "sub": "Up 18% YoY"
+    "sub": "+18% YoY, Q2 FY27"
+   },
+   {
+    "label": "Q2 PAT",
+    "value": "₹308 Cr",
+    "sub": "+16% YoY; H1 FY27 ₹591 Cr"
    },
    {
     "label": "Disbursements",
     "value": "₹2,577 Cr",
-    "sub": "Q2 FY27"
-   },
-   {
-    "label": "PAT",
-    "value": "₹308 Cr",
-    "sub": "Q2 FY27"
+    "sub": "+22% YoY in Q2; H1 ₹4,613 Cr"
    },
    {
     "label": "Gross NPA",
     "value": "1.34%",
-    "sub": "As of Q2 FY27"
+    "sub": "of AUM, Sep 30, 2026"
    },
    {
-    "label": "Net Worth",
+    "label": "Exit spread",
+    "value": "5.73%",
+    "sub": "Yield 13.4%, cost of funds 7.7%"
+   },
+   {
+    "label": "Net worth",
     "value": "₹8,201 Cr",
-    "sub": "As of H1 FY27"
-   },
-   {
-    "label": "Branches",
-    "value": "632",
-    "sub": "Across 555 districts"
+    "sub": "Sep 30, 2026; H1 ROE 15.0%"
    }
   ],
   "model": {
-   "summary": "Aadhar Housing Finance Limited is a retail-focused housing finance company catering to low-income and economically weaker segments across Tier 2, Tier 3, and emerging markets. The company earns revenue primarily through net interest margins on retail mortgage loans, backed by a pan-India branch network and proprietary technology platforms.",
-   "howMoney": "By originating secured retail home loans and non-home loans (loans against property, renovation, extension, and commercial property purchase) and earning interest spreads between portfolio yields and the cost of funds.",
-   "customers": "First-time home buyers, economically weaker sections (EWS), low income groups (LIG), and informal income profile customers, comprising both salaried (~55%) and self-employed individuals.",
-   "moat": "Deep penetration into semi-urban and rural Tier 2/3 markets through 632 branches, proprietary reusable technology platforms spanning document, voice, and decisioning intelligence, and a strong capital adequacy position."
+   "summary": "Aadhar Housing Finance is a retail-focused housing finance company serving low-income customers, with ticket sizes below ₹0.15 Cr and an average of about ₹0.11 Cr. All its loans are secured. It operates 632 branches across 555 districts in 23 states and union territories. Growth is built on disciplined underwriting, in-house technology platforms and a pan-India branch network.",
+   "howMoney": "Earns interest on secured home loans and loans against property at a portfolio yield of about 13.4%, funded by borrowings of about ₹20,400 Cr at a 7.7% cost of funds. The resulting exit spread is 5.73%. Revenue from operations was ₹3,673 Cr in FY26, and fees and other income add to this.",
+   "customers": "First-time home buyers and informal-income customers in Tier 2, Tier 3 and semi-urban markets. Salaried customers are about 55% of AUM and the rest are self-employed. About 63% of gross AUM is EWS/LIG.",
+   "moat": "Deep branch reach in underserved markets, underwriting of informal-income borrowers, a low gross NPA of 1.34%, and a Tier 1 capital adequacy ratio of 42.9% (Q1 FY27). It also has 5 proprietary reusable technology platforms and a credit rating upgrade."
   },
   "segments": [
    {
     "name": "Home Loans",
-    "offerings": "Retail home loans, residential property loans, home improvement and extension loans",
+    "offerings": "Retail home loans for purchase or construction of self-occupied residential property",
     "sharePct": 73,
-    "trend": "up",
-    "note": "Accounts for 73% of AUM"
+    "trend": "flat",
+    "note": "73% of AUM in Q1 and Q2 FY27, down from 75% of gross AUM in FY24."
    },
    {
-    "name": "Non-Home Loans (Loan Against Property)",
-    "offerings": "Loans against property, micro loans against property, commercial property purchase loans, property renovation",
+    "name": "Non-Home Loans (LAP and other mortgages)",
+    "offerings": "Loans against property, micro LAP, home improvement and extension loans, and commercial property purchase loans",
     "sharePct": 27,
-    "trend": "up",
-    "note": "Accounts for 27% of AUM"
+    "trend": "flat",
+    "note": "27% of AUM, up from 25% in FY24."
    }
   ],
   "valueChain": [
    {
-    "stage": "Capital Sourcing & Borrowing",
-    "what": "Raising funds through incremental borrowings and financial debt markets",
+    "stage": "Customer sourcing",
+    "what": "Origination through branches in Tier 2, Tier 3 and semi-urban markets",
     "role": "in-house",
-    "players": "Banks and financial institutions"
+    "players": "632 branches across 555 districts in 23 states and UTs"
    },
    {
-    "stage": "Branch & Sourcing Operations",
-    "what": "Customer acquisition across pan-India branches in Tier 2 and Tier 3 markets",
+    "stage": "Underwriting and credit appraisal",
+    "what": "Assessing income and property for informal-income borrowers",
     "role": "in-house",
-    "players": "632 branches across 23 states and UTs"
-   },
-   {
-    "stage": "Underwriting & Credit Assessment",
-    "what": "Evaluating informal incomes and verifying customer profiles using proprietary digital platforms",
-    "role": "in-house",
-    "players": "Proprietary reusable technology platforms (document, voice, and decisioning intelligence)"
+    "players": "Proprietary decisioning and document intelligence platforms"
    },
    {
     "stage": "Disbursement",
-    "what": "Releasing sanctioned loan amounts to customers",
+    "what": "Loan sanction and cheque or handover disbursement",
     "role": "in-house",
-    "players": "Aadhar Housing Finance Ltd"
+    "players": "Q2 FY27 disbursements of ₹2,577 Cr"
    },
    {
-    "stage": "Collection & Asset Quality Management",
-    "what": "Monitoring loan repayments, tracking GNPA, and managing asset quality",
+    "stage": "Funding and liquidity",
+    "what": "Raising borrowings and holding liquidity",
     "role": "in-house",
-    "players": "Aadhar Housing Finance Ltd"
+    "players": "Borrowings of ₹20,400 Cr and liquidity of ₹2,040 Cr"
+   },
+   {
+    "stage": "Loan servicing and collections",
+    "what": "Servicing the book and managing delinquencies",
+    "role": "in-house",
+    "players": "About 340k live accounts"
+   },
+   {
+    "stage": "End customer",
+    "what": "First-time home buyers and self-employed or salaried low-income households",
+    "role": "in-house",
+    "players": "Salaried customers about 55% of AUM"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Banks",
-    "Financial Institutions"
+    "Banks and financial institutions providing borrowings",
+    "Capital market debt investors"
    ],
    "customers": [
     "First-time home buyers",
-    "Salaried customers",
-    "Self-employed customers",
-    "Economically Weaker Sections (EWS)",
-    "Low Income Group (LIG) customers"
+    "Informal-income self-employed borrowers",
+    "Salaried low-income households"
    ],
    "competitors": [
     {
-     "name": "Other Affordable Housing Finance Companies",
-     "note": "Competing for retail low-income mortgage borrowers in semi-urban and rural markets"
+     "name": "Other affordable housing finance companies",
+     "note": "Management cites increasing competition. No competitor is named in the notes."
     }
    ],
    "partners": [],
    "regulators": [
-    "Reserve Bank of India (RBI)",
-    "National Housing Bank (NHB)"
+    "National Housing Bank",
+    "Reserve Bank of India",
+    "Government PMAY-U 2.0 scheme"
    ]
   },
   "tags": [
    {
-    "t": "Affordable Housing",
+    "t": "Affordable housing demand",
     "kind": "pos"
    },
    {
-    "t": "Disciplined Growth",
+    "t": "Stable asset quality",
     "kind": "pos"
    },
    {
-    "t": "Calibrated Risk Management",
-    "kind": "neu"
+    "t": "Strong capital adequacy",
+    "kind": "pos"
    },
    {
-    "t": "Increasing Competition",
+    "t": "Credit rating upgrade",
+    "kind": "pos"
+   },
+   {
+    "t": "PMAY-U 2.0 tailwind",
+    "kind": "pos"
+   },
+   {
+    "t": "Rising competition",
     "kind": "neg"
    },
    {
-    "t": "El Niño Weather Risk",
+    "t": "El Niño borrower stress",
     "kind": "neg"
    },
    {
-    "t": "Financial Inclusion",
-    "kind": "pos"
+    "t": "Risk-weight changes",
+    "kind": "neg"
    }
   ]
  },
@@ -209,9 +222,10 @@
     "pat": 750.0,
     "ebitdaMargin": 37.9,
     "highlights": [
-     "Retail-focused housing finance company catering to low-income and economically weaker segments",
-     "Operated out of 534 branches and offices across India",
-     "Home loans accounted for 75% of Gross AUM"
+     "Revenue from operations ₹2,524 Cr, up from ₹1,994 Cr in FY23. PAT ₹749 Cr, up from ₹545 Cr. The FY25 report quotes FY24 comparatives of ₹2,587 Cr revenue, ₹981 Cr EBITDA and ₹750 Cr PAT, so the figures were probably restated or reclassified.",
+     "534 branches and offices at FY24 end.",
+     "Home loans were 75% of gross AUM and non-home loans 25%. Salaried customers were 57% of gross AUM and self-employed 43%.",
+     "Demand drivers cited were PMAY, the affordable housing focus and domestic consumption."
     ]
    },
    {
@@ -221,9 +235,10 @@
     "pat": 912.0,
     "ebitdaMargin": 38.6,
     "highlights": [
-     "Consolidated assets under management reached ₹25,531 Cr",
-     "Salaried individuals represented 56% of AUM and self-employed 44%",
-     "Expanded presence across 21 states and union territories"
+     "Revenue up about 20% on the restated FY24 base of ₹2,587 Cr. PAT up about 22% from ₹750 Cr.",
+     "Consolidated AUM ₹25,531 Cr, with operations across 21 states and union territories.",
+     "Salaried share 56% of AUM and self-employed 44%.",
+     "Risks flagged were credit, operational, and interest and liquidity risk. Priority Sector Lending was a theme."
     ]
    },
    {
@@ -233,115 +248,183 @@
     "pat": 1096.0,
     "ebitdaMargin": null,
     "highlights": [
-     "Consistent bottom-line expansion crossing ₹1,000 Cr PAT mark",
-     "Strong demand supported by affordable housing initiatives under PMAY-U 2.0",
-     "Maintained stable retail asset quality"
+     "Consolidated revenue ₹3,673 Cr, up about 18% from ₹3,108 Cr. PAT ₹1,096 Cr, up about 20% from ₹912 Cr.",
+     "EBITDA is not given in the FY26 notes.",
+     "Demand is supported by PMAY-U 2.0 policy momentum.",
+     "By Q1 FY27 AUM had reached about ₹31,400 Cr, up 18% year on year."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Lower branch count of 534 branches in FY24",
-    "to": "Expanded pan-India network of 632 branches covering 555 districts across 23 states and UTs in H1 FY27",
-    "why": "To deeper penetrate Tier 2, Tier 3, and emerging markets for affordable housing demand."
+    "from": "Home loans at 75% of AUM and salaried customers at 57% (FY24)",
+    "to": "Home loans at 73% and salaried customers at 55% (Q2 FY27)",
+    "why": "The mix moved gradually toward non-home loans (LAP, micro LAP) and self-employed borrowers. The home-loan share fell about 2 points and the salaried share about 2 points."
    },
    {
-    "from": "Manual and traditional operational systems",
-    "to": "5 proprietary reusable platforms spanning document intelligence, voice intelligence, decisioning intelligence, enterprise access layer, and management intelligence in Q1 FY27",
-    "why": "To improve productivity and streamline digital underwriting and document management."
+    "from": "534 branches in FY24 and 21 states and union territories in FY25",
+    "to": "632 branches across 555 districts and 23 states and union territories by Q2 FY27",
+    "why": "Continued physical expansion into Tier 2, Tier 3 and emerging markets."
+   },
+   {
+    "from": "Annual-report era focus on credit, operational and liquidity risk",
+    "to": "Focus on technology platforms and cheque-clearance disbursement recognition, with a credit rating upgrade",
+    "why": "Management is stressing productivity, disciplined underwriting and the strength of the balance sheet."
    }
   ],
   "launched": [
    {
     "fy": "FY27",
-    "item": "5 Proprietary Reusable Platforms",
-    "detail": "Platforms spanning document intelligence, voice intelligence, decisioning intelligence, enterprise access layer, and management intelligence."
+    "item": "5 proprietary reusable technology platforms",
+    "detail": "The platforms cover document intelligence, voice intelligence, decisioning intelligence, enterprise access layer and management intelligence. They were mentioned on the Q1 FY27 call."
+   },
+   {
+    "fy": "FY27",
+    "item": "Disbursement recognition on cheque clearance basis",
+    "detail": "This is a reporting change. Q1 FY27 disbursement was ₹2,036 Cr on a clearance basis against ₹2,359 Cr on a handover basis."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Retail Home Loans",
-    "why": "Consistently forms the core segment accounting for c.73% to 75% of total AUM with stable yields."
+    "item": "Home loans (73% of AUM)",
+    "why": "The core franchise. It supports 100% secured retail lending with an average ticket of about ₹0.11 Cr, and GNPA is steady at about 1.3%."
    },
    {
-    "item": "Salaried Customer Segment",
-    "why": "Provides a sticky and resilient base, accounting for approximately 55% of AUM."
+    "item": "Profitability and spreads",
+    "why": "FY26 PAT grew about 20%. Q2 FY27 PAT of ₹308 Cr was up 16% year on year. Exit spread was 5.73% and H1 FY27 ROA was 4.2%."
+   },
+   {
+    "item": "Capital strength",
+    "why": "Net worth was about ₹8,200 Cr. Tier 1 capital adequacy was 42.9% in Q1 FY27 and the credit rating was upgraded."
    }
   ],
   "laggards": [
    {
-    "item": "Non-Home Loans (Loan Against Property)",
-    "why": "Slightly smaller component compared to home loans, requiring tighter monitoring against economic shifts."
+    "item": "Spread and yield trend",
+    "why": "Exit spread slipped from 5.8% at June 2026 to 5.73% at September 2026. Yield exited at 13.4% and cost of funds at 7.7%."
+   },
+   {
+    "item": "Q2 FY27 PAT growth versus Q1",
+    "why": "Q2 PAT growth was 16% year on year, below the 19% in Q1 and the 20% guidance."
    }
   ],
-  "concell": [
+  "concall": [
    {
-    "theme": "Disciplined growth",
-    "said": "Management consistently emphasizes a balance between growth and calibrated risk management.",
+    "theme": "Disbursement growth guidance",
+    "said": "The full-year disbursement growth guide was raised from 17-18% on the Q1 call to 18-20% on the Q2 call.",
     "status": "recurring"
    },
    {
-    "theme": "Transition to cheque clearance basis for disbursement recognition",
-    "said": "Adopted cheque clearance basis for cleaner disbursement tracking.",
+    "theme": "20% AUM and PAT growth",
+    "said": "Management reiterated medium-term 20% growth in AUM and profit.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Disciplined underwriting and calibrated risk",
+    "said": "Management stressed steady asset quality, with GNPA of 1.31% in Q1 and 1.34% in Q2.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Technology and productivity platforms",
+    "said": "Five reusable AI and data platforms were described, along with productivity improvement.",
     "status": "new"
    },
    {
-    "theme": "Capital Adequacy",
-    "said": "Maintained robust capital adequacy (Tier 1 at 42.9% in Q1 FY27) with high net worth exceeding ₹8,200 Cr.",
-    "status": "recurring"
+    "theme": "Macro risks (El Niño, geopolitics, competition)",
+    "said": "Management flagged El Niño effects on semi-urban borrower cash flows, geopolitical developments and rising competition.",
+    "status": "new"
+   },
+   {
+    "theme": "Risk weights on balance sheet",
+    "said": "Potential future changes in risk weights could affect capital adequacy.",
+    "status": "new"
    }
   ],
   "guidance": [
    {
-    "item": "Disbursement growth",
-    "target": "18% to 20%",
+    "item": "Disbursement growth, FY27",
+    "target": "17-18% (Q1 call), raised to 18-20% (Q2 call)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Disbursement growth, next 3 quarters",
+    "target": "Upward of 20%",
     "delivery": "pending"
    },
    {
     "item": "AUM growth",
-    "target": "20%",
+    "target": "About 20% (medium term / FY27)",
     "delivery": "pending"
    },
    {
     "item": "PAT growth",
-    "target": "20%",
+    "target": "About 20% (medium term / FY27)",
     "delivery": "pending"
+   },
+   {
+    "item": "Spread",
+    "target": "Upward of 5.5%",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "",
-   "balanceSheet": "Strong balance sheet with Net Worth at ₹8,201 Cr as of H1 FY27 and Tier 1 Capital Adequacy at 42.9% in Q1 FY27.",
-   "dividends": "",
-   "mna": ""
+   "capex": "Not stated in the notes. Spending appears directed at branch expansion (632 branches) and technology platforms.",
+   "balanceSheet": "Borrowings were about ₹20,400 Cr and liquidity ₹2,040 Cr at Q2 FY27, with ₹1,550 Cr of incremental borrowings in the quarter. Net worth was about ₹8,200 Cr, Tier 1 capital adequacy 42.9% (Q1) and GNPA 1.34%. A credit rating upgrade was announced.",
+   "dividends": "Not stated in the notes.",
+   "mna": "None mentioned in the notes."
   },
   "watch": [
    {
-    "metric": "Gross NPA and Net NPA",
-    "why": "Key indicators to track asset quality, currently hovering around 1.34% and 0.7% respectively."
+    "metric": "Disbursement growth vs 18-20% guidance",
+    "why": "H1 growth needs to be sustained at 20% or more to meet the raised guide."
    },
    {
-    "metric": "Cost of Funds and Spreads",
-    "why": "Important for maintaining net interest margins amidst changing interest rate environments (exit spread at 5.73% in Q2 FY27)."
+    "metric": "Exit spread and cost of funds",
+    "why": "Exit spread slipped to 5.73% from 5.8% and the guide is at least 5.5%."
+   },
+   {
+    "metric": "GNPA and NNPA",
+    "why": "GNPA edged up from 1.31% to 1.34% and borrower cash flows are exposed to El Niño."
+   },
+   {
+    "metric": "AUM growth and PAT growth",
+    "why": "Both need to reach about 20% in FY27 and Q2 PAT growth was 16%."
+   },
+   {
+    "metric": "Non-home loan share",
+    "why": "It was 27% of AUM against 25% in FY24, which may carry higher risk."
    }
   ],
   "risks": [
    {
-    "risk": "Increasing competition in the affordable housing segment",
+    "risk": "Weather (El Niño) or an economic slowdown hurting semi-urban and informal-income borrowers",
     "sev": "med"
    },
    {
-    "risk": "Strengthening El Niño conditions impacting borrower cash flows in semi-urban and rural markets",
+    "risk": "Rising competition in affordable housing finance, which could compress spreads",
     "sev": "med"
    },
    {
-    "risk": "Potential fluctuations in interest rates and macroeconomic volatility",
+    "risk": "Regulatory changes such as risk weights and housing finance policy",
     "sev": "med"
+   },
+   {
+    "risk": "Funding and interest-rate risk, with borrowings of about ₹20,400 Cr",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitical uncertainty",
+    "sev": "low"
+   },
+   {
+    "risk": "Execution risk from branch expansion and new technology platforms",
+    "sev": "low"
    }
   ],
-  "bull": "Aadhar Housing Finance is well-positioned to capitalize on structural demand for affordable housing in Tier 2 and Tier 3 cities, backed by government schemes like PMAY-U 2.0, strong return ratios (ROA ~4.2%, ROE ~15%), robust capital adequacy, and expanding technological integration.",
-  "bear": "Intensifying competition from banks and other HFCs, vulnerability of informal income profiles to macro shocks like El Niño or inflation, and potential compression in spreads could weigh down growth and asset quality.",
-  "basis": "This report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Revenue and PAT have compounded at about 20% or more a year. Asset quality is stable (GNPA about 1.3%), spreads are high (above 5.5%) and ROA is about 4%. Tier 1 capital is very strong, the rating was upgraded, and disbursement guidance was raised. Structural demand under PMAY-U 2.0 and branch expansion support continued 20% AUM and PAT growth.",
+  "bear": "PAT growth slowed to 16% in Q2 FY27, below the 20% target. Exit spread is drifting down and GNPA is edging up. The mix is shifting toward riskier non-home and self-employed loans. Competition is increasing, rural borrowers are exposed to El Niño, and the reporting changes make year-on-year comparisons harder.",
+  "basis": "Built by an AI model from 8 filings (Q2 FY27 transcript, presentation and press release; Q1 FY27 transcript and presentation; and the FY24, FY25 and FY26 annual reports). FY24 figures use the FY24 report and differ from the FY25 report's comparatives. FY26 EBITDA is not available. Some return ratios differ between documents.",
+  "confidence": "medium"
  }
 }

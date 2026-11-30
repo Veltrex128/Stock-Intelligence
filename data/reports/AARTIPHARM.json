@@ -1,10 +1,10 @@
 {
  "symbol": "AARTIPHARM",
  "industry": "Healthcare",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980761691,
+ "savedAt": 1796012644972,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -47,143 +47,168 @@
  "a": {
   "symbol": "AARTIPHARM",
   "name": "Aarti Pharmalabs Limited",
-  "sector": "Healthcare · Pharmaceuticals",
-  "oneLiner": "Aarti Pharmalabs manufactures xanthine derivatives, APIs, intermediates, HPAPIs, and provides small molecule CDMO/CMO services for global healthcare and pharmaceutical sectors.",
+  "sector": "Healthcare · Pharmaceuticals (APIs, Xanthine Derivatives & CDMO/CMO)",
+  "oneLiner": "Manufactures xanthine derivatives, APIs, HPAPIs and intermediates, and provides small-molecule CDMO/CMO services to global pharma and healthcare customers.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
     "label": "Q2 FY27 Revenue",
     "value": "₹613 Cr",
-    "sub": "Up 47% Y-o-Y"
+    "sub": "Highest-ever quarter; up 47% Y-o-Y from ₹417 Cr"
    },
    {
     "label": "Q2 FY27 EBITDA",
     "value": "₹136 Cr",
-    "sub": "Margin at 22.2%"
+    "sub": "Up 84% Y-o-Y from ₹74 Cr; margin 22.2% vs 17.7%"
    },
    {
     "label": "Q2 FY27 PAT",
     "value": "₹66 Cr",
-    "sub": "Standalone basis"
+    "sub": "vs ₹24 Cr in Q2 FY26 (standalone)"
    },
    {
-    "label": "FY27 Total Capex Target",
-    "value": "₹350 Cr to ₹400 Cr",
-    "sub": "Capacity expansion"
+    "label": "H1 FY27 Revenue",
+    "value": "₹1,147 Cr",
+    "sub": "Standalone; EBITDA ₹268.5 Cr, PAT ₹137.1 Cr"
+   },
+   {
+    "label": "FY26 Revenue",
+    "value": "₹1,819 Cr",
+    "sub": "Consolidated; down from ₹2,115 Cr in FY25; EBITDA ₹402 Cr, PAT ₹175 Cr"
+   },
+   {
+    "label": "FY27 Capex Guidance",
+    "value": "₹350–400 Cr",
+    "sub": "CDMO growth guided at 40–50%; 15–18% revenue/EBITDA CAGR over 3–4 years"
    }
   ],
   "model": {
-   "summary": "Aarti Pharmalabs operates as a specialized player in the development and manufacturing of xanthine derivatives, APIs, intermediates, HPAPIs, and small molecule CDMO/CMO services. The company derives its revenues primarily from xanthine derivatives (with applications in beverages and pharmaceuticals), regulated and ROW market APIs, and a growing contract manufacturing pipeline. Backed by major manufacturing facilities such as Tarapur and Atali, the company targets structural growth through ongoing brownfield and greenfield capacity expansions.",
-   "howMoney": "Revenues are generated via direct sales of xanthine derivatives (volume-split into beverages and others), active pharmaceutical ingredients (APIs), intermediates, and through contract development and manufacturing organization (CDMO/CMO) agreements involving active project pipelines.",
-   "customers": "Global pharmaceutical companies, healthcare brands, nutraceutical companies, and beverage manufacturers spanning regulated, ROW, and domestic markets.",
-   "moat": "World-scale manufacturing capacities in xanthine derivatives (6,000+ MTPA expanding to 9,000 MTPA), specialized multi-purpose reactor capabilities (1,500+ KL), and deep integration across HPAPIs and regulated market API compliance."
+   "summary": "Aarti Pharmalabs is a specialised pharma manufacturer with three businesses: xanthine derivatives (caffeine and allied products used in beverages and pharma), APIs and intermediates (including HPAPIs for oncology, corticosteroids and cytotoxics), and CDMO/CMO services. It reports a single Pharmaceuticals segment. Xanthine plants are at Tarapur, Maharashtra, and a greenfield multipurpose facility at Atali, Gujarat, supports intermediates and CDMO. Management is investing in capacity and is targeting a 15–18% revenue and EBITDA CAGR over 3–4 years.",
+   "howMoney": "Revenue comes from volume sales of xanthine derivatives (about 59% exports in Q2 FY27), API and intermediate sales across regulated, rest-of-world and non-regulated markets, and project-based CDMO/CMO fees (23 customers, 59 active projects: 39 commercial and 20 development).",
+   "customers": "Beverage makers (cola and energy drinks), pharma and nutraceutical companies, and global innovators and generic firms using CDMO/CMO services. Named customers are not given in the notes.",
+   "moat": "World-scale xanthine capacity (6,000+ MTPA, expanding to 9,000 MTPA), HPAPI and steroid API capability, a growing CDMO pipeline with 39 commercial projects, and a multipurpose reactor base of 1,500+ KL."
   },
   "segments": [
    {
     "name": "Xanthine derivatives and allied products",
-    "offerings": "Xanthine derivatives used in beverages (cola drinks, energy drinks) and pharmaceuticals/nutraceuticals",
+    "offerings": "Caffeine and other xanthine derivatives for cola and energy drinks, pharma and nutraceuticals; Tarapur plants",
     "sharePct": 50,
-    "trend": "up",
-    "note": "Contributed ~50% of turnover; volume split is 62% beverages and 38% others; export sales 59% and local sales 41%."
+    "trend": "flat",
+    "note": "50% of Q2 FY27 turnover (57% in Q1 FY27). Volume split was 62% beverages and 38% others. Exports were 59% and local sales 41%."
    },
    {
-    "name": "API and intermediate business",
-    "offerings": "Active Pharmaceutical Ingredients, intermediates, HPAPIs for oncology, corticosteroids, and cytotoxic medicines",
+    "name": "API and intermediates",
+    "offerings": "APIs, HPAPIs (oncology, corticosteroids, cytotoxics), steroid API block, intermediates",
     "sharePct": 30,
     "trend": "up",
-    "note": "Sub-segment breakup: 57% regulated market, 33% ROW market, 10% non-regulated market."
+    "note": "30% of Q2 FY27 turnover. Market split was 57% regulated, 33% ROW and 10% non-regulated. Guided annual growth is 10–15%."
    },
    {
     "name": "CDMO/CMO",
-    "offerings": "Contract development and manufacturing services for small molecules, active projects",
+    "offerings": "Small-molecule contract development and manufacturing at Atali; Obicetrapib launch; TIDES (peptides and oligonucleotides) R&D",
     "sharePct": 13,
     "trend": "up",
-    "note": "Working with 23 customers and 59 active projects (39 commercial, 20 development)."
+    "note": "13% of Q2 FY27 revenue, up from 7% in Q1 FY27. 23 customers and 59 projects. Growth guided at 40–50%."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of basic chemical inputs and raw materials",
+    "stage": "Raw material sourcing",
+    "what": "Procurement of chemical raw materials and solvents",
     "role": "outsourced",
-    "players": "External chemical suppliers and vendors"
+    "players": "Third-party chemical suppliers; the notes name none. Geopolitics keeps costs elevated."
    },
    {
-    "stage": "R&D & Process Development",
-    "what": "Development of synthetic routes for APIs, HPAPIs, and TIDES (Peptides & Oligonucleotides)",
+    "stage": "Intermediates and process development",
+    "what": "Route development and intermediate synthesis",
     "role": "in-house",
-    "players": "Aarti Pharmalabs R&D teams"
+    "players": "Atali Block 1 (~450 KL); Unit 4; Unit 7"
    },
    {
-    "stage": "Intermediate & API Manufacturing",
-    "what": "Chemical synthesis, reactions, and purification across multipurpose plants",
+    "stage": "Xanthine and API manufacturing",
+    "what": "Large-scale synthesis of caffeine and other xanthine derivatives, APIs, HPAPIs and steroid APIs",
     "role": "in-house",
-    "players": "Tarapur units, Atali Block 1, Unit 4 Steroid API block"
+    "players": "Two Tarapur xanthine plants; steroid API block; 14 API finished lines"
    },
    {
-    "stage": "Xanthine Derivative Production",
-    "what": "Large-scale production of xanthine-based products for beverages and pharma",
+    "stage": "CDMO/CMO contract manufacturing",
+    "what": "Development and commercial supply for customer molecules",
     "role": "in-house",
-    "players": "Tarapur dedicated plants (6,000+ MTPA capacity)"
+    "players": "23 customers; 39 commercial and 20 development projects"
    },
    {
-    "stage": "CDMO Services",
-    "what": "Custom synthesis and contract manufacturing for global pharma clients",
+    "stage": "Regulatory and quality compliance",
+    "what": "Regulated-market filings and audits",
     "role": "in-house",
-    "players": "Aarti Pharmalabs CDMO division"
+    "players": "Regulated markets are 57% of API sales"
    },
    {
-    "stage": "Distribution & Export",
-    "what": "Global delivery to regulated and ROW pharmaceutical and beverage markets",
-    "role": "in-house",
-    "players": "Logistics and distribution partners"
+    "stage": "Distribution and logistics",
+    "what": "Bulk shipments to beverage, pharma and nutraceutical customers, mostly exports",
+    "role": "partner",
+    "players": "Direct supply and trading partners; the notes name none"
+   },
+   {
+    "stage": "End use",
+    "what": "Finished beverages, formulations and nutraceuticals",
+    "role": "not present",
+    "players": "Cola and energy-drink makers, formulators, drug innovators"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "External chemical raw material suppliers"
+    "Chemical and solvent raw material suppliers (not named in the notes)"
    ],
    "customers": [
-    "Global pharmaceutical companies",
-    "Beverage and energy drink manufacturers",
-    "Nutraceutical brands"
+    "Beverage makers (cola and energy drinks)",
+    "Pharma formulators and nutraceutical companies",
+    "CDMO/CMO innovator customers (23 customers)"
    ],
    "competitors": [
     {
-     "name": "Domestic and global specialty pharma players",
-     "note": "Competing across API, xanthine derivatives, and contract manufacturing segments."
+     "name": "Domestic and global players",
+     "note": "The filings give no names. Competition is listed as a key risk."
     }
    ],
    "partners": [
     "Ganesh Polychem Limited"
    ],
    "regulators": [
-    "Pharmaceutical regulatory authorities across regulated and ROW markets"
+    "Regulated-market drug authorities (not named in the notes)",
+    "Environmental and pollution control authorities"
    ]
   },
   "tags": [
    {
-    "t": "Capacity Expansion",
+    "t": "Record quarterly revenue",
     "kind": "pos"
    },
    {
-    "t": "CDMO Scaling",
+    "t": "CDMO scaling",
     "kind": "pos"
    },
    {
-    "t": "Raw Material Volatility",
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Atali Block 2",
+    "kind": "neu"
+   },
+   {
+    "t": "TIDES peptides R&D",
+    "kind": "neu"
+   },
+   {
+    "t": "Rising borrowings",
     "kind": "neg"
    },
    {
-    "t": "Debt Increase",
-    "kind": "neu"
+    "t": "Raw material costs",
+    "kind": "neg"
    },
    {
-    "t": "Working Capital Management",
-    "kind": "neu"
-   },
-   {
-    "t": "Geopolitical Tensions",
+    "t": "Geopolitical risk",
     "kind": "neg"
    }
   ]
@@ -198,10 +223,10 @@
     "pat": 216.9,
     "ebitdaMargin": 20.8,
     "highlights": [
-     "Revenue moderated slightly to ₹1,853 Cr from ₹1,948 Cr in FY23.",
-     "EBITDA improved to ₹386 Cr with margins expanding to 20.8%.",
-     "PAT increased to ₹217 Cr compared to ₹194 Cr in the previous year.",
-     "Xanthine derivatives accounted for 52.6% of revenue mix."
+     "Consolidated revenue ₹1,853 Cr, down from ₹1,948 Cr in FY23; EBITDA up to ₹386 Cr from ₹344 Cr; PAT ₹217 Cr vs ₹194 Cr",
+     "Capex ₹199 Cr vs ₹119 Cr in FY23",
+     "Revenue mix: Xanthine derivatives 52.6%, API & Intermediates 36.1%, CDMO/CMO 11.3%",
+     "Atali greenfield multipurpose plant under construction; Xanthine capacity planned to rise to 9,000 MT per annum"
     ]
    },
    {
@@ -211,10 +236,10 @@
     "pat": 272.4,
     "ebitdaMargin": 22.0,
     "highlights": [
-     "Revenue grew 14.2% YoY to reach ₹2,115.07 Cr.",
-     "EBITDA reached ₹464.40 Cr, driven by lower raw material prices and cost-saving initiatives.",
-     "PAT rose significantly to ₹272.40 Cr.",
-     "API & Intermediates achieved record sales with ~30% growth, contributing 43.6% of revenue."
+     "Revenue up 14.2% to ₹2,115 Cr; EBITDA ₹464.40 Cr; PAT ₹272.40 Cr, helped by lower raw material prices and cost savings",
+     "API & Intermediates recorded highest-ever sales with ~30% growth",
+     "Capex ₹391 Cr",
+     "Revenue mix: Xanthine 43.5%, API & Intermediates 43.6%, CDMO/CMO 12.9%"
     ]
    },
    {
@@ -224,120 +249,193 @@
     "pat": 174.7,
     "ebitdaMargin": 22.1,
     "highlights": [
-     "Revenue moderated to ₹1,819.44 Cr on a consolidated basis.",
-     "EBITDA stood at ₹402.40 Cr with a steady margin of 22.12%.",
-     "PAT recorded at ₹174.71 Cr.",
-     "Continued execution of greenfield and brownfield capacity expansions including the Atali project."
+     "Consolidated revenue fell to ₹1,819.44 Cr from ₹2,115.08 Cr; EBITDA ₹402.40 Cr vs ₹464.40 Cr; PAT ₹174.71 Cr vs ₹272.40 Cr",
+     "Capex about ₹400 Cr, mainly the Atali greenfield project",
+     "EBITDA margin 22.12% and PAT margin 9.60%",
+     "Xanthine capacity at Tarapur is 6,000+ MTPA, with expansion under way to 9,000 MTPA"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Predominantly standard API and xanthine product exporter",
-    "to": "Diversified player focusing on high-value CDMO/CMO, HPAPIs, and specialized TIDES R&D",
-    "why": "Strategic intent to capture higher-margin custom synthesis projects and build global pharmaceutical partnerships."
+    "from": "Xanthine derivatives as the dominant revenue source (52.6% of FY24 revenue)",
+    "to": "A more balanced mix with API & Intermediates (43.6%) and CDMO/CMO (12.9%) in FY25",
+    "why": "API & Intermediates grew about 30% in FY25, and xanthine faced pricing pressure."
+   },
+   {
+    "from": "Capex of ₹119–199 Cr a year in FY23–24",
+    "to": "Capex of about ₹390–400 Cr a year in FY25–FY27",
+    "why": "The Atali greenfield CDMO/intermediates plant, xanthine expansion to 9,000 MTPA and the steroid API block."
+   },
+   {
+    "from": "FY26 earnings contraction (PAT ₹175 Cr)",
+    "to": "Strong recovery in H1 FY27 (consolidated revenue ₹1,146 Cr, PAT ₹148 Cr)",
+    "why": "Volume-driven growth in xanthine derivatives and APIs, and CDMO ramp-up."
+   },
+   {
+    "from": "Guidance of 10–15% annual EBITDA growth",
+    "to": "Guidance of 15–18% revenue and EBITDA CAGR over 3–4 years",
+    "why": "Management expects capacity additions at Atali and Unit 4 to lift growth."
    }
   ],
   "launched": [
    {
     "fy": "FY27",
     "item": "Obicetrapib",
-    "detail": "New product launch highlighted in Q2 FY27."
+    "detail": "Named as a launch in the Q2 FY27 call. The notes give no further detail."
+   },
+   {
+    "fy": "FY26",
+    "item": "Atali Block 1 (~450 KL)",
+    "detail": "Greenfield facility for intermediates and CDMO/CMO, about ₹400 Cr investment. Commissioning was originally expected at the end of FY25."
+   },
+   {
+    "fy": "FY27",
+    "item": "Atali Block 2 (~405 KL)",
+    "detail": "Planned brownfield addition of about ₹149 Cr. Groundbreaking is planned for Q3 FY27 and commercialization for H2 FY28."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Xanthine Derivatives & Allied Products",
-    "why": "Maintains a market-leading global position, contributing a major share of turnover (around 50-57%) backed by strong beverage and pharma demand."
+    "item": "CDMO/CMO",
+    "why": "Share of revenue rose from 11.3% in FY24 to 12.9% in FY25. By Q2 FY27 it had 23 customers and 59 projects (39 commercial), and management guides to 40–50% growth."
    },
    {
-    "item": "CDMO/CMO Segment",
-    "why": "Demonstrating robust growth momentum with strong active project pipelines (59 active projects across 23 customers)."
+    "item": "API & Intermediates",
+    "why": "Highest-ever sales in FY25 with about 30% growth. The segment is guided to 10–15% annual growth, and 57% of its sales are to regulated markets."
+   },
+   {
+    "item": "Xanthine derivatives (volumes)",
+    "why": "Q2 FY27 contributed 50% of turnover, with 59% of sales exported, and growth is volume-driven."
    }
   ],
   "laggards": [
    {
-    "item": "Raw Material Margins during volatility",
-    "why": "Geopolitical turmoil and trade tensions periodically push up raw material costs, creating cost pressures."
+    "item": "FY26 consolidated earnings",
+    "why": "Revenue fell 14% and PAT fell 36% from FY25, missing the FY25 guidance of 12–15% EBITDA growth."
+   },
+   {
+    "item": "Xanthine pricing",
+    "why": "FY25 saw pricing pressure despite the market-leading position."
+   },
+   {
+    "item": "Atali commissioning timeline",
+    "why": "Commissioning was expected at the end of FY25, but the project was still being funded in FY26."
    }
   ],
   "concall": [
    {
-    "theme": "Capacity expansion",
-    "said": "Continuous investments in greenfield and brownfield projects like Atali Block 2 and Tarapur xanthine expansions.",
-    "status": "recurring"
-   },
-   {
     "theme": "CDMO scaling",
-    "said": "Targeting 40% to 50% revenue growth in the CDMO segment with expanding global customer base.",
+    "said": "Q2 FY27 call: 23 customers, 59 active projects, and guidance for 40–50% CDMO revenue growth.",
     "status": "recurring"
    },
    {
-    "theme": "Working capital management",
-    "said": "Focus on optimizing receivables and inventory levels alongside increased short-term borrowings.",
+    "theme": "Capacity expansion",
+    "said": "Atali Block 2, Unit 4 debottlenecking, and the steroid block of the API plant.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Raw material costs and geopolitics",
+    "said": "Geopolitical turmoil is keeping raw material prices elevated.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Working capital and debt",
+    "said": "Short-term borrowings of ₹650–660 Cr, with working capital management a focus.",
     "status": "new"
    },
    {
-    "theme": "TIDES (Peptides & Oligonucleotides) R&D Investment",
-    "said": "Allocating strategic focus and investment into advanced modalities.",
+    "theme": "TIDES (peptides and oligonucleotides)",
+    "said": "R&D investment in peptides and oligonucleotides.",
     "status": "new"
    }
   ],
   "guidance": [
    {
-    "item": "CDMO revenue growth over last year",
-    "target": "40% to 50%",
+    "item": "EBITDA growth of 10–12% in FY25 and 15%+ over the next 2–3 years (given in FY24)",
+    "target": "10–12% in FY25",
+    "delivery": "met"
+   },
+   {
+    "item": "EBITDA growth in FY26 (given in FY25)",
+    "target": "~12–15%",
+    "delivery": "missed"
+   },
+   {
+    "item": "CDMO revenue growth in FY27",
+    "target": "40–50%",
     "delivery": "pending"
    },
    {
-    "item": "Total capex for FY27",
-    "target": "₹350 Cr to ₹400 Cr",
+    "item": "Capex for FY27",
+    "target": "₹350–400 Cr",
     "delivery": "pending"
    },
    {
-    "item": "Revenue & EBITDA CAGR over next 3-4 years",
-    "target": "15-18%",
+    "item": "API & Intermediates annual growth",
+    "target": "10–15%",
+    "delivery": "pending"
+   },
+   {
+    "item": "Revenue and EBITDA CAGR",
+    "target": "15–18% over 3–4 years",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹350 Cr to ₹400 Cr for FY27; ₹400 Cr incurred in FY26; ₹391 Cr in FY25; ₹199 Cr in FY24.",
-   "balanceSheet": "Short-term borrowings around ₹650 Cr - ₹660 Cr as of Q2 FY27; ongoing funding for large greenfield and brownfield projects.",
-   "dividends": "",
-   "mna": ""
+   "capex": "₹199 Cr in FY24, ₹391 Cr in FY25 and about ₹400 Cr in FY26. FY27 guidance is ₹350–400 Cr, including Atali Block 2 at ₹149 Cr.",
+   "balanceSheet": "Short-term borrowings of ₹650–660 Cr in Q2 FY27, with debt rising to fund capex.",
+   "dividends": "Not stated in the notes.",
+   "mna": "None stated. The notes mention a partnership with Ganesh Polychem Limited."
   },
   "watch": [
    {
-    "metric": "CDMO Segment Growth",
-    "why": "Key driver for future high-margin expansion."
+    "metric": "CDMO revenue growth and share",
+    "why": "The 40–50% growth target is the main driver of the next leg of growth."
    },
    {
-    "metric": "Atali Block 2 Commissioning",
-    "why": "Critical for unlocking future API and intermediate capacities by H2 FY28."
+    "metric": "EBITDA margin (Q2 FY27 22.2%)",
+    "why": "It fell from 24.75% in Q1 FY27, and raw material costs are elevated."
    },
    {
-    "metric": "Short-term Borrowings & Working Capital",
-    "why": "Important to monitor leverage as capex intensity remains high."
+    "metric": "Short-term borrowings and working capital",
+    "why": "Debt is rising alongside capex."
+   },
+   {
+    "metric": "Atali Block 2 groundbreaking and timelines",
+    "why": "Atali Block 1 ran late, so delay risk is real."
+   },
+   {
+    "metric": "Xanthine realisations and volumes",
+    "why": "Xanthine is the largest segment and has seen pricing pressure."
    }
   ],
   "risks": [
    {
-    "risk": "Geopolitical turmoil and trade-related tensions causing elevated raw material prices and supply chain volatility",
+    "risk": "Raw material price volatility and geopolitical tension",
     "sev": "high"
    },
    {
-    "risk": "Intense domestic and global competition in APIs and intermediates",
+    "risk": "Rising debt and working capital strain",
     "sev": "med"
    },
    {
-    "risk": "Supplier environmental compliance and regulatory assessment risks",
+    "risk": "Project execution and commissioning delays at Atali",
+    "sev": "med"
+   },
+   {
+    "risk": "Xanthine pricing pressure and competition from domestic and global players",
+    "sev": "med"
+   },
+   {
+    "risk": "Customer concentration and the lumpy nature of CDMO projects",
     "sev": "med"
    }
   ],
-  "bull": "Strong market leadership in xanthine derivatives, coupled with rapid scale-up in high-margin CDMO/CMO services and HPAPIs, positions Aarti Pharmalabs for sustained 15-18% CAGR growth supported by major upcoming capacities at Atali.",
-  "bear": "Vulnerability to raw material cost spikes driven by global geopolitical instabilities and foreign exchange volatility, combined with rising short-term debt to fund heavy capex, could compress margins.",
-  "basis": "This report was built by an AI model from 6 filings.",
-  "confidence": "high"
+  "bull": "H1 FY27 earnings have recovered strongly (Q2 revenue +47%, EBITDA +84%, PAT up from ₹24 Cr to ₹66 Cr). CDMO is guided to grow 40–50%, and the Atali Block 1 and 2 capacity plus the steroid API block support a 15–18% CAGR.",
+  "bear": "FY26 showed how fragile earnings are, with PAT down 36%. Debt is rising to fund about ₹400 Cr of capex a year. Q2 margins fell from Q1, and raw material costs are elevated. CDMO was only 7–13% of revenue, so the growth story depends on a small base ramping up on time.",
+  "basis": "Built by an AI model from 6 filings: the Q2 FY27 transcript, the Q2 and Q1 FY27 presentations, and the FY24, FY25 and FY26 annual reports. Figures are consolidated and in ₹ Cr. Some figures conflict across filings, so treat them with caution.",
+  "confidence": "medium"
  }
 }

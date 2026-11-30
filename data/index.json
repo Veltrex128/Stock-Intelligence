@@ -498,37 +498,45 @@
   "symbol": "AARTIPHARM",
   "industry": "Healthcare",
   "name": "Aarti Pharmalabs Limited",
-  "oneLiner": "Aarti Pharmalabs manufactures xanthine derivatives, APIs, intermediates, HPAPIs, and provides small molecule CDMO/CMO services for global healthcare and pharmaceutical sectors.",
+  "oneLiner": "Manufactures xanthine derivatives, APIs, HPAPIs and intermediates, and provides small-molecule CDMO/CMO services to global pharma and healthcare customers.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Capacity Expansion",
+    "t": "Record quarterly revenue",
     "kind": "pos"
    },
    {
-    "t": "CDMO Scaling",
+    "t": "CDMO scaling",
     "kind": "pos"
    },
    {
-    "t": "Raw Material Volatility",
+    "t": "Capacity expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Atali Block 2",
+    "kind": "neu"
+   },
+   {
+    "t": "TIDES peptides R&D",
+    "kind": "neu"
+   },
+   {
+    "t": "Rising borrowings",
     "kind": "neg"
    },
    {
-    "t": "Debt Increase",
-    "kind": "neu"
+    "t": "Raw material costs",
+    "kind": "neg"
    },
    {
-    "t": "Working Capital Management",
-    "kind": "neu"
-   },
-   {
-    "t": "Geopolitical Tensions",
+    "t": "Geopolitical risk",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795980761691,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012644972,
+  "engine": "claude:sonnet",
   "file": "AARTIPHARM"
  },
  {

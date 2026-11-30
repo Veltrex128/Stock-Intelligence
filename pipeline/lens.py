@@ -241,7 +241,8 @@ def pdf_pages(data):
     pages = []
     for p in PdfReader(io.BytesIO(data)).pages:
         try:
-            pages.append(re.sub(r"\s+", " ", p.extract_text() or ""))
+            # NUL characters from some PDFs cannot be passed on a command line (Antigravity fails on them)
+            pages.append(re.sub(r"\s+", " ", (p.extract_text() or "").replace("\x00", "")))
         except Exception:
             pages.append("")
     return pages

@@ -628,7 +628,7 @@ class Router:
         self.eng = {"claude": ClaudeEngine(CLAUDE), "api": APIEngine(api_ai)}
         if local:
             self.eng["codex"], self.eng["agy"] = CodexCLI(), AgyCLI()
-        dr, dw = ("agy,codex,api", "claude,codex,agy,api") if local else ("api", "claude,api")
+        dr, dw = ("agy", "claude,codex") if local else ("api", "claude,api")
         names = lambda v, d: [n.strip() for n in (os.environ.get(v) or d).split(",") if n.strip() in self.eng]
         self.readers, self.writers = names("LENS_READERS", dr), names("LENS_WRITERS", dw)
         self.fails = {}

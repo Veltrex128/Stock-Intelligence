@@ -1,0 +1,89 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29823_BHARATCOAL_2025_2026_A_25654012_16072026145846.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29823_BHARATCOAL_2025_2026_A_25654012_16072026145846.pdf",
+ "note": {
+  "summary": "Bharat Coking Coal Limited (BCCL), a Mini Ratna company, is engaged in coal mining and production of coking and non-coking coal, washed coking coal, and coal products, primarily operating in the Dhanbad district of Jharkhand. During FY 2025-26, the company experienced a contraction in total production and sales realization amidst various operational challenges, power demand scenarios, and regulatory requirements.",
+  "business": "Coal mining, production of coking coal, non-coking coal, washed coking coal, washed power coal, and coal products.",
+  "plants": "Mines and operational areas located primarily in Dhanbad district, Jharkhand, utilizing HEMM equipment such as draglines, shovels, dumpers, dozers, and drills.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (Gross Sales)",
+    "value": "₹15,862.18 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations (Gross Sales)",
+    "value": "₹18,524.34 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Realization",
+    "value": "₹15,717.40 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Realization",
+    "value": "₹18,551.79 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Coal",
+    "comment": "Includes types of goods or services such as coal and others."
+   },
+   {
+    "name": "Power sector",
+    "comment": "Major customer segment supplied under FSA, e-auction, and other channels."
+   },
+   {
+    "name": "Non-Power sector",
+    "comment": "Supplied under FSA, e-auction, and other channels."
+   }
+  ],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Total contract demand of power in BCCL for FY 25-26 was 204.82 MVA.",
+  "margins": "EBITDA as a percentage of Total Income was 5.26% for FY 2025-26 compared to 14.27% for FY 2024-25.",
+  "customers": [
+   "DVC",
+   "SAIL",
+   "UPRVNL",
+   "NTPC",
+   "HPGCL",
+   "PSPCL",
+   "DPL",
+   "MPL",
+   "CESC",
+   "MGTPP",
+   "Nigri TPP",
+   "Nabha Power Limited"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "DVC"
+  ],
+  "partners": [],
+  "risks": [
+   "Blockage of coal reserve of 67.26 lakh tonne due to non-acquisition of land",
+   "Non-imposition of a penalty to the tune of ₹8.93 crore",
+   "Avoidable payment of idle electricity contract demand charges of ₹1.82 crore due to injudicious assessment of contract demand (CD)",
+   "Allocation of capital expenditure (CAPEX) for stripping activity assets from the revenue budget",
+   "Interest rate risk",
+   "Salary inflation risk",
+   "Demographic risk"
+  ],
+  "themes": [
+   "Coal Mining",
+   "Mini Ratna",
+   "Power Sector Supply"
+  ]
+ }
+}

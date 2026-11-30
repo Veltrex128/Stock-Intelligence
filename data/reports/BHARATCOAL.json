@@ -1,0 +1,261 @@
+{
+ "symbol": "BHARATCOAL",
+ "industry": "Oil Gas & Consumable Fuels",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1796002522296,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_29823_BHARATCOAL_2025_2026_A_25654012_16072026145846.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BHARATCOAL",
+  "name": "Bharat Coking Coal Limited",
+  "sector": "Oil Gas & Consumable Fuels · Coal Mining",
+  "oneLiner": "Engaged in coal mining and production of coking and non-coking coal, washed coking coal, and coal products.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Gross Sales",
+    "value": "₹15,862.18 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Gross Sales (Prior)",
+    "value": "₹18,524.34 Cr",
+    "sub": "FY25"
+   },
+   {
+    "label": "Realization",
+    "value": "₹15,717.40 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "EBITDA Margin",
+    "value": "5.26%",
+    "sub": "FY26"
+   },
+   {
+    "label": "Power Demand",
+    "value": "204.82 MVA",
+    "sub": "FY26"
+   }
+  ],
+  "model": {
+   "summary": "Bharat Coking Coal Limited is a Mini Ratna company primarily operating in the Dhanbad district of Jharkhand, focused on coal mining and production of coking and non-coking coal. During FY26, the company faced a contraction in total production and sales realization amidst operational challenges, shifting power demand scenarios, and regulatory requirements. It supplies coal to major power and non-power sector customers through Fuel Supply Agreements (FSA), e-auctions, and other channels.",
+   "howMoney": "Revenue is earned through the production and sale of coking coal, non-coking coal, washed coking coal, washed power coal, and associated coal products via FSAs and e-auctions.",
+   "customers": "Power sector and non-power sector entities including DVC, SAIL, UPRVNL, NTPC, HPGCL, PSPCL, DPL, MPL, CESC, MGTPP, Nigri TPP, and Nabha Power Limited.",
+   "moat": "Established mining operations as a Mini Ratna enterprise with deep operational footprint in the Dhanbad district and established long-term supply arrangements with key power and steel sector entities."
+  },
+  "segments": [
+   {
+    "name": "Coal",
+    "offerings": "Coking coal, non-coking coal, washed coking coal, washed power coal, and coal products",
+    "sharePct": 100,
+    "trend": "down",
+    "note": "Experienced contraction in total production and sales realization during FY26."
+   },
+   {
+    "name": "Power sector",
+    "offerings": "Coal supplied under FSA, e-auction, and other channels",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Major customer segment supplied under FSA and e-auctions."
+   },
+   {
+    "name": "Non-Power sector",
+    "offerings": "Coal supplied under FSA, e-auction, and other channels",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Supplied under various distribution channels."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Exploration & Land Acquisition",
+    "what": "Identifying coal reserves and acquiring land for mining operations",
+    "role": "in-house",
+    "players": "BCCL"
+   },
+   {
+    "stage": "Mining & Stripping",
+    "what": "Extracting coal using HEMM equipment such as draglines, shovels, dumpers, dozers, and drills",
+    "role": "in-house",
+    "players": "BCCL"
+   },
+   {
+    "stage": "Processing & Washing",
+    "what": "Washing coking and power coal to upgrade quality",
+    "role": "in-house",
+    "players": "BCCL"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Supplying coal through FSA, e-auctions, and other channels to power and non-power customers",
+    "role": "in-house",
+    "players": "BCCL"
+   },
+   {
+    "stage": "End Consumption",
+    "what": "Power generation and industrial usage by institutional clients",
+    "role": "not present",
+    "players": "DVC, NTPC, SAIL, UPRVNL and other power utilities"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "DVC"
+   ],
+   "customers": [
+    "DVC",
+    "SAIL",
+    "UPRVNL",
+    "NTPC",
+    "HPGCL",
+    "PSPCL",
+    "DPL",
+    "MPL",
+    "CESC",
+    "MGTPP",
+    "Nigri TPP",
+    "Nabha Power Limited"
+   ],
+   "competitors": [],
+   "partners": [],
+   "regulators": []
+  },
+  "tags": [
+   {
+    "t": "Coal Mining",
+    "kind": "pos"
+   },
+   {
+    "t": "Mini Ratna",
+    "kind": "pos"
+   },
+   {
+    "t": "Power Sector Supply",
+    "kind": "neu"
+   },
+   {
+    "t": "Land Acquisition Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Salary Inflation Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Risk",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY25",
+    "revenue": 18524.3,
+    "ebitda": null,
+    "pat": null,
+    "ebitdaMargin": 14.27,
+    "highlights": [
+     "Gross sales stood at ₹18,524.34 Cr with realization of ₹18,551.79 Cr."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 15862.2,
+    "ebitda": null,
+    "pat": null,
+    "ebitdaMargin": 5.26,
+    "highlights": [
+     "Experienced contraction in total production and sales realization amidst operational challenges, power demand scenarios, and regulatory requirements."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "FY25 EBITDA margin of 14.27%",
+    "to": "FY26 EBITDA margin of 5.26%",
+    "why": "Contraction in total production and sales realization amidst operational challenges, power demand scenarios, and regulatory requirements."
+   }
+  ],
+  "launched": [],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Coal mining and production of coking and non-coking coal",
+    "why": "Core business serving major power and non-power sector customers."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Blockage of coal reserves",
+    "why": "67.26 lakh tonne of coal reserves blocked due to non-acquisition of land."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Coal Mining",
+    "said": "Engaged in coal mining and production of coking and non-coking coal, washed coking coal, and coal products in Dhanbad.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Power Sector Supply",
+    "said": "Supplying to major power sector customers like DVC, SAIL, UPRVNL, NTPC, HPGCL, PSPCL, DPL, MPL, CESC, MGTPP, Nigri TPP, and Nabha Power Limited.",
+    "status": "recurring"
+   }
+  ],
+  "guidance": [],
+  "capital": {
+   "capex": "Allocation of capital expenditure (CAPEX) for stripping activity assets from the revenue budget",
+   "balanceSheet": "",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Total production and sales realization",
+    "why": "Reflects operational stability and revenue generation capacity."
+   },
+   {
+    "metric": "Blocked coal reserves",
+    "why": "Impacts mine life and extractable volume due to land non-acquisition."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Blockage of coal reserve of 67.26 lakh tonne due to non-acquisition of land",
+    "sev": "high"
+   },
+   {
+    "risk": "Non-imposition of a penalty to the tune of ₹8.93 crore",
+    "sev": "med"
+   },
+   {
+    "risk": "Avoidable payment of idle electricity contract demand charges of ₹1.82 crore due to injudicious assessment of contract demand",
+    "sev": "low"
+   },
+   {
+    "risk": "Allocation of capital expenditure (CAPEX) for stripping activity assets from the revenue budget",
+    "sev": "med"
+   },
+   {
+    "risk": "Interest rate risk, salary inflation risk, and demographic risk",
+    "sev": "med"
+   }
+  ],
+  "bull": "Established Mini Ratna status with deep-rooted coal mining operations in Dhanbad supplying essential coking and non-coking coal to major power and steel sector players like SAIL and NTPC.",
+  "bear": "Severe contraction in revenue, gross sales, and EBITDA margins alongside operational headwinds such as blocked coal reserves due to land issues and rising cost pressures.",
+  "basis": "This report was built by an AI model from 1 filings.",
+  "confidence": "medium"
+ }
+}

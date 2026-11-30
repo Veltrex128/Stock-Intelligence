@@ -3666,6 +3666,43 @@
   "file": "BERGEPAINT"
  },
  {
+  "symbol": "BHARATCOAL",
+  "industry": "Oil Gas & Consumable Fuels",
+  "name": "Bharat Coking Coal Limited",
+  "oneLiner": "Engaged in coal mining and production of coking and non-coking coal, washed coking coal, and coal products.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Coal Mining",
+    "kind": "pos"
+   },
+   {
+    "t": "Mini Ratna",
+    "kind": "pos"
+   },
+   {
+    "t": "Power Sector Supply",
+    "kind": "neu"
+   },
+   {
+    "t": "Land Acquisition Delays",
+    "kind": "neg"
+   },
+   {
+    "t": "Salary Inflation Risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Interest Rate Risk",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1796002522296,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "BHARATCOAL"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

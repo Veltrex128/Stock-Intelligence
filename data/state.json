@@ -1331,5 +1331,12 @@
   },
   "fails": {},
   "checked": "2026-11-30T01:34:26+00:00"
+ },
+ "BHARATCOAL": {
+  "seen": {
+   "https://nsearchives.nseindia.in/annual_reports/AR_29823_BHARATCOAL_2025_2026_A_25654012_16072026145846.pdf": "2026-08-31_annual_bded21e2.json"
+  },
+  "fails": {},
+  "checked": "2026-11-30T01:35:17+00:00"
  }
 }

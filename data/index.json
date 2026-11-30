@@ -273,37 +273,45 @@
   "symbol": "AUBANK",
   "industry": "Financial Services",
   "name": "AU Small Finance Bank Limited",
-  "oneLiner": "AU Small Finance Bank is a scheduled commercial bank providing comprehensive retail banking, commercial banking, digital unsecured lending, and deposit services.",
+  "oneLiner": "Small finance bank offering retail and commercial lending, deposits, credit cards and transaction banking to over 1.2 crore customers across urban, semi-urban and rural India.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Deposit Growth",
+    "t": "Universal bank approval",
     "kind": "pos"
    },
    {
-    "t": "Asset Quality Improvement",
+    "t": "Deposit growth 29%",
     "kind": "pos"
    },
    {
-    "t": "Universal Banking Transition",
+    "t": "Wheels leadership",
     "kind": "pos"
    },
    {
-    "t": "Digital and AI Adoption",
+    "t": "Improving asset quality",
     "kind": "pos"
    },
    {
-    "t": "Competitive Intensity",
+    "t": "NIM sequential dip",
+    "kind": "neu"
+   },
+   {
+    "t": "Unsecured normalisation",
+    "kind": "neu"
+   },
+   {
+    "t": "Liquidity and pricing risk",
     "kind": "neg"
    },
    {
-    "t": "Macro and Liquidity Risks",
-    "kind": "neu"
+    "t": "Affordable housing competition",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795980207285,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012439228,
+  "engine": "claude:sonnet",
   "file": "AUBANK"
  },
  {

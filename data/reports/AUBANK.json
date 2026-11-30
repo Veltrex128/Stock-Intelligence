@@ -1,10 +1,10 @@
 {
  "symbol": "AUBANK",
  "industry": "Financial Services",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980207285,
+ "savedAt": 1796012439228,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,171 +59,204 @@
  "a": {
   "symbol": "AUBANK",
   "name": "AU Small Finance Bank Limited",
-  "sector": "Financial Services · Banking",
-  "oneLiner": "AU Small Finance Bank is a scheduled commercial bank providing comprehensive retail banking, commercial banking, digital unsecured lending, and deposit services.",
+  "sector": "Financial Services · Small Finance Bank",
+  "oneLiner": "Small finance bank offering retail and commercial lending, deposits, credit cards and transaction banking to over 1.2 crore customers across urban, semi-urban and rural India.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Profit After Tax (PAT)",
+    "label": "Net profit (PAT)",
     "value": "₹858 Cr",
-    "sub": "Up 53% YoY for Q2 FY27"
+    "sub": "Q2 FY27, up 53% YoY; H1 FY27 ₹1,654 Cr"
    },
    {
-    "label": "Net Interest Income (NII)",
-    "value": "₹2,820 Cr",
-    "sub": "Up 32% YoY for Q2 FY27"
-   },
-   {
-    "label": "Deposit Base",
+    "label": "Deposits",
     "value": "₹1,70,460 Cr",
-    "sub": "Up 29% YoY as of Sep 30, 2026"
+    "sub": "Up 29% YoY; CASA ratio 29.5%"
    },
    {
-    "label": "Gross Loan Portfolio",
-    "value": "₹1,53,769 Cr",
-    "sub": "Up 25% YoY as of Sep 30, 2026"
+    "label": "Gross advances",
+    "value": "₹1,50,291 Cr",
+    "sub": "Gross loan portfolio ₹1,53,769 Cr, up 25% YoY"
    },
    {
-    "label": "Net Interest Margin (NIM)",
-    "value": "5.8%",
-    "sub": "For Q2 FY27"
+    "label": "Net interest income",
+    "value": "₹2,820 Cr",
+    "sub": "Up 32% YoY; NIM 5.8%"
    },
    {
-    "label": "Gross NPA Ratio",
-    "value": "1.99%",
-    "sub": "As of Sep 30, 2026"
+    "label": "Asset quality",
+    "value": "GNPA 1.99%",
+    "sub": "NNPA 0.81%, PCR 83%"
+   },
+   {
+    "label": "Returns",
+    "value": "RoA 1.7%",
+    "sub": "RoE 16.1%; CRAR 18.5%"
    }
   ],
   "model": {
-   "summary": "AU Small Finance Bank operates as a retail-centric scheduled commercial bank offering diversified secured and unsecured asset products alongside a granular deposit franchise. The bank generates revenues primarily through net interest income from advances and fee-based income from transactional and digital financial services. It maintains steady profitability backed by robust asset quality, improving margins, and ongoing digital and branch network expansion.",
-   "howMoney": "Net interest income generated from loans and advances to retail, commercial, and rural segments, supplemented by core fee and other income from cross-selling financial products and transaction banking.",
-   "customers": "Over 1.2 crore customers including retail borrowers, MSMEs, self-employed and salaried individuals, microfinance borrowers, senior citizens, NRIs, and corporate entities.",
-   "moat": "A granular, retail-focused liability and asset franchise built across 2,383+ touchpoints, supported by proprietary digital applications (such as AU0101 and the Gold Loan Agentic LOS) and a strong brand presence in underpenetrated semi-urban and rural markets."
+   "summary": "AU Small Finance Bank is a scheduled small finance bank with a retail-centric, secured-heavy loan book spanning wheels (vehicle finance), mortgages, gold loans, commercial banking, microfinance, credit cards and personal loans. It funds this book through a granular deposit franchise of savings, current and term deposits. It merged with Fincare Small Finance Bank effective 1 April 2024. It has in-principle RBI approval to become a Universal Bank, and it is building digital and AI-led channels alongside branches.",
+   "howMoney": "Net interest income from loans, with Q2 FY27 NII of ₹2,820 Cr and NIM of 5.8%, less cost of funds of 6.41%. Core other income was ₹736 Cr in the quarter. This comes from fees, cards, transaction banking and third-party insurance distribution.",
+   "customers": "Retail borrowers, MSMEs, proprietorships, corporates and start-ups, small and marginal farmers, and microfinance customers. Depositors include NRIs, senior citizens, housewives and salaried enterprise customers.",
+   "moat": "Granular, stable liability franchise and deep secured vehicle-finance expertise (wheels book ~₹51,000 Cr). Phygital distribution, 2,383 touchpoints as of FY25, a high-yield secured mix and the coming universal bank licence also help."
   },
   "segments": [
    {
     "name": "Retail Secured Assets",
-    "offerings": "Wheels (commercial vehicles, cars, 2W), Mortgages (MBL, HL), and Gold Loans",
+    "offerings": "Wheels (vehicle finance), mortgages (MBL and home loans), gold loans",
     "sharePct": 66,
     "trend": "up",
-    "note": "Forms 66% of the portfolio; grew 22% YoY in Q2 FY27 with Wheels crossing ₹51,000 crore."
+    "note": "About 66% of portfolio, up 22% YoY. Wheels is ~₹51,000 Cr (up 27% YoY). Gold loan is ~₹4,700 Cr (up 102% YoY). Mortgages are up 12% YoY."
    },
    {
     "name": "Commercial Banking",
-    "offerings": "Business Banking, MSME lending, REG, EEFI, and Renewable Energy financing",
+    "offerings": "Business banking (MSME), renewables, EE&FI, REG, agri banking, commercial vehicles, transaction banking",
     "sharePct": null,
     "trend": "up",
-    "note": "Reached ~₹35,300 crore, growing 39% YoY and 8% QoQ in Q2 FY27."
-   },
-   {
-    "name": "Digital Unsecured Portfolio",
-    "offerings": "Credit Cards and Personal Loans",
-    "sharePct": null,
-    "trend": "up",
-    "note": "Grew 23% YoY and 14% QoQ in Q2 FY27 with personal loans expanding 81% YoY."
+    "note": "~₹35,300 Cr, up 39% YoY and 8% QoQ with broad-based growth."
    },
    {
     "name": "Inclusive Banking",
-    "offerings": "Microfinance (MFI), FPO, and Small & Marginal Farmer (SMF) financing",
+    "offerings": "Microfinance (MFI), FPO and SMF",
     "sharePct": null,
     "trend": "up",
-    "note": "Maintains robust collection efficiency and stable rural asset expansion."
+    "note": "MFI grew 15% YoY in Q1 FY27 with 99.5% collection efficiency."
+   },
+   {
+    "name": "Digital Unsecured",
+    "offerings": "Credit cards, personal loans",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Up 23% YoY and 14% QoQ in Q2 FY27. Personal loans are up 81% YoY as the unsecured business normalises."
+   },
+   {
+    "name": "Deposits and Liabilities",
+    "offerings": "Savings, current and term deposits; transaction banking; forex and remittance; UPI sponsorship under ASBA",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Savings ₹38,595 Cr and current ₹11,693 Cr. CASA is ₹50,289 Cr."
+   },
+   {
+    "name": "Others & SME",
+    "offerings": "Other commercial and SME lending",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Reported as a separate segment in FY26; no growth detail given."
    }
   ],
   "valueChain": [
    {
-    "stage": "Liability Sourcing / Raw Material",
-    "what": "Mobilization of retail and wholesale deposits, CASA, and term deposits",
+    "stage": "Funding and deposit mobilisation",
+    "what": "Raising savings, current and term deposits from retail, NRI and enterprise customers",
     "role": "in-house",
-    "players": "Retail depositors, corporate depositors, TASC, and institutional clients"
+    "players": "AU branches, digital channels, NRI and senior-citizen offerings"
    },
    {
-    "stage": "Treasury & Liquidity Management",
-    "what": "Deployment of surplus funds into investments and management of cost of funds",
+    "stage": "Capital and liquidity management",
+    "what": "Treasury, capital adequacy and liquidity buffers",
     "role": "in-house",
-    "players": "Reserve Bank of India, money markets, and inter-bank participants"
+    "players": "AU treasury; Tier-I 16.8%, CRAR 18.5%"
    },
    {
-    "stage": "Credit Origination & Underwriting",
-    "what": "Sourcing and underwriting of retail, commercial, and rural asset portfolios using digital and physical channels",
+    "stage": "Customer origination",
+    "what": "Sourcing borrowers via branches, dealers and digital platforms",
     "role": "in-house",
-    "players": "AU branch network, channel partners, and direct digital platforms"
+    "players": "Branches, vehicle dealers, Gold Loan Agentic LOS, unified lead management platform"
    },
    {
-    "stage": "Technology & Infrastructure",
-    "what": "Digital platforms, agentic LOS, mobile banking apps, and payment gateways",
+    "stage": "Underwriting and credit decisioning",
+    "what": "Credit assessment and risk management",
     "role": "in-house",
-    "players": "Fintech partners, payment networks (UPI, Visa/Mastercard)"
+    "players": "AU credit teams, data analytics and AI-led tools"
    },
    {
-    "stage": "Distribution & Customer Touchpoints",
-    "what": "Customer service delivery through branches, touchpoints, and digital apps",
+    "stage": "Disbursement and servicing",
+    "what": "Loan disbursal, collections and customer service",
     "role": "in-house",
-    "players": "Over 2,383 banking touchpoints and digital channels"
+    "players": "AU branches and collection teams"
    },
    {
-    "stage": "Collections & Risk Management",
-    "what": "Asset monitoring, loan recoveries, collection operations, and provision management",
+    "stage": "Distribution of third-party products",
+    "what": "Insurance and cash management services",
+    "role": "partner",
+    "players": "16 insurance partners, fintechs for CMS"
+   },
+   {
+    "stage": "End customer relationship",
+    "what": "Ongoing banking, payments and cross-sell",
     "role": "in-house",
-    "players": "Internal risk teams and third-party collection agencies"
+    "players": "Over 1.2 crore customers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Retail and institutional depositors",
-    "Wholesale debt markets",
-    "RBI"
+    "Depositors (retail, NRI, senior citizens)",
+    "Technology and digital infrastructure vendors"
    ],
    "customers": [
     "Retail borrowers",
-    "MSMEs and Proprietorships",
-    "Microfinance borrowers (25+ Lakh)",
-    "Salaried and self-employed individuals",
-    "Corporates and Start-ups",
-    "Senior citizens and NRIs"
+    "MSMEs",
+    "Corporates and start-ups",
+    "Small and marginal farmers",
+    "Microfinance customers",
+    "NRIs and senior citizens"
    ],
    "competitors": [
     {
-     "name": "Other Small Finance Banks",
-     "note": "Competing in inclusive banking and micro-lending segments"
+     "name": "Private sector banks in India",
+     "note": "Compete for retail deposits and loans"
     },
     {
-     "name": "Scheduled Commercial Banks and Private Sector Banks",
-     "note": "Primary competitors across retail assets, mortgages, and granular deposit mobilization"
+     "name": "Other small finance banks",
+     "note": "Direct peers in inclusive banking"
+    },
+    {
+     "name": "Scheduled commercial banks",
+     "note": "Compete in affordable housing and commercial lending"
     }
    ],
    "partners": [
-    "16 Insurance Partners",
-    "Fintechs for Cash Management Services (CMS)"
+    "16 insurance partners",
+    "Fintechs for cash management services",
+    "Erstwhile Fincare SFB (merged 1 April 2024)"
    ],
    "regulators": [
-    "Reserve Bank of India (RBI)"
+    "Reserve Bank of India (RBI)",
+    "SEBI (UPI under ASBA for IPOs)"
    ]
   },
   "tags": [
    {
-    "t": "Deposit Growth",
+    "t": "Universal bank approval",
     "kind": "pos"
    },
    {
-    "t": "Asset Quality Improvement",
+    "t": "Deposit growth 29%",
     "kind": "pos"
    },
    {
-    "t": "Universal Banking Transition",
+    "t": "Wheels leadership",
     "kind": "pos"
    },
    {
-    "t": "Digital and AI Adoption",
+    "t": "Improving asset quality",
     "kind": "pos"
    },
    {
-    "t": "Competitive Intensity",
+    "t": "NIM sequential dip",
+    "kind": "neu"
+   },
+   {
+    "t": "Unsecured normalisation",
+    "kind": "neu"
+   },
+   {
+    "t": "Liquidity and pricing risk",
     "kind": "neg"
    },
    {
-    "t": "Macro and Liquidity Risks",
-    "kind": "neu"
+    "t": "Affordable housing competition",
+    "kind": "neg"
    }
   ]
  },
@@ -237,9 +270,10 @@
     "pat": 1535.0,
     "ebitdaMargin": 27.5,
     "highlights": [
-     "Completed the merger process of Fincare SFB",
-     "Launched AU0101 Business App",
-     "Maintained robust asset quality and capital adequacy ratios"
+     "Revenue was ₹12,301 Cr, up from ₹9,240 Cr in FY23. PAT was ₹1,535 Cr against ₹1,428 Cr.",
+     "EBITDA (profit before depreciation, provisions and tax) was ₹2,664 Cr against ₹2,205 Cr. The FY25 report quotes FY24 comparatives of ₹12,230 Cr revenue and ₹3,362 Cr PPoP, so the two reports differ on definition or restatement.",
+     "The FY24 report describes the Fincare SFB merger as completed in FY23-24, to expand the South India footprint. The FY25 report says it was effective 1 April 2024. The notes do not reconcile this.",
+     "Launched the AU0101 Business App. Flagship products were Micro Business Loans (MBL) and vehicle loans. Themes were green asset lending and financial inclusion."
     ]
    },
    {
@@ -249,9 +283,11 @@
     "pat": 2106.0,
     "ebitdaMargin": 24.6,
     "highlights": [
-     "Successful merger with erstwhile Fincare Small Finance Bank effective 1st April 2024",
-     "Gross loan portfolio for retail assets reached ₹76,616 Crore",
-     "Achieved Net Interest Margin of 5.9% with RoA at 1.5% and RoE at 13.1%"
+     "Revenue was ₹18,590 Cr against ₹12,230 Cr in FY24. PPoP was ₹5,166 Cr against ₹3,362 Cr. PAT rose 32% to ₹2,106 Cr from ₹1,535 Cr.",
+     "The Fincare SFB merger was effective 1 April 2024. This brought 2,383 touchpoints and 25+ lakh microfinance customers.",
+     "NIM was 5.9%, RoA 1.5% and RoE 13.1%.",
+     "Gross loan portfolio by segment: Retail assets ₹76,616 Cr, Commercial banking ₹24,219 Cr, Microfinance ₹6,670 Cr, Credit cards ₹2,464 Cr and Personal loans ₹826 Cr.",
+     "Risks flagged were elevated interest rates and tight liquidity."
     ]
    },
    {
@@ -261,138 +297,229 @@
     "pat": 2641.0,
     "ebitdaMargin": 23.6,
     "highlights": [
-     "Delivered 23% growth in deposits and 21% growth in gross loan portfolio",
-     "Profit after tax grew by 25% year-on-year to ₹2,641 Crore",
-     "Expanded customer base to over 1.2 crore customers"
+     "Revenue was ₹21,614 Cr against ₹18,590 Cr in FY25. PAT rose 25% to ₹2,641 Cr from ₹2,106 Cr.",
+     "The FY26 report quotes FY25 PPoP as ₹4,581 Cr, while the FY25 report said ₹5,166 Cr. FY26 PPoP was ₹5,109 Cr, so the comparison depends on the definition used.",
+     "Deposits grew 23% and gross loan portfolio grew 21%, with credit quality improving.",
+     "The bank has over 1.2 crore customers. Segments were reorganised into Retail Secured, Commercial Banking, Inclusive Banking, Digital Unsecured and Others & SME."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Small Finance Bank focused primarily on retail asset segments and regional footprints",
-    "to": "Scaled pan-India presence with diversified asset portfolios and received in-principle approval to transition into a Universal Bank",
-    "why": "Continuous balance sheet scaling, successful integration of Fincare SFB, and robust digital and phygital expansion"
+    "from": "Vehicle loans and MBL-led retail lender with a Rajasthan and North/West focus",
+    "to": "Diversified bank with Commercial Banking, Gold Loan and Digital Unsecured lines, plus a South India and microfinance presence from Fincare",
+    "why": "The Fincare SFB merger and a push toward a universal-bank model broadened the product mix and geography."
+   },
+   {
+    "from": "Credit stress in unsecured and microfinance (FY25 era, with high rates and tight liquidity)",
+    "to": "Normalising unsecured book, GNPA of 1.99% and credit cost of about 0.8% in Q2 FY27",
+    "why": "Slippages declined and collection efficiency improved. MFI collection efficiency was 99.5% in Q1 FY27."
+   },
+   {
+    "from": "Small finance bank licence",
+    "to": "In-principle RBI approval to become a Universal Bank (Q2 FY27)",
+    "why": "This should bring lower funding cost and broader business scope. It is a strategic lever cited in the Q1 FY27 deck."
+   },
+   {
+    "from": "Branch-led model",
+    "to": "Phygital, AI-native and digital-first model",
+    "why": "The bank is investing in AI-led transformation and a unified lead platform. It also launched an agentic gold loan origination system (LOS)."
    }
   ],
   "launched": [
    {
     "fy": "FY24",
     "item": "AU0101 Business App",
-    "detail": "Digital business application launched for digital banking and customer management."
+    "detail": "A digital app for business customers."
    },
    {
     "fy": "FY25",
-    "item": "Fincare SFB Merger Integration",
-    "detail": "Successfully merged Fincare Small Finance Bank touchpoints, branches, and customer base into AU Small Finance Bank."
-   },
-   {
-    "fy": "FY26",
-    "item": "Gold Loan Product Expansion",
-    "detail": "Expanded gold loan product offering across hundreds of branches."
+    "item": "Merger of Fincare SFB",
+    "detail": "Effective 1 April 2024. It added 2,383 touchpoints and a microfinance franchise."
    },
    {
     "fy": "FY27",
-    "item": "UPI Sponsorship Services under ASBA framework",
-    "detail": "Introduced UPI Sponsorship Services for IPOs and Public Issues alongside Gold Loan Agentic LOS and zero forex margin international remittance."
+    "item": "Unified lead management platform",
+    "detail": "Launched in Q1 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Zero forex margin and zero bank charge international remittance offering",
+    "detail": "Launched in Q1 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Gold loan expansion",
+    "detail": "Extended to 400-plus existing branches. The book was about ₹4,700 Cr in Q2 FY27, up 102% YoY."
+   },
+   {
+    "fy": "FY27",
+    "item": "Gold Loan Agentic LOS",
+    "detail": "Launched in Q2 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "UPI Sponsorship Services under the ASBA framework",
+    "detail": "For IPOs and public issues. Launched in Q2 FY27."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Wheels Business",
-    "why": "Crossed ₹50,000 crore milestone, reaching ~₹51,000 crore supported by strong demand in the new vehicle segment."
-   },
-   {
-    "item": "Gold Loan Portfolio",
-    "why": "Grew exponentially by 102% YoY to reach ~₹4,700 crore."
+    "item": "Wheels (vehicle loans)",
+    "why": "The book crossed ₹50,000 Cr to about ₹51,000 Cr, up 27% YoY, on strong new vehicle demand."
    },
    {
     "item": "Commercial Banking",
-    "why": "Demonstrated broad-based momentum growing 39% YoY to reach ~₹35,300 crore."
+    "why": "The book grew 39% YoY to about ₹35,300 Cr, with broad-based growth across sub-verticals."
+   },
+   {
+    "item": "Gold Loan",
+    "why": "The book grew 102% YoY to about ₹4,700 Cr."
+   },
+   {
+    "item": "Deposits",
+    "why": "Deposits grew 29% YoY to ₹1,70,460 Cr. CASA ratio was 29.5%."
+   },
+   {
+    "item": "Digital personal loans",
+    "why": "Personal loans grew 81% YoY and 31% QoQ in Q2 FY27, after the digital unsecured book was up only 3% YoY in Q1."
    }
   ],
   "laggards": [
    {
-    "item": "Digital Unsecured Portfolio & Microfinance",
-    "why": "Experienced normalization pressures requiring cautious credit cost management and stabilization."
+    "item": "Mortgages",
+    "why": "Growth was only 12% YoY and 2% QoQ. Competitive intensity in affordable housing was flagged as a risk."
+   },
+   {
+    "item": "Digital unsecured portfolio (earlier)",
+    "why": "The book grew only 3% YoY in Q1 FY27 before recovering to 23% in Q2. It is normalising after earlier stress."
+   },
+   {
+    "item": "Sequential NIM",
+    "why": "NIM fell 9 bps QoQ to 5.8% in Q2 FY27 on a higher share of investments and seasonality."
    }
   ],
   "concall": [
    {
-    "theme": "Universal Banking transition",
-    "said": "Received in-principle approval from the RBI to transition into a Universal Bank.",
+    "theme": "Deposit growth and liability franchise",
+    "said": "Deposits grew 29% YoY. Management targets growth of around 25%+, at or above loan growth.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Asset quality and unsecured normalisation",
+    "said": "Slippages fell, GNPA was 1.99%, credit cost was about 0.8%, and the unsecured and MFI books stabilised.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Universal bank transition",
+    "said": "The bank received RBI in-principle approval and cites benefits in funding and profitability.",
     "status": "new"
    },
    {
-    "theme": "Deposit growth",
-    "said": "Deposits growing faster than or in line with loan growth, targeting around 25%+ with strong granular liability franchise.",
-    "status": "recurring"
+    "theme": "AI, digital and phygital transformation",
+    "said": "The bank is building AI-led enablement, data analytics, an agentic gold loan LOS and branch expansion.",
+    "status": "new"
    },
    {
-    "theme": "Asset quality improvement",
-    "said": "GNPA improved to 1.99% and NNPA to 0.81% with normalization in unsecured businesses.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Merger and Acquisition",
-    "said": "Fincare SFB merger integration milestones and synergy realization.",
+    "theme": "Merger integration (Fincare)",
+    "said": "This was the focus in FY24 and FY25 and is no longer a key theme in FY27.",
     "status": "faded"
+   },
+   {
+    "theme": "Rates and liquidity pressure",
+    "said": "Elevated rates and tight liquidity were cited in FY25. In FY27 the bank flags liquidity, deposit pricing and yield implications.",
+    "status": "recurring"
    }
   ],
   "guidance": [
    {
-    "item": "Deposit growth",
-    "target": "25%+",
-    "delivery": "pending"
+    "item": "Sustainable loan growth",
+    "target": "2.0–2.5x nominal GDP growth",
+    "delivery": "met"
    },
    {
-    "item": "Cost-to-assets ratio",
-    "target": "Improve YoY on a full year basis",
+    "item": "Branch additions",
+    "target": "100+ branches in FY27",
     "delivery": "pending"
    },
    {
     "item": "Credit cost",
-    "target": "90 basis points for the whole year",
+    "target": "About 90 bps for FY27",
     "delivery": "pending"
+   },
+   {
+    "item": "Cost-to-assets ratio",
+    "target": "Improve YoY on a full-year basis",
+    "delivery": "pending"
+   },
+   {
+    "item": "Deposit growth",
+    "target": "At or above loan growth, around 25%+",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "Not explicitly stated for financial institutions; investments are made toward digital infrastructure, AI-native platforms, and expanding branches (100+ branches targeted per year).",
-   "balanceSheet": "Tier-I Capital Ratio at 16.8% and Total CRAR at 18.5% as of Q2 FY27, indicating robust capitalization.",
-   "dividends": "Not specified in the provided text.",
-   "mna": "Completed merger with Fincare Small Finance Bank effective 1st April 2024."
+   "capex": "Branch expansion of 100+ branches in FY27 and investment in digital and AI platforms. No capex amount is stated.",
+   "balanceSheet": "Total assets were ₹2,11,804 Cr. Tier-I ratio was 16.8% and CRAR 18.5%. PCR was 83%. GNPA was 1.99% and NNPA 0.81%. CASA ratio was 29.5% and cost of funds 6.41%.",
+   "dividends": "Not stated in the notes.",
+   "mna": "The Fincare SFB merger was effective 1 April 2024. No new M&A is stated."
   },
   "watch": [
    {
-    "metric": "Deposit Growth & CASA Ratio",
-    "why": "Crucial to maintain stable, granular funding costs amid rising banking system competition."
+    "metric": "NIM",
+    "why": "It was 5.8% in Q2 FY27, down 9 bps QoQ, as the investment share rises and the universal bank transition proceeds."
    },
    {
-    "metric": "Universal Bank Transition Progress",
-    "why": "Execution of regulatory steps following the RBI's in-principle approval."
+    "metric": "Credit cost and GNPA",
+    "why": "The FY27 guide is about 90 bps credit cost. Unsecured and MFI books are normalising."
    },
    {
-    "metric": "Asset Quality in Unsecured & MFI Segments",
-    "why": "Ensures credit costs remain within targeted guidance (~90 bps)."
+    "metric": "CASA ratio and cost of funds",
+    "why": "CASA ratio is 29.5% and cost of funds is 6.41%. Deposit growth needs to stay at or above loan growth."
+   },
+   {
+    "metric": "Cost-to-assets",
+    "why": "Management expects it to improve YoY in FY27."
+   },
+   {
+    "metric": "Universal bank transition",
+    "why": "The timeline and the benefits for funding cost and product scope."
+   },
+   {
+    "metric": "Wheels and commercial banking growth",
+    "why": "These are the largest growth engines, at about ₹51,000 Cr and ₹35,300 Cr."
    }
   ],
   "risks": [
    {
-    "risk": "Implications on liquidity, deposit pricing, and loan yields",
+    "risk": "Liquidity, deposit pricing and loan yield pressure",
+    "sev": "med"
+   },
+   {
+    "risk": "Competitive intensity in affordable housing, and from private banks and other SFBs",
+    "sev": "med"
+   },
+   {
+    "risk": "Relapse of stress in unsecured, MFI or personal loans, which are growing fast",
     "sev": "high"
    },
    {
-    "risk": "Competitive intensity in the affordable housing and retail asset segments",
+    "risk": "Macro and geopolitical shocks, including crude prices, inflation, rate hikes and weather",
     "sev": "med"
    },
    {
-    "risk": "Macro factors including inflation, interest rate hikes, and geopolitical uncertainties",
+    "risk": "Operational, cyber and fraud risk from rapid digital scaling",
     "sev": "med"
+   },
+   {
+    "risk": "Regulatory and policy changes during the universal bank transition",
+    "sev": "low"
    }
   ],
-  "bull": "AU Small Finance Bank is successfully scaling as a diversified retail franchise with strong growth across its wheels, commercial banking, and gold loan verticals. The receipt of in-principle approval from the RBI to transition into a Universal Bank opens up structural long-term growth opportunities, lower cost of funds, and a broader product suite, supported by healthy return metrics (RoA ~1.7%, RoE ~16.1%).",
-  "bear": "Intensifying competition for granular deposits across the banking sector could squeeze Net Interest Margins (NIM) and elevate the Cost of Funds. Additionally, potential volatility or stress in unsecured lending and microfinance portfolios could increase credit costs, impacting profitability.",
-  "basis": "Built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Q2 FY27 PAT was ₹858 Cr, up 53% YoY, with RoA of 1.7%. Deposits grew 29% and loans 25%. The bank has RBI in-principle approval to become a Universal Bank. Asset quality is improving, with GNPA at 1.99% and credit cost near 0.8%. Wheels, commercial banking and gold loans are growing strongly, and capital is comfortable at 18.5% CRAR.",
+  "bear": "NIM declined 9 bps QoQ and deposit-led growth may raise funding costs. Personal loans grew 81% YoY and the unsecured book had earlier stress, so credit cost guidance of 90 bps could be tested. Mortgage growth is weak at 12%. The universal bank transition carries execution and regulatory risk. Historical figures differ between filings (FY24 and FY25 PPoP), which reduces comparability.",
+  "basis": "Built by an AI model from 8 filings: annual reports for FY24, FY25 and FY26, Q1 FY27 presentation and transcript, and Q2 FY27 presentation, press release and transcript. Where annual-report comparatives differ from the original reports, each year's own report figures are used.",
+  "confidence": "medium"
  }
 }

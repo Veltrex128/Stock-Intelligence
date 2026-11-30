@@ -295,6 +295,8 @@ class AI:
         self.dead = set()   # models out of daily quota for this run
         self.win = {}       # model -> deque of (time, tokens)
         self.calls = self.tokens = 0
+        self.last_ok = time.time()
+        self.stall = float(os.environ.get("LENS_STALL_MIN", "20")) * 60
 
     def _req(self, method, path, body=None, timeout=240):
         req = urllib.request.Request(API + path, method=method, data=None if body is None else json.dumps(body).encode(),
@@ -349,6 +351,8 @@ class AI:
             live = [m for m in list(prefer) + [x for x in self.models if x not in prefer] if m not in self.dead]
             if not live:
                 raise DailyLimit("every model is out of today's free quota")
+            if time.time() - self.last_ok > self.stall:
+                raise DailyLimit(f"no model has answered for {self.stall / 60:.0f} minutes (busy or out of quota)")
             t = time.time()
             for m in live:
                 if self.cool.get(m, 0) <= t and self._ready(m, est):
@@ -373,6 +377,7 @@ class AI:
                 self.calls += 1
                 self.tokens += used
                 self.model = m
+                self.last_ok = time.time()
                 txt = "".join(p.get("text", "") for p in (out.get("candidates") or [{}])[0].get("content", {}).get("parts", []))
                 txt = re.sub(r"^```(?:json)?|```$", "", txt.strip(), flags=re.M)
                 a, b = txt.find("{"), txt.rfind("}")
@@ -401,9 +406,15 @@ class AI:
                     prompt = prompt + "\n\nReturn ONLY the JSON object, nothing else."
                 else:
                     self.cool[m] = time.time() + 120
+        if last and ("HTTP 429" in last or "HTTP 5" in last):
+            raise Unavailable(f"models busy ({last})")
         raise RuntimeError(f"no model gave usable JSON ({last})")
 
 class DailyLimit(Exception):
+    pass
+
+class Unavailable(Exception):
+    """No model could take the request (busy / out of quota) - not the document's fault."""
     pass
 
 # =============================================================== prompts
@@ -597,7 +608,7 @@ def process(sym, ind, nse, ai, state, today, force=False):
             st["seen"][d["key"]] = fname
             new += 1
             log(f"    + {d['kind']} {d.get('q', '')} ({d['filed']})")
-        except DailyLimit:
+        except (DailyLimit, Unavailable):
             raise
         except Exception as e:
             st["fails"][d["key"]] = st["fails"].get(d["key"], 0) + 1
@@ -711,11 +722,16 @@ def main():
             stop = "time budget reached"
             break
         log(f"[{i}/{len(todo)}] {sym}")
+        before = state.get(sym, {}).get("checked")
         try:
             res = process(sym, inds.get(sym, ""), nse, ai, state, today, a.force)
-        except DailyLimit as e:
-            stop = "Gemini daily limit reached"
-            log("  daily limit reached; stopping until tomorrow")
+        except (DailyLimit, Unavailable) as e:
+            if before:
+                state[sym]["checked"] = before
+            else:
+                state.get(sym, {}).pop("checked", None)
+            stop = f"AI models unavailable: {e}"[:200]
+            log(f"  stopping this run, {sym} will be retried next time: {e}")
             break
         except Exception as e:
             res = f"failed: {e}"

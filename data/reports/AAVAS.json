@@ -1,10 +1,10 @@
 {
  "symbol": "AAVAS",
  "industry": "Financial Services",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980888908,
+ "savedAt": 1796012680718,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,144 +59,176 @@
  "a": {
   "symbol": "AAVAS",
   "name": "Aavas Financiers Limited",
-  "sector": "Financial Services · Housing Finance",
-  "oneLiner": "A retail affordable housing finance company providing home loans and MSME loans to low- and middle-income individuals in semi-urban and rural India.",
+  "sector": "Financial Services · Affordable Housing Finance",
+  "oneLiner": "Retail affordable housing finance company offering home loans, MSME loans and loans against property to low- and middle-income, mostly self-employed customers in semi-urban and rural India.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Assets under Management",
+    "label": "AUM (Sep-26)",
     "value": "₹24,801 Cr",
-    "sub": "16.1% YoY growth as of Sep-26"
+    "sub": "+16.1% YoY from ₹21,357 Cr"
    },
    {
-    "label": "H1FY27 Net Profit",
+    "label": "H1 FY27 disbursements",
+    "value": "₹3,505 Cr",
+    "sub": "vs ₹2,705 Cr in H1 FY26; Q2 about ₹1,890 Cr"
+   },
+   {
+    "label": "H1 FY27 net profit",
     "value": "₹353 Cr",
-    "sub": "16.4% YoY increase"
+    "sub": "+16.4% YoY from ₹303 Cr"
    },
    {
-    "label": "H1FY27 Loan Disbursements",
-    "value": "₹3,510 Cr",
-    "sub": "30% YoY growth"
-   },
-   {
-    "label": "Gross Stage 3",
-    "value": "1.11%",
-    "sub": "Robust asset quality as of Q2 FY27"
-   },
-   {
-    "label": "Net Interest Margin",
+    "label": "NIM (Q2 FY27)",
     "value": "7.81%",
-    "sub": "For Q2 FY27"
+    "sub": "H1 FY27 7.76%; spread guided above 5%"
    },
    {
-    "label": "CRAR",
-    "value": "43.77%",
-    "sub": "Strong capital adequacy as of Q2 FY27"
+    "label": "Gross / Net NPA",
+    "value": "1.11% / 0.70%",
+    "sub": "Sep-26; 1+ DPD 3.81%"
+   },
+   {
+    "label": "RoA / RoE (Q2 FY27)",
+    "value": "3.28% / 13.63%",
+    "sub": "CRAR 43.8%; net worth ₹5,399 Cr"
    }
   ],
   "model": {
-   "summary": "Aavas Financiers Limited operates as a retail-focused affordable housing finance company, catering primarily to self-employed, EWS, and LIG customers across semi-urban and rural areas in India. The company generates revenue through Net Interest Income by extending housing loans, non-housing loans, and MSME-focused loans against property. Driven by technology-led efficiencies, direct sourcing focus, and expanding branch networks across 13 states, Aavas delivers stable asset quality and robust profitability.",
-   "howMoney": "Aavas makes money by borrowing funds from banks, financial institutions, and capital markets, and lending them at higher interest rates to retail customers for housing and business purposes, capturing the Net Interest Margin (NIM) and fee-based income.",
-   "customers": "Low- and middle-income individuals, self-employed entrepreneurs, salaried workers, and EWS & LIG segments in semi-urban and rural areas with limited access to formal banking credit.",
-   "moat": "Deep penetration into underserved Tier 3+ markets, specialized underwriting capabilities for informal income customer profiles, proprietary technology integration for direct sourcing, and a high capital adequacy ratio (CRAR) exceeding 43%."
+   "summary": "Aavas is a retail affordable housing finance company. It lends mainly to self-employed, low- and middle-income customers (EWS and LIG) in semi-urban and rural markets with limited access to formal credit. Its book is about 63% home loans, 23% MSME and 14% LAP. It runs a direct-sourcing, technology-led model aimed at better productivity and a lower cost-to-income ratio, now 42.9%.",
+   "howMoney": "Net interest income from the spread between loan yields and borrowing costs (H1 FY27 NII ₹683 Cr, NIM 7.76%), plus fees. Operating leverage lifted operating profit to ₹482 Cr in H1 FY27, and credit costs were about 24 bps.",
+   "customers": "Low- and middle-income individuals and families, 62% self-employed and 38% salaried, with 54% in EWS and LIG. There were 2,82,707 active loan accounts at Sep-26. Small entrepreneurs are served through MSME loans.",
+   "moat": "Deep presence in underserved semi-urban and rural markets, direct sourcing, tech-led productivity, strong asset quality (net NPA 0.70%) and a very high capital adequacy ratio of 43.8%. Together these give low credit costs and room to grow."
   },
   "segments": [
    {
     "name": "Housing Loans (HL)",
-    "offerings": "Loans for home purchase, construction, and renovation targeted at individuals, builders, and project customers.",
+    "offerings": "Home purchase, construction and renovation loans to individuals, plus builder/project loans",
     "sharePct": 63,
     "trend": "up",
-    "note": "Maintains a 63% to 64% mix of the total AUM as of September 2026."
+    "note": "Home loans grew 38% YoY in Q1 FY27. They were 63% of AUM at Sep-26, with the book mix held near 65:35 HL to non-HL."
    },
    {
-    "name": "MSME and Loan Against Property (LAP)",
-    "offerings": "Non-housing loans and business loans supporting small entrepreneurs and self-employed individuals.",
-    "sharePct": 37,
+    "name": "MSME loans",
+    "offerings": "Business loans for small entrepreneurs",
+    "sharePct": 23,
+    "trend": "flat",
+    "note": "23% of AUM at Sep-26. The notes give no growth rate."
+   },
+   {
+    "name": "Loan Against Property (LAP)",
+    "offerings": "Loans against property to self-employed and small business customers",
+    "sharePct": 14,
     "trend": "up",
-    "note": "Non-home loans account for 37% of the portfolio, with LAP representing roughly 14% of AUM."
+    "note": "About 14% of AUM and about 21% of H1 FY27 disbursements, so its share is likely to rise."
    }
   ],
   "valueChain": [
    {
-    "stage": "Fund Sourcing",
-    "what": "Raising debt and capital from banks, financial institutions, NHB, and capital markets.",
+    "stage": "Funding and liability management",
+    "what": "Raising borrowings from banks, NHB refinance and capital markets, and managing the cost of funds",
     "role": "in-house",
-    "players": "Commercial Banks, National Housing Bank (NHB), Debt Capital Markets"
+    "players": "Banks, NHB, debt investors. Borrowings were ₹20,700 Cr at Jun-26."
    },
    {
-    "stage": "Customer Acquisition",
-    "what": "Direct sourcing and marketing to identify prospective borrowers in semi-urban and rural areas.",
+    "stage": "Customer sourcing",
+    "what": "Branch-led direct sourcing in semi-urban and rural markets, plus digital onboarding",
     "role": "in-house",
-    "players": "Aavas Direct Sourcing Teams, Local Connect Programs"
+    "players": "Aavas branches (367 branches in 13 states at FY24)"
    },
    {
-    "stage": "Credit Underwriting",
-    "what": "Evaluating creditworthiness, particularly for informal and self-employed income profiles with limited documentation.",
+    "stage": "Credit underwriting",
+    "what": "Assessing income and property for self-employed customers with informal income",
     "role": "in-house",
-    "players": "Aavas Underwriting and Risk Teams"
+    "players": "Aavas credit teams"
    },
    {
-    "stage": "Loan Disbursement",
-    "what": "Sanctioning and disbursing funds for home purchase, construction, or business requirements.",
-    "role": "in-house",
-    "players": "Aavas Financiers Operations"
+    "stage": "Property and legal verification",
+    "what": "Technical valuation and legal checks on the collateral",
+    "role": "outsourced",
+    "players": "Not named in the notes"
    },
    {
-    "stage": "Collection and Servicing",
-    "what": "Managing loan repayments, customer service, and monitoring asset quality (DPD and Stage 3 assets).",
+    "stage": "Disbursement",
+    "what": "Releasing home, MSME and LAP loans",
     "role": "in-house",
-    "players": "Aavas Collections & Customer Relationship Teams"
+    "players": "Aavas"
+   },
+   {
+    "stage": "Collections and servicing",
+    "what": "EMI collection and management of overdue accounts (1+ DPD 3.81%)",
+    "role": "in-house",
+    "players": "Aavas"
+   },
+   {
+    "stage": "Government subsidy and refinance support",
+    "what": "PMAY-linked demand support and NHB refinance",
+    "role": "partner",
+    "players": "NHB, PMAY scheme"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Commercial Banks",
-    "National Housing Bank (NHB)",
-    "Debt Capital Market Investors"
+    "Banks and financial institutions providing term loans",
+    "NHB refinance",
+    "Debt capital market investors"
    ],
    "customers": [
-    "Retail Customers",
-    "Self-Employed Individuals",
-    "Salaried Individuals",
-    "EWS & LIG Segments"
+    "Self-employed low- and middle-income borrowers",
+    "Salaried individuals",
+    "EWS and LIG households",
+    "Small entrepreneurs (MSME)"
    ],
    "competitors": [
     {
-     "name": "Housing Development Finance Companies and Banks",
-     "note": "Competing for retail affordable housing and MSME mortgage segments across Tier 3+ markets."
+     "name": "Other affordable housing finance companies",
+     "note": "The notes name no competitors. FY24 annual report cites rising competition from more market players."
+    },
+    {
+     "name": "Banks and NBFCs in retail mortgages",
+     "note": "Not named in the notes; competition risk is flagged."
     }
    ],
    "partners": [
-    "National Housing Bank (NHB)"
+    "NHB",
+    "Banks and lenders"
    ],
    "regulators": [
-    "Reserve Bank of India (RBI)",
-    "National Housing Bank (NHB)"
+    "National Housing Bank (NHB)",
+    "Reserve Bank of India"
    ]
   },
   "tags": [
    {
-    "t": "Affordable Housing Finance",
+    "t": "Affordable housing demand",
     "kind": "pos"
    },
    {
-    "t": "Asset Quality Resilience",
+    "t": "Strong asset quality",
     "kind": "pos"
    },
    {
-    "t": "Tech-Led Efficiency",
+    "t": "Operating leverage",
     "kind": "pos"
    },
    {
-    "t": "Tier 3+ Expansion",
+    "t": "High capital adequacy",
     "kind": "pos"
    },
    {
-    "t": "Regulatory Changes Risk",
+    "t": "Tech-led productivity",
+    "kind": "neu"
+   },
+   {
+    "t": "Regulatory change April 2027",
     "kind": "neg"
    },
    {
-    "t": "Interest Rate Volatility",
+    "t": "Interest rate volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "West Asia conflict risk",
     "kind": "neg"
    }
   ]
@@ -211,9 +243,11 @@
     "pat": 490.7,
     "ebitdaMargin": null,
     "highlights": [
-     "Total income reached ₹2,020 Cr",
-     "Profit after tax grew to ₹491 Cr",
-     "EWS and LIG contributed 19% and 36% of AUM respectively"
+     "Revenue from operations ₹2,017.50 Cr (total income ~₹2,020 Cr vs ~₹1,610 Cr in FY23); PAT ₹491 Cr vs ₹430 Cr in FY23",
+     "PBT ₹624 Cr vs ₹549 Cr in FY23",
+     "Network of 367 branches across 13 states",
+     "EWS 19% and LIG 36% of AUM as of Mar-24",
+     "Risks flagged: macro pressure on portfolio quality and rising competition"
     ]
    },
    {
@@ -223,9 +257,10 @@
     "pat": 574.1,
     "ebitdaMargin": null,
     "highlights": [
-     "Revenue from operations grew to ₹2,354.51 Cr",
-     "Profit after tax increased to ₹574.11 Cr",
-     "Strong growth in assets under management and housing loan disbursements"
+     "Revenue from operations up about 17% to ₹2,354.51 Cr from ₹2,017.50 Cr",
+     "PAT up about 17% to ₹574.11 Cr from ₹490.69 Cr, driven by AUM and housing loan disbursement growth",
+     "MSME-focused non-housing loans were highlighted alongside housing loans",
+     "Risks flagged: policy uncertainty and the US-China tariff war"
     ]
    },
    {
@@ -235,68 +270,109 @@
     "pat": 654.9,
     "ebitdaMargin": null,
     "highlights": [
-     "Revenue from operations reached ₹2,683.46 Cr",
-     "AUM grew by 15% to ₹23,451.71 Cr",
-     "Profit after tax increased to ₹654.88 Cr"
+     "Revenue from operations up about 14% to ₹2,683.46 Cr; PAT ₹654.88 Cr vs ₹574.11 Cr (the annual-report summary text says ₹655.88 Cr, which conflicts with the table)",
+     "AUM up 15% to ₹23,451.71 Cr",
+     "NIM 7.93% and spread 5.20% for FY26",
+     "Risks flagged: West Asia conflict, trade route disruption and energy volatility"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Reliance on manual sourcing and traditional operations",
-    "to": "Tech-led efficiencies and direct sourcing focus",
-    "why": "To improve resource productivity, customer acquisition, and reduce cost-to-income ratios"
+    "from": "Housing-loan-centric lender serving self-employed customers in semi-urban and rural areas (FY24)",
+    "to": "Housing loans plus a larger MSME and LAP book (about 63% HL, 23% MSME, 14% LAP at Sep-26)",
+    "why": "The company pushed non-housing products to diversify. The FY25 annual report highlights MSME loans, and LAP is about 21% of H1 FY27 disbursements."
    },
    {
-    "from": "Broader geographic expansion",
-    "to": "Deepening penetration in Tier 3+ locations and underserved markets",
-    "why": "To capture high-margin segments in EWS and LIG categories"
+    "from": "Growth with cost-to-income ratio of about 44.9% (H1 FY26)",
+    "to": "Cost-to-income ratio of about 42.9% (H1 FY27)",
+    "why": "Management credits tech-led efficiency, productivity gains and direct sourcing."
+   },
+   {
+    "from": "AUM growth of about 15% (FY26)",
+    "to": "Disbursements up 30% YoY in H1 FY27, while AUM growth is about 16%",
+    "why": "Volumes picked up strongly in Q1 FY27 (disbursements +41%) as customer acquisition improved. AUM growth lags because it builds up gradually."
    }
   ],
   "launched": [],
   "exited": [],
   "winners": [
    {
-    "item": "Home Loans (HL) Segment",
-    "why": "Consistently drove portfolio expansion, representing ~63-64% of AUM with strong YoY volume growth."
+    "item": "Home loans",
+    "why": "Home loans grew 38% YoY in Q1 FY27 and are 63-64% of AUM."
    },
    {
-    "item": "Asset Quality Control",
-    "why": "Maintained robust asset quality with low Gross Stage 3 / GNPA (~1.11% in H1FY27) through disciplined underwriting."
+    "item": "Operating efficiency",
+    "why": "Cost-to-income ratio fell 195 bps YoY to 42.9% and the opex ratio was 3.33% in H1 FY27."
+   },
+   {
+    "item": "Profitability and capital strength",
+    "why": "RoA was 3.28%, NIM 7.81% and CAR 43.77% in Q2 FY27. H1 FY27 PAT grew 16.4% YoY."
+   },
+   {
+    "item": "Disbursement momentum",
+    "why": "H1 FY27 disbursements were about ₹3,505-3,510 Cr, up about 30% YoY from ₹2,705 Cr."
    }
   ],
   "laggards": [
    {
-    "item": "Non-Home Loans / MSME and LAP Segments",
-    "why": "Smaller contribution relative to home loans, though scaling gradually."
+    "item": "RoE",
+    "why": "RoE is only 13.63% because of heavy capitalisation (CAR 43.77%) and low leverage."
+   },
+   {
+    "item": "Opex ratio vs target",
+    "why": "The opex ratio was 3.33% in H1 FY27 against a guided level below 3%."
+   },
+   {
+    "item": "AUM growth vs long-term aspiration",
+    "why": "AUM growth of about 16% is below the more than 20% long-term target."
+   },
+   {
+    "item": "Early-bucket delinquency",
+    "why": "1+ DPD was 3.81% in Q2 FY27 and 3.76% in Q1 FY27, though it improved from 3.99% a year earlier."
    }
   ],
   "concall": [
    {
-    "theme": "Affordable housing finance demand",
-    "said": "Strong underlying demand from affordable housing markets with no pressure seen on demand.",
+    "theme": "Productivity and tech-led efficiency",
+    "said": "Technology, direct sourcing and resource productivity are driving lower costs and higher customer acquisition.",
     "status": "recurring"
    },
    {
-    "theme": "Tech-led efficiency and productivity",
-    "said": "Investments in technology and direct sourcing are yielding improvements in resource productivity and cost-to-income ratios.",
+    "theme": "AUM growth guidance",
+    "said": "Q1 guided 17-18% AUM growth for the year. Q2 guided 16-17% for FY27. Management still targets more than 20% over the long term.",
     "status": "recurring"
    },
    {
-    "theme": "Asset quality resilience",
-    "said": "Asset quality remains robust with low credit costs and stable stage 3 metrics.",
+    "theme": "Spreads and NIM",
+    "said": "Spreads are expected to stay above 5% and NIM to improve over coming quarters.",
     "status": "recurring"
    },
    {
-    "theme": "Regulatory changes",
-    "said": "Upcoming regulatory changes coming into effect from 1st of April next year pose a monitoring point.",
+    "theme": "Asset quality",
+    "said": "Stage 3 and credit costs are under control, with credit costs of 24 bps in H1 FY27.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Regulatory changes from 1 April",
+    "said": "Regulatory changes take effect from 1 April next year.",
     "status": "new"
+   },
+   {
+    "theme": "West Asia conflict and rainfall",
+    "said": "Q1 flagged the West Asia conflict and an expected rainfall shortfall as risks.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "AUM growth for FY27",
-    "target": "16%-17% (or 17%-18%)",
+    "item": "FY27 disbursement growth",
+    "target": "22-23% (Q1 call)",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 AUM growth",
+    "target": "17-18% (Q1 call), cut to 16-17% (Q2 call)",
     "delivery": "pending"
    },
    {
@@ -305,62 +381,74 @@
     "delivery": "pending"
    },
    {
-    "item": "Opex Ratio",
+    "item": "Opex ratio",
     "target": "Below 3%",
-    "delivery": "pending"
+    "delivery": "missed"
    },
    {
     "item": "Spreads",
     "target": "Above 5%",
-    "delivery": "pending"
+    "delivery": "met"
    },
    {
     "item": "Credit costs",
     "target": "Within 25 bps",
-    "delivery": "pending"
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "Not applicable for financial services",
-   "balanceSheet": "Robust capital adequacy (CRAR at 43.77% as of Q2 FY27) with Net Worth of ₹5,400 Cr",
-   "dividends": "Not specifically detailed in notes",
-   "mna": "None reported"
+   "capex": "No capex figures were given. Growth is in the branch and tech-led distribution network (367 branches in FY24).",
+   "balanceSheet": "Net worth ₹5,399 Cr and CAR 43.8% at Sep-26. Borrowings were ₹20,700 Cr at Jun-26, with ₹1,474 Cr raised in Q1 FY27. Management stresses disciplined liability management.",
+   "dividends": "Not stated in the notes.",
+   "mna": "None mentioned."
   },
   "watch": [
    {
-    "metric": "Cost-to-Income Ratio",
-    "why": "Observing continuous efficiency gains (improved to 42.9% in H1FY27)"
+    "metric": "AUM growth vs guidance",
+    "why": "AUM growth is about 16% and guidance was trimmed, so disbursement momentum has to convert into AUM."
    },
    {
-    "metric": "Gross Stage 3 / GNPA",
-    "why": "Crucial for tracking asset quality resilience amid evolving macroeconomic and regulatory landscapes"
+    "metric": "Opex ratio and cost-to-income",
+    "why": "The opex ratio is 3.33% against a target below 3%. Operating leverage drives earnings growth."
    },
    {
-    "metric": "Spreads and NIM",
-    "why": "Key indicators of profitability amidst fluctuating interest rate environments"
+    "metric": "NIM and spread",
+    "why": "NIM is 7.81% and the spread target is above 5%. Cost of funds drives profitability."
+   },
+   {
+    "metric": "1+ DPD, Gross Stage 3 and credit cost",
+    "why": "1+ DPD is 3.81% and credit costs are 24 bps against a 25 bps ceiling."
+   },
+   {
+    "metric": "RoE",
+    "why": "RoE is 13.63% because of the large equity cushion."
    }
   ],
   "risks": [
    {
-    "risk": "Regulatory changes coming into effect from 1st of April next year",
-    "sev": "high"
-   },
-   {
-    "risk": "Volatile interest rate environment and liquidity risk",
+    "risk": "Regulatory changes effective 1 April next year",
     "sev": "med"
    },
    {
-    "risk": "Geopolitical tensions and conflicts (West Asia) affecting macroeconomic conditions",
+    "risk": "Interest rate volatility and liquidity or funding risk",
+    "sev": "med"
+   },
+   {
+    "risk": "Credit risk in self-employed, semi-urban and rural borrowers",
+    "sev": "med"
+   },
+   {
+    "risk": "Competition in affordable housing finance",
+    "sev": "med"
+   },
+   {
+    "risk": "Macro shocks: West Asia conflict, energy volatility and a weak monsoon",
     "sev": "low"
-   },
-   {
-    "risk": "Competition from other housing finance and banking players",
-    "sev": "med"
    }
   ],
-  "bull": "AAVAS is a retail-focused affordable housing financier with a stellar capital adequacy position (CRAR >43%), consistent AUM and PAT compounding, robust asset quality (GNPA ~1.11%), and expanding operating leverage driven by technology and direct sourcing.",
-  "bear": "Vulnerability to interest rate cycles, intensifying competition in affordable housing, and potential headwinds from upcoming regulatory changes could compress margins or elevate credit costs.",
-  "basis": "This company report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Disbursements are accelerating (+30% in H1 FY27) and costs are falling, with the cost-to-income ratio down 195 bps. NIM is about 7.8%, credit costs are low, and CAR of about 44% leaves ample room to grow. Pushing growth toward 20% with a lower opex ratio could lift RoE.",
+  "bear": "AUM growth of about 16% is below the more than 20% aspiration and the FY27 guidance was trimmed. The opex ratio is above its target. RoE is only about 13.6%, 1+ DPD is near 3.8%, and regulatory changes from April could pressure margins or growth.",
+  "basis": "Built by an AI model from 8 filings: 3 annual reports (FY24-FY26), 2 transcripts, 2 presentations and 1 press release for Q1-Q2 FY27. EBITDA is not reported for any year. The notes disagree on some values: Gross Stage 3 is 1.11% in the transcript and press release versus 0.24% in the Q2 presentation, and NIM is 7.81% versus 12.66%. No product launches or exits are stated.",
+  "confidence": "medium"
  }
 }

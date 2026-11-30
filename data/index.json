@@ -543,37 +543,45 @@
   "symbol": "AAVAS",
   "industry": "Financial Services",
   "name": "Aavas Financiers Limited",
-  "oneLiner": "A retail affordable housing finance company providing home loans and MSME loans to low- and middle-income individuals in semi-urban and rural India.",
+  "oneLiner": "Retail affordable housing finance company offering home loans, MSME loans and loans against property to low- and middle-income, mostly self-employed customers in semi-urban and rural India.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Affordable Housing Finance",
+    "t": "Affordable housing demand",
     "kind": "pos"
    },
    {
-    "t": "Asset Quality Resilience",
+    "t": "Strong asset quality",
     "kind": "pos"
    },
    {
-    "t": "Tech-Led Efficiency",
+    "t": "Operating leverage",
     "kind": "pos"
    },
    {
-    "t": "Tier 3+ Expansion",
+    "t": "High capital adequacy",
     "kind": "pos"
    },
    {
-    "t": "Regulatory Changes Risk",
+    "t": "Tech-led productivity",
+    "kind": "neu"
+   },
+   {
+    "t": "Regulatory change April 2027",
     "kind": "neg"
    },
    {
-    "t": "Interest Rate Volatility",
+    "t": "Interest rate volatility",
+    "kind": "neg"
+   },
+   {
+    "t": "West Asia conflict risk",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795980888908,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012680718,
+  "engine": "claude:sonnet",
   "file": "AAVAS"
  },
  {

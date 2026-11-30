@@ -588,12 +588,12 @@
   "symbol": "ACE",
   "industry": "Capital Goods",
   "name": "Action Construction Equipment Limited",
-  "oneLiner": "Leading manufacturer of cranes, material handling, construction equipment, and agricultural machinery in India.",
+  "oneLiner": "India's leading maker of mobile and tower cranes, material handling, construction and agricultural equipment, including pick-and-carry cranes, backhoe loaders and tractors.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Infrastructure Development",
+    "t": "Infrastructure capex",
     "kind": "pos"
    },
    {
@@ -601,28 +601,32 @@
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Kato Works JV",
     "kind": "pos"
    },
    {
-    "t": "Strategic Joint Venture",
+    "t": "Capacity expansion",
     "kind": "pos"
    },
    {
-    "t": "Input Cost Volatility",
+    "t": "Defense and exports",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity volatility",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical Risks",
+    "t": "Geopolitical risk",
     "kind": "neg"
-   },
-   {
-    "t": "Regulatory Compliance",
-    "kind": "neu"
    }
   ],
-  "savedAt": 1795980978927,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012718729,
+  "engine": "claude:sonnet",
   "file": "ACE"
  },
  {

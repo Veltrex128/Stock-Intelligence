@@ -1,10 +1,10 @@
 {
  "symbol": "ACE",
  "industry": "Capital Goods",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980978927,
+ "savedAt": 1796012718729,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -53,129 +53,148 @@
  "a": {
   "symbol": "ACE",
   "name": "Action Construction Equipment Limited",
-  "sector": "Industrials · Capital Goods",
-  "oneLiner": "Leading manufacturer of cranes, material handling, construction equipment, and agricultural machinery in India.",
+  "sector": "Capital Goods · Construction & Material Handling Equipment",
+  "oneLiner": "India's leading maker of mobile and tower cranes, material handling, construction and agricultural equipment, including pick-and-carry cranes, backhoe loaders and tractors.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Total Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹932 Cr",
-    "sub": "Q2 FY27"
+    "sub": "+20.5% YoY; best-ever Q2"
    },
    {
-    "label": "Normalized EBITDA",
+    "label": "Q2 FY27 normalized EBITDA",
     "value": "₹180 Cr",
-    "sub": "Q2 FY27 (19.31% margin)"
+    "sub": "19.31% margin, +143 bps"
    },
    {
-    "label": "Profit After Tax (PAT)",
+    "label": "Q2 FY27 PAT",
     "value": "₹164.3 Cr",
-    "sub": "Q2 FY27"
+    "sub": "PBT ₹167 Cr"
    },
    {
-    "label": "Total Income (H1)",
+    "label": "H1 FY27 total income",
     "value": "₹1,772 Cr",
-    "sub": "H1 FY27"
+    "sub": "Normalized EBITDA ₹352.5 Cr; PBT ₹325.3 Cr"
    },
    {
-    "label": "Normalized EBITDA (H1)",
-    "value": "₹352.5 Cr",
-    "sub": "H1 FY27"
+    "label": "FY26 consolidated revenue",
+    "value": "₹3,280.44 Cr",
+    "sub": "EBITDA ₹614.01 Cr; PAT ₹415.10 Cr"
+   },
+   {
+    "label": "FY27 growth guidance",
+    "value": "18%-20%",
+    "sub": "Revenue growth; capacity supports ₹5,500-6,000 Cr"
    }
   ],
   "model": {
-   "summary": "Action Construction Equipment Limited is India's premier material handling and construction equipment manufacturer, holding a dominant position in mobile and pick-and-carry cranes. The company generates revenue primarily through the sale of heavy machinery, specialized defense equipment, and agricultural tractors across domestic and international markets. Backed by strategic joint ventures like Kato Works and ongoing capacity expansions, ACE capitalizes on India's infrastructure and industrial growth.",
-   "howMoney": "By manufacturing and selling a diverse portfolio of heavy machinery including pick & carry cranes, tower cranes, crawler cranes, backhoe loaders, tractors, and harvesters, alongside aftermarket support and specialized defense equipment.",
-   "customers": "Infrastructure developers, construction contractors, manufacturing units, logistics and warehousing operators, rental fleet owners, agricultural buyers, and the defense sector.",
-   "moat": "Unrivaled market leadership as the world's largest pick-and-carry crane manufacturer, extensive domestic manufacturing footprint, and strong technological collaborations such as the 50:50 JV with Kato Works Co., Ltd."
+   "summary": "ACE designs, manufactures and sells cranes (pick-and-carry, tower, crawler, truck-mounted), material handling and construction equipment (backhoe loaders, rollers, motor graders, forklifts, telehandlers) and agricultural equipment (tractors, harvesters). It claims to be the world's largest pick-and-carry crane maker. Growth is driven by government capex, infrastructure, logistics and mechanization. It is expanding capacity (Plant 9 for defense and special machines) and entered a 50:50 JV with Kato Works of Japan for premium heavy cranes.",
+   "howMoney": "Revenue comes from equipment sales: cranes, material handling and construction equipment made 89% of Q2 FY27 revenue and agri about 6%. Margins come from product mix, cost discipline and price increases of 9-10% taken so far.",
+   "customers": "Rental companies, infrastructure and construction firms, manufacturing and logistics users, real estate, farmers, and defense and export buyers. Sales go through a dealer network, with dealer and customer credit risk.",
+   "moat": "Leadership in pick-and-carry and tower cranes with strong domestic market shares, a broad product range, in-house manufacturing at Dudhola Palwal (Haryana), and a Kato Works JV for premium cranes."
   },
   "segments": [
    {
     "name": "Cranes, Material Handling and Construction Equipment",
-    "offerings": "Pick and carry cranes, tower cranes, crawler cranes, truck mounted cranes, lorry loaders, backhoe loaders, vibratory rollers, motor graders, forklifts, access platforms, telehandlers, and defense machinery.",
+    "offerings": "Pick-and-carry (Hydra), tower, crawler and truck-mounted cranes; lorry loaders; backhoe loaders; vibratory rollers; motor graders; forklifts; access platforms; telehandlers",
     "sharePct": 89,
     "trend": "up",
-    "note": "Core revenue driver, registering ₹788 Cr in Q2 FY27 with robust sales volumes."
+    "note": "Q2 FY27 revenue ₹788 Cr on 2,812 units; Q1 FY27 grew 22% YoY. FY26 revenue was ₹2,946 Cr, down 4.7%."
    },
    {
-    "name": "Agri Segment",
-    "offerings": "Tractors and harvesters.",
+    "name": "Agri Equipment",
+    "offerings": "Tractors and harvesters",
     "sharePct": 6,
+    "trend": "up",
+    "note": "Q2 FY27 revenue ₹47.49 Cr, up from ₹42.67 Cr in Q1. FY26 revenue was ₹251 Cr, up 9%."
+   },
+   {
+    "name": "Others",
+    "offerings": "Other products and services not detailed in the notes",
+    "sharePct": null,
     "trend": "flat",
-    "note": "Contributed ₹47.49 Cr in Q2 FY27, supporting agricultural mechanization."
+    "note": "FY26 revenue ₹77 Cr."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of steel, specialized metals, rubber, engines, and electronic components.",
+    "stage": "Raw materials",
+    "what": "Steel and key inputs, plus engines and components",
     "role": "outsourced",
-    "players": "Global and domestic raw material and component suppliers"
+    "players": "Not named in the notes; steel and commodity price volatility is a stated risk"
    },
    {
-    "stage": "Component Manufacturing & Machining",
-    "what": "Fabrication of structural parts, gears, hydraulic cylinders, and chassis components.",
+    "stage": "Design and R&D",
+    "what": "Equipment design, AI-assisted intelligent equipment, Stage V emission compliance",
     "role": "in-house",
-    "players": "ACE manufacturing facilities including Dudhola Palwal and Plant 9"
+    "players": "ACE; Kato Works JV for premium heavy cranes"
    },
    {
-    "stage": "Assembly & Quality Control",
-    "what": "Final assembly of heavy machinery, integration of AI-assisted tools, and rigorous testing.",
+    "stage": "Manufacturing and assembly",
+    "what": "Fabrication and assembly of cranes, construction and agri equipment, with robotics and automation",
     "role": "in-house",
-    "players": "ACE production plants"
+    "players": "Dudhola Palwal (Haryana); Plant 9 for defense and special machines"
    },
    {
-    "stage": "Distribution & Dealer Network",
-    "what": "Transporting machinery to dealers, stockists, and rental fleets across regions.",
+    "stage": "Distribution and sales",
+    "what": "Domestic dealer network plus exports and defense orders",
     "role": "partner",
-    "players": "Authorized dealers and logistics partners"
+    "players": "Dealers; exports guided at 6-7% and defense at 5-6% of FY27 revenue"
    },
    {
-    "stage": "After-Sales & Maintenance",
-    "what": "Providing spare parts, servicing, and technical maintenance for deployed machinery.",
+    "stage": "Financing and rental",
+    "what": "Rental fleet operators buy equipment and fund purchases",
+    "role": "partner",
+    "players": "Rental segment customers"
+   },
+   {
+    "stage": "End customers",
+    "what": "Infrastructure, construction, manufacturing, logistics, real estate, data centers, agriculture",
     "role": "in-house",
-    "players": "ACE service network and authorized service centers"
-   },
-   {
-    "stage": "End User Operation",
-    "what": "Deployment in infrastructure, real estate, manufacturing, defense, and agriculture.",
-    "role": "not present",
-    "players": "Contractors, rental companies, farmers, defense forces"
+    "players": "Contractors, rental firms, industrial users, farmers, defense"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Steel and raw material providers",
-    "Engine and hydraulic component manufacturers"
+    "Steel and commodity suppliers (not named)",
+    "Component and engine suppliers (not named)"
    ],
    "customers": [
-    "Rental segment",
-    "Infrastructure contractors",
-    "Defense sector",
-    "Agricultural buyers"
+    "Rental companies",
+    "Infrastructure and construction contractors",
+    "Manufacturing and logistics users",
+    "Real estate developers",
+    "Farmers",
+    "Defense buyers"
    ],
    "competitors": [
     {
      "name": "Chinese manufacturers",
-     "note": "Global competitors in heavy machinery and construction equipment"
+     "note": "Named as competition in the Q2 FY27 call"
+    },
+    {
+     "name": "Established international players",
+     "note": "Global crane and construction equipment makers"
     },
     {
      "name": "Agile domestic companies",
-     "note": "Local capital goods and equipment manufacturers"
+     "note": "Domestic equipment makers"
     }
    ],
    "partners": [
-    "KATO WORKS CO., LTD."
+    "Kato Works Co., Ltd. (50:50 JV for premium heavy cranes)",
+    "Dealer network"
    ],
    "regulators": [
-    "Ministry of Corporate Affairs",
-    "SEBI",
-    "Environmental and Pollution Control Authorities"
+    "CEV Stage V emission norms authorities",
+    "Indian tax and environmental regulators",
+    "Defense procurement bodies"
    ]
   },
   "tags": [
    {
-    "t": "Infrastructure Development",
+    "t": "Infrastructure capex",
     "kind": "pos"
    },
    {
@@ -183,24 +202,28 @@
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Kato Works JV",
     "kind": "pos"
    },
    {
-    "t": "Strategic Joint Venture",
+    "t": "Capacity expansion",
     "kind": "pos"
    },
    {
-    "t": "Input Cost Volatility",
+    "t": "Defense and exports",
+    "kind": "pos"
+   },
+   {
+    "t": "Margin expansion",
+    "kind": "pos"
+   },
+   {
+    "t": "Commodity volatility",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical Risks",
+    "t": "Geopolitical risk",
     "kind": "neg"
-   },
-   {
-    "t": "Regulatory Compliance",
-    "kind": "neu"
    }
   ]
  },
@@ -214,9 +237,11 @@
     "pat": 328.2,
     "ebitdaMargin": 16.5,
     "highlights": [
-     "Consolidated total income surged by 36% to ₹2,991 Cr",
-     "EBITDA soared by 83% to ₹480 Cr",
-     "PAT grew by 90% to ₹328 Cr"
+     "Consolidated revenue rose to ₹2,914 Cr from ₹2,160 Cr in FY23 (about +35%).",
+     "EBITDA rose to ₹480 Cr from ₹262 Cr (+83%) and PAT to ₹328 Cr from ₹173 Cr (+90%).",
+     "Cranes revenue rose 37.75% to ₹2,104.59 Cr with EBIT up 75.8%.",
+     "Construction Equipment revenue rose 54.82% to ₹386.21 Cr and Material Handling rose 8.6% to ₹183.69 Cr.",
+     "Agri revenue rose 12.06% to ₹237.05 Cr."
     ]
    },
    {
@@ -226,8 +251,10 @@
     "pat": 409.2,
     "ebitdaMargin": 18.2,
     "highlights": [
-     "Demonstrated resilience amidst high interest rates and CEV Stage V emission norms implementation",
-     "Cranes, Material Handling & Construction Equipment segment revenue reached ₹3,090 Cr"
+     "Consolidated revenue grew about 14% to ₹3,327 Cr, EBITDA to ₹606 Cr and PAT to ₹409 Cr.",
+     "Cranes, Material Handling and Construction Equipment revenue was ₹3,090 Cr, up from ₹2,674 Cr.",
+     "Agri revenue slipped to ₹230 Cr from ₹237 Cr.",
+     "High interest rates, supply chain shifts and CEV Stage V emission norms were the operating backdrop."
     ]
    },
    {
@@ -237,105 +264,189 @@
     "pat": 415.1,
     "ebitdaMargin": 18.7,
     "highlights": [
-     "Achieved total income of ₹3,390.5 Cr",
-     "Entered into a strategic 50:50 JV with Kato Works Co., Ltd. for the premium heavy crane segment",
-     "World's largest pick and carry crane manufacturer"
+     "Consolidated revenue fell about 1.4% to ₹3,280 Cr, but EBITDA rose to ₹614 Cr and PAT to ₹415 Cr on mix and efficiency.",
+     "Core segment revenue fell 4.7% to ₹2,946 Cr, while Agri rose 9% to ₹251 Cr.",
+     "Q4 FY26 total income was ₹1,023 Cr, with EBITDA of ₹166 Cr and PAT of ₹111 Cr.",
+     "The company signed a 50:50 JV with Kato Works of Japan for premium heavy cranes.",
+     "Unit volumes were 10,853 for cranes, construction and material handling, and 2,770 for agri."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Domestic-focused standard crane manufacturing",
-    "to": "Diversified product mix including defense manufacturing, AI-assisted intelligent equipment, and a strategic JV with Kato Works for heavy cranes",
-    "why": "To capture premium heavy crane segments, expand into defense and exports, and leverage new-age technologies."
+    "from": "Volume-led growth in cranes and construction equipment (FY24–FY25)",
+    "to": "Margin and mix-led profit growth with flat to lower FY26 revenue",
+    "why": "FY26 revenue fell about 1.4% while EBITDA and PAT still rose. The notes cite operating efficiencies and product mix."
+   },
+   {
+    "from": "Domestic pick-and-carry crane focus",
+    "to": "Wider push into premium heavy cranes, defense, exports and inorganic growth",
+    "why": "The company formed a Kato Works JV and is building Plant 9 for defense and special machines. It targets 6–7% export and 5–6% defense contribution in FY27."
+   },
+   {
+    "from": "Flat FY26 revenue",
+    "to": "Renewed double-digit growth in FY27",
+    "why": "Q1 income grew 19% and Q2 revenue grew 20.5%. Management guides to 18–20% growth on government capex and mechanization."
    }
   ],
-  "launched": [
+  "launches": [
    {
     "fy": "FY26",
     "item": "Intelligent equipment with AI-assisted tools",
-    "detail": "Enhanced performance, reliability, and safety"
+    "detail": "Aimed at better performance, reliability and safety. Promoted again in the Q1 FY27 presentation."
+   },
+   {
+    "fy": "FY26",
+    "item": "Kato Works 50:50 JV",
+    "detail": "Strategic JV to strengthen the premium heavy crane segment."
    },
    {
     "fy": "FY27",
-    "item": "New generation pick-and-carry segment equipment",
-    "detail": "Higher capacity, technologically advanced, and application-specific equipment"
+    "item": "New-generation pick-and-carry equipment",
+    "detail": "Also higher-capacity, application-specific equipment, per the Q2 FY27 call."
+   },
+   {
+    "fy": "FY27",
+    "item": "Plant 9",
+    "detail": "Defense and special-machines facility with turnover capacity close to ₹500 Cr. Capex of ₹40–50 Cr is planned this year."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Cranes, Construction Equipment and Material Handling segment",
-    "why": "Continues to be the primary revenue driver, contributing around 89% of total revenue with robust volume growth."
+    "item": "Cranes, Construction Equipment and Material Handling",
+    "why": "This is about 89% of Q2 FY27 revenue. Q1 FY27 segment revenue rose 22% and volumes rose 17.25%. Segment revenue rose from ₹2,674 Cr in FY24 to ₹3,090 Cr in FY25."
    },
    {
-    "item": "Agri Equipment division",
-    "why": "Shows steady growth with positive margin contributions (e.g., ₹4.34 Cr in Q1 FY27)."
+    "item": "Profitability and margins",
+    "why": "EBITDA margin was 16.5% in FY24 and 18.7% in FY26 on revenue-based figures. It was 20.4% in Q1 FY27 and a normalized 19.31% in Q2 FY27, up 143 bps."
+   },
+   {
+    "item": "Pick-and-carry (Hydra) cranes",
+    "why": "The company calls itself the world's largest pick-and-carry crane maker. Demand is supported by industrial areas and infrastructure."
    }
   ],
   "laggards": [
    {
-    "item": "Global / export segments relative to domestic",
-    "why": "Subject to volatility from international geopolitical tensions and shipping choke points."
+    "item": "Agri Equipment",
+    "why": "Revenue fell from ₹237 Cr in FY24 to ₹230 Cr in FY25, then recovered to ₹251 Cr in FY26. It is only about 6% of Q2 FY27 revenue, and Q1 FY27 margin was ₹4.34 Cr on ₹42.67 Cr of revenue."
+   },
+   {
+    "item": "FY26 core segment revenue",
+    "why": "Core segment revenue fell 4.7% to ₹2,946 Cr, so total revenue was down despite higher profit."
    }
   ],
   "concall": [
    {
-    "theme": "Make in India",
-    "said": "Driving indigenous manufacturing and defense participation.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Infrastructure Development",
-    "said": "Government-led capex in roads, railways, and urban infrastructure supports core demand.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Capacity Expansion",
-    "said": "Ongoing expansion including Plant 9 and land acquisitions to scale up revenue capacity to ₹5,500 Cr - ₹6,000 Cr.",
+    "theme": "FY27 revenue growth guidance",
+    "said": "Management expects 18–20% revenue growth, backed by government capex and mechanization. In Q1 it said it would give the full-year number around end-September.",
     "status": "new"
+   },
+   {
+    "theme": "Capacity expansion and capex",
+    "said": "Current capacity supports ₹5,500–6,000 Cr of revenue. Capex covers land payments, Plant 9 and possibly about ₹400 Cr for tower crane capacity.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Export, defense and inorganic growth",
+    "said": "Targets are 6–7% exports and 5–6% defense, with inorganic opportunities being explored.",
+    "status": "new"
+   },
+   {
+    "theme": "Commodity and geopolitical volatility",
+    "said": "Price increases of 9–10% have been taken, with 11–12% possible. Management flagged Iran-war and West Asia risks.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Stage V emission norms and high interest rates",
+    "said": "These were cited as headwinds in the FY25 annual report. They are not highlighted in the FY27 notes.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "FY27 Revenue Growth",
-    "target": "18% - 20%",
+    "item": "FY27 revenue growth",
+    "target": "18–20%",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 export contribution",
+    "target": "6–7% or more",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 defense contribution",
+    "target": "5–6%",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 capex",
+    "target": "₹200–250 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 segment mix",
+    "target": "Manufacturing and Logistics 40–45%, Infrastructure and Construction 40–45%, Real Estate 10–12%, Agri 6–7%",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹200 Cr to ₹250 Cr planned for FY27, including land takeover, Plant 9, robotics, automation, and routine maintenance.",
-   "balanceSheet": "Strong balance sheet supporting ongoing expansion and land registration payments.",
-   "dividends": "Not specified in detail beyond normal distribution practices.",
-   "mna": "Strategic 50:50 JV with Kato Works Co., Ltd."
+   "capex": "FY27 capex is guided at ₹200–250 Cr. That includes ₹130–140 Cr for land takeover, ₹40–50 Cr for Plant 9, and ₹50–60 Cr for upgrades, robotics and automation. The Q2 call also mentioned about ₹400 Cr for added tower crane capacity.",
+   "balanceSheet": "The notes give no debt or cash figures. FY26 PAT of ₹415 Cr and standalone EBITDA of ₹622 Cr point to strong internal accruals.",
+   "dividends": "Not stated in the notes.",
+   "mna": "The 50:50 Kato Works JV was formed in FY26. Management also cites inorganic opportunities as a growth driver."
   },
   "watch": [
    {
-    "metric": "Capacity utilization of Plant 9 and new infrastructure",
-    "why": "Critical for meeting the ₹5,500 Cr to ₹6,000 Cr revenue capacity target."
+    "metric": "Quarterly revenue growth against 18–20% guidance",
+    "why": "Q1 grew 19% and Q2 grew 20.5%. The guidance needs this pace to hold in H2."
    },
    {
-    "metric": "EBITDA margins",
-    "why": "To monitor the effectiveness of price increases against commodity volatility."
+    "metric": "EBITDA margin",
+    "why": "It was 20.4% in Q1 and a normalized 19.31% in Q2. Commodity inflation could squeeze it despite price rises."
+   },
+   {
+    "metric": "Export and defense share of revenue",
+    "why": "These are new growth legs with targets of 6–7% and 5–6%."
+   },
+   {
+    "metric": "Plant 9 and tower crane capex execution",
+    "why": "Capacity of ₹5,500–6,000 Cr is needed to support growth."
+   },
+   {
+    "metric": "Agri segment growth and margin",
+    "why": "It is a small, low-margin segment with a mixed record."
    }
   ],
   "risks": [
    {
-    "risk": "Commodity price volatility and inflation",
+    "risk": "Commodity and steel price volatility and inflation squeezing margins",
     "sev": "high"
    },
    {
-    "risk": "Geopolitical tensions and global shipping choke points",
+    "risk": "Geopolitical escalation in West Asia and supply chain disruption",
     "sev": "med"
    },
    {
-    "risk": "Customer and dealer credit risk",
+    "risk": "Cyclical dependence on government infrastructure capex and construction demand",
+    "sev": "med"
+   },
+   {
+    "risk": "Competition from Chinese and global manufacturers and from agile domestic companies",
+    "sev": "med"
+   },
+   {
+    "risk": "Regulatory changes such as emission norms, and credit risk from customers and dealers",
+    "sev": "med"
+   },
+   {
+    "risk": "Execution risk on land acquisition, Plant 9, new JV and large capex",
     "sev": "med"
    }
   ],
-  "bull": "ACE is the world's largest pick and carry crane manufacturer with dominant domestic market share, strong pricing power to offset commodity inflation, and structural tailwinds from government infrastructure spending, Make in India, and defense expansion, supported by strategic partnerships like Kato Works.",
-  "bear": "Vulnerability to commodity price volatility (such as steel and crude oil), risks from global geopolitical escalations, and potential slowdowns in government or private sector capital expenditure could pressure margins and volume growth.",
-  "basis": "This company report was built by an AI model from 7 filings including annual reports, investor presentations, and earnings transcripts.",
-  "confidence": "high"
+  "bull": "Revenue growth is back near 20% after a flat FY26, with record Q1 and Q2 results. Margins are near 19–20%, and the company leads in pick-and-carry and tower cranes. The Kato JV, defense, exports and Plant 9 add new legs. Capacity supports ₹5,500–6,000 Cr of revenue, against a FY26 base of about ₹3,280 Cr.",
+  "bear": "FY26 revenue fell, so growth has been uneven. Earnings depend on government capex and on holding margins through commodity and geopolitical shocks. Heavy capex (₹200–250 Cr, plus a possible ₹400 Cr) and new ventures raise execution risk. Agri is weak. Competition from Chinese and global players could cap pricing.",
+  "basis": "Built by an AI model from 7 filings: Q2 FY27 and Q1 FY27 call transcripts, Q1 FY27 and Q4 FY26 presentations, and the FY24, FY25 and FY26 annual reports. Revenue, EBITDA and PAT are consolidated. FY24 and FY25 EBITDA margins are computed from the stated figures, and the FY25 annual report quotes a different standalone margin of 17.68%. The notes also show some inconsistencies, including an FY26 standalone EBITDA comparative labelled FY26 instead of FY25 and small differences between total income and revenue.",
+  "confidence": "medium"
  }
 }

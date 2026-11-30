@@ -1,10 +1,10 @@
 {
  "symbol": "KAYNES",
  "industry": "Capital Goods",
- "engine": "google:gemini-3.1-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1796011458607,
+ "savedAt": 1796011636055,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -53,107 +53,141 @@
  "a": {
   "symbol": "KAYNES",
   "name": "Kaynes Technology India Limited",
-  "sector": "Capital Goods · Electronics System Design and Manufacturing (ESDM)",
-  "oneLiner": "An end-to-end electronics manufacturing services provider offering product engineering, PCB assembly, and box-build solutions for diverse industrial verticals.",
+  "sector": "Capital Goods · Electronics System Design & Manufacturing (EMS)",
+  "oneLiner": "Kaynes is an Indian electronics system design and manufacturing company covering EMS, smart metering, OSAT and PCB for auto, industrial, railway and aerospace customers.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Consolidated Revenue",
+    "label": "Q2 FY27 Revenue",
     "value": "₹952.5 Cr",
-    "sub": "Q2 FY27"
+    "sub": "H1 FY27: ₹1,898.7 Cr"
    },
    {
-    "label": "EBITDA",
+    "label": "Q2 FY27 EBITDA",
     "value": "₹125.6 Cr",
-    "sub": "Q2 FY27"
+    "sub": "13.2% margin; H1 margin 14.1%"
    },
    {
-    "label": "EBITDA Margin",
-    "value": "13.2%",
-    "sub": "Q2 FY27"
+    "label": "Q2 FY27 PAT",
+    "value": "₹39.8 Cr",
+    "sub": "H1 FY27 PAT ₹85 Cr"
    },
    {
     "label": "Order Book",
     "value": "₹10,625.2 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Q2 FY27 per call; presentation shows ₹1,056 Cr (likely a typo); ₹8,904 Cr at Q1"
    },
    {
-    "label": "Profit After Tax",
-    "value": "₹39.8 Cr",
-    "sub": "Q2 FY27"
+    "label": "FY27 Planned Capex",
+    "value": "~₹850 Cr",
+    "sub": "₹300 Cr OSAT, ₹300 Cr PCB, ₹250 Cr EMS"
+   },
+   {
+    "label": "FY25 Revenue",
+    "value": "₹2,721.75 Cr",
+    "sub": "Up from ₹1,804.62 Cr in FY24"
    }
   ],
   "model": {
-   "summary": "Kaynes provides comprehensive electronics manufacturing services, transitioning from traditional EMS to high-value segments like aerospace and railways. The company is currently prioritizing balance sheet health over volume in its smart metering business while scaling its OSAT and PCB manufacturing capabilities. It leverages deep engineering expertise to serve global and domestic customers across industrial, automotive, and strategic sectors.",
-   "howMoney": "Revenue is generated through OEM turnkey box-builds, PCBA, ODM services, and product engineering across industrial, automotive, aerospace, and medical verticals.",
-   "customers": "Vishay, Honeywell, Otis, Eaton, Customer A, Customer B",
-   "moat": "Strong engineering-led design capabilities, diversified vertical presence, and significant investment in backward integration (OSAT and PCB manufacturing)."
+   "summary": "Kaynes provides end-to-end electronics system design and manufacturing: product engineering, IoT, turnkey PCBA and box-build, and ODM for OEMs. It is expanding backward into OSAT (semiconductor packaging) and PCB fabrication, with revenue expected from Q3 FY27. Smart metering (GridCrest) was deliberately curtailed in Q2 to protect the balance sheet. Growth is driven by core EMS, aerospace and railways.",
+   "howMoney": "Contract manufacturing and turnkey EMS revenue on an order book basis, with value-added engineering and box-build. OSAT and PCB are new revenue lines, guided at ₹450-500 Cr combined in FY27. Smart metering was sold to utilities, but collections were slow.",
+   "customers": "Industrial, automotive, railway, aerospace and defense, medical and IoT OEMs. Named customers are Honeywell, Otis, Eaton and Vishay. The annual reports refer only to Customer A and Customer B.",
+   "moat": "The moat rests on end-to-end integration from design to manufacturing, with backward integration into OSAT and PCB. It also rests on a sticky order book of about ₹10,625 Cr, a diversified multi-vertical base, and credibility with global customers in aerospace, railways and medical."
   },
   "segments": [
    {
-    "name": "EMS Business",
-    "offerings": "OEM turnkey box-build, PCBA, product engineering, and IoT solutions",
-    "sharePct": 92,
-    "trend": "up",
-    "note": "Core business segment showing consistent growth of over 34%."
+    "name": "Industrial (incl. EV)",
+    "offerings": "EMS, PCBA and box-build for industrial and EV customers",
+    "sharePct": 50,
+    "trend": "flat",
+    "note": "H1 FY27 mix 50% (55% in Q1)."
    },
    {
-    "name": "Smart Metering",
-    "offerings": "Smart grid metering solutions via GridCrest",
+    "name": "Automotive",
+    "offerings": "Automotive electronics EMS",
+    "sharePct": 28,
+    "trend": "up",
+    "note": "H1 FY27 mix 28%. Strong demand cited."
+   },
+   {
+    "name": "IoT / IT, Consumer & Others",
+    "offerings": "IoT, IT and consumer electronics manufacturing",
+    "sharePct": 10,
+    "trend": "flat",
+    "note": "H1 FY27 mix 10%."
+   },
+   {
+    "name": "Railways",
+    "offerings": "Railway electronics systems",
+    "sharePct": 8,
+    "trend": "up",
+    "note": "Grew more than 50%."
+   },
+   {
+    "name": "Aerospace, Outer-space & Strategic Electronics",
+    "offerings": "Aerospace and defense electronics",
+    "sharePct": 3,
+    "trend": "up",
+    "note": "Grew more than 70%."
+   },
+   {
+    "name": "Medical",
+    "offerings": "Medical equipment electronics",
+    "sharePct": 2,
+    "trend": "flat",
+    "note": "H1 FY27 mix 2%."
+   },
+   {
+    "name": "Smart Metering (GridCrest)",
+    "offerings": "Smart meters",
     "sharePct": null,
     "trend": "down",
-    "note": "Management intentionally moderated revenue to prioritize balance sheet and cash flow."
+    "note": "Q2 revenue fell about 80% as production and supplies were paused to prioritize cash collections. It is reported within the overall mix rather than as a separate share."
    },
    {
-    "name": "Aerospace & Railways",
-    "offerings": "Strategic electronics and specialized assemblies",
+    "name": "OSAT and PCB (new)",
+    "offerings": "Semiconductor packaging (OSAT) and PCB fabrication",
     "sharePct": null,
     "trend": "up",
-    "note": "High-growth segments with aerospace growing >70% and railways >50%."
+    "note": "Revenue starts Q3 FY27; guided at ₹450-500 Cr combined for FY27."
    }
   ],
   "valueChain": [
    {
-    "stage": "Design & Engineering",
-    "what": "Product design and R&D",
-    "role": "in-house",
-    "players": "Kaynes R&D centers"
-   },
-   {
-    "stage": "Component Sourcing",
-    "what": "Procurement of semiconductors and passive components",
+    "stage": "Semiconductors and components",
+    "what": "Chips, passives and connectors supplied to EMS makers",
     "role": "partner",
     "players": "Infineon, TI, Murata, Samsung EM, YAGEO, TE, Molex, Amphenol"
    },
    {
-    "stage": "PCB Fabrication",
-    "what": "Bare board manufacturing",
+    "stage": "PCB laminates and fabrication",
+    "what": "Bare boards from copper-clad laminates (CCL)",
     "role": "in-house",
-    "players": "Kaynes PCB division"
+    "players": "Kaynes PCB unit (new); CCL input costs are rising"
    },
    {
-    "stage": "PCBA Assembly",
-    "what": "Surface mount and through-hole assembly",
+    "stage": "Semiconductor packaging (OSAT)",
+    "what": "Assembly and test of chips",
     "role": "in-house",
-    "players": "Kaynes manufacturing plants"
+    "players": "Kaynes Semicon"
    },
    {
-    "stage": "OSAT",
-    "what": "Outsourced Semiconductor Assembly and Test",
+    "stage": "Product engineering and design",
+    "what": "Design, IoT, ODM and VAVE",
     "role": "in-house",
-    "players": "Kaynes OSAT division"
+    "players": "Kaynes design facilities in Bangalore and Mysore"
    },
    {
-    "stage": "Box Build",
-    "what": "Final product assembly and testing",
+    "stage": "PCBA and box-build manufacturing",
+    "what": "Turnkey assembly and system integration",
     "role": "in-house",
-    "players": "Kaynes manufacturing plants"
+    "players": "Plants in Mysore, Manesar, Chennai, Parwanoo and the USA"
    },
    {
-    "stage": "End Customer",
-    "what": "Delivery to OEMs",
-    "role": "not present",
-    "players": "Industrial, Automotive, Aerospace, Medical OEMs"
+    "stage": "Distribution and end customer",
+    "what": "Delivery to OEMs and utilities",
+    "role": "in-house",
+    "players": "Honeywell, Otis, Eaton, Vishay"
    }
   ],
   "ecosystem": {
@@ -168,47 +202,47 @@
     "Amphenol"
    ],
    "customers": [
-    "Vishay",
     "Honeywell",
     "Otis",
-    "Eaton"
+    "Eaton",
+    "Vishay"
    ],
-   "competitors": [
-    {
-     "name": "General EMS Industry",
-     "note": "Highly fragmented market with various domestic and international players."
-    }
-   ],
+   "competitors": [],
    "partners": [],
-   "regulators": [
-    "SEBI",
-    "Ministry of Electronics and IT (MeitY)"
-   ]
+   "regulators": []
   },
   "tags": [
    {
-    "t": "Balance sheet focus",
+    "t": "Record order book",
     "kind": "pos"
    },
    {
-    "t": "High growth verticals",
+    "t": "Aerospace and railways growth",
     "kind": "pos"
    },
    {
-    "t": "Supply chain risk",
-    "kind": "neg"
-   },
-   {
-    "t": "Working capital pressure",
-    "kind": "neg"
-   },
-   {
-    "t": "Export growth focus",
+    "t": "OSAT and PCB expansion",
     "kind": "pos"
    },
    {
-    "t": "Geopolitical uncertainty",
+    "t": "Mission 30 exports",
+    "kind": "pos"
+   },
+   {
+    "t": "Smart meter pause",
     "kind": "neg"
+   },
+   {
+    "t": "High working capital",
+    "kind": "neg"
+   },
+   {
+    "t": "Commodity and rupee risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Component supply tightness",
+    "kind": "neu"
    }
   ]
  },
@@ -222,8 +256,9 @@
     "pat": 183.3,
     "ebitdaMargin": null,
     "highlights": [
-     "Strong growth in ESDM sector",
-     "Focus on Industry 4.0 and PLI schemes"
+     "Consolidated revenue ₹1,804.62 Cr; standalone ₹1,273.94 Cr",
+     "Consolidated PAT ₹183.29 Cr; standalone PAT ₹126.10 Cr",
+     "Annual report notes mention interest rate and currency risk management; few operating details extracted"
     ]
    },
    {
@@ -233,8 +268,9 @@
     "pat": 293.4,
     "ebitdaMargin": null,
     "highlights": [
-     "Consolidated revenue growth",
-     "Increased market share in Automotive and Industrial segments"
+     "Consolidated revenue up about 51% to ₹2,721.75 Cr; standalone ₹1,915.44 Cr",
+     "Consolidated PAT up about 60% to ₹293.43 Cr; standalone PAT ₹209.91 Cr",
+     "Demand supported by Industry 4.0 and PLI support for power electronics, smart metering and process automation"
     ]
    },
    {
@@ -244,106 +280,201 @@
     "pat": 363.9,
     "ebitdaMargin": null,
     "highlights": [
-     "Continued PAT growth",
-     "Significant capex in OSAT and PCB manufacturing"
+     "PAT rose 24% to ₹363.9 Cr from ₹293.4 Cr",
+     "Capex of ₹473 Cr in OSAT and ₹324 Cr in PCB",
+     "Annual report flags supply chain disruption, import dependence and single-sourcing as risks"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Volume-driven growth",
-    "to": "Balance sheet prioritization",
-    "why": "Management intentionally moderated smart meter revenue to improve cash flow and working capital"
+    "from": "Pure EMS and smart metering growth",
+    "to": "Adding OSAT and PCB manufacturing alongside EMS",
+    "why": "FY26 capex went to OSAT (₹473 Cr) and PCB (₹324 Cr), with FY27 plans of ₹300 Cr each and revenue expected from Q3 FY27."
+   },
+   {
+    "from": "Volume growth in smart metering (GridCrest)",
+    "to": "Balance sheet priority, with metering deliberately cut",
+    "why": "Collections were weak (₹88 Cr against ₹240 Cr of sales in Q1 FY27), so management paused production and supplies. Smart meter revenue fell about 80% in Q2 FY27."
+   },
+   {
+    "from": "Margins of 15.6% in Q1 FY27",
+    "to": "13.2% in Q2 FY27",
+    "why": "Commodity and component cost pressure, rupee depreciation and a changed mix. Management expects normalisation through cost improvement and VAVE."
+   },
+   {
+    "from": "Industrial and automotive-heavy mix",
+    "to": "Higher share of aerospace and railways",
+    "why": "Aerospace grew over 70% and railways over 50%, though they were only about 3% and 8% of H1 FY27 revenue."
    }
   ],
   "launched": [
    {
     "fy": "FY27",
-    "item": "OSAT and PCB manufacturing",
-    "detail": "New capacity expansion with significant capex investment"
+    "item": "OSAT and PCB revenue ramp",
+    "detail": "Revenue of ₹450–500 Cr combined is guided for FY27, starting in Q3."
+   },
+   {
+    "fy": "FY27",
+    "item": "Mission 30 export target",
+    "detail": "Exports to be 25%+ of revenue by 2030."
+   },
+   {
+    "fy": "FY26",
+    "item": "August Electronics acquisition integration",
+    "detail": "Overseas entity, which adds a US unit. Integration is under way and overseas entities had revenue of ₹102 Cr in Q1 FY27."
    }
   ],
   "exited": [
    {
     "fy": "FY27",
-    "item": "Smart Metering production",
-    "detail": "Temporary pause in production and supplies due to low collections"
+    "item": "Smart metering (GridCrest) supplies, temporary pause",
+    "detail": "Production and supplies were stopped temporarily to protect cash flow. H1 FY27 smart meter revenue was cut sharply."
    }
   ],
   "winners": [
    {
-    "item": "Aerospace",
-    "why": "Grew by more than 70% in Q2 FY27"
+    "item": "Core EMS",
+    "why": "Grew over 34% and is more than 92% of the revenue mix. Q1 FY27 revenue was up 40% year on year."
    },
    {
-    "item": "Railways",
-    "why": "Grew by more than 50% in Q2 FY27"
+    "item": "Aerospace and railways",
+    "why": "Grew over 70% and over 50% respectively."
+   },
+   {
+    "item": "Order book",
+    "why": "₹10,625 Cr per the call, up from ₹7,401 Cr a year earlier."
    }
   ],
   "laggards": [
    {
-    "item": "Smart Metering",
-    "why": "Declined 80% in Q2 FY27 due to collection issues"
+    "item": "Smart metering (GridCrest)",
+    "why": "Low collections led to a pause. Sales fell 12% in Q1 and about 80% in Q2 FY27."
+   },
+   {
+    "item": "Working capital",
+    "why": "Rolling 12-month net working capital was about 163 days."
+   },
+   {
+    "item": "Profit conversion",
+    "why": "Q1 FY27 PAT of ₹56 Cr was below the ₹75 Cr in Q1 FY26 despite higher EBITDA."
+   },
+   {
+    "item": "Margins",
+    "why": "EBITDA margin fell from 15.6% in Q1 to 13.2% in Q2 FY27."
    }
   ],
   "concall": [
    {
-    "theme": "Balance sheet priority",
-    "said": "Management chose to sacrifice revenue volume in smart meters to protect the balance sheet",
+    "theme": "Working capital and cash collection",
+    "said": "Metering supplies paused to improve cash flow. Net working capital is about 163 days.",
     "status": "new"
    },
    {
-    "theme": "Export growth",
-    "said": "Mission 30 aims for 25% plus export revenue by 2030",
+    "theme": "OSAT and PCB expansion",
+    "said": "Capex of about ₹850 Cr in FY27 with revenue starting in Q3. PCB margins are under pressure from CCL costs.",
     "status": "recurring"
    },
    {
-    "theme": "Supply chain disruption",
-    "said": "Extended component lead times and commodity price volatility impacting operations",
+    "theme": "Supply chain, commodity and currency pressure",
+    "said": "West Asia conflict, rupee depreciation, high commodity prices and longer component lead times.",
     "status": "recurring"
+   },
+   {
+    "theme": "Export growth (Mission 30)",
+    "said": "Exports to reach 25%+ of revenue by 2030.",
+    "status": "new"
+   },
+   {
+    "theme": "Industry 4.0 and PLI tailwinds",
+    "said": "Raised in the FY25 annual report as demand drivers.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "FY27 Electronic Business Growth",
+    "item": "FY27 electronics business growth",
     "target": "More than 30%",
     "delivery": "pending"
    },
    {
-    "item": "OSAT and PCB Revenue",
-    "target": "₹450 Cr to ₹500 Cr",
+    "item": "FY27 OSAT and PCB revenue",
+    "target": "₹450–500 Cr combined, starting in Q3",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 capex",
+    "target": "About ₹850 Cr (OSAT ₹300 Cr, PCB ₹300 Cr, EMS ₹250 Cr)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Revenue growth",
+    "target": "2x market growth",
+    "delivery": "met"
+   },
+   {
+    "item": "Exports by 2030",
+    "target": "25%+ of revenue",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "Planned ₹850 Cr for FY27 (₹300 Cr OSAT, ₹300 Cr PCB, ₹250 Cr EMS)",
-   "balanceSheet": "Focus on reducing working capital days (163 days in Q1 FY27)",
-   "dividends": "",
-   "mna": "Integration of August Electronics"
+   "capex": "FY26 capex of ₹473 Cr for OSAT and ₹324 Cr for PCB. FY27 plan is about ₹850 Cr, with ₹180 Cr spent in Q1. Incremental capex was ₹22.1 Cr between Q1 and Q2 (Semicon, circuits and EMS).",
+   "balanceSheet": "Management is prioritising the balance sheet over metering volumes. Working capital is about 163 days and items in transit were about ₹250 Cr in Q1 FY27.",
+   "dividends": "Not stated in the notes.",
+   "mna": "The August Electronics acquisition is being integrated. No other deals are stated."
   },
   "watch": [
    {
-    "metric": "Net Working Capital Days",
-    "why": "High levels (163 days) indicate liquidity pressure"
+    "metric": "Net working capital days",
+    "why": "About 163 days. The balance sheet is the stated priority."
    },
    {
-    "metric": "Smart Meter Collections",
-    "why": "Determines if the segment will resume production"
+    "metric": "EBITDA margin",
+    "why": "It fell from 15.6% to 13.2%, and management expects normalisation."
+   },
+   {
+    "metric": "OSAT and PCB revenue from Q3 FY27",
+    "why": "Guided at ₹450–500 Cr for FY27 after heavy capex."
+   },
+   {
+    "metric": "Smart meter collections and restart",
+    "why": "The pause hit revenue and the timing of a restart is unclear."
+   },
+   {
+    "metric": "Order book",
+    "why": "₹10,625 Cr on the call, but the Q2 presentation shows ₹1,056 Cr, which looks like a typo."
    }
   ],
   "risks": [
    {
-    "risk": "Geopolitical conflicts (West Asia)",
+    "risk": "High working capital and collection risk in metering",
     "sev": "high"
    },
    {
-    "risk": "Commodity price volatility (Copper, Aluminium)",
+    "risk": "Execution and ramp-up of the new OSAT and PCB capacity, with PCB input cost pressure",
+    "sev": "high"
+   },
+   {
+    "risk": "Supply chain, single-sourcing and import dependence",
     "sev": "med"
+   },
+   {
+    "risk": "Rupee depreciation, commodity prices and West Asia conflict",
+    "sev": "med"
+   },
+   {
+    "risk": "Margin compression",
+    "sev": "med"
+   },
+   {
+    "risk": "Integration of the August Electronics acquisition",
+    "sev": "low"
    }
   ],
-  "bull": "Strong order book of ₹10,625 Cr and high-growth potential in Aerospace and Railways segments.",
-  "bear": "High working capital intensity and reliance on volatile global supply chains for critical components.",
-  "basis": "Built by an AI model from 7 filings.",
-  "confidence": "high"
+  "bull": "Core EMS is growing over 34% with a ₹10,625 Cr order book. Aerospace and railways are scaling, and OSAT and PCB add new growth from Q3 FY27. If metering is reset and working capital improves, margins and cash flow could recover.",
+  "bear": "Margins fell to 13.2% and working capital is about 163 days. Metering collections are poor and revenue from it has collapsed. PAT is flat to lower year on year (Q1 ₹56 Cr against ₹75 Cr), and the ₹850 Cr capex plan leaves little room for error if the OSAT and PCB ramp slips.",
+  "basis": "Built by an AI model from 7 filings (Q1 and Q2 FY27 transcripts and presentations, and the FY24, FY25 and FY26 annual reports). EBITDA is not available for FY24–FY26, and FY26 revenue is not given. The Q2 order book figure differs between the call and the presentation.",
+  "confidence": "medium"
  }
 }

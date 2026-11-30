@@ -3829,37 +3829,45 @@
   "symbol": "KAYNES",
   "industry": "Capital Goods",
   "name": "Kaynes Technology India Limited",
-  "oneLiner": "An end-to-end electronics manufacturing services provider offering product engineering, PCB assembly, and box-build solutions for diverse industrial verticals.",
+  "oneLiner": "Kaynes is an Indian electronics system design and manufacturing company covering EMS, smart metering, OSAT and PCB for auto, industrial, railway and aerospace customers.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Balance sheet focus",
+    "t": "Record order book",
     "kind": "pos"
    },
    {
-    "t": "High growth verticals",
+    "t": "Aerospace and railways growth",
     "kind": "pos"
    },
    {
-    "t": "Supply chain risk",
-    "kind": "neg"
-   },
-   {
-    "t": "Working capital pressure",
-    "kind": "neg"
-   },
-   {
-    "t": "Export growth focus",
+    "t": "OSAT and PCB expansion",
     "kind": "pos"
    },
    {
-    "t": "Geopolitical uncertainty",
+    "t": "Mission 30 exports",
+    "kind": "pos"
+   },
+   {
+    "t": "Smart meter pause",
     "kind": "neg"
+   },
+   {
+    "t": "High working capital",
+    "kind": "neg"
+   },
+   {
+    "t": "Commodity and rupee risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Component supply tightness",
+    "kind": "neu"
    }
   ],
-  "savedAt": 1796011458607,
-  "engine": "google:gemini-3.1-flash-lite",
+  "savedAt": 1796011636055,
+  "engine": "claude:sonnet",
   "file": "KAYNES"
  },
  {

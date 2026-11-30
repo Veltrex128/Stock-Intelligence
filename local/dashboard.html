@@ -16,7 +16,7 @@ h1{font-size:17px;margin:0;font-weight:650;letter-spacing:-.01em}
 h1 small{font-weight:500;color:var(--mute);margin-left:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#f2f4f7;color:var(--mute)}
 .chip i{width:7px;height:7px;border-radius:50%;background:currentColor}
-.chip.running{background:#e7f6ef;color:var(--ok)}.chip.paused{background:#fff4e5;color:var(--warn)}
+.chip.running{background:#e7f6ef;color:var(--ok)}.chip.paused,.chip.stopping{background:#fff4e5;color:var(--warn)}
 .sp{flex:1}
 button,.btn{font:inherit;font-weight:600;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 13px;border-radius:8px;cursor:pointer;text-decoration:none;white-space:nowrap}
 button:hover,.btn:hover{border-color:#c9ced6}
@@ -152,7 +152,10 @@ details summary{cursor:pointer;font-weight:650}
             <option value="codex">ChatGPT only</option>
           </select>
           <div class="row2">
+            <div><label>Read at the same time</label><select id="readers_parallel"><option value="1">1 company</option><option value="2">2 companies</option><option value="3">3 companies</option><option value="4">4 companies</option></select></div>
             <div><label>Download ahead (companies)</label><input id="ahead" type="number" min="1" max="50"></div>
+          </div>
+          <div class="row2">
             <div><label>Wait when a limit is hit (min)</label><input id="cooldownMin" type="number" min="1" max="300"></div>
           </div>
           <div class="row2">
@@ -194,7 +197,7 @@ function eng(e){return !e?'':e.startsWith('claude')?'Claude':e.startsWith('codex
 function render(){
   if(!S)return;
   const st=S.run.state;$('chip').className='chip '+st;$('chip').lastChild.textContent=st;
-  $('bStart').textContent=st==='paused'?'Resume':'Start';$('bStart').disabled=st==='running';$('bPause').disabled=st!=='running';$('bStop').disabled=st==='stopped';
+  $('bStart').textContent=st==='paused'?'Resume':'Start';$('bStart').disabled=st==='running'||st==='stopping';$('bPause').disabled=st!=='running';$('bStop').disabled=st==='stopped'||st==='stopping';
   $('err').style.display=S.run.error?'block':'none';$('err').textContent=S.run.error||'';
   $('done').textContent=S.done;$('total').textContent=S.total;$('failed').textContent=S.failed;
   $('rate').textContent=S.perHour??'–';$('eta').textContent=mins(S.etaMin);$('analysed').textContent=S.analysed;$('uni').textContent=S.universe;
@@ -207,10 +210,10 @@ function render(){
     el.querySelector('.what').textContent=(g.what||'')+(waiting?' · retry in '+Math.ceil((g.waitUntil-S.now)/60)+' min':'');
   }
   const set=S.settings;
-  $('readWho').textContent='Antigravity'+(set.agyModel?' · '+set.agyModel:'')+' · '+set.agyEffort+' thinking';
+  $('readWho').textContent='Antigravity'+(set.agyModel?' · '+set.agyModel:'')+' · '+set.agyEffort+' thinking'+((+set.readers_parallel||1)>1?' · '+set.readers_parallel+' at once':'');
   $('writeWho').textContent=set.writers.split(',').map(n=>NAMES[n]||n).join(', then ');
   $('eng').innerHTML=Object.entries(S.engines).map(([k,v])=>`<span class="${v.installed?'y':'n'}">${NAMES[k]}: ${v.installed?'installed':'missing'}</span>`).join('');
-  if(!loaded){for(const k of ['agyEffort','writers','ahead','cooldownMin','scope','autoPublishEvery'])$(k).value=set[k]??'';
+  if(!loaded){for(const k of ['agyEffort','writers','ahead','cooldownMin','scope','autoPublishEvery','readers_parallel'])$(k).value=set[k]??'';
     SEL=new Set((set.symbols||'').split(',').map(x=>x.trim()).filter(Boolean));drawPk();
     if(set.agyModel){if(![...$('agyModel').options].some(o=>o.value===set.agyModel))$('agyModel').add(new Option(set.agyModel,set.agyModel));$('agyModel').value=set.agyModel}
     loaded=true}
@@ -221,7 +224,7 @@ function render(){
 }
 async function poll(){try{S=await api('/api/state');render()}catch(e){$('err').style.display='block';$('err').textContent='The runner is not responding. Is "bash local/run.sh" still open in Terminal?'}setTimeout(poll,1500)}
 async function act(a){S=await api('/api/'+a,{});render()}
-async function saveSettings(){const b={};for(const k of ['agyModel','agyEffort','writers','scope'])b[k]=$(k).value;b.symbols=[...SEL].join(',');b.sector='';for(const k of ['ahead','cooldownMin','autoPublishEvery'])b[k]=+$(k).value||0;
+async function saveSettings(){const b={};for(const k of ['agyModel','agyEffort','writers','scope'])b[k]=$(k).value;b.symbols=[...SEL].join(',');b.sector='';for(const k of ['ahead','cooldownMin','autoPublishEvery','readers_parallel'])b[k]=+$(k).value||0;
   S=await api('/api/settings',b);$('setMsg').textContent='Saved. '+(S.run.state!=='stopped'?'They apply to the next run.':'');render()}
 async function loadModels(){$('setMsg').textContent='Asking agy for its models…';const r=await api('/api/models');const sel=$('agyModel'),cur=sel.value;
   sel.innerHTML='<option value="">agy default</option>'+r.models.map(m=>`<option>${esc(m)}</option>`).join('');sel.value=cur;
@@ -243,7 +246,7 @@ async function loadU(){U=await api('/api/universe');const secs=[...new Set(U.map
 $('pkList').addEventListener('change',e=>{const c=e.target.closest('input[data-s]');if(!c)return;c.checked?SEL.add(c.dataset.s):SEL.delete(c.dataset.s);$('pkCount').textContent=SEL.size+' selected';$('pkStart').textContent=SEL.size?`Start selected (${SEL.size})`:'Start all due'});
 $('pkQ').addEventListener('input',drawPk);$('pkSec').addEventListener('change',drawPk);
 function pkAll(on){pkRows().forEach(x=>on?SEL.add(x.s):SEL.delete(x.s));drawPk()}
-async function startSelected(){if(S&&S.run.state==='paused')return act('start');if(S&&S.run.state==='running'){alert('A run is already going. Stop it first to start a new selection.');return}
+async function startSelected(){if(S&&S.run.state==='paused')return act('start');if(S&&(S.run.state==='running'||S.run.state==='stopping')){alert(S.run.state==='stopping'?'Still stopping: finishing the current step. Try again in a moment.':'A run is already going. Stop it first to start a new selection.');return}
   await api('/api/settings',{symbols:[...SEL].join(','),sector:''});await act('start')}
 loadU();setInterval(()=>{if(S&&S.run.state==='running')loadU()},60000);
 poll();

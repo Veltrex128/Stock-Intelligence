@@ -30,7 +30,7 @@ PORT = int(os.environ.get("LENS_PORT", "8765"))
 os.environ["LENS_LOCAL"] = "1"
 
 DEFAULTS = {"agyModel": "", "agyEffort": "low", "writers": "claude,codex", "readers": "agy",
-            "ahead": 10, "autoPublishEvery": 0, "cooldownMin": 20, "scope": "due", "symbols": "", "sector": ""}
+            "ahead": 10, "readers_parallel": 2, "autoPublishEvery": 0, "cooldownMin": 20, "scope": "due", "symbols": "", "sector": ""}
 
 LOCK = threading.RLock()
 LOG = []          # last lines for the dashboard
@@ -68,8 +68,22 @@ def row(sym, **kw):
         r["t"] = time.time()
         return r
 
+SLOTS = {}  # reader thread -> (sym, what, waitUntil): several companies can be read at once
+
 def stage(name, sym="", what="idle", wait=0):
     with LOCK:
+        if name == "read" and threading.current_thread().name.startswith("reader"):
+            SLOTS[threading.current_thread().name] = (sym, what, wait)
+            busy = [v for v in SLOTS.values() if v[0]]
+            waits = [v[2] for v in SLOTS.values() if v[2]]
+            if busy:
+                sym = ", ".join(v[0] for v in busy)
+                what = busy[0][1] if len(busy) == 1 else f"{len(busy)} companies being read at once"
+                wait = 0
+            elif waits:
+                what, wait = "plan limit reached, waiting", min(waits)
+            else:
+                sym, what = "", sorted({v[1] for v in SLOTS.values()})[0] if SLOTS else what
         STAGE[name].update(sym=sym, what=what, since=time.time(), waitUntil=wait)
 
 # ----------------------------------------------------------------- shared state helpers
@@ -240,13 +254,13 @@ def reader(to_read, to_write):
             stage("read", "", "waiting for downloads")
             continue
         if sym is None:
+            to_read.put(None)  # let the other readers see the end too
             break
         tpath = os.path.join(WORK, "text", lens.sym_dir(sym) + ".json")
         job = load(tpath, {"docs": [], "ind": ""})
         row(sym, stage="reading")
         while True:
             if not waiting_pause("read", sym):
-                to_write.put(None)
                 return
             try:
                 if job["docs"]:
@@ -255,7 +269,6 @@ def reader(to_read, to_write):
             except lens.Unavailable as e:
                 job["docs"] = [d for d in job["docs"] if d["key"] not in STATE[sym]["seen"]]
                 if not cooldown("read", router, str(e)):
-                    to_write.put(None)
                     return
         shutil.rmtree(os.path.join(WORK, "pdfs", lens.sym_dir(sym)), ignore_errors=True)  # PDFs no longer needed
         try:
@@ -268,7 +281,7 @@ def reader(to_read, to_write):
         save_state()
         row(sym, stage="read", msg=f"{len(job['docs'])} document(s) read, PDFs deleted")
         to_write.put((sym, len(job["docs"])))
-    to_write.put(None)
+        stage("read", "", "waiting for downloads")
     stage("read", "", "finished" if not STOP.is_set() else "stopped")
 
 # ----------------------------------------------------------------- stage 3: write
@@ -339,10 +352,12 @@ def finish(sym):
 def start():
     global THREADS, STATE
     with LOCK:
-        if RUN["state"] in ("running", "paused"):
+        if RUN["state"] == "paused" and not STOP.is_set():
             GO.set()
             RUN["state"] = "running"
             return
+        if RUN["state"] == "running" or any(t.is_alive() for t in THREADS):
+            return  # still running or still stopping
         c = cfg()
         apply_env(c)
         STATE = load(os.path.join(DATA, "state.json"), {})
@@ -359,6 +374,8 @@ def start():
         GO.set()
     log(f"Run started: {len(todo)} companies")
     to_read = queue.Queue(maxsize=max(1, int(c.get("ahead") or 10)))
+    if int(c.get("readers_parallel") or 1) > 1:
+        log(f"Reading {int(c.get('readers_parallel'))} companies at a time")
     to_write = queue.Queue()
     leftovers = [f[:-5] for f in os.listdir(os.path.join(WORK, "text"))] if os.path.isdir(os.path.join(WORK, "text")) else []
     def dl():
@@ -373,18 +390,31 @@ def start():
             log(traceback.format_exc())
             to_read.put(None)
     def rd():
-        try:
-            reader(to_read, to_write)
-        except Exception as e:
-            RUN["error"] = f"read: {e}"
-            log(traceback.format_exc())
-            to_write.put(None)
+        n = max(1, min(4, int(c.get("readers_parallel") or 1)))
+        def one():
+            try:
+                reader(to_read, to_write)
+            except Exception as e:
+                RUN["error"] = f"read: {e}"
+                log(traceback.format_exc())
+        SLOTS.clear()
+        ts = [threading.Thread(target=one, name=f"reader-{k + 1}", daemon=True) for k in range(n)]
+        for t in ts:
+            t.start()
+        for t in ts:
+            t.join()
+        to_write.put(None)  # all readers done
     def wr():
         try:
             writer(to_write, len(todo))
         except Exception as e:
             RUN["error"] = f"write: {e}"
             log(traceback.format_exc())
+    def supervise(ts):
+        for t in ts:
+            t.start()
+        for t in ts:  # the run only counts as stopped once every worker has really finished
+            t.join()
         with LOCK:
             RUN["state"] = "stopped"
             st = load(os.path.join(DATA, "status.json"), {})
@@ -393,9 +423,9 @@ def start():
             dump(os.path.join(DATA, "status.json"), st)
         save_state()
         log("Run finished." if not STOP.is_set() else "Run stopped.")
-    THREADS = [threading.Thread(target=f, daemon=True) for f in (dl, rd, wr)]
-    for t in THREADS:
-        t.start()
+    ts = [threading.Thread(target=f, daemon=True) for f in (dl, rd, wr)]
+    THREADS = [threading.Thread(target=supervise, args=(ts,), daemon=True)]
+    THREADS[0].start()
 
 def pause():
     GO.clear()
@@ -405,6 +435,8 @@ def pause():
 def stop():
     STOP.set()
     GO.set()
+    if RUN["state"] != "stopped":
+        RUN["state"] = "stopping"
     log("Stopping after the current step...")
 
 def git(*a):

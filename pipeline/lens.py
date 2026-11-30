@@ -550,7 +550,8 @@ class CodexCLI(CLIEngine):
         self.basic = False
 
     def run(self, prompt):
-        outf = os.path.join(self.cwd, "codex_last.txt")
+        import threading
+        outf = os.path.join(self.cwd, f"codex_last_{threading.get_ident()}.txt")  # one per thread
         os.makedirs(self.cwd, exist_ok=True)
         if os.path.exists(outf):
             os.remove(outf)

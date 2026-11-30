@@ -1,10 +1,10 @@
 {
  "symbol": "POLYCAB",
  "industry": "Capital Goods",
- "engine": "google:gemini-3.8-flash",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795979500784,
+ "savedAt": 1796012120992,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,132 +59,145 @@
  "a": {
   "symbol": "POLYCAB",
   "name": "Polycab India Limited",
-  "sector": "Capital Goods · Cables & Electrical Equipment",
-  "oneLiner": "Manufacturer of wires, cables, fast-moving electrical goods, and provider of engineering, procurement, and construction services.",
+  "sector": "Capital Goods · Electricals (Wires & Cables, FMEG, EPC)",
+  "oneLiner": "Manufactures wires and cables, FMEG products including solar, fans and lights, and executes EPC projects across India and export markets.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Consolidated Revenue",
+    "label": "Q2 FY27 Revenue",
     "value": "₹9,899 Cr",
-    "sub": "+53% YoY in Q2 FY27"
+    "sub": "+53% YoY; H1 FY27 ₹18,109 Cr"
    },
    {
-    "label": "EBITDA",
+    "label": "Q2 FY27 EBITDA",
     "value": "₹1,423 Cr",
-    "sub": "14.4% margin, +39% YoY"
+    "sub": "+39% YoY; margin 14.4%"
    },
    {
-    "label": "PAT",
+    "label": "Q2 FY27 PAT",
     "value": "₹990 Cr",
-    "sub": "10.0% margin, +43% YoY"
+    "sub": "+43% YoY; record; margin 10.0%"
    },
    {
-    "label": "Net Cash",
+    "label": "FMEG Q2 Revenue",
+    "value": "₹993 Cr",
+    "sub": "+124% YoY; EBIT margin 10.1%"
+   },
+   {
+    "label": "Net cash",
     "value": "₹4,520 Cr",
-    "sub": "As of Sep 30, 2026"
+    "sub": "As of 30 Sep 2026 vs ₹2,940 Cr a year earlier"
    },
    {
     "label": "H1 FY27 Capex",
     "value": "₹610 Cr",
-    "sub": "Capacity & supply chain expansion"
+    "sub": "Q1 ₹320 Cr, Q2 ₹292 Cr"
    }
   ],
   "model": {
-   "summary": "Polycab India Limited manufactures and distributes a comprehensive portfolio of wires and cables, fast-moving electrical goods (FMEG), and provides engineering, procurement, and construction (EPC) infrastructure solutions. The company operates 26 manufacturing facilities across India and commands a leading 26%-27% organized market share in domestic wires and cables. Growth is underpinned by strategic initiatives under Project Spring, channel distribution expansion, and multi-fold scaling of solar products. Operational strength is sustained through commodity hedging, pricing discipline, and operational efficiencies.",
-   "howMoney": "Generates revenue predominantly from selling power and domestic wires and cables to retail, industrial, and institutional buyers, commercializing FMEG appliances and solar products, and executing power infrastructure EPC contracts.",
-   "customers": "Global and domestic retail consumers, commercial and residential real estate builders, power and renewable energy developers, data centres, industrial manufacturers, and public utility bodies.",
-   "moat": "Market leadership with 26%-27% organized wire and cable share, robust nationwide dealer and distributor footprint, 26 manufacturing facilities, strong brand recognition, and backward-integrated manufacturing scale."
+   "summary": "Polycab manufactures wires and cables, its core business (about 87% of FY26 revenue), and has built a growing FMEG business that includes solar products, fans and lights. It also executes EPC projects, including power infrastructure and underground cabling. It sells mainly through a channel of distributors and dealers, and also to institutional and export customers. Project Spring is its medium-term plan for margins and growth.",
+   "howMoney": "Sales of wires and cables, with realizations linked to copper and aluminium prices. FMEG product sales, led by solar. EPC contract revenue. W&C EBIT margin was 14.2% in Q2 FY27, FMEG 10.1% and EPC 7.2%.",
+   "customers": "Retail channel (distributors and dealers), industrial and institutional customers, real estate, power and infrastructure projects, and EPC clients (RDSS). International customers include buyers in the U.S., Europe and Latin America.",
+   "moat": "Leading share of the organised wires and cables market (26-27% in FY25), a wide distribution channel, scale across 26 manufacturing facilities, a strong brand, a net cash balance sheet, and hedging and pricing discipline."
   },
   "segments": [
    {
     "name": "Wires & Cables",
-    "offerings": "Power cables, domestic and industrial wires, and institutional cabling solutions",
-    "sharePct": 85,
+    "offerings": "Wires, cables and related products for retail, industrial and institutional customers; domestic and export",
+    "sharePct": 87,
     "trend": "up",
-    "note": "Q2 FY27 revenue grew 47% YoY (domestic up 50% YoY); EBIT margin stood at 14.2%."
+    "note": "Q2 FY27 revenue +47% YoY, domestic +50%, international +17%. H1 FY27 revenue ₹15,456 Cr. EBIT margin 14.2%. Share is the FY26 figure."
    },
    {
-    "name": "Fast-Moving Electrical Goods (FMEG)",
-    "offerings": "Solar products, fans, lights, lighting and luminaires",
-    "sharePct": 10,
+    "name": "FMEG",
+    "offerings": "Solar products, fans, lighting and luminaires, other fast moving electrical goods",
+    "sharePct": null,
     "trend": "up",
-    "note": "Surged 124% YoY in Q2 FY27 to record ₹993 Cr, driven by solar products; achieved 10.1% EBIT margin."
+    "note": "Q2 FY27 revenue ₹993 Cr, +124% YoY; H1 FY27 ₹1,754 Cr. Solar is the largest contributor. Seventh straight profitable quarter, EBIT margin 10.1%. About 5.5% of Q2 revenue by calculation."
    },
    {
     "name": "EPC",
-    "offerings": "Engineering, procurement, and construction contracts, power infrastructure, and underground cabling",
-    "sharePct": 5,
+    "offerings": "Engineering, procurement and construction of power infrastructure and underground cabling, including RDSS projects",
+    "sharePct": null,
     "trend": "up",
-    "note": "Q2 FY27 revenue increased 53% YoY to ₹617.1 Cr with an EBIT margin of 7.2%."
+    "note": "Q2 FY27 revenue ₹617.1 Cr, +53% YoY; EBIT margin 7.2%. Q2 EBITDA fell 39% on a base effect from a one-off gain in Q2 FY26. Q1 revenue fell 11%."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of essential conductors and inputs including copper, aluminum, and polymers.",
+    "stage": "Raw materials",
+    "what": "Copper, aluminium and polymer/insulation inputs, plus solar and electrical components",
     "role": "outsourced",
-    "players": "Global and domestic commodity producers and chemical suppliers"
+    "players": "Metal and commodity suppliers (not named in the notes)"
    },
    {
-    "stage": "Manufacturing & Fabrication",
-    "what": "Wire drawing, continuous vulcanization, insulation, and electrical goods assembly across 26 plants.",
+    "stage": "Manufacturing",
+    "what": "Wires, cables, fans, lights and solar products made in 26 facilities",
     "role": "in-house",
-    "players": "Polycab manufacturing facilities"
+    "players": "Polycab plants"
    },
    {
-    "stage": "Product Design & R&D",
-    "what": "Developing specialized cables, new FMEG stock-keeping units, and solar portfolio offerings.",
+    "stage": "Product and brand development",
+    "what": "New SKUs, premium mix, solar expansion and brand building",
     "role": "in-house",
-    "players": "Polycab internal engineering and product teams"
+    "players": "Polycab"
    },
    {
-    "stage": "Distribution & Wholesale",
-    "what": "Supplying authorized stockists, dealers, retail trade channels, and export partners.",
+    "stage": "Distribution",
+    "what": "Channel network of distributors and dealers, with institutional sales alongside",
+    "role": "in-house",
+    "players": "Polycab distributors and dealers"
+   },
+   {
+    "stage": "EPC and project execution",
+    "what": "Power infrastructure and underground cabling projects, including RDSS",
+    "role": "in-house",
+    "players": "Polycab EPC"
+   },
+   {
+    "stage": "Exports",
+    "what": "Sales to international markets",
+    "role": "in-house",
+    "players": "Customers in the U.S., Europe and Latin America"
+   },
+   {
+    "stage": "End customer",
+    "what": "Homes, real estate, industry, infrastructure, power utilities, renewables and data centres",
     "role": "partner",
-    "players": "Authorized distributors, retail stockists, and overseas channel partners"
-   },
-   {
-    "stage": "Contracting & Execution",
-    "what": "Execution of RDSS initiatives, power infrastructure installation, and underground cabling works.",
-    "role": "in-house",
-    "players": "Polycab EPC project division"
-   },
-   {
-    "stage": "End Consumption",
-    "what": "Deployment across residential buildings, factories, utilities, data centres, and renewable projects.",
-    "role": "not present",
-    "players": "Institutional clients, EPC project authorities, retail end-consumers"
+    "players": "Electricians, contractors, utilities, developers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Suppliers of copper, aluminum, and oil-based polymers"
+    "Copper and aluminium suppliers",
+    "Polymer and insulation material suppliers",
+    "Component suppliers for FMEG and solar products"
    ],
    "customers": [
-    "Retail homeowners and electricians",
-    "Industrial and commercial project developers",
-    "Renewable energy and data centre operators",
-    "Government utilities and infrastructure bodies",
-    "International institutional buyers across US, Europe, and Latin America"
+    "Distributors and dealers",
+    "Real estate developers",
+    "Industrial and institutional customers",
+    "Power utilities (RDSS)",
+    "Export customers in the U.S., Europe and Latin America"
    ],
    "competitors": [
     {
-     "name": "Organized and unorganized wire and cable manufacturers",
-     "note": "Peers competing in power and building cables amid domestic industry capex additions"
+     "name": "Organised wires and cables peers",
+     "note": "Competitors are not named in the notes. Peer capacity additions and competition are cited as risks."
     },
     {
-     "name": "FMEG and lighting manufacturers",
-     "note": "Competitors in fans, consumer luminaires, and electrical appliances facing pricing pressures"
+     "name": "FMEG and lighting players",
+     "note": "The lighting industry saw price erosion of over 15% in FY25."
     }
    ],
    "partners": [
-    "Authorized dealer and distributor channel network",
-    "RDSS scheme agencies and contractors"
+    "Distributors and channel partners",
+    "EPC sub-contractors (not named)"
    ],
    "regulators": [
-    "Central and state power distribution authorities",
-    "Statutory compliance and tax bodies",
-    "International trade and tariff authorities"
+    "Government of India power and infrastructure programmes (RDSS)",
+    "Statutory and regulatory compliance bodies",
+    "Trade policy authorities affecting exports"
    ]
   },
   "tags": [
@@ -193,28 +206,32 @@
     "kind": "pos"
    },
    {
-    "t": "Solar Segment Boom",
+    "t": "Solar-led FMEG",
     "kind": "pos"
    },
    {
-    "t": "EBITDA Margin Expansion",
+    "t": "Record PAT",
     "kind": "pos"
    },
    {
-    "t": "Strong Net Cash",
+    "t": "Net cash balance sheet",
     "kind": "pos"
    },
    {
-    "t": "Trade & Export Tariffs",
+    "t": "Government capex tailwind",
+    "kind": "pos"
+   },
+   {
+    "t": "Copper price exposure",
     "kind": "neg"
    },
    {
-    "t": "Commodity Price Volatility",
+    "t": "High base effect",
     "kind": "neg"
    },
    {
-    "t": "High Base Effect",
-    "kind": "neu"
+    "t": "Export and trade risk",
+    "kind": "neg"
    }
   ]
  },
@@ -228,9 +245,11 @@
     "pat": 1802.9,
     "ebitdaMargin": 13.8,
     "highlights": [
-     "Consolidated revenue from operations grew 27.9% YoY from ₹14,107.78 Cr in FY23, driven by strong domestic volume growth in Wires & Cables.",
-     "Wires & Cables revenue reached ₹15,900 Cr (88% of total sales) with EBIT margin at 13.7%.",
-     "Annual capex incurred was ₹858 Cr; net profit margin stood at 9.99%."
+     "Revenue rose to ₹18,039 Cr from ₹14,108 Cr in FY23. Wires & Cables grew 27% to about ₹15,900 Cr, or 88% of sales.",
+     "Wires & Cables EBIT margin improved to 13.7%, helped by pricing revisions and a better product mix.",
+     "Net profit margin improved to 9.99% from 9.09%.",
+     "FMEG revenue was ₹1,275 Cr against ₹1,240 Cr in FY23, so it was almost flat. Management guided to a 10% EBITDA margin 'over time'.",
+     "Capex was ₹858 Cr. EBITDA and PAT were ₹1,843 Cr and ₹1,283 Cr in FY23."
     ]
    },
    {
@@ -240,9 +259,11 @@
     "pat": 2002.0,
     "ebitdaMargin": null,
     "highlights": [
-     "Consolidated revenue grew 24.2% YoY driven by robust momentum in Wires & Cables and EPC; standalone PAT reached ₹2,001.96 Cr.",
-     "Organised Wires & Cables market share expanded to 26%-27%, with segment revenue reaching approximately ₹18,757 Cr.",
-     "EPC revenue jumped 143% YoY to ₹1,905.25 Cr on RDSS execution; order book stood at ~₹7,000 Cr; lighting faced price erosion over 15%."
+     "Revenue grew about 24% to ₹22,408 Cr. The consolidated EBITDA and PAT figures are not in the notes, so they are null. Standalone PAT was ₹2,002 Cr against ₹1,770 Cr in FY24.",
+     "Wires & Cables grew 18% to about ₹18,757 Cr, or 84% of sales. Organised-market share was 26-27%.",
+     "EPC grew 143% on RDSS order execution, with ₹1,905 Cr of construction contract revenue.",
+     "FMEG revenue was ₹1,653 Cr. Lighting prices fell more than 15%.",
+     "The consolidated order book was about ₹7,000 Cr. The FMEG margin target was reset to 8-10% by FY30."
     ]
    },
    {
@@ -252,138 +273,202 @@
     "pat": null,
     "ebitdaMargin": null,
     "highlights": [
-     "Consolidated revenue from operations expanded 28.9% YoY led by a 33% increase in Wires & Cables to ₹25,200 Cr (87% of total revenue).",
-     "Wires & Cables EBITDA margin maintained at 13.6% via hedging, strategic pricing, and operational efficiencies.",
-     "FMEG segment turned profitable with 25% YoY revenue growth, propelled by multifold expansion in solar products."
+     "Revenue grew 29% to ₹28,884 Cr. Consolidated EBITDA and PAT are not in the notes.",
+     "Wires & Cables grew 33% to about ₹25,200 Cr, or 87% of revenue, with a segment EBITDA margin of 13.6%.",
+     "FMEG grew 25% and turned profitable after restructuring, distributor expansion and new SKUs. Solar grew multi-fold.",
+     "H1 FY26 comparatives were revenue ₹12,383 Cr, EBITDA ₹1,878 Cr and PAT ₹1,293 Cr."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "FMEG generating low-growth revenue (₹1,274.85 Cr in FY24) with subdued profitability",
-    "to": "FMEG serving as a major growth engine (₹1,754 Cr in H1 FY27) with record EBIT margin of 10.1% in Q2 FY27",
-    "why": "Operational turnaround, distributor expansion, new SKU launches, and multifold volume scaling in solar products under Project Spring."
+    "from": "Wires & Cables made up 88% of sales (FY24), with FMEG nearly flat and EPC small",
+    "to": "EPC scaled up in FY25 and FMEG turned profitable in FY26. W&C was 87% of revenue in FY26 and FMEG revenue more than doubled in H1 FY27.",
+    "why": "RDSS execution drove EPC. Restructuring and the solar ramp-up drove FMEG."
    },
    {
-    "from": "Core reliance primarily on domestic traditional building wires and distribution cables",
-    "to": "Diversified exposure to large EPC infrastructure projects (RDSS), solar products, and emerging data centre opportunities (₹3.5 Cr per MW demand factor)",
-    "why": "Capitalizing on accelerated government infrastructure spending, power sector T&D investments, and private capex across renewables and tech."
+    "from": "FMEG growth rested on lighting and fans, with price erosion above 15% in FY25",
+    "to": "Solar products are the largest FMEG contributor, and FMEG EBIT margin reached 10.1% in Q2 FY27.",
+    "why": "Solar scaled multi-fold while lighting stayed deflationary."
+   },
+   {
+    "from": "FMEG target of a 10% EBITDA margin 'over time' (FY24)",
+    "to": "Target of 8-10% by FY30 under Project Spring, plus a Wires & Cables margin band of 11-13%.",
+    "why": "Project Spring set formal medium-term targets. Wires & Cables margins already run above the band."
+   },
+   {
+    "from": "Moderate growth: revenue +24% in FY25 and +29% in FY26",
+    "to": "Revenue +46% in H1 FY27 to ₹18,109 Cr and +53% in Q2 FY27",
+    "why": "Higher commodity-linked realisations, strong channel demand, government and private capex, and the solar ramp-up."
    }
   ],
   "launched": [
    {
     "fy": "FY26",
-    "item": "FMEG New SKUs",
-    "detail": "Rolled out new SKUs across FMEG product categories and expanded solar offerings."
+    "item": "New FMEG SKUs and solar products",
+    "detail": "Launched alongside distributor expansion and brand-building. Solar delivered multi-fold growth."
    },
    {
     "fy": "FY27",
-    "item": "Solar products portfolio expansion",
-    "detail": "Broadened solar product range within FMEG, leading to multifold revenue growth and segment profitability."
+    "item": "Solar products expansion",
+    "detail": "Solar more than doubled YoY in Q1 FY27 and led FMEG growth in Q2 FY27, when FMEG revenue was ₹993 Cr."
+   },
+   {
+    "fy": "FY25",
+    "item": "Project Spring",
+    "detail": "Strategic programme with medium-term margin targets for W&C (11-13%), FMEG (8-10% EBITDA by FY30) and EPC (high single digit). The notes do not give its launch year, so FY25 is an approximation."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Solar Products (FMEG)",
-    "why": "Outperformed across consecutive quarters, more than doubling YoY in Q1 and Q2 FY27 to become the primary driver of FMEG 124% YoY surge and record 10.1% EBIT margin."
+    "item": "Solar products (FMEG)",
+    "why": "Multi-fold growth made it the largest FMEG contributor. FMEG revenue rose 124% in Q2 FY27 and EBIT margin hit 10.1%."
    },
    {
-    "item": "Wires & Cables Segment",
-    "why": "Sustained market leadership with domestic revenue growing 50% YoY in Q2 FY27, backed by healthy channel execution, capacity expansion across 26 manufacturing facilities, and resilient EBIT margins of 13.3%-14.2%."
+    "item": "Domestic Wires & Cables",
+    "why": "Domestic revenue rose 50% in Q2 FY27. Wires outpaced cables and channel sales outpaced institutional sales. EBIT margin was 14.2%."
+   },
+   {
+    "item": "EPC (RDSS execution)",
+    "why": "Revenue grew 143% in FY25 and 53% in Q2 FY27, with EBIT margin of 7.2%."
    }
   ],
   "laggards": [
    {
-    "item": "Lighting and Luminaires",
-    "why": "Suffered severe pricing headwinds with price erosion exceeding 15% in FY25 due to technological deflation."
+    "item": "Lighting",
+    "why": "Price erosion above 15% in FY25 held back FMEG profitability until the restructuring."
    },
    {
-    "item": "EPC Quarterly Revenue Timing",
-    "why": "Revenues contracted 11% YoY in Q1 FY27 due to project execution cycle variations, though recovered to 53% growth in Q2 FY27."
+    "item": "International Wires & Cables",
+    "why": "Revenue fell 13% YoY in Q1 FY27 and recovered to +17% in Q2 FY27, so it is volatile and still below the 10%+ export goal."
+   },
+   {
+    "item": "EPC profit lumpiness",
+    "why": "Q2 FY27 EBITDA fell 39% on a base effect from a one-off gain in Q2 FY26. EPC revenue fell 11% in Q1 FY27 on execution timing."
    }
   ],
   "concall": [
    {
-    "theme": "Project Spring Execution",
-    "said": "Management maintained that Project Spring long-term targets remain on track, guiding for 11%-13% EBIT margins in W&C, 8%-10% EBITDA margins in FMEG by FY30, and exports exceeding 10% of total revenue.",
+    "theme": "Project Spring margin targets",
+    "said": "W&C margin 11-13% medium to long term, FMEG EBITDA 8-10% by FY30, EPC high single digit.",
     "status": "recurring"
    },
    {
-    "theme": "FMEG Profitability & Solar Scale",
-    "said": "Marked the 11th consecutive quarter of industry-leading FMEG growth and 7th consecutive profitable quarter, supported by solar products becoming the single largest contributor.",
+    "theme": "FMEG turnaround and solar",
+    "said": "FMEG has outgrown the industry for 11 consecutive quarters, has been profitable for 7 quarters, and EBIT margin crossed 10%.",
     "status": "recurring"
    },
    {
-    "theme": "International Trade Policy Risks ('Mr. Trump element')",
-    "said": "Management highlighted potential uncertainties in export momentum arising from international trade policy shifts and tariffs.",
+    "theme": "Export growth",
+    "said": "Target is exports above 10% of the top line by 2030, with a sizable order book from the US, Europe and Latin America.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Government and private capex, RDSS, data centres",
+    "said": "Government capex was ₹2.51 lakh Cr in April-May FY27. BSE 500 ex-BFSI capex commitments are ₹11.6 lakh Cr. RDSS order execution started at ₹3,250 Cr. Data centres need about ₹3.5 Cr of wire and cable per MW.",
     "status": "new"
+   },
+   {
+    "theme": "Trade policy and base effect",
+    "said": "Management flagged trade barriers and US trade policy risks to exports, and a high base in coming quarters.",
+    "status": "new"
+   },
+   {
+    "theme": "Lighting price erosion",
+    "said": "Price deflation in lighting was a major FY25 theme and is no longer highlighted.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "Wires & Cables EBIT/EBITDA Margin (Project Spring)",
-    "target": "11% to 13% medium- to long-term range",
+    "item": "W&C margin of 11-13% (FY24 EBITDA guide; Project Spring EBIT range)",
+    "target": "11-13% medium to long term",
     "delivery": "met"
    },
    {
-    "item": "FMEG EBITDA Margin (Project Spring)",
-    "target": "8% to 10% by FY30",
-    "delivery": "met"
-   },
-   {
-    "item": "FMEG Revenue Growth",
-    "target": "1.5x to 2x of industry growth",
-    "delivery": "met"
-   },
-   {
-    "item": "EPC Annual Operating Margin",
-    "target": "High single digit over mid-to-long term",
-    "delivery": "met"
-   },
-   {
-    "item": "Top line Export Contribution by 2030",
-    "target": "North of 10%",
+    "item": "FMEG EBITDA margin",
+    "target": "8-10% by FY30 (earlier: 10% over time)",
     "delivery": "pending"
+   },
+   {
+    "item": "FMEG revenue growth",
+    "target": "1.5x to 2x industry growth",
+    "delivery": "met"
+   },
+   {
+    "item": "EPC operating margin",
+    "target": "High single digit sustainably",
+    "delivery": "pending"
+   },
+   {
+    "item": "Exports as share of top line",
+    "target": "Above 10% by 2030",
+    "delivery": "pending"
+   },
+   {
+    "item": "FMEG profitability",
+    "target": "Gradual improvement (FY24)",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "Incurred ₹858 Cr in FY24, followed by ₹610 Cr in H1 FY27 (₹317 Cr in Q1 and ₹292 Cr in Q2) directed at capacity additions across 26 facilities and supply chain enhancement.",
-   "balanceSheet": "Robust net cash balance sheet, with net cash rising from ₹2,940 Cr as of September 30, 2025 to ₹4,520 Cr as of September 30, 2026.",
-   "dividends": "",
-   "mna": ""
+   "capex": "Capex was ₹858 Cr in FY24, ₹320 Cr in Q1 FY27 (the presentation says ₹317 Cr) and ₹292 Cr in Q2 FY27. H1 FY27 capex was ₹610 Cr, for capacity, supply chain and growth platforms. The company has 26 manufacturing facilities.",
+   "balanceSheet": "Net cash was ₹4,520 Cr on 30 Sep 2026, up from ₹2,940 Cr a year earlier.",
+   "dividends": "Not stated in the notes.",
+   "mna": "No acquisitions are mentioned in the notes."
   },
   "watch": [
    {
-    "metric": "FMEG EBIT margin sustainability",
-    "why": "To evaluate whether double-digit EBIT margins (10.1% in Q2 FY27) can persist beyond seasonal peaks in solar products."
+    "metric": "Wires & Cables volume growth and EBIT margin",
+    "why": "Domestic volume growth was only low to mid single digit in Q1 FY27, so most growth is price-led. A fall in copper and aluminium prices could reverse it."
    },
    {
-    "metric": "International business revenue and export tariffs",
-    "why": "To monitor export traction towards the >10% FY30 target amidst flagged trade policy risks ('Mr. Trump element')."
+    "metric": "FMEG revenue and EBIT margin",
+    "why": "Solar drives the growth and margin gains, so watch whether the 10%+ margin holds as the base rises."
    },
    {
-    "metric": "Commodity volatility (Copper, Aluminum)",
-    "why": "Key input prices drive inventory gains/losses, product pricing adjustments, and realization trends."
+    "metric": "EPC margin and order book",
+    "why": "Quarterly margin swung from 11% to 7.2% and execution is lumpy."
+   },
+   {
+    "metric": "International revenue share",
+    "why": "The company targets more than 10% of the top line from exports by 2030."
+   },
+   {
+    "metric": "Net cash and capex",
+    "why": "Net cash is ₹4,520 Cr, and capex is ramping up."
    }
   ],
   "risks": [
    {
-    "risk": "Volatility in copper, aluminum, and oil input costs affecting margins and pricing dynamics",
+    "risk": "Commodity (copper and aluminium) price swings and forex, which inflate revenue and affect margins",
     "sev": "high"
    },
    {
-    "risk": "Trade barriers, tariffs, and geopolitical tensions slowing international export expansion",
+    "risk": "High base effect and a slowdown from 53% growth",
+    "sev": "high"
+   },
+   {
+    "risk": "Competition and pricing pressure, including from peer capacity additions and lighting deflation",
     "sev": "med"
    },
    {
-    "risk": "High base effect in subsequent quarters moderating reported growth rates",
+    "risk": "Trade barriers and geopolitical tensions affecting exports",
     "sev": "med"
+   },
+   {
+    "risk": "Delays in T&D capex and lumpy EPC execution",
+    "sev": "med"
+   },
+   {
+    "risk": "Timely capex execution, technology obsolescence, cyber, succession and compliance risks",
+    "sev": "low"
    }
   ],
-  "bull": "Robust domestic demand driven by government infrastructure outlays, private capex, and data center buildouts (₹3.5 Cr/MW cabling demand). The Wires & Cables business maintains 26%-27% organized market share and double-digit margins, while the FMEG turnaround is validated by 124% YoY growth and 10.1% EBIT margin led by solar. The company holds a strong balance sheet with ₹4,520 Cr in net cash to self-fund capex.",
-  "bear": "Export growth faces geopolitical headwinds and potential trade policy restrictions ('Mr. Trump element'). Significant raw material price volatility in copper and aluminum could squeeze margins if cost pass-through is delayed. Growth rates face a tough high base effect following the 53% YoY revenue surge in Q2 FY27.",
-  "basis": "Built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Revenue grew 53% YoY in Q2 FY27 with a 14.4% EBITDA margin, record PAT of ₹990 Cr and net cash of ₹4,520 Cr. Solar is scaling FMEG at a 10.1% EBIT margin. The company has about 26-27% of the organised W&C market and is exposed to infrastructure, data centre and renewables capex. W&C margins already beat the 11-13% target, and exports and EPC offer extra upside.",
+  "bear": "Much of the growth is commodity-price-led, with only low to mid single-digit domestic volume growth. Margins are above management's own long-term bands (W&C 11-13%) and could normalise. The FMEG margin depends on a solar boom. A tougher base, lumpy EPC, volatile exports and rising capex raise the risk of a growth and margin slowdown.",
+  "basis": "Built by an AI model from 8 filings: 3 Q2 FY27 documents (transcript, presentation, press release), 2 Q1 FY27 documents (transcript, presentation) and the FY24, FY25 and FY26 annual reports. FY25 and FY26 consolidated EBITDA and PAT are not in the notes and are shown as null. FY24 and FY23 figures come from the FY24 report, and Q1 FY27 capex differs slightly between sources.",
+  "confidence": "medium"
  }
 }

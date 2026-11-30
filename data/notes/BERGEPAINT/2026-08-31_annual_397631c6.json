@@ -1,0 +1,87 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_29940_BERGEPAINT_2025_2026_A_11187068_21072026184258.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_29940_BERGEPAINT_2025_2026_A_11187068_21072026184258.pdf",
+ "note": {
+  "summary": "Berger Paints is a leading Indian paint manufacturer that navigated a competitive market in FY26 by focusing on premium offerings, distribution expansion, and innovation. Despite volume growth of 7.7%, the company faced pricing pressures and a challenging operating environment, resulting in a slight decline in net profit.",
+  "business": "Berger Paints manufactures and sells a wide range of decorative and industrial paints, coatings, and construction chemicals.",
+  "plants": "The company operates 30+ paint manufacturing facilities with a total capacity of 1.4 million KL-MT.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,880 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹11,545 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹1,940 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "null",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,128 Cr",
+    "period": "FY26 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,183 Cr",
+    "period": "FY25 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "Recorded 7.7% volume growth and 3% value growth."
+   },
+   {
+    "name": "Industrial",
+    "comment": "Revenue grew 2.4%, contributing 18% of consolidated sales; includes protective, automotive, and general industrial coatings."
+   }
+  ],
+  "guidance": [],
+  "launches": [
+   "Kolor Plus (premium emulsion segment)"
+  ],
+  "exits": [],
+  "capex": "₹518 Cr",
+  "orderBook": "",
+  "demand": "Healthy OEM demand across two-wheelers, commercial vehicles, and the EV segment.",
+  "margins": "EBITDA margins held broadly in line with FY25.",
+  "customers": [
+   "OEMs (two-wheelers, commercial vehicles, EV manufacturers)"
+  ],
+  "competitors": [
+   "New well-capitalised entrants",
+   "Regional brands"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Ongoing conflict in West Asia",
+   "Input cost volatility",
+   "Intensified competition",
+   "Market volatility",
+   "Pricing pressures"
+  ],
+  "themes": [
+   "Sustainability",
+   "Innovation",
+   "Distribution expansion",
+   "Premiumization",
+   "Construction chemicals growth"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "v": 3,
+ "key": "seq:106850748",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06112026164518_transcripts.pdf",
+ "note": {
+  "summary": "Berger Paints reported a standalone revenue growth of 11.9% for Q2 FY27, though margins were pressured by raw material inflation and delayed price increases. The company remains optimistic about Q3 due to strong festive demand and ongoing cost-optimization initiatives to restore EBITDA margins to the 15-17% range.",
+  "business": "Manufacturer and seller of decorative and industrial paints, coatings, and related products.",
+  "plants": "Hindupur plant expansion completed.",
+  "numbers": [
+   {
+    "metric": "Standalone Revenue Growth",
+    "value": "11.9%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated Revenue Growth",
+    "value": "13.2%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Standalone EBITDA Margin",
+    "value": "10.8%",
+    "period": "Q2 FY27"
+   },
+   {
+    "metric": "Consolidated EBITDA-to-sales ratio",
+    "value": "14.4%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Decorative Business Value Growth",
+    "value": "10%",
+    "period": "Q2 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "10% value growth; impacted by rain in Eastern markets and shift of Diwali to Q3."
+   },
+   {
+    "name": "Industrial",
+    "comment": "Robust volume and value growth; automotive coatings grew 31%."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "EBITDA Margin",
+    "target": "15% to 17%"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Disciplined capacity investment following the completion of the Hindupur plant expansion.",
+  "orderBook": "",
+  "demand": "Strong festive demand in October; automotive segment showing buoyancy.",
+  "margins": "Compressed due to double-digit raw material inflation and delayed price increases.",
+  "customers": [],
+  "competitors": [
+   "Asian Paints"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Berger Becker",
+   "BNPA"
+  ],
+  "risks": [
+   "Raw material inflation",
+   "Crude oil price volatility",
+   "Competitive intensity from new entrants"
+  ],
+  "themes": [
+   "Margin recovery",
+   "Cost optimization",
+   "Festive demand",
+   "Market share expansion in specific regions"
+  ]
+ }
+}

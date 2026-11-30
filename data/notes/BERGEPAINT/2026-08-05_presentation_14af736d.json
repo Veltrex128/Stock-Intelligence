@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106726342",
+ "kind": "presentation",
+ "q": "Q1 FY27",
+ "filed": "2026-08-05",
+ "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_05082026152737_EarningscallQ1FY27Finalletter.pdf",
+ "note": {
+  "summary": "Berger Paints India reported a strong Q1 FY27 with standalone revenue growth of 12.7% and PAT growth of 25.5%, driven by robust performance in the decorative segment. The company successfully implemented calibrated price increases to mitigate raw material inflation while expanding its retail footprint to over 1,900 stores.",
+  "business": "Berger Paints India Limited is a leading paint and coatings company engaged in the manufacturing and distribution of decorative and industrial paints, construction chemicals, and wood coatings.",
+  "plants": "null",
+  "numbers": [
+   {
+    "metric": "Standalone Total Income from Operations",
+    "value": "₹3,226.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT",
+    "value": "₹368.7 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Total Income from Operations",
+    "value": "₹3,583.8 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT",
+    "value": "₹405.0 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated Cash Surplus",
+    "value": "₹1,424 Cr",
+    "period": "June FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "Outperformed with nearly mid-teen value growth and 20% operating profit growth."
+   },
+   {
+    "name": "Industrial",
+    "comment": "Includes Protective, GI, and Powder Coatings; growth was relatively lower due to delayed price pass-throughs."
+   },
+   {
+    "name": "Construction Chemicals",
+    "comment": "Strong growth reported, specifically for Home Shield and Roof Kool & Seal products."
+   },
+   {
+    "name": "Wood Coatings",
+    "comment": "Reported strong double-digit volume growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue Growth",
+    "target": "Double-digit growth expected for FY27"
+   },
+   {
+    "item": "Operating Margins",
+    "target": "Expected to remain within the guided range"
+   }
+  ],
+  "launches": [
+   "Kolor Plus interior emulsion"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Festive demand and rural sentiment supported by monsoon are expected to drive growth.",
+  "margins": "Consolidated PBDIT margin expanded by ~40 bps YoY.",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "BNPA JV",
+   "Berger Becker JV"
+  ],
+  "risks": [
+   "Raw material inflation",
+   "Crude oil price volatility",
+   "Currency fluctuations",
+   "Geopolitical developments"
+  ],
+  "themes": [
+   "Premiumization",
+   "Distribution expansion",
+   "Construction chemicals growth"
+  ]
+ }
+}

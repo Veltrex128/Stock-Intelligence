@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106728976",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-08-06",
+ "url": "https://nsearchives.nseindia.in/corporate/PAINTBERGE_06082026171052_TranscriptofEarningscall050826.pdf",
+ "note": {
+  "summary": "Berger Paints reported strong Q1 FY27 performance with 12.7% standalone value growth and 8.4% volume growth. The decorative business outperformed with 13.5% value growth, while consolidated PBDIT margins expanded by 40 basis points.",
+  "business": "Berger Paints is a consumer durables company primarily engaged in the manufacturing and sale of paints, coatings, and construction chemicals.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Standalone Value Growth",
+    "value": "12.7%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Volume Growth",
+    "value": "8.4%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Decorative Business Value Growth",
+    "value": "13.5%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PBDIT Margin Expansion",
+    "value": "40 bps",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Standalone PAT Growth",
+    "value": "26%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Consolidated PAT Growth",
+    "value": "29%",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Decorative",
+    "comment": "Outperformed with 13.5% value growth and nearly 20% operating profit growth."
+   },
+   {
+    "name": "Protective GI and Powder Coatings",
+    "comment": "Recorded relatively lower growth."
+   },
+   {
+    "name": "Automotive Coatings",
+    "comment": "Reported healthy double-digit value growth."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Operating Margins",
+    "target": "15% to 17%"
+   },
+   {
+    "item": "Q2 Volume Growth",
+    "target": "7.5% to 8%"
+   }
+  ],
+  "launches": [
+   "Color Plus interior emulsion"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Demand remains resilient with high single-digit volume growth despite price increases; decorative segment shows strong traction in premium products.",
+  "margins": "Consolidated PBDIT margin expanded by 40 bps; margins moderated slightly in some JVs due to input costs but are expected to remain within the 15-17% range.",
+  "customers": [],
+  "competitors": [
+   "Asian Paints"
+  ],
+  "suppliers": [],
+  "partners": [
+   "BNPA Joint Venture"
+  ],
+  "risks": [
+   "Higher input costs",
+   "Inflationary pressures impacting volume growth"
+  ],
+  "themes": [
+   "Premiumization",
+   "Margin expansion",
+   "Construction chemicals growth"
+  ]
+ }
+}

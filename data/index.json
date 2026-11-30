@@ -678,37 +678,45 @@
   "symbol": "ADANIENSOL",
   "industry": "Power",
   "name": "Adani Energy Solutions Limited",
-  "oneLiner": "A leading utility platform engaged in power transmission, distribution, smart metering, and integrated energy solutions across India.",
+  "oneLiner": "India's largest private utility platform: power transmission, Mumbai and Mundra distribution, smart metering and C&I energy solutions.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Capex Delivery",
+    "t": "Record EBITDA",
     "kind": "pos"
    },
    {
-    "t": "Asset Expansion",
+    "t": "Transmission order book",
     "kind": "pos"
    },
    {
-    "t": "C&I Scaling",
+    "t": "Smart metering scale",
     "kind": "pos"
    },
    {
-    "t": "Smart Metering",
+    "t": "Data centre demand",
     "kind": "pos"
    },
    {
-    "t": "Foreign Exchange Volatility",
+    "t": "C&I scaling",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Rising net debt",
     "kind": "neg"
    },
    {
-    "t": "Interest Rate Fluctuations",
+    "t": "FX and rate risk",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795981162925,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012795406,
+  "engine": "claude:sonnet",
   "file": "ADANIENSOL"
  },
  {

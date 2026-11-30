@@ -1,10 +1,10 @@
 {
  "symbol": "ADANIENSOL",
  "industry": "Power",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981162925,
+ "savedAt": 1796012795406,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,107 +59,126 @@
  "a": {
   "symbol": "ADANIENSOL",
   "name": "Adani Energy Solutions Limited",
-  "sector": "Power · Utilities",
-  "oneLiner": "A leading utility platform engaged in power transmission, distribution, smart metering, and integrated energy solutions across India.",
+  "sector": "Power · Power Transmission & Distribution",
+  "oneLiner": "India's largest private utility platform: power transmission, Mumbai and Mundra distribution, smart metering and C&I energy solutions.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Operational Revenue",
+    "label": "Q2 FY27 operational revenue",
     "value": "₹7,167 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Up 51% YoY; 1H FY27 ₹14,351 Cr"
    },
    {
-    "label": "EBITDA",
+    "label": "Q2 FY27 EBITDA",
     "value": "₹3,548 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Record; 1H FY27 ₹6,726 Cr"
    },
    {
-    "label": "PAT",
+    "label": "Q2 FY27 PAT",
     "value": "₹1,364 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Up 145% YoY; 1H FY27 ₹2,600 Cr"
    },
    {
-    "label": "Transmission Order Book",
+    "label": "Transmission under-construction order book",
     "value": "₹87,222 Cr",
-    "sub": "Q2 FY27"
+    "sub": "Up from ₹71,779 Cr in Q1 FY27"
    },
    {
-    "label": "H1 Capex Deployed",
+    "label": "1H FY27 capex",
     "value": "₹7,850 Cr",
-    "sub": "H1 FY27"
+    "sub": "Over ₹100,000 Cr locked-in capex over 4-5 years"
    },
    {
-    "label": "Net Debt",
+    "label": "Net debt",
     "value": "₹41,067 Cr",
-    "sub": "H1 FY27"
+    "sub": "Up from ₹39,268 Cr at Q1 FY27"
    }
   ],
   "model": {
-   "summary": "Adani Energy Solutions operates as an essential infrastructure utility platform scaling across power transmission lines, urban distribution networks in Mumbai and Mundra, a rapidly expanding smart metering footprint, and an integrated C&I energy solutions platform. Backed by locked-in capex exceeding ₹100,000 Cr, the company targets 1.3x to 1.4x asset base expansion over 4 to 5 years. Robust operational efficiencies yield industry-leading EBITDA margins, particularly within transmission and smart metering segments.",
-   "howMoney": "Generates revenue through long-term transmission tariffs, retail electricity distribution to consumers in Mumbai and Mundra, smart meter installation and operation fees, and integrated C&I energy solution sales.",
-   "customers": "MSEDCL, AEML retail consumers in Mumbai, Mundra utilities, data center customers, and commercial & industrial (C&I) clients.",
-   "moat": "Extensive asset footprint including 29,802 ckm of transmission lines with high system availability, significant multi-state presence, long-term PPAs minimizing merchant exposure, and large-scale smart metering order books."
+   "summary": "Adani Energy Solutions is a diversified utility platform. It builds and operates inter-state transmission lines (29,802 ckm, 4 HVDC lines) and runs distribution utilities in Mumbai (AEML) and Mundra. It also installs smart meters and runs a C&I and energy solutions platform that sells long-term PPA power, power management services and trading. Growth is driven by a large under-construction transmission pipeline and scaling of energy solutions.",
+   "howMoney": "Transmission earns regulated or locked-in tariffs at about 92% operating EBITDA margin. Distribution earns regulated returns on power sold to Mumbai and Mundra consumers. Smart metering earns operating revenue from commissioned meters at about 89% EBITDA margin. The energy solutions platform earns revenue from long-term PPA sales (₹3,688 Cr in Q2 FY27) plus margins on power trading, C&I sales and power management.",
+   "customers": "State utilities and discoms such as MSEDCL (2,500 MW PPA), about 3.29 million AEML distribution customers in Mumbai and Mundra, C&I clients, data centre customers and utilities.",
+   "moat": "Large under-construction transmission pipeline (₹87,222 Cr), 99.8% system availability, 92% transmission EBITDA margins, a scaled smart-meter base (~19% RDSS share) and low distribution loss (4.29%)."
   },
   "segments": [
    {
     "name": "Transmission",
-    "offerings": "Power transmission lines, sub-stations, and high voltage direct current (HVDC) lines.",
-    "sharePct": 21,
+    "offerings": "Inter-state and intra-state transmission lines, 4 HVDC lines, 29,802 ckm network; new projects Vizag Power Transmission and Satara Power Transmission",
+    "sharePct": null,
     "trend": "up",
-    "note": "Maintains high system availability of 99.8% with an order book of ₹87,222 Cr and recent additions like Vizag Pendurthi and Satara projects."
+    "note": "Q2 FY27 operational revenue ₹1,521 Cr; availability 99.8%; order book ₹87,222 Cr."
    },
    {
-    "name": "Distribution",
-    "offerings": "Retail power distribution and utility services in Mumbai and Mundra.",
-    "sharePct": 44,
+    "name": "Distribution (AEML Mumbai and Mundra)",
+    "offerings": "Electricity distribution to about 3.29 million customers in Mumbai and Mundra",
+    "sharePct": null,
     "trend": "flat",
-    "note": "Serves 3.29 million customer base with low distribution losses of 4.29%."
+    "note": "Q2 FY27 operational revenue ₹3,181 Cr; distribution loss improved to 4.29% from 5.16% in Q1."
    },
    {
     "name": "Smart Metering",
-    "offerings": "Smart meter installation, data systems, and advanced metering infrastructure.",
-    "sharePct": 4,
+    "offerings": "Smart meter installation and operation under RDSS; planned IntelliSmart acquisition (₹3,050 Cr)",
+    "sharePct": null,
     "trend": "up",
-    "note": "Cumulative 14.8 million meters installed with ~19% market share in RDSS and a combined portfolio via IntelliSmart."
+    "note": "Q2 FY27 operational revenue ₹267 Cr; 14.8 million meters installed; ~19% RDSS share."
    },
    {
-    "name": "Energy Solutions Platform",
-    "offerings": "C&I energy solutions, RE-RTC power supplies, and utility tie-ups.",
-    "sharePct": 31,
+    "name": "Energy Solutions Platform (C&I)",
+    "offerings": "Long-term PPA power sales, power management services, C&I merchant and trading, RE-RTC solutions for data centres",
+    "sharePct": null,
     "trend": "up",
-    "note": "Steadily scaling from incubation to significant revenue and EBITDA contributions."
+    "note": "Q2 FY27 operational revenue ₹2,197 Cr; 25,333 MUs supplied in 1H FY27; 4 GW renewables and 3.5 GW base tie-ups."
+   },
+   {
+    "name": "Cooling Solutions",
+    "offerings": "Cooling services (noted in the FY26 annual report)",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Mentioned only as an operational presence; no financials given."
    }
   ],
   "valueChain": [
    {
-    "stage": "Power Generation & Sourcing",
-    "what": "Procuring power generation and tie-ups including renewable energy and base capacity sources.",
+    "stage": "Power sourcing",
+    "what": "Tie-up of renewable and base-load supply for PPAs",
     "role": "partner",
-    "players": "Adani Power, Renewable suppliers"
+    "players": "Adani Power, renewable developers (4 GW renewables and 3.5 GW base tie-ups)"
    },
    {
-    "stage": "High-Voltage Power Transmission",
-    "what": "Bulk transmission of electricity across interstate and intrastate grids via lines and substations.",
+    "stage": "Project bidding and development",
+    "what": "Winning central and state transmission projects",
     "role": "in-house",
-    "players": "Adani Energy Solutions (Transmission)"
+    "players": "Vizag Power Transmission, Satara Power Transmission; annual bidding pool of ~₹1,00,000 Cr"
    },
    {
-    "stage": "Smart Metering Infrastructure",
-    "what": "Deployment and management of smart meters for consumption tracking and grid efficiency.",
+    "stage": "Transmission construction and operation",
+    "what": "Building and operating EHV and HVDC lines and substations",
     "role": "in-house",
-    "players": "Adani Energy Solutions, IntelliSmart"
+    "players": "29,802 ckm; 4 HVDC lines; sites such as Khavda, Mundra, Mahendragarh"
    },
    {
-    "stage": "Urban Power Distribution",
-    "what": "Last-mile distribution and retail supply of electricity to urban and industrial consumers.",
+    "stage": "Power trading and management",
+    "what": "Long-term PPA sales, power management, C&I trading",
     "role": "in-house",
-    "players": "Adani Electricity Mumbai Limited (AEML), Mundra Utility (MUL)"
+    "players": "MSEDCL (2,500 MW PPA), C&I clients, utilities"
    },
    {
-    "stage": "End Consumer Delivery",
-    "what": "Supplying power and cooling solutions to residential, commercial, industrial, and data center clients.",
+    "stage": "Distribution",
+    "what": "Last-mile electricity supply to consumers",
     "role": "in-house",
-    "players": "MSEDCL, Data Centers, C&I Clients, Retail Consumers"
+    "players": "AEML Mumbai, Mundra"
+   },
+   {
+    "stage": "Smart metering",
+    "what": "Meter supply, installation and data services",
+    "role": "in-house",
+    "players": "IntelliSmart (partner/acquisition), RDSS discoms"
+   },
+   {
+    "stage": "End customers",
+    "what": "Urban consumers, C&I users and data centres",
+    "role": "in-house",
+    "players": "Data centre customers, EdgeConneX, C&I clients"
    }
   ],
   "ecosystem": {
@@ -168,40 +187,49 @@
    ],
    "customers": [
     "MSEDCL",
-    "AEML customers",
-    "Data center customers",
-    "C&I clients"
+    "AEML customers in Mumbai and Mundra",
+    "C&I customers",
+    "Data centre customers",
+    "Utilities"
    ],
    "competitors": [],
    "partners": [
     "IntelliSmart",
-    "EdgeConnex"
+    "EdgeConneX"
    ],
    "regulators": []
   },
   "tags": [
    {
-    "t": "Capex Delivery",
+    "t": "Record EBITDA",
     "kind": "pos"
    },
    {
-    "t": "Asset Expansion",
+    "t": "Transmission order book",
     "kind": "pos"
    },
    {
-    "t": "C&I Scaling",
+    "t": "Smart metering scale",
     "kind": "pos"
    },
    {
-    "t": "Smart Metering",
+    "t": "Data centre demand",
     "kind": "pos"
    },
    {
-    "t": "Foreign Exchange Volatility",
+    "t": "C&I scaling",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Rising net debt",
     "kind": "neg"
    },
    {
-    "t": "Interest Rate Fluctuations",
+    "t": "FX and rate risk",
     "kind": "neg"
    }
   ]
@@ -216,9 +244,10 @@
     "pat": 1197.0,
     "ebitdaMargin": 34.3,
     "highlights": [
-     "Reported consolidated operational revenue of ₹14,217 Cr.",
-     "Operational EBITDA stood at ₹5,695 Cr with transmission maintaining an industry-leading margin of 91%.",
-     "Comparable consolidated PAT recorded at ₹1,197 Cr."
+     "Consolidated operational revenue ₹14,217 Cr and operational EBITDA ₹5,695 Cr; comparable PAT ₹1,197 Cr",
+     "Transmission EBITDA margin of 91%",
+     "Statutory consolidated revenue from operations ₹16,607 Cr; PAT ₹1,195.61 Cr",
+     "Business spans transmission, distribution and smart metering"
     ]
    },
    {
@@ -228,8 +257,9 @@
     "pat": 921.7,
     "ebitdaMargin": 27.6,
     "highlights": [
-     "Consolidated revenue from operations expanded significantly to ₹23,767.09 Cr.",
-     "PAT moderated to ₹921.69 Cr."
+     "Consolidated revenue from operations rose to ₹23,767 Cr from ₹16,607 Cr (statutory basis)",
+     "PAT fell to ₹921.69 Cr from ₹1,195.61 Cr",
+     "Consolidated operational EBITDA ₹6,571 Cr (per FY26 comparative)"
     ]
    },
    {
@@ -239,111 +269,179 @@
     "pat": 2392.8,
     "ebitdaMargin": 26.8,
     "highlights": [
-     "Revenue from operations grew to ₹27,588.03 Cr.",
-     "Annual EBITDA grew by 12.7% YoY to ₹8,726 Cr.",
-     "Transmission operating EBITDA margins reached 92%, driven by disciplined O&M practices.",
-     "PAT increased to ₹2,392.75 Cr."
+     "Revenue from operations ₹27,588 Cr; EBITDA ₹8,726 Cr, up 12.7% YoY (operational EBITDA ₹7,407 Cr vs ₹6,571 Cr)",
+     "PAT rose to ₹2,392.75 Cr from ₹921.69 Cr",
+     "Transmission operational EBITDA ₹4,767 Cr at ~92% margin; distribution operational EBITDA ₹2,108 Cr",
+     "Capex of ₹14,232 Cr"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Traditional pure-play power transmission and distribution model",
-    "to": "Diversified utility platform including smart metering and an integrated C&I energy solutions platform",
-    "why": "Capitalizing on India's energy transition, rising urban power demand, and massive smart metering rollouts under the RDSS scheme."
+    "from": "Transmission-and-distribution utility with smart metering as a new add-on",
+    "to": "Diversified utility platform including a scaling C&I/energy solutions platform (long-term PPAs, data centers)",
+    "why": "Energy solutions platform reached ₹2,197 Cr operational revenue in Q2 FY27 and is now a reported segment alongside transmission, distribution and smart metering."
+   },
+   {
+    "from": "Capex of ₹14,232 Cr in FY26",
+    "to": "H1 FY27 capex of ₹7,850 Cr, with FY28 capex guided at ₹18,000-19,000 Cr",
+    "why": "Transmission under-construction orderbook grew from ₹71,779 Cr (Q1 FY27) to ₹87,222 Cr (Q2 FY27)."
+   },
+   {
+    "from": "Organic smart metering",
+    "to": "Inorganic expansion via IntelliSmart acquisition",
+    "why": "Agreement to acquire IntelliSmart for ₹3,050 Cr; combined portfolio of 4.7 Cr meters."
    }
   ],
   "launched": [
    {
     "fy": "FY27",
-    "item": "Vizag Pendurthi / Vizag Power Transmission Limited",
-    "detail": "Added to the transmission network during Q2 FY27."
+    "item": "Vizag Power Transmission Limited",
+    "detail": "Transmission project secured in Q2 FY27 (Vizag Pendurthi)."
    },
    {
     "fy": "FY27",
     "item": "Satara Power Transmission Limited",
-    "detail": "Commissioned and added to the transmission asset base in Q2 FY27."
+    "detail": "Transmission project secured in Q2 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Energy Solutions Platform reporting",
+    "detail": "Newly included as a reported segment; supplied 25,333 MUs in 1H FY27 across C&I and utilities."
+   },
+   {
+    "fy": "FY27",
+    "item": "IntelliSmart acquisition agreement",
+    "detail": "₹3,050 Cr consideration; combined smart meter portfolio of 4.7 Cr."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Transmission Business",
-    "why": "Maintains industry-leading operating EBITDA margins around 92% with massive system availability of 99.8% and a robust ₹87,222 Cr under-construction order book."
+    "item": "Transmission",
+    "why": "Operating EBITDA margin about 92%; Q1 FY27 operating revenue ₹1,596 Cr, up 36% YoY; orderbook ₹87,222 Cr."
    },
    {
-    "item": "Smart Metering Platform",
-    "why": "Rapidly scaling installation base with cumulative installations reaching 14.8 million meters and a significant ~19% market share in RDSS."
+    "item": "Smart Metering",
+    "why": "Q1 FY27 operating revenue ₹347 Cr, up 136% YoY, with 89% EBITDA margin; 1.48 Cr meters installed cumulatively."
+   },
+   {
+    "item": "Energy Solutions Platform",
+    "why": "Q1 FY27 operating EBITDA ₹590 Cr; Q2 revenue ₹2,197 Cr; 4 GW supply tie-up."
    }
   ],
   "laggards": [
    {
-    "item": "Short-term Power Trading Margins",
-    "why": "Exposed to short-term market volatility compared to stable, long-term PPA contracts."
+    "item": "Distribution (AEML Mumbai/Mundra)",
+    "why": "Q1 FY27 operating revenue grew only 5% YoY to ₹3,520 Cr, with a lower margin (EBITDA ₹587 Cr); distribution loss was 5.16% in Q1 and 4.29% in Q2."
+   },
+   {
+    "item": "Short-term power trading",
+    "why": "Power trading margin only ₹52 Cr in Q2 FY27, and management is avoiding exposure to market volatility."
    }
   ],
   "concall": [
    {
-    "theme": "Capex Delivery",
-    "said": "Demonstrated record H1 FY27 capex deployment of ₹7,850 Cr with locked-in capex exceeding ₹100,000 Cr for the next 4 to 5 years.",
+    "theme": "Capex delivery and asset base expansion",
+    "said": "Record H1 capex of ₹7,850 Cr; locked-in capex above ₹1 lakh Cr to grow the asset base 1.3-1.4x over 4-5 years.",
     "status": "new"
    },
    {
-    "theme": "Smart Metering Expansion",
-    "said": "Scaling up rapidly with millions of commissioned meters and planned acquisitions like IntelliSmart.",
+    "theme": "Data center and urban demand",
+    "said": "Demand pipeline from data centers and urban centers such as Mumbai and Maharashtra; 7.5 GW+ opportunity.",
     "status": "recurring"
    },
    {
-    "theme": "Data Center & C&I Energy Solutions",
-    "said": "Strong secular tailwinds driven by AI data centers and RE-RTC (Renewable Energy - Round the Clock) solutions demand.",
-    "status": "new"
+    "theme": "C&I / energy solutions scaling",
+    "said": "Platform is moving from incubation to scale, with long-term PPAs (MSEDCL 2,500 MW) preferred over short-term merchant exposure.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Smart metering expansion",
+    "said": "Cumulative installations rose from 1.34 Cr to 1.48 Cr; about 19% RDSS market share.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Transmission bidding pipeline",
+    "said": "Annual bidding opportunity of about ₹1 lakh Cr, with a target of ₹20,000-25,000 Cr of annual additions.",
+    "status": "recurring"
    }
   ],
   "guidance": [
    {
-    "item": "Total transmission capex in H2",
-    "target": "₹8,000 Cr to ₹9,000 Cr",
+    "item": "Transmission capex in H2 FY27",
+    "target": "₹8,000-9,000 Cr",
     "delivery": "pending"
    },
    {
     "item": "FY28 capex",
-    "target": "₹18,000 Cr to ₹19,000 Cr",
+    "target": "₹18,000-19,000 Cr",
     "delivery": "pending"
+   },
+   {
+    "item": "Annual project additions based on market share",
+    "target": "₹20,000-25,000 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Capex of ₹7,850 Cr in H1 FY27, against ₹14,232 Cr in FY26",
+    "delivery": "n/a",
+    "target": "No explicit H1 target given; H1 capex was a record"
    }
   ],
   "capital": {
-   "capex": "H1 FY27 capex deployed at ₹7,850 Cr; locked-in capex of over ₹100,000 Cr for the next 4 to 5 years.",
-   "balanceSheet": "Total net debt stands at ₹41,067 Cr as of H1 FY27 against an asset base of ₹83,000 Cr.",
-   "dividends": "",
-   "mna": "Planned acquisition of IntelliSmart for a consideration of ₹3,050 Cr."
+   "capex": "₹7,850 Cr in H1 FY27 (₹4,353 Cr in Q2); FY26 capex ₹14,232 Cr; locked-in capex over ₹1,00,000 Cr over 4-5 years",
+   "balanceSheet": "Net debt ₹41,067 Cr at 1H FY27, up from ₹39,268 Cr at Q1 FY27; overall debt about ₹51,000 Cr",
+   "dividends": "Not stated in the notes",
+   "mna": "IntelliSmart acquisition for ₹3,050 Cr, which would bring the combined smart meter portfolio to 4.7 Cr meters"
   },
   "watch": [
    {
-    "metric": "Transmission Under-Construction Order Book",
-    "why": "Tracks execution velocity and future revenue visibility currently standing at ₹87,222 Cr."
+    "metric": "Net debt and net debt/EBITDA",
+    "why": "Net debt is rising with record capex of over ₹1 lakh Cr locked in."
    },
    {
-    "metric": "Smart Meter Installation Progress",
-    "why": "Measures execution pace against the 24.6 million meters order book."
+    "metric": "Transmission under-construction orderbook and commissioning",
+    "why": "The orderbook rose to ₹87,222 Cr, and timely execution drives revenue growth."
+   },
+   {
+    "metric": "Energy solutions platform EBITDA and PPA mix",
+    "why": "Platform margins are sensitive to trading and merchant exposure."
+   },
+   {
+    "metric": "Smart meter installations and IntelliSmart closure",
+    "why": "Execution on the 2.46 Cr meter orderbook and integration of the acquisition."
+   },
+   {
+    "metric": "Distribution loss (AEML)",
+    "why": "Loss fell from 5.16% to 4.29% and is a margin lever."
    }
   ],
   "risks": [
    {
-    "risk": "Foreign exchange volatility",
-    "sev": "med"
-   },
-   {
-    "risk": "Interest rate fluctuations impacting debt servicing and heavy capex funding",
+    "risk": "Leverage and funding of a very large capex programme",
     "sev": "high"
    },
    {
-    "risk": "Market volatility in short-term power trading",
+    "risk": "Interest rate and foreign exchange volatility",
+    "sev": "med"
+   },
+   {
+    "risk": "Short-term power market volatility and counterparty concentration (Adani Power as supplier, MSEDCL as offtaker)",
+    "sev": "med"
+   },
+   {
+    "risk": "Project execution and delays across a large under-construction pipeline",
+    "sev": "med"
+   },
+   {
+    "risk": "IntelliSmart integration and smart meter roll-out risk",
     "sev": "low"
    }
   ],
-  "bull": "AESL is positioned as a premier utility platform in India, capitalizing on multi-year structural tailwinds in power transmission, smart metering, and data center energy solutions, backed by a locked-in capex exceeding ₹100,000 Cr and world-class transmission EBITDA margins of 92%.",
-  "bear": "Heavy reliance on debt-funded capital expenditure (net debt at ~₹41,067 Cr) exposes the company to interest rate volatility, execution delays in large-scale transmission projects, and regulatory changes.",
-  "basis": "This report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "A ₹87,000 Cr transmission orderbook with about 92% margins, a ₹1 lakh Cr locked-in capex plan, and a scaling energy solutions platform and smart metering business support continued double-digit growth. H1 FY27 PAT of ₹2,600 Cr already exceeds FY26's ₹2,393 Cr.",
+  "bear": "Net debt is about ₹41,000 Cr and rising with record capex. Earnings growth depends on the lower-margin energy solutions and trading business and on execution of a large pipeline. FY25 PAT fell despite higher revenue, and distribution growth is slow.",
+  "basis": "Built by an AI model from 8 filings (annual reports for FY24-FY26 and Q1-Q2 FY27 transcripts, presentations and press release). The FY24 and FY25 EBITDA figures, and the bases for FY24-FY26 revenue, are not like-for-like because the notes mix operational and statutory definitions.",
+  "confidence": "medium"
  }
 }

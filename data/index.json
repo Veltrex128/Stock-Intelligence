@@ -93,41 +93,45 @@
   "symbol": "ACC",
   "industry": "Construction Materials",
   "name": "ACC Limited",
-  "oneLiner": "Manufactures and sells cement, ready-mix concrete, and related construction materials as part of the Adani portfolio.",
+  "oneLiner": "Adani Group cement maker that manufactures and sells blended and premium cement and ready-mix concrete across India's five regions.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Expansion and Capex",
+    "t": "Capacity expansion",
     "kind": "pos"
    },
    {
-    "t": "Trade and Premium Mix",
+    "t": "Premium mix",
     "kind": "pos"
    },
    {
-    "t": "Cost Reduction Journey",
+    "t": "Debt-free balance sheet",
     "kind": "pos"
    },
    {
-    "t": "Green Energy Transition",
+    "t": "Cost reduction",
     "kind": "pos"
    },
    {
-    "t": "Elevated Fuel Costs",
+    "t": "Green power shift",
+    "kind": "pos"
+   },
+   {
+    "t": "Merger restructuring",
+    "kind": "neu"
+   },
+   {
+    "t": "Margin pressure",
     "kind": "neg"
    },
    {
-    "t": "Logistics Cost Pressures",
+    "t": "Fuel and freight costs",
     "kind": "neg"
-   },
-   {
-    "t": "Balance Sheet Strength",
-    "kind": "pos"
    }
   ],
-  "savedAt": 1795979771610,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012260769,
+  "engine": "claude:sonnet",
   "file": "ACC"
  },
  {

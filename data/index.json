@@ -48,41 +48,45 @@
   "symbol": "ABB",
   "industry": "Capital Goods",
   "name": "ABB India Limited",
-  "oneLiner": "Provider of electrification, motion, and industrial automation solutions serving core industries, infrastructure, transport, and emerging markets.",
+  "oneLiner": "Capital goods and automation company supplying electrification, motion and process automation solutions to infrastructure, transport, data center and core industry customers.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Data Centers",
+    "t": "Data center boom",
     "kind": "pos"
    },
    {
-    "t": "Renewables & Sustainability",
+    "t": "Record order backlog",
     "kind": "pos"
    },
    {
-    "t": "Strong Order Backlog",
+    "t": "Net-cash balance sheet",
     "kind": "pos"
    },
    {
-    "t": "Material Cost Inflation",
-    "kind": "neg"
-   },
-   {
-    "t": "Forex & Rupee Volatility",
-    "kind": "neg"
-   },
-   {
-    "t": "Intensifying Competition",
+    "t": "Capacity expansion",
     "kind": "neu"
    },
    {
-    "t": "Capacity Expansion",
-    "kind": "pos"
+    "t": "Commodity cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Rupee depreciation",
+    "kind": "neg"
+   },
+   {
+    "t": "Margin pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Competitive pricing",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795979680458,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012203890,
+  "engine": "claude:sonnet",
   "file": "ABB"
  },
  {

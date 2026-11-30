@@ -1,0 +1,327 @@
+{
+ "symbol": "BDL",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.5-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1796002565141,
+ "quarter": "Q4 FY26",
+ "docsUsed": [
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_31196_BDL_2025_2026_A_13710986_03092026104342.pdf"
+  },
+  {
+   "kind": "presentation",
+   "q": "Q4 FY26",
+   "filed": "2026-06-10",
+   "url": "https://nsearchives.nseindia.in/corporate/BDL_10062026134802_IntimationIP10062026.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_28145_BDL_2024_2025_A_8992862_02092025155250.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_25647_BDL_2023_2024_04092024114916.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BDL",
+  "name": "Bharat Dynamics Limited",
+  "sector": "Capital Goods · Defence",
+  "oneLiner": "A multi-location weapon system integrator and manufacturer of guided missiles, anti-tank guided missiles, and underwater weapons for armed forces.",
+  "asOfQuarter": "Q4 FY26",
+  "kpis": [
+   {
+    "label": "Revenue from Operations",
+    "value": "₹2,442 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Total Order Book",
+    "value": "₹26,176 Cr",
+    "sub": "As on 31st March 2026"
+   },
+   {
+    "label": "Profit After Tax (PAT)",
+    "value": "₹420.3 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "Net Worth",
+    "value": "₹4,009.0 Cr",
+    "sub": "FY26"
+   },
+   {
+    "label": "New Orders Received",
+    "value": "₹5,909 Cr",
+    "sub": "FY 2025-26"
+   }
+  ],
+  "model": {
+   "summary": "Bharat Dynamics Limited operates as a premier weapon system integrator, designing, developing, and manufacturing advanced defence equipment primarily for the Indian Armed Forces and international customers. The company generates revenue through long-term defence contracts, missile system production, and maintenance services backed by a robust multi-location manufacturing setup. Supported by strong indigenous R&D and strategic partnerships with DRDO and DPSUs, BDL capitalizes on increasing domestic defence allocations and export demand.",
+   "howMoney": "Revenues are earned through the production and supply of guided missiles, anti-tank guided missiles (ATGMs), underwater weapons, countermeasure dispensing systems, and associated weapon system integration services.",
+   "customers": "Three Armed Forces of India and friendly foreign countries.",
+   "moat": "Strategic positioning as a specialized defence PSU with entrenched legacy missile programmes, multi-location secure manufacturing facilities, and deep technological integration with DRDO."
+  },
+  "segments": [
+   {
+    "name": "Missiles and Weapon Systems",
+    "offerings": "Akash SAM, Konkurs M, SAAW, Astra, NAG, Helina/Dhruvastra, New generation ATGMs, Upgraded Surface to Air Missiles, VL-SRSAM, LR-LACM",
+    "sharePct": 0,
+    "trend": "down",
+    "note": "Experienced moderation in revenue due to delivery phasing, but underpinned by a strong order book."
+   },
+   {
+    "name": "Underwater Weapons and Countermeasures",
+    "offerings": "Light Weight Torpedo, Underwater Weapons, CMDS (Countermeasure Dispensing System)",
+    "sharePct": 0,
+    "trend": "flat",
+    "note": "Contributes to the diversified product portfolio of the company."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "Raw Material & Component Sourcing",
+    "what": "Procuring specialized inputs, raw materials, and sub-assemblies",
+    "role": "partner",
+    "players": "MSMEs, Start-ups, and private defence industry suppliers"
+   },
+   {
+    "stage": "Research & Development",
+    "what": "Designing and developing advanced defence systems and missile technologies",
+    "role": "in-house",
+    "players": "BDL R&D divisions and DRDO"
+   },
+   {
+    "stage": "Manufacturing & Fabrication",
+    "what": "Producing missile structures, electronic sub-systems, and propellants",
+    "role": "in-house",
+    "players": "Multi-location manufacturing plants of BDL"
+   },
+   {
+    "stage": "Weapon System Integration",
+    "what": "Integrating complex sub-systems into complete, combat-ready weapon platforms",
+    "role": "in-house",
+    "players": "BDL"
+   },
+   {
+    "stage": "Testing & Quality Assurance",
+    "what": "Rigorous quality, safety, and operational testing of defence products",
+    "role": "in-house",
+    "players": "BDL and Defence Quality Assurance agencies"
+   },
+   {
+    "stage": "Final Delivery & Support",
+    "what": "Supplying completed weapon systems and providing lifecycle support",
+    "role": "in-house",
+    "players": "Indian Armed Forces and Friendly Foreign Countries"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Micro, Small, and Medium Enterprises (MSMEs)",
+    "Start-ups",
+    "Private Defence Industry"
+   ],
+   "customers": [
+    "Three Armed Forces of India",
+    "Friendly Foreign Countries"
+   ],
+   "competitors": [
+    {
+     "name": "Domestic and international players in the defence sector",
+     "note": "Faced with increasing market competition and evolving technological demands."
+    }
+   ],
+   "partners": [
+    "DPSUs (Defence Public Sector Undertakings)",
+    "DRDO (Defence Research and Development Organisation)"
+   ],
+   "regulators": [
+    "Government of India"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Atmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "Robust Order Book",
+    "kind": "pos"
+   },
+   {
+    "t": "Defence Export Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Delivery Phasing Moderation",
+    "kind": "neg"
+   },
+   {
+    "t": "Government Policy Risk",
+    "kind": "neu"
+   },
+   {
+    "t": "MSME Procurement Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Single Customer Dependency",
+    "kind": "neg"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q4 FY26",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 2369.0,
+    "ebitda": 475.0,
+    "pat": 613.0,
+    "ebitdaMargin": 20.1,
+    "highlights": [
+     "Revenue from operations reached ₹2,369 Cr compared to ₹2,489 Cr in FY23.",
+     "PAT increased significantly to ₹613 Cr from ₹352 Cr in FY23.",
+     "Operating profit margin improved to 20% from 13% in FY23."
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 3345.1,
+    "ebitda": 401.4,
+    "pat": 549.3,
+    "ebitdaMargin": 12.0,
+    "highlights": [
+     "Revenue grew by 41% to ₹3,345 Cr driven by boosted manufacturing activities and easing supply chain constraints.",
+     "Achieved an all-time high export turnover of ₹1,270 Cr.",
+     "Closed the year with an order book of ₹22,814 Cr."
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 2441.8,
+    "ebitda": 146.5,
+    "pat": 420.2,
+    "ebitdaMargin": 6.0,
+    "highlights": [
+     "Revenue moderated to ₹2,442 Cr due to delivery phasing.",
+     "Total order book expanded to ₹26,176 Cr as of 31st March 2026.",
+     "New orders received during the year stood at ₹5,909 Cr."
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Lower order book and supply chain challenges in FY24",
+    "to": "Strong manufacturing ramp-up and record exports in FY25",
+    "why": "Easing supply chain constraints and increased demand for affordable, reliable defence products due to ongoing geopolitical conflicts."
+   },
+   {
+    "from": "Peak revenue and high growth momentum in FY25",
+    "to": "Revenue moderation due to delivery phasing in FY26",
+    "why": "Execution timing and phasing of missile programmes and advanced systems deliveries, offset by a growing order book."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Vertical Launched Short Range Surface to Air Missiles (VL-SRSAM)",
+    "detail": "New product introduction for enhanced air defense."
+   },
+   {
+    "fy": "FY25",
+    "item": "Long Range Land Attack Cruise Missiles (LR-LACM)",
+    "detail": "Expanded long-range strike capabilities."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Export Turnover",
+    "why": "Achieved an all-time high export turnover of ₹1,270 crore in FY25, showcasing international acceptance."
+   },
+   {
+    "item": "Order Book Growth",
+    "why": "Expanded robustly to ₹26,176 Cr by the end of FY26, providing strong revenue visibility."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Revenue Phasing in FY26",
+    "why": "Revenue moderated from ₹3,345 Cr in FY25 to ₹2,442 Cr in FY26 due to delivery phasing."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Atmanirbhar / Indigenous Manufacturing",
+    "said": "Focus on domestic weapon system integration supporting the Indian Armed Forces and MSMEs.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Defence Export Growth",
+    "said": "Targeting friendly foreign countries with products like Akash SAM, Torpedoes, and ATGMs.",
+    "status": "recurring"
+   },
+   {
+    "theme": "ESG compliant",
+    "said": "Adhering to ESG compliance alongside manufacturing growth.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Orders in pipeline in current FY",
+    "target": "₹15,000 Cr Approx.",
+    "delivery": "pending"
+   }
+  ],
+  "capital": {
+   "capex": "Existing multi-location facilities and solar plants are well prepared to meet domestic and export demands.",
+   "balanceSheet": "Net Worth increased to ₹4,009.0 Cr in FY26 from ₹3,636.8 Cr in FY25.",
+   "dividends": "",
+   "mna": ""
+  },
+  "watch": [
+   {
+    "metric": "Order Book Execution",
+    "why": "To track conversion of the ₹26,176 Cr order book into recognised revenue given delivery phasing."
+   },
+   {
+    "metric": "Export Order Position",
+    "why": "To monitor international growth against the ₹417 Cr export order position as of March 2026."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Higher dependency on single customer (Indian Armed Forces)",
+    "sev": "high"
+   },
+   {
+    "risk": "Fluctuations in earnings and delivery phasing",
+    "sev": "med"
+   },
+   {
+    "risk": "Technology, product, and market competition risks",
+    "sev": "med"
+   },
+   {
+    "risk": "Government policy related risks and lower defence budget allocations",
+    "sev": "med"
+   }
+  ],
+  "bull": "BDL is a prime multi-product weapon system integrator for the Indian Armed Forces and friendly foreign countries, backed by a massive order book of ₹26,176 Cr, strong indigenous R&D intensity, and expanding export opportunities in advanced missiles and underwater weapons.",
+  "bear": "The company faces earnings volatility due to delivery phasing (evidenced by revenue moderation in FY26), high customer concentration with the Indian government, and execution risks tied to complex defence manufacturing and supply chain constraints.",
+  "basis": "This report was built by an AI model from 4 filings.",
+  "confidence": "high"
+ }
+}

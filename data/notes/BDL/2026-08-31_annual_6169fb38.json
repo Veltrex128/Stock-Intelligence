@@ -1,0 +1,68 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_31196_BDL_2025_2026_A_13710986_03092026104342.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_31196_BDL_2025_2026_A_13710986_03092026104342.pdf",
+ "note": {
+  "summary": "Bharat Dynamics Limited (BDL) is a defence manufacturer engaged in producing legacy missile programmes and advanced systems, experiencing a moderation in revenue to ₹2,441.79 Cr for FY26 due to delivery phasing while maintaining strong R&D intensity and an expanded order book.",
+  "business": "Defence production, specifically missiles and advanced systems.",
+  "plants": "",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹2,441.79 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹3,345.05 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹146.51 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹401.41 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹420.25 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹549.30 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹26,176 crore",
+  "demand": "",
+  "margins": "",
+  "customers": [],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Technology related risks",
+   "Product related risks",
+   "Strategic risks",
+   "Security related risks",
+   "Human Resources related risks",
+   "Enterprise related risks",
+   "Operations related risks",
+   "Government policy related risks"
+  ],
+  "themes": []
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_25647_BDL_2023_2024_04092024114916.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_25647_BDL_2023_2024_04092024114916.pdf",
+ "note": {
+  "summary": "Bharat Dynamics Limited is a defence public sector undertaking engaged in the manufacturing of missiles and allied defence equipment. For FY24, the company reported a revenue from operations of ₹2,369 Cr and a profit after tax of ₹613 Cr, reflecting a significant increase in profitability despite a minor dip in revenue due to geopolitical supply chain disruptions.",
+  "business": "Defence production, specifically missiles and associated equipment for the armed forces.",
+  "plants": "Not specifically detailed in the text due to the sensitive nature of the projects.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,369 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,489 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹475 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹324 Cr",
+    "period": "FY23"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹613 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹352 Cr",
+    "period": "FY23"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [],
+  "exits": [],
+  "capex": "",
+  "orderBook": "",
+  "demand": "Supported by higher budgetary allocations to Defence by the Government of India.",
+  "margins": "Operating Profit Margin was 20% for FY24 compared to 13% for FY23.",
+  "customers": [
+   "Indian Armed Forces"
+  ],
+  "competitors": [
+   "Domestic and international players in the defence sector"
+  ],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Risks related to industry and increased market competition",
+   "Time to market and decline or recession in market segments",
+   "Product and product input prices volatility",
+   "Cost control and changing demand risks",
+   "Environment, health, safety, IT, R&D, intellectual property, and new technical demands like digitalization"
+  ],
+  "themes": [
+   "Defence production",
+   "Geopolitical supply chain impact",
+   "MSME procurement"
+  ]
+ }
+}

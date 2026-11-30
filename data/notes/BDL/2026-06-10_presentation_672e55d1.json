@@ -1,0 +1,158 @@
+{
+ "v": 3,
+ "key": "seq:106659776",
+ "kind": "presentation",
+ "q": "Q4 FY26",
+ "filed": "2026-06-10",
+ "url": "https://nsearchives.nseindia.in/corporate/BDL_10062026134802_IntimationIP10062026.pdf",
+ "note": {
+  "summary": "Bharat Dynamics Limited is a multi-product, multi-location weapon system integrator for the Indian Armed Forces and friendly foreign countries. For Q4 FY26 (period ended FY26), the company reported a decrease in revenue from operations to ₹2,442 Cr alongside a total order book of ₹26,176 Cr as of 31st March 2026.",
+  "business": "Multi Product, Multi Location, Multi Customer Weapon System Integrator providing Complete System Solutions for defense.",
+  "plants": "Multi Location",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,442 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹3,345 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Value of Production",
+    "value": "₹3,215 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Value of Production",
+    "value": "₹3,767 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Number of Employees",
+    "value": "2,101",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Number of Employees",
+    "value": "2,269",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Earnings per Share",
+    "value": "₹11.47",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Earnings per Share",
+    "value": "₹14.99",
+    "period": "FY2025"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "17.2%",
+    "period": "FY2026"
+   },
+   {
+    "metric": "PAT Margin",
+    "value": "16.4%",
+    "period": "FY2025"
+   },
+   {
+    "metric": "Total Order Book",
+    "value": "₹26,176 Cr",
+    "period": "As on 31st March 2026"
+   },
+   {
+    "metric": "Total Order Book",
+    "value": "₹22,814 Cr",
+    "period": "As on 1st April 2025"
+   },
+   {
+    "metric": "New Orders received",
+    "value": "₹5,909 Cr",
+    "period": "FY 2025-26"
+   },
+   {
+    "metric": "Export Order Position",
+    "value": "₹417 Cr",
+    "period": "As on 31st March 2026"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹4,009.0 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "Net Worth",
+    "value": "₹3,636.8 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹223.4 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹472.3 Cr",
+    "period": "FY2025"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹420.3 Cr",
+    "period": "FY2026"
+   },
+   {
+    "metric": "PAT",
+    "value": "₹549.7 Cr",
+    "period": "FY2025"
+   }
+  ],
+  "segments": [],
+  "guidance": [
+   {
+    "item": "Orders in pipeline in current FY",
+    "target": "₹15,000 Cr Approx."
+   }
+  ],
+  "launches": [
+   "Akash SAM",
+   "Light Weight Torpedo",
+   "CMDS",
+   "Konkurs M",
+   "SAAW",
+   "Astra",
+   "NAG",
+   "Helina/Dhruvastra"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹26,176 Cr",
+  "demand": "",
+  "margins": "",
+  "customers": [
+   "Three Armed Forces",
+   "Friendly Foreign Countries"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "DPSUs",
+   "DRDO",
+   "Private Defence Industry specially MSMEs",
+   "Start-ups"
+  ],
+  "risks": [
+   "Fluctuations in earnings",
+   "Ability to manage growth and competition"
+  ],
+  "themes": [
+   "Atmanirbhar",
+   "Viksit Bharat",
+   "ESG compliant"
+  ]
+ }
+}

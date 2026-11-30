@@ -1338,5 +1338,15 @@
   },
   "fails": {},
   "checked": "2026-11-30T01:35:17+00:00"
+ },
+ "BDL": {
+  "seen": {
+   "seq:106659776": "2026-06-10_presentation_672e55d1.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_31196_BDL_2025_2026_A_13710986_03092026104342.pdf": "2026-08-31_annual_6169fb38.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_28145_BDL_2024_2025_A_8992862_02092025155250.pdf": "2025-08-31_annual_fc809a9d.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_25647_BDL_2023_2024_04092024114916.pdf": "2024-08-31_annual_6edcbf3a.json"
+  },
+  "fails": {},
+  "checked": "2026-11-30T01:35:57+00:00"
  }
 }

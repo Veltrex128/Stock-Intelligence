@@ -1,0 +1,74 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_28145_BDL_2024_2025_A_8992862_02092025155250.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_28145_BDL_2024_2025_A_8992862_02092025155250.pdf",
+ "note": {
+  "summary": "BDL achieved a revenue from operations of ₹3,345 crore in FY25, marking a 41% growth compared to ₹2,369 crore in FY24, driven by boosted manufacturing activities and easing supply chain constraints. The company secured an all-time high export turnover of ₹1,270 crore and closed the year with an order book of ₹22,814 crore.",
+  "business": "Manufactures and supplies guided missiles, anti-tank guided missiles, underwater weapons, and other weapon systems for the Indian Armed Forces and international customers.",
+  "plants": "Existing facilities are well prepared to meet domestic and export demands; also features a solar plant.",
+  "numbers": [
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹3,345 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Revenue from Operations",
+    "value": "₹2,369 Cr",
+    "period": "FY24"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹550 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit After Tax",
+    "value": "₹613 Cr",
+    "period": "FY24"
+   }
+  ],
+  "segments": [],
+  "guidance": [],
+  "launches": [
+   "New generation ATGMs",
+   "Upgraded Surface to Air Missiles",
+   "Vertical Launched Short Range Surface to Air Missiles (VL-SRSAM)",
+   "Long Range Land Attack Cruise Missiles (LR-LACM)",
+   "Underwater Weapons"
+  ],
+  "exits": [],
+  "capex": "",
+  "orderBook": "₹22,814 Cr",
+  "demand": "Increased demand for affordable, reliable defence products due to ongoing geopolitical conflicts",
+  "margins": "Operating Profit Margin: 12% for FY25 and 20% for FY24; Net Profit Margin: 16% for FY25 and 26% for FY24",
+  "customers": [
+   "Indian Armed Forces",
+   "Friendly foreign countries"
+  ],
+  "competitors": [],
+  "suppliers": [
+   "Micro, Small, and Medium Enterprises (MSMEs)"
+  ],
+  "partners": [],
+  "risks": [
+   "Slowdown in economic activities and lower defence budget by GoI",
+   "Higher dependency on single customer",
+   "Industry risks",
+   "Increased market competition",
+   "Time to market",
+   "Decline or recession in market segments",
+   "Product and product inputs prices",
+   "Cost control",
+   "Change demand risks"
+  ],
+  "themes": [
+   "Defence Export Growth",
+   "Indigenous Manufacturing",
+   "MSME Procurement"
+  ]
+ }
+}

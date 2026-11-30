@@ -3703,6 +3703,47 @@
   "file": "BHARATCOAL"
  },
  {
+  "symbol": "BDL",
+  "industry": "Capital Goods",
+  "name": "Bharat Dynamics Limited",
+  "oneLiner": "A multi-location weapon system integrator and manufacturer of guided missiles, anti-tank guided missiles, and underwater weapons for armed forces.",
+  "quarter": "Q4 FY26",
+  "qn": 8108,
+  "tags": [
+   {
+    "t": "Atmanirbhar Bharat",
+    "kind": "pos"
+   },
+   {
+    "t": "Robust Order Book",
+    "kind": "pos"
+   },
+   {
+    "t": "Defence Export Growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Delivery Phasing Moderation",
+    "kind": "neg"
+   },
+   {
+    "t": "Government Policy Risk",
+    "kind": "neu"
+   },
+   {
+    "t": "MSME Procurement Focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Single Customer Dependency",
+    "kind": "neg"
+   }
+  ],
+  "savedAt": 1796002565141,
+  "engine": "google:gemini-3.5-flash-lite",
+  "file": "BDL"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

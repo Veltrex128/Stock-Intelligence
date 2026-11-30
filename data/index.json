@@ -3821,24 +3821,20 @@
   "symbol": "KAYNES",
   "industry": "Capital Goods",
   "name": "Kaynes Technology India Limited",
-  "oneLiner": "An end-to-end electronics system design and manufacturing (ESDM) provider offering OEM turnkey solutions, PCBA, and box-build.",
+  "oneLiner": "An end-to-end electronics manufacturing services provider offering product engineering, PCB assembly, and box-build solutions for diverse industrial verticals.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Balance sheet priority",
+    "t": "Balance sheet focus",
     "kind": "pos"
    },
    {
-    "t": "High-margin shift",
+    "t": "High growth verticals",
     "kind": "pos"
    },
    {
-    "t": "Mission 30 exports",
-    "kind": "pos"
-   },
-   {
-    "t": "Component shortages",
+    "t": "Supply chain risk",
     "kind": "neg"
    },
    {
@@ -3846,12 +3842,16 @@
     "kind": "neg"
    },
    {
-    "t": "Global geopolitical risks",
+    "t": "Export growth focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Geopolitical uncertainty",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795978755363,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796011458607,
+  "engine": "google:gemini-3.1-flash-lite",
   "file": "KAYNES"
  },
  {

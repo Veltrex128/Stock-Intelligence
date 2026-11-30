@@ -94,7 +94,34 @@ tr.click{cursor:pointer}tr.click:hover td{background:var(--chip)}
 .st.none,.st.low,.st.na,.st.skip,.st.wait{color:var(--mute);background:var(--chip)}
 .st.run{color:var(--ink);background:color-mix(in srgb,var(--brass) 30%,transparent)}
 .pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px}
-.hide{display:none!important}.err{color:var(--dn)}
+.hide{display:none!important}
+.th-wrap{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+.th-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.th-title{font-size:22px;margin:0;letter-spacing:-.01em}.th-title2{font-size:20px;margin:6px 0 10px}
+.th-sub{margin:4px 0 0;color:var(--mute);font-size:14px}
+.th-sort{font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.th-sort select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+.th-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.th-card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.th-card:hover{border-color:#c9ced6;box-shadow:0 2px 10px rgba(16,24,40,.05)}
+.th-name{font-weight:650;font-size:15px;margin-bottom:4px}
+.th-nums{font-size:13px;color:var(--mute)}.th-nums i{font-style:normal}
+.th-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.th-kpis>div span{display:block;font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.th-kpis>div b{font-size:14px}
+.th-kpis.big{grid-template-columns:repeat(4,1fr);margin-bottom:14px}.th-kpis.big>div b{font-size:17px}
+.up{color:#12805c}.dn{color:#c4320a}
+.th-back{margin:0 0 6px;font-size:14px}
+.th-table{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:auto}
+.th-table table{width:100%;border-collapse:collapse;font-size:14px}
+.th-table th{text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
+.th-table td{padding:10px 12px;border-bottom:1px solid #f1f2f4;vertical-align:top}
+.th-table td.r,.th-table th.r{text-align:right;white-space:nowrap}
+.th-table td.ol{color:var(--mute);font-size:13px;min-width:280px}
+.th-table tr.dim td{color:var(--mute)}
+.th-table a{color:var(--ink);text-decoration:none}.th-table a:hover{text-decoration:underline}
+.th-table .sm{font-size:12px;color:var(--mute)}
+.th-note{color:var(--mute);font-size:13px;margin-top:14px}.err{color:var(--dn)}
 /* deep dive */
 nav.secs{display:flex;gap:4px;padding:8px max(4vw,16px);border-bottom:1px solid var(--line);margin:0;position:sticky;top:var(--hh,64px);z-index:8;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 nav.secs a{color:var(--mute);text-decoration:none;padding:7px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
@@ -166,7 +193,7 @@ ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
 <header class="top"><div class="in">
   <div class="brand">Stock <b>Intelligence</b></div>
   <span class="fresh" id="fresh">Loading…</span>
-  <nav class="tabs"><a href="#home" id="t-home">Sectors</a><a href="#deep-dive" id="t-dive">Deep dive</a><a href="#runner" id="t-run" class="hide">Runner</a></nav>
+  <nav class="tabs"><a href="#home" id="t-home">Sectors</a><a href="#themes" id="t-th">Themes</a><a href="#deep-dive" id="t-dive">Deep dive</a><a href="#runner" id="t-run" class="hide">Runner</a></nav>
 </div></header>
 
 <main id="home">
@@ -182,6 +209,15 @@ ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
 
 <main id="runner" class="hide"><iframe id="runFrame" title="Runner" style="display:block;width:100%;height:calc(100vh - var(--hh,64px));border:0;background:#f6f7f9"></iframe></main>
 
+<main id="themes" class="hide"><div class="th-wrap">
+  <div class="th-head">
+    <div><h2 class="th-title">Business themes</h2><p class="th-sub" id="thSub">Companies grouped by what they sell, from their segments.</p></div>
+    <label class="th-sort">Sort by <select id="thSort">
+      <option value="count">Number of companies</option><option value="rev">Revenue (total)</option>
+      <option value="g1">Growth, last year (median)</option><option value="cagr">3-year growth (median)</option><option value="name">Name</option></select></label>
+  </div>
+  <div id="thBody"></div>
+</div></main>
 <main id="dive" class="hide"><div class="dwrap">
 <aside class="picker" aria-label="Stocks"><input type="search" id="pq" placeholder="Find a stock" aria-label="Find a stock"><div id="plist"></div></aside>
 <div class="dmain">
@@ -370,15 +406,60 @@ async function openSym(q){
 async function save(filename,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 
 let lastView='';
-function route(){const h=location.hash,r=h==='#runner'&&RUNNER,d=!r&&(h==='#deep-dive'||h.startsWith('#d-')||h.startsWith('#c-')),v=r?'run':d?'dive':'home';
-  $('#home').classList.toggle('hide',v!=='home');$('#dive').classList.toggle('hide',v!=='dive');$('#runner').classList.toggle('hide',v!=='run');
-  $('#t-home').classList.toggle('on',v==='home');$('#t-dive').classList.toggle('on',v==='dive');$('#t-run').classList.toggle('on',v==='run');
+function route(){const h=location.hash,r=h==='#runner'&&RUNNER,th=!r&&(h==='#themes'||h.startsWith('#themes/')),d=!r&&!th&&(h==='#deep-dive'||h.startsWith('#d-')||h.startsWith('#c-')),v=r?'run':th?'themes':d?'dive':'home';
+  $('#home').classList.toggle('hide',v!=='home');$('#dive').classList.toggle('hide',v!=='dive');$('#runner').classList.toggle('hide',v!=='run');$('#themes').classList.toggle('hide',v!=='themes');
+  $('#t-home').classList.toggle('on',v==='home');$('#t-dive').classList.toggle('on',v==='dive');$('#t-run').classList.toggle('on',v==='run');$('#t-th').classList.toggle('on',v==='themes');
+  if(th)loadThemes();
   if(r&&!$('#runFrame').src)$('#runFrame').src='runner?embed=1';
   if(lastView==='run'&&v!=='run')loadData();  // pick up reports written while the runner was open
   lastView=v}
 addEventListener('hashchange',()=>{route();const m=location.hash.match(/^#c-(.+)$/);if(m&&decodeURIComponent(m[1])!==$('#q').value)openSym(decodeURIComponent(m[1]))});
 
 $('#sq').addEventListener('input',drawSectors);
+
+/* ---------- Themes: companies grouped by what they sell (data/themes.json, built by pipeline/themes.py) ---------- */
+let TH=null;
+function loadThemes(){if(TH)return drawThemes();
+  fetch('data/themes.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{TH=j||{themes:[],companies:{}};drawThemes()}).catch(()=>{TH={themes:[],companies:{}};drawThemes()})}
+const thMed=a=>{const v=a.filter(x=>x!=null).sort((x,y)=>x-y);if(!v.length)return null;const m=v.length>>1;return v.length%2?v[m]:(v[m-1]+v[m])/2};
+const thPct=v=>v==null?'–':(v>0?'+':'')+v.toFixed(1)+'%';
+const thCls=v=>v==null?'':v>=0?'up':'dn';
+function thStats(sym_list){const C=TH.companies;const an=sym_list.filter(s=>C[s]&&!C[s].provisional);
+  return {n:sym_list.length,analysed:an.length,rev:an.reduce((t,s)=>t+(C[s].revenueCr||0),0),g1:thMed(an.map(s=>C[s].growth1y)),cagr:thMed(an.map(s=>C[s].cagr))}}
+function drawThemes(){if(!TH)return;const hash=location.hash.match(/^#themes\/(.+)$/);
+  const TOTAL=TH.total||Object.keys(TH.companies).length, AN=TH.analysed||0;
+  $('#thSub').textContent=`${AN} of ${TOTAL} companies analysed so far. Themes come from each company's segments, so one company can sit in more than one theme.`;
+  if(hash)return drawTheme(decodeURIComponent(hash[1]));
+  const sort=$('#thSort').value;
+  const rows=TH.themes.filter(t=>t.name!=='Not yet analysed').map(t=>({name:t.name,...thStats(t.companies)}));
+  const key={count:r=>-r.analysed,rev:r=>-r.rev,g1:r=>-(r.g1??-1e9),cagr:r=>-(r.cagr??-1e9),name:r=>r.name}[sort];
+  rows.sort((a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0);
+  const pending=(TH.themes.find(t=>t.name==='Not yet analysed')||{count:0}).count;
+  $('#thBody').innerHTML=`<div class="th-grid">${rows.map(r=>`<a class="th-card" href="#themes/${encodeURIComponent(r.name)}">
+      <div class="th-name">${esc(r.name)}</div>
+      <div class="th-nums"><span><b>${r.analysed}</b> analysed${r.n>r.analysed?` <i>(+${r.n-r.analysed} waiting)</i>`:''}</span></div>
+      <div class="th-kpis"><div><span>Revenue</span><b>${r.rev?cr(r.rev):'–'}</b></div>
+        <div><span>Growth, last yr</span><b class="${thCls(r.g1)}">${thPct(r.g1)}</b></div>
+        <div><span>3-yr growth</span><b class="${thCls(r.cagr)}">${thPct(r.cagr)}</b></div></div></a>`).join('')}</div>
+    ${pending?`<p class="th-note">${pending} companies are not analysed yet. They appear in their themes once their report is written.</p>`:''}`}
+function drawTheme(name){const t=TH.themes.find(x=>x.name===name);
+  if(!t){$('#thBody').innerHTML=`<p class="th-note">No theme called “${esc(name)}”. <a href="#themes">Back to all themes</a></p>`;return}
+  const C=TH.companies;const list=t.companies.map(s=>({s,...C[s]}));
+  const sort=$('#thSort').value;const ord={count:0,rev:'revenueCr',g1:'growth1y',cagr:'cagr',name:'name'}[sort];
+  const val=x=>ord===0?(x.revenueCr??-1):ord==='name'?(x.name||x.s):(x[ord]??-1e9);
+  list.sort((a,b)=>{const va=val(a),vb=val(b);if(ord==='name')return va<vb?-1:va>vb?1:0;return vb-va<0?-1:vb-va>0?1:0});
+  const an=list.filter(x=>!x.provisional);const st=thStats(t.companies);
+  $('#thBody').innerHTML=`<p class="th-back"><a href="#themes">← All themes</a></p>
+    <h3 class="th-title2">${esc(name)}</h3>
+    <div class="th-kpis big"><div><span>Analysed</span><b>${st.analysed} of ${st.n}</b></div><div><span>Revenue (analysed)</span><b>${st.rev?cr(st.rev):'–'}</b></div>
+      <div><span>Median growth, last yr</span><b class="${thCls(st.g1)}">${thPct(st.g1)}</b></div><div><span>Median 3-yr growth</span><b class="${thCls(st.cagr)}">${thPct(st.cagr)}</b></div></div>
+    <div class="th-table"><table><thead><tr><th>Company</th><th class="r">Revenue (latest)</th><th class="r">Growth, last yr</th><th class="r">3-yr growth</th><th>What it does</th></tr></thead><tbody>
+    ${list.map(x=>x.provisional?`<tr class="dim"><td><b>${esc(x.s)}</b></td><td colspan="4">Not analysed yet · ${esc(x.industry)}</td></tr>`:
+      `<tr><td><a href="#c-${encodeURIComponent(x.s)}"><b>${esc(x.name||x.s)}</b></a><div class="sm">${esc(x.s)}${x.quarter?' · '+esc(x.quarter):''}</div></td>
+      <td class="r">${x.revenueCr?cr(x.revenueCr):'–'}</td><td class="r ${thCls(x.growth1y)}">${thPct(x.growth1y)}</td><td class="r ${thCls(x.cagr)}">${thPct(x.cagr)}</td>
+      <td class="ol">${esc(x.oneLiner||'')}</td></tr>`).join('')}
+    </tbody></table></div>`}
+$('#thSort').addEventListener('change',()=>drawThemes());
 $('#sgrid').addEventListener('click',e=>{const b=e.target.closest('button[data-ind]');if(!b)return;SEC=b.dataset.ind;try{localStorage.setItem('cl-sector',SEC)}catch(_){}drawSectors();renderSector();$('#sector').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 $('#sector').addEventListener('click',e=>{
   const c=e.target.closest('[data-s]');if(c){openSym(c.dataset.s);scrollTo({top:0});return}

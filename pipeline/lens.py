@@ -1046,6 +1046,12 @@ def write_index(universe):
                     "savedAt": r.get("savedAt"), "engine": r.get("engine", ""), "file": sym_dir(sym)})
     dump(os.path.join(DATA, "index.json"), idx)
     return len(idx)
+    try:  # business themes for the Themes tab (free, no AI call)
+        import themes as _themes
+        _themes.build()
+    except Exception as e:
+        log(f"themes not rebuilt: {e}")
+
 
 def commit_push(msg):
     """Save progress to GitHub after each company (only inside GitHub Actions)."""

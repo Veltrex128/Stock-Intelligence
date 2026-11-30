@@ -26,7 +26,7 @@ on:
       minutes:
         description: "Time budget in minutes"
         required: false
-        default: "320"
+        default: "290"
 
 permissions:
   contents: write
@@ -59,7 +59,7 @@ jobs:
           IN_MINUTES: ${{ github.event.inputs.minutes }}
           LENS_REPORT_MODEL: ${{ github.event.inputs.report_model || vars.LENS_REPORT_MODEL }}
         run: |
-          args=(--minutes "${IN_MINUTES:-320}")
+          args=(--minutes "${IN_MINUTES:-290}")
           [ -n "$IN_SYMBOLS" ] && args+=(--symbols "$IN_SYMBOLS")
           [ -n "$IN_SECTOR" ] && args+=(--sector "$IN_SECTOR")
           [ "$IN_FORCE" = "true" ] && args+=(--force)

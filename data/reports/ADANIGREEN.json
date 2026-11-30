@@ -1,10 +1,10 @@
 {
  "symbol": "ADANIGREEN",
  "industry": "Power",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981353757,
+ "savedAt": 1796012873536,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -47,173 +47,191 @@
  "a": {
   "symbol": "ADANIGREEN",
   "name": "Adani Green Energy Limited",
-  "sector": "Utilities · Power",
-  "oneLiner": "Adani Green Energy is India's largest renewable energy company, generating clean power through solar, wind, hybrid, and energy storage systems.",
+  "sector": "Power · Renewable Energy Generation",
+  "oneLiner": "India's largest renewable generator: utility-scale solar, wind and hybrid plants at Khavda, plus growing battery and pumped-storage capacity under long-term PPAs.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Operational Capacity",
+    "label": "Operational capacity",
     "value": "20.8 GW",
-    "sub": "H1 FY27"
+    "sub": "H1 FY27; up from 19,294 MW at FY26 and 16.7 GW at Sep-25"
    },
    {
-    "label": "Revenue from Power Supply",
+    "label": "Revenue from power supply",
     "value": "₹8,299 Cr",
-    "sub": "H1 FY27"
+    "sub": "H1 FY27; Q2 FY27 ₹4,019 Cr"
    },
    {
-    "label": "EBITDA from Power Supply",
+    "label": "EBITDA from power supply",
     "value": "₹7,957 Cr",
-    "sub": "H1 FY27"
+    "sub": "H1 FY27; margin 93% (Q2 92%)"
    },
    {
-    "label": "EBITDA Margin",
-    "value": "93%",
-    "sub": "H1 FY27"
-   },
-   {
-    "label": "Energy Sales",
-    "value": "25.7 billion units",
-    "sub": "H1 FY27"
-   },
-   {
-    "label": "Battery Energy Storage",
+    "label": "Battery storage installed",
     "value": "6.6 GWh",
-    "sub": "Q2 FY27"
+    "sub": "Q2 FY27; target above 10 GWh this year"
+   },
+   {
+    "label": "Capex plan to FY30",
+    "value": "₹2,40,000 Cr",
+    "sub": "FY27 capex guidance ₹42,000 Cr; target 45 GW RE capacity"
+   },
+   {
+    "label": "Energy sales",
+    "value": "25.7 bn units",
+    "sub": "H1 FY27; average interest cost 8.9%"
    }
   ],
   "model": {
-   "summary": "Adani Green Energy develops, builds, and operates utility-scale solar, wind, hybrid, and energy storage renewable power plants across India. The company monetizes its greenfield and operational capacities primarily through long-term power purchase agreements (PPAs) with stable counterparties like state distribution companies and central agencies, achieving industry-leading EBITDA margins. It is executing an aggressive multi-year capex plan to scale up capacity significantly toward its long-term targets.",
-   "howMoney": "Revenues are earned through long-term power purchase agreements (PPAs) by supplying electricity generated from solar, wind, and hybrid renewable assets, alongside energy storage solutions, to utilities and commercial and industrial (C&I) clients.",
-   "customers": "Commercial and industrial (C&I) customers, hyperscalers, Gulbarga Electricity Supply Company Limited (GESCOM), Hubli Electricity Supply Company Limited, Uttar Pradesh Power Corporation Limited (UPPCL), and Assam Power Distribution Company Limited.",
-   "moat": "Unmatched scale with massive single-location installations like Khavda, superior execution capabilities in greenfield projects, long-term secure PPAs with AA+-rated or equivalent high-credit counterparties, and industry-leading EBITDA margins around 92-94%."
+   "summary": "Adani Green Energy builds, owns and operates solar, wind and hybrid renewable plants. Much of the capacity is at the Khavda mega-site in Gujarat. It sells power under long-term PPAs to counterparties rated AA+ and above. It is adding battery storage and pumped storage (the 500 MW Chitravathi project) to offer firmer, round-the-clock supply. Growth is funded by a large debt-backed capex programme, with an average interest cost of 8.9%.",
+   "howMoney": "Sells electricity under long-term fixed-tariff PPAs with SECI and state distribution companies, plus contracted C&I capacity. Revenue from power supply was ₹11,602 Cr in FY26, at EBITDA margins above 90%. Returns come from low operating cost and rising capacity.",
+   "customers": "State discoms (GESCOM, Hubli Electricity Supply Company, UPPCL, Assam Power Distribution Company), SECI as an intermediary, and C&I customers including hyperscalers and data centres.",
+   "moat": "Scale at Khavda, 92-94% EBITDA margins, long-term PPAs with strong counterparties, and a growing storage portfolio. Group execution capability and access to capital add to this."
   },
   "segments": [
    {
     "name": "Solar",
-    "offerings": "Utility-scale solar power generation",
-    "sharePct": 0,
+    "offerings": "Utility-scale solar power plants",
+    "sharePct": null,
     "trend": "up",
-    "note": "Solar portfolio capacity utilization factor backed by high plant availability."
+    "note": "11,593 MW at H1 FY26; CUF 24% in FY26 with 99.2% availability"
    },
    {
     "name": "Wind",
-    "offerings": "Utility-scale wind power generation",
-    "sharePct": 0,
-    "trend": "up",
-    "note": "Operational capacity expanding across key windy regions."
+    "offerings": "Utility-scale wind power plants",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "2,142 MW at H1 FY26; CUF 26.6% in FY26 with 95.6% availability"
    },
    {
     "name": "Hybrid",
-    "offerings": "Combined solar and wind hybrid power generation",
-    "sharePct": 0,
+    "offerings": "Solar-wind hybrid plants",
+    "sharePct": null,
     "trend": "up",
-    "note": "Higher capacity utilization factor driven by complementary generation profiles."
+    "note": "3,470 MW at H1 FY26; CUF 35.2% in FY26 with 98.5% availability"
    },
    {
-    "name": "Battery Energy Storage Systems (BESS)",
-    "offerings": "Grid-scale battery energy storage solutions",
-    "sharePct": 0,
+    "name": "Battery energy storage (BESS)",
+    "offerings": "Grid-scale batteries at Khavda for firm and round-the-clock supply",
+    "sharePct": null,
     "trend": "up",
-    "note": "Rapidly scaling up storage capacity with major installations at Khavda."
+    "note": "1,376 MWh in FY26, 3.5 GWh at Q1 FY27 and 6.6 GWh at Q2 FY27; target 40-50 GWh by FY30"
    },
    {
-    "name": "Pumped Storage Projects (PSP)",
-    "offerings": "Hydro pumped storage solutions",
-    "sharePct": 0,
+    "name": "Pumped storage (PSP)",
+    "offerings": "Hydro pumped storage, including the 500 MW Chitravathi project in Andhra Pradesh",
+    "sharePct": null,
     "trend": "up",
-    "note": "Under-development projects including the Chitravathi 500 MW project."
+    "note": "Chitravathi due by year-end; sites also planned in Maharashtra, Telangana, Tamil Nadu and Uttar Pradesh; target 5 GW by FY30"
+   },
+   {
+    "name": "C&I contracted capacity",
+    "offerings": "Renewable power plus storage for commercial and industrial customers and hyperscalers",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Capacity tied up with AESL on an arm's-length basis"
    }
   ],
   "valueChain": [
    {
-    "stage": "Equipment and Component Sourcing",
-    "what": "Procuring solar panels, wind turbines, inverters, and battery storage units",
-    "role": "outsourced",
-    "players": "Global and domestic equipment manufacturers"
-   },
-   {
-    "stage": "Greenfield Project Development & Construction",
-    "what": "Land acquisition, infrastructure setup, and plant engineering at locations like Khavda",
+    "stage": "Land and site development",
+    "what": "Securing large contiguous land and common infrastructure",
     "role": "in-house",
-    "players": "Adani Green Energy engineering teams"
+    "players": "Khavda (Gujarat), Rajasthan sites"
    },
    {
-    "stage": "Power Generation",
-    "what": "Generating electricity from solar, wind, and hybrid renewable assets",
-    "role": "in-house",
-    "players": "Adani Green Energy operational plants"
-   },
-   {
-    "stage": "Energy Storage Integration",
-    "what": "Storing excess energy via battery and pump storage systems to manage intermittency",
-    "role": "in-house",
-    "players": "Adani Green Energy BESS and PSP facilities"
-   },
-   {
-    "stage": "Power Transmission",
-    "what": "Evacuating generated power through transmission grids",
+    "what": "Panels, wind turbines, batteries and pumped-storage equipment",
+    "stage": "Equipment procurement",
     "role": "partner",
-    "players": "Adani Energy Limited (AESL) and grid operators"
+    "players": "Equipment suppliers (not named in notes); group manufacturing arms not detailed"
    },
    {
-    "stage": "Power Supply and Offtake",
-    "what": "Delivering electricity to utility buyers, C&I clients, and hyperscalers under PPAs",
+    "stage": "Project construction and commissioning",
+    "what": "Greenfield build-out of RE, BESS and PSP",
     "role": "in-house",
-    "players": "Adani Green Energy commercial teams"
+    "players": "Adani Green project teams; FY27 commissioning target 4.5-5 GW"
+   },
+   {
+    "stage": "Power generation and O&M",
+    "what": "Operating solar, wind and hybrid plants",
+    "role": "in-house",
+    "players": "20.8 GW operational"
+   },
+   {
+    "stage": "Storage and firming",
+    "what": "BESS and pumped storage to shift output",
+    "role": "in-house",
+    "players": "Khavda BESS, Chitravathi PSP"
+   },
+   {
+    "stage": "Transmission and evacuation",
+    "what": "Moving power to the grid; curtailment risk",
+    "role": "partner",
+    "players": "AESL (Adani Energy Solutions) and the grid operators"
+   },
+   {
+    "stage": "Offtake and sale",
+    "what": "Selling power under long-term PPAs",
+    "role": "in-house",
+    "players": "SECI, state discoms, C&I and hyperscaler customers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Global and domestic solar/wind/battery equipment manufacturers"
+    "Solar module, wind turbine and battery equipment suppliers (not named in notes)"
    ],
    "customers": [
-    "Commercial and industrial (C&I) customers",
-    "Hyperscalers",
-    "Gulbarga Electricity Supply Company Limited (GESCOM)",
-    "Hubli Electricity Supply Company Limited",
-    "Uttar Pradesh Power Corporation Limited (UPPCL)",
-    "Assam Power Distribution Company Limited"
+    "SECI",
+    "GESCOM",
+    "Hubli Electricity Supply Company",
+    "UPPCL",
+    "Assam Power Distribution Company",
+    "C&I customers",
+    "Hyperscalers"
    ],
    "competitors": [],
    "partners": [
     "SECI",
-    "Adani Energy Limited (AESL)",
+    "AESL (Adani Energy Solutions)",
     "TotalEnergies"
    ],
    "regulators": [
     "APTEL",
-    "Hon'ble Supreme Court"
+    "Supreme Court of India"
    ]
   },
   "tags": [
    {
-    "t": "Renewable Energy Expansion",
+    "t": "Khavda scale-up",
     "kind": "pos"
    },
    {
-    "t": "Battery Energy Storage Systems",
+    "t": "93% EBITDA margin",
     "kind": "pos"
    },
    {
-    "t": "High EBITDA Margins",
+    "t": "BESS expansion",
     "kind": "pos"
    },
    {
-    "t": "Execution Risk",
+    "t": "Pumped storage",
+    "kind": "pos"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Interest rate risk",
     "kind": "neg"
    },
    {
-    "t": "Interest Rate Fluctuations",
+    "t": "Curtailment 5-7%",
     "kind": "neg"
    },
    {
-    "t": "Grid Curtailment",
+    "t": "Tariff disputes",
     "kind": "neg"
-   },
-   {
-    "t": "Capacity Tie-ups",
-    "kind": "pos"
    }
   ]
  },
@@ -227,8 +245,11 @@
     "pat": 1260.0,
     "ebitdaMargin": 78.3,
     "highlights": [
-     "Achieved EBITDA from power supply of ₹7,222 Cr with a 92% margin.",
-     "Consolidated profit after tax stood at ₹1,260 Cr."
+     "EBITDA from power supply rose 30% to ₹7,222 Cr at a 92% margin",
+     "Consolidated PAT ₹1,260 Cr",
+     "Consolidated revenue from operations ₹9,220 Cr (as quoted in the FY25 report)",
+     "Standalone revenue ₹12,001 Cr and standalone PAT of -₹546 Cr",
+     "Run-rate EBITDA of ₹10,462 Cr on operational capacity"
     ]
    },
    {
@@ -238,8 +259,11 @@
     "pat": 2001.0,
     "ebitdaMargin": 79.1,
     "highlights": [
-     "Consolidated revenue from operations grew 23% YoY to ₹11,212 Cr.",
-     "Consolidated PAT increased significantly to ₹2,001 Cr."
+     "Consolidated revenue from operations ₹11,212 Cr",
+     "Revenue from power supply up 23% YoY",
+     "Consolidated PAT ₹2,001 Cr, up from ₹1,260 Cr",
+     "Standalone revenue ₹19,613 Cr and standalone PAT ₹654 Cr",
+     "The ₹8,818 Cr EBITDA figure comes from the FY25 annual note. The Q2 FY26 presentation shows the same ₹8,818 Cr for H1 FY26, so this FY25 figure needs checking."
     ]
    },
    {
@@ -249,117 +273,222 @@
     "pat": 604.0,
     "ebitdaMargin": 84.9,
     "highlights": [
-     "Added a record 5,051 MW of greenfield capacity in FY25-26, reaching 19,294 MW operational capacity.",
-     "Consolidated revenue from contracts with customers reached ₹12,804 Cr and power supply EBITDA reached ₹10,865 Cr."
+     "Record 5,051 MW greenfield addition, taking operational capacity to 19,294 MW",
+     "Consolidated revenue from contracts with customers ₹12,804 Cr",
+     "Power supply revenue ₹11,602 Cr and power supply EBITDA ₹10,865 Cr, a 91.2% margin per the filing",
+     "Capex of ₹30,365 Cr",
+     "Entered BESS with 1,376 MWh operational at Khavda",
+     "Standalone revenue ₹18,340 Cr and standalone PAT ₹604 Cr; consolidated PAT not given in the notes"
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Pure solar and wind generation portfolio",
-    "to": "Integrated solar, wind, hybrid, and large-scale battery energy storage systems (BESS) and pump storage projects",
-    "why": "To address grid integration challenges and capture higher value from round-the-clock power demand."
+    "from": "Pure solar and wind generation",
+    "to": "Integrated renewables plus storage (BESS and pumped storage) and hybrid projects",
+    "why": "Intermittency, curtailment and C&I and hyperscaler demand call for firm, dispatchable power. BESS grew from 1,376 MWh at FY26 to 6.6 GWh by Q2 FY27."
+   },
+   {
+    "from": "Operational capacity of 16.7 GW (Sep-25)",
+    "to": "Operational capacity of 20.8 GW (H1 FY27)",
+    "why": "Khavda greenfield commissioning continued, and the company targets 4.5–5 GW of additions in FY27."
+   },
+   {
+    "from": "Growth in PAT with margins around 92%",
+    "to": "Margins of 92–94% in FY27 quarters",
+    "why": "Larger scale and cost optimisation, partly offset by curtailment of 5–7% of EBITDA."
+   },
+   {
+    "from": "Group-level C&I contracting",
+    "to": "C&I capacity tied up with AESL at arm's length",
+    "why": "De-risks the business and lets management focus on project execution."
    }
   ],
   "launched": [
    {
     "fy": "FY26",
-    "item": "Battery Energy Storage System (BESS) at Khavda",
-    "detail": "Strategic entry into BESS with 1,376 MWh operationalised."
+    "item": "Battery energy storage (BESS) at Khavda",
+    "detail": "Strategic entry into BESS, with 1,376 MWh operationalised."
    },
    {
     "fy": "FY27",
-    "item": "Chitravathi Pump Storage Project",
-    "detail": "Maiden 500-megawatt pump storage project in Andhra Pradesh."
+    "item": "3 GWh BESS at Khavda (Q2)",
+    "detail": "Took total installed storage to 6.6 GWh. Q1 added 1.9 GW and took the total to 3.5 GWh."
+   },
+   {
+    "fy": "FY27",
+    "item": "Chitravathi 500 MW pumped storage, Andhra Pradesh",
+    "detail": "The company's maiden pumped storage project, expected to complete by year-end."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Khavda Renewable Energy Plant",
-    "why": "World's largest single-location renewable energy project driving massive capacity addition and scale economies."
+    "item": "Khavda renewable complex",
+    "why": "Over 10 GW of solar, wind and hybrid capacity commissioned, which drives the capacity and energy sales growth."
    },
    {
-    "item": "Hybrid Portfolio",
-    "why": "Delivered superior capacity utilization factor (CUF) of 35.2% backed by high plant availability."
+    "item": "Power supply EBITDA margin",
+    "why": "Margins held at 92–94%. Q1 FY27 EBITDA from power supply rose 33% to ₹4,122 Cr."
+   },
+   {
+    "item": "Hybrid assets",
+    "why": "Hybrid CUF of 35.2% at 98.5% availability in FY26, higher than solar at 24% and wind at 26.6%."
    }
   ],
   "laggards": [
    {
-    "item": "Wind Portfolio",
-    "why": "Lower capacity utilization factors relative to hybrid assets, though backed by steady plant availability."
+    "item": "Wind portfolio",
+    "why": "CUF of 26.6% at 95.6% availability, with the lowest availability of the three segments."
+   },
+   {
+    "item": "Curtailment and transmission",
+    "why": "Reduces overall EBITDA by 5–7% in the current scenario."
+   },
+   {
+    "item": "Pending tariff disputes",
+    "why": "Differential tariff and delayed commissioning cases are pending with APTEL and the Supreme Court."
+   },
+   {
+    "item": "Standalone and consolidated revenue in FY26",
+    "why": "Standalone revenue fell to ₹18,340 Cr from ₹19,613 Cr, and standalone PAT slipped to ₹604 Cr from ₹654 Cr."
    }
   ],
   "concall": [
    {
-    "theme": "Renewable Energy Expansion",
-    "said": "Scaling up rapidly towards the 50 GW by 2030 target, supported by massive execution at Khavda.",
+    "theme": "Capacity expansion and Khavda",
+    "said": "20.8 GW operational. Target of 4.5–5 GW of additions in FY27 and 30 GW operating, with 45 GW of RE by FY30.",
     "status": "recurring"
    },
    {
-    "theme": "Battery Energy Storage Systems (BESS)",
-    "said": "Aggressive scaling of BESS and pump storage to provide firm, dispatchable power and meet growing C&I and hyperscaler demand.",
+    "theme": "Battery storage",
+    "said": "More than 10 GWh this year and 40–50 GWh by FY30. 6.6 GWh installed at Q2.",
     "status": "new"
    },
    {
-    "theme": "Transmission and Curtailment",
-    "said": "Addressing grid integration and managing a 5% to 7% curtailment impact on overall EBITDA.",
-    "status": "recurring"
+    "theme": "Pumped storage",
+    "said": "Chitravathi 500 MW, with a target above 5 GW by FY30.",
+    "status": "new"
+   },
+   {
+    "theme": "Curtailment and transmission",
+    "said": "5–7% EBITDA impact in the current scenario.",
+    "status": "new"
+   },
+   {
+    "theme": "Debt and rating improvement",
+    "said": "Average interest cost of 8.9%, with long-term PPAs signed with AA+ and above counterparties.",
+    "status": "new"
+   },
+   {
+    "theme": "AI and data-centre demand",
+    "said": "Hyperscaler and C&I demand for integrated renewables plus storage.",
+    "status": "new"
+   },
+   {
+    "theme": "ESG leadership",
+    "said": "A core theme in the FY26 report and the Q2 FY26 presentation, and not mentioned in the FY27 call notes.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "Greenfield capacity addition for FY27",
-    "target": "4.5 to 5 gigawatts",
+    "item": "Renewable capacity of 50 GW by 2030",
+    "target": "50 GW by FY30",
     "delivery": "pending"
    },
    {
-    "item": "Cumulative BESS capacity for FY27",
-    "target": "Exceed 10 gigawatt hours",
+    "item": "Greenfield additions in FY27",
+    "target": "4.5–5 GW",
     "delivery": "pending"
+   },
+   {
+    "item": "BESS capacity in FY27",
+    "target": "More than 10 GWh",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 capex",
+    "target": "₹42,000 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Run-rate EBITDA",
+    "target": "₹21,000 Cr expected for FY27, against ₹17,000 Cr currently",
+    "delivery": "pending"
+   },
+   {
+    "item": "Pumped storage capacity",
+    "target": "More than 5 GW by 2030",
+    "delivery": "pending"
+   },
+   {
+    "item": "Capacity added in FY26",
+    "target": "Record 5,051 MW of greenfield capacity",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "₹30,365 Cr in FY26; ₹42,000 Cr planned for FY27; ₹2,40,000 Cr total through FY30.",
-   "balanceSheet": "Net debt stood at ₹64,462 Cr as of H1 FY26 with an average interest cost of 8.9% in FY27.",
-   "dividends": "",
-   "mna": ""
+   "capex": "₹30,365 Cr in FY26. ₹8,800 Cr in Q1 FY27. ₹42,000 Cr guided for FY27 and ₹2,40,000 Cr through FY30.",
+   "balanceSheet": "Net debt of ₹64,462 Cr at H1 FY26. Average interest cost of 8.9% in FY27. The company is pursuing rating improvement.",
+   "dividends": "Not stated in the notes.",
+   "mna": "None stated. The company has a partnership with TotalEnergies and ties up capacity with AESL on an arm's length basis."
   },
   "watch": [
    {
-    "metric": "Operational Capacity Additions",
-    "why": "Tracks progress towards the 50 GW by 2030 target."
+    "metric": "Commissioning versus the 4.5–5 GW target",
+    "why": "This drives EBITDA growth towards the ₹21,000 Cr run-rate."
    },
    {
-    "metric": "BESS and Pump Storage Commissioning",
-    "why": "Critical for addressing curtailment and capturing high-margin C&I and hyperscaler demand."
+    "metric": "BESS capacity (GWh)",
+    "why": "The target is more than 10 GWh in FY27, from 6.6 GWh at Q2."
    },
    {
-    "metric": "Grid Curtailment Levels",
-    "why": "Directly impacts realization and EBITDA margins."
+    "metric": "Curtailment impact on EBITDA",
+    "why": "It is currently 5–7% and affects realisation."
+   },
+   {
+    "metric": "Net debt and interest cost",
+    "why": "Capex of ₹42,000 Cr in FY27 is largely debt funded."
+   },
+   {
+    "metric": "EBITDA margin from power supply",
+    "why": "It moved from 94% in Q1 to 92% in Q2 FY27."
+   },
+   {
+    "metric": "CUF and availability",
+    "why": "Measures asset quality for solar, wind and hybrid."
    }
   ],
   "risks": [
    {
-    "risk": "Execution and delay risks on massive multi-gigawatt greenfield projects",
+    "risk": "Execution risk on the ₹2,40,000 Cr capex programme",
     "sev": "high"
    },
    {
-    "risk": "Grid curtailment impacting generation and EBITDA",
-    "sev": "med"
-   },
-   {
-    "risk": "Interest rate fluctuations on heavy debt load",
-    "sev": "med"
-   },
-   {
-    "risk": "Differential tariff disputes and regulatory hurdles pending with APTEL and Supreme Court",
+    "risk": "Curtailment and transmission delays",
     "sev": "high"
+   },
+   {
+    "risk": "Leverage and interest rate fluctuations",
+    "sev": "med"
+   },
+   {
+    "risk": "Tariff disputes with APTEL and the Supreme Court, and delayed commissioning",
+    "sev": "med"
+   },
+   {
+    "risk": "Battery fire risk",
+    "sev": "med"
+   },
+   {
+    "risk": "Counterparty concentration with state distribution companies (GESCOM, UPPCL and others)",
+    "sev": "med"
    }
   ],
-  "bull": "AGEL is India's undisputed renewable energy leader with unmatched execution capabilities at Khavda, industry-leading EBITDA margins above 90%, and a strategic pivot towards high-value storage solutions (BESS and Pumped Storage) to serve surging power demand from AI data centers, electric mobility, and C&I clients.",
-  "bear": "The company carries a heavy debt burden (net debt exceeding ₹64,000 Cr) requiring continuous massive capital outlays, faces execution and grid curtailment risks, and is exposed to regulatory headwinds and tariff disputes pending in courts.",
-  "basis": "This company report was built by an AI model from 6 filings.",
-  "confidence": "high"
+  "bull": "Capacity is 20.8 GW and growing, with a path to 45–50 GW by FY30. Margins are 92–94% on long-term PPAs with strong counterparties. BESS and pumped storage add firm, high-value power, and the run-rate EBITDA is expected to rise from ₹17,000 Cr to ₹21,000 Cr.",
+  "bear": "The capex programme is very large and mostly debt funded, with net debt of about ₹64,000 Cr. Curtailment takes 5–7% off EBITDA. Standalone revenue and PAT fell in FY26. The company depends on transmission readiness, tariff dispute outcomes and AESL tie-ups, and its targets are ambitious.",
+  "basis": "Built by an AI model from 6 filings (Q2 FY27 and Q1 FY27 transcripts, the FY26, FY25 and FY24 annual reports, and the Q2 FY26 presentation). Some figures, such as the FY25 EBITDA, are inconsistent across the notes and are flagged.",
+  "confidence": "medium"
  }
 }

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f5f1">
-<title>Company Lens</title>
+<title>Stock Intelligence</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -164,9 +164,9 @@ ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
 </head>
 <body>
 <header class="top"><div class="in">
-  <div class="brand">Company <b>Lens</b></div>
+  <div class="brand">Stock <b>Intelligence</b></div>
   <span class="fresh" id="fresh">Loading…</span>
-  <nav class="tabs"><a href="#home" id="t-home">Sectors</a><a href="#deep-dive" id="t-dive">Deep dive</a></nav>
+  <nav class="tabs"><a href="#home" id="t-home">Sectors</a><a href="#deep-dive" id="t-dive">Deep dive</a><a href="#runner" id="t-run" class="hide">Runner</a></nav>
 </div></header>
 
 <main id="home">
@@ -177,8 +177,10 @@ ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
   <div class="sgrid" id="sgrid"></div>
 </section>
 <section class="band sec" id="sector"></section>
-<section class="band sec"><p class="xs mute" style="margin:0">Built automatically from NSE filings (annual reports, investor presentations, con-call transcripts) by a free AI model. Not investment advice; check figures against the filings, linked in each company's report. NSE access recipe from <a href="https://github.com/pritam-patil/concall-intelligence/blob/main/SOURCES.md">concall-intelligence</a>.</p></section>
+<section class="band sec"><p class="xs mute" style="margin:0">Built automatically from NSE filings (annual reports, investor presentations, con-call transcripts) by AI models (Gemini, Claude, ChatGPT). Not investment advice; check figures against the filings, linked in each company's report. NSE access recipe from <a href="https://github.com/pritam-patil/concall-intelligence/blob/main/SOURCES.md">concall-intelligence</a>.</p></section>
 </main>
+
+<main id="runner" class="hide"><iframe id="runFrame" title="Runner" style="display:block;width:100%;height:calc(100vh - var(--hh,64px));border:0;background:#f6f7f9"></iframe></main>
 
 <main id="dive" class="hide"><div class="dwrap">
 <aside class="picker" aria-label="Stocks"><input type="search" id="pq" placeholder="Find a stock" aria-label="Find a stock"><div id="plist"></div></aside>
@@ -367,7 +369,13 @@ async function openSym(q){
 }
 async function save(filename,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 
-function route(){const h=location.hash,d=h==='#deep-dive'||h.startsWith('#d-')||h.startsWith('#c-');$('#home').classList.toggle('hide',d);$('#dive').classList.toggle('hide',!d);$('#t-home').classList.toggle('on',!d);$('#t-dive').classList.toggle('on',d)}
+let lastView='';
+function route(){const h=location.hash,r=h==='#runner'&&RUNNER,d=!r&&(h==='#deep-dive'||h.startsWith('#d-')||h.startsWith('#c-')),v=r?'run':d?'dive':'home';
+  $('#home').classList.toggle('hide',v!=='home');$('#dive').classList.toggle('hide',v!=='dive');$('#runner').classList.toggle('hide',v!=='run');
+  $('#t-home').classList.toggle('on',v==='home');$('#t-dive').classList.toggle('on',v==='dive');$('#t-run').classList.toggle('on',v==='run');
+  if(r&&!$('#runFrame').src)$('#runFrame').src='runner?embed=1';
+  if(lastView==='run'&&v!=='run')loadData();  // pick up reports written while the runner was open
+  lastView=v}
 addEventListener('hashchange',()=>{route();const m=location.hash.match(/^#c-(.+)$/);if(m&&decodeURIComponent(m[1])!==$('#q').value)openSym(decodeURIComponent(m[1]))});
 
 $('#sq').addEventListener('input',drawSectors);
@@ -380,7 +388,7 @@ $('#pq').addEventListener('input',drawPicker);
 $('#plist').addEventListener('click',e=>{const b=e.target.closest('button[data-s]');if(b){openSym(b.dataset.s);if(innerWidth>900)scrollTo({top:0})}});
 $('#rep').addEventListener('click',async e=>{
   if(e.target.id==='copy'){try{await navigator.clipboard.writeText(md());e.target.textContent='Copied'}catch(_){e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy Markdown',1500)}
-  if(e.target.id==='dlmd')save(`${did(cur.q)}-company-lens.md`,md())});
+  if(e.target.id==='dlmd')save(`${did(cur.q)}-stock-intelligence.md`,md())});
 
 const hdr=document.querySelector('header.top'),setHH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
 setHH();new ResizeObserver(setHH).observe(hdr);
@@ -392,11 +400,15 @@ function watchSections(){
   const unpin=()=>{pinned=null};['wheel','touchstart','keydown'].forEach(ev=>addEventListener(ev,unpin,{passive:true}));let tick=false;function onS(){if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;mark()})}}
   addEventListener('scroll',onS,{passive:true});mark()}
 $('#nav').addEventListener('click',e=>{const a=e.target.closest('a[href^="#d-"]');if(!a)return;e.preventDefault();pinned=a;document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x===a));const el=document.querySelector(a.getAttribute('href'));if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
-route();
-Promise.all([fetch('data/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('data/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([idx,stt])=>{
+// Runner tab: only when the site is opened from the runner on your own computer (bash local/run.sh)
+let RUNNER=false;
+fetch('api/state',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.run){RUNNER=true;$('#t-run').classList.remove('hide');route()}}).catch(()=>{});
+function loadData(first){return Promise.all([fetch('data/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('data/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([idx,stt])=>{
   IDX={};arr(idx).forEach(x=>{if(x?.symbol)IDX[x.symbol]=x});STATUS=stt;drawHome();
-  const m=location.hash.match(/^#c-(.+)$/);if(m)openSym(decodeURIComponent(m[1]));
-});
+  if(first){const m=location.hash.match(/^#c-(.+)$/);if(m)openSym(decodeURIComponent(m[1]))}
+})}
+route();
+loadData(true);
 }
 </script>
 </body>

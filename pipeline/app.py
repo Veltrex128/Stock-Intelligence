@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stock Intelligence - local runner with a live dashboard (http://localhost:8765).
+Stock Intelligence - local runner. Opens the site at http://localhost:8765 with a Runner tab.
 
 Three stages run at the same time, each on a different company:
 
@@ -526,20 +526,20 @@ class H(BaseHTTPRequestHandler):
 
     def do_GET(self):
         p = self.path.split("?")[0]
-        if p in ("/", "/index.html"):
+        if p in ("/runner", "/runner/"):
             with open(os.path.join(ROOT, "local", "dashboard.html"), "rb") as f:
                 return self._send(200, f.read(), "text/html; charset=utf-8")
         if p == "/api/state":
             return self._send(200, snapshot())
         if p == "/api/models":
             return self._send(200, agy_models())
-        if p.startswith("/site/"):  # preview the website with the local data
-            rel = os.path.normpath(p[len("/site/"):] or "index.html").lstrip("/")
-            if rel in ("", "."):
-                rel = "index.html"
-            full = os.path.join(ROOT, rel)
-            if not full.startswith(ROOT) or not (rel == "index.html" or rel.startswith("data" + os.sep)) or not os.path.isfile(full):
-                return self._send(404, {"error": "not found"})
+        # the Stock Intelligence site itself, with the local data (also under /site/ for old links)
+        rel = p[len("/site"):] if p.startswith("/site/") else p
+        rel = os.path.normpath(rel.lstrip("/") or "index.html")
+        if rel in ("", "."):
+            rel = "index.html"
+        full = os.path.join(ROOT, rel)
+        if full.startswith(ROOT + os.sep) and (rel == "index.html" or rel.startswith("data" + os.sep)) and os.path.isfile(full):
             ctype = "text/html; charset=utf-8" if rel.endswith(".html") else "application/json"
             with open(full, "rb") as f:
                 return self._send(200, f.read(), ctype)
@@ -588,7 +588,7 @@ def main():
     global STATE
     STATE = load(os.path.join(DATA, "state.json"), {})
     srv = ThreadingHTTPServer(("127.0.0.1", PORT), H)
-    log(f"Dashboard: http://localhost:{PORT}")
+    log(f"Stock Intelligence: http://localhost:{PORT}  (Runner tab: http://localhost:{PORT}/#runner)")
     if "--start" in sys.argv:
         start()
     try:

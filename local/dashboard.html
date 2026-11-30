@@ -68,6 +68,9 @@ label{display:block;font-size:12px;color:var(--mute);font-weight:600;margin:10px
 details summary{cursor:pointer;font-weight:650}
 .err{background:#fef3f2;color:var(--bad);border:1px solid #fecdca;border-radius:10px;padding:8px 12px;margin-bottom:12px;display:none}
 @media(max-width:860px){.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:24px}.two{grid-template-columns:1fr}}
+.embed header{position:static;background:transparent;border:0;backdrop-filter:none}
+.embed h1,.embed .noembed{display:none}
+.embed main{padding-top:4px}
 </style>
 </head>
 <body>
@@ -79,7 +82,7 @@ details summary{cursor:pointer;font-weight:650}
   <button id="bPause" onclick="act('pause')">Pause</button>
   <button id="bStop" onclick="act('stop')">Stop</button>
   <button onclick="publish()" title="Commit the notes and reports and push them to GitHub">Publish to GitHub</button>
-  <a class="btn" href="/site/" target="_blank">Preview site ↗</a>
+  <a class="btn noembed" href="/" target="_top">Open site</a>
 </div></header>
 
 <main class="wrap">
@@ -158,6 +161,7 @@ details summary{cursor:pointer;font-weight:650}
 
 <script>
 const $=id=>document.getElementById(id);
+if(new URLSearchParams(location.search).has('embed')||window.top!==window)document.documentElement.classList.add('embed');
 let S=null, tab='all', loaded=false;
 const STAGES=['all','queued','downloading','downloaded','reading','read','writing','done','failed'];
 const NAMES={agy:'Antigravity',claude:'Claude',codex:'ChatGPT (Codex)'};

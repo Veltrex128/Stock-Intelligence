@@ -29,7 +29,8 @@ CFG_PATH = os.path.join(WORK, "app_settings.json")
 PORT = int(os.environ.get("LENS_PORT", "8765"))
 os.environ["LENS_LOCAL"] = "1"
 
-DEFAULTS = {"agyModel": "", "agyEffort": "low", "writers": "claude,codex", "readers": "agy",
+WRITE_THREADS = {"n": 1}
+DEFAULTS = {"agyModel": "", "agyEffort": "low", "writers": "split", "readers": "agy",
             "ahead": 10, "readers_parallel": 2, "autoPublishEvery": 0, "cooldownMin": 20, "scope": "due", "symbols": "", "sector": ""}
 
 LOCK = threading.RLock()
@@ -59,7 +60,8 @@ def apply_env(c):
     os.environ["LENS_AGY_MODEL"] = c.get("agyModel", "")
     os.environ["LENS_AGY_EFFORT"] = c.get("agyEffort", "low")
     os.environ["LENS_READERS"] = c.get("readers") or "agy"
-    os.environ["LENS_WRITERS"] = c.get("writers") or "claude,codex"
+    w = c.get("writers") or "claude,codex"
+    os.environ["LENS_WRITERS"] = "claude,codex" if w == "split" else w  # split uses both, see start()
 
 def row(sym, **kw):
     with LOCK:
@@ -302,7 +304,8 @@ def reader(to_read, to_write):
     stage("read", "", "finished" if not STOP.is_set() else "stopped")
 
 # ----------------------------------------------------------------- stage 3: write
-def writer(to_write, total):
+def writer(to_write, total, order=None):
+    """order: which writers this thread prefers, e.g. ["claude", "codex"]. None = the Runner's writers setting."""
     router = lens.Router(None)
     inds = dict(universe())
     while True:
@@ -335,9 +338,10 @@ def writer(to_write, total):
         while True:
             if not waiting_pause("write", sym):
                 return
-            stage("write", sym, "writing report with " + (", ".join(n for n in router.writers if router.eng[n].ok) or "?"))
+            names = order or router.writers
+            stage("write", sym, "writing with " + (", ".join(n for n in names if router.eng[n].ok) or "?"))
             try:
-                res = lens.write_report(sym, inds.get(sym, ""), router, old)
+                res = lens.write_report(sym, inds.get(sym, ""), router, old, order=order)
                 r = load(rpath, {})
                 row(sym, stage="done", msg=res, engine=r.get("engine", ""))
                 break
@@ -429,13 +433,21 @@ def start():
             t.start()
         for t in ts:
             t.join()
-        to_write.put(None)  # all readers done
-    def wr():
-        try:
-            writer(to_write, len(todo))
-        except Exception as e:
-            RUN["error"] = f"write: {e}"
-            log(traceback.format_exc())
+        for _ in range(WRITE_THREADS.get("n", 1)):  # one end marker per writer thread
+            to_write.put(None)
+    split = (c.get("writers") or "") == "split"
+    WRITE_THREADS["n"] = 2 if split else 1
+    def wr_one(order):
+        def run():
+            try:
+                writer(to_write, len(todo), order=order)
+            except Exception as e:
+                RUN["error"] = f"write: {e}"
+                log(traceback.format_exc())
+        return run
+    wr_list = [wr_one(["claude", "codex"]), wr_one(["codex", "claude"])] if split else [wr_one(None)]
+    if split:
+        log("Writing: ChatGPT and Claude at the same time, each company goes to whichever is free")
     def supervise(ts):
         for t in ts:
             t.start()
@@ -452,7 +464,7 @@ def start():
             dump(os.path.join(DATA, "status.json"), st)
         save_state()
         log("Run finished." if not STOP.is_set() else "Run stopped.")
-    ts = [threading.Thread(target=f, daemon=True) for f in (dl, rd, wr)]
+    ts = [threading.Thread(target=f, daemon=True) for f in (dl, rd)] + [threading.Thread(target=f, daemon=True) for f in wr_list]
     THREADS = [threading.Thread(target=supervise, args=(ts,), daemon=True)]
     THREADS[0].start()
 

@@ -981,7 +981,7 @@ def pick_notes(notes):
         use.append(c)
     return use, notes
 
-def write_report(sym, ind, ai, old=None, claude_only=False):
+def write_report(sym, ind, ai, old=None, claude_only=False, order=None):
     """Write the report from the saved notes. claude_only: skip (return None) unless Claude writes it."""
     use, notes = pick_notes(load_notes(sym))
     if not use:
@@ -989,7 +989,7 @@ def write_report(sym, ind, ai, old=None, claude_only=False):
     q = qtext_max(use)
     pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
     try:
-        a, b, engine = ai.pair(pa, pb, only=["claude"] if claude_only else None)
+        a, b, engine = ai.pair(pa, pb, only=order or (["claude"] if claude_only else None))
     except Unavailable:
         if claude_only:
             return None

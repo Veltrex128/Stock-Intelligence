@@ -1,10 +1,10 @@
 {
  "symbol": "ADANIPOWER",
  "industry": "Power",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981569540,
+ "savedAt": 1796014557856,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -53,143 +53,149 @@
  "a": {
   "symbol": "ADANIPOWER",
   "name": "Adani Power Limited",
-  "sector": "Utilities · Power Generation",
-  "oneLiner": "India's largest private thermal power producer operating supercritical power plants and supplying reliable base load electricity.",
+  "sector": "Power · Thermal Independent Power Producer",
+  "oneLiner": "India's largest private-sector thermal IPP, generating base-load coal power and selling it through long-term PPAs and merchant markets.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Operating Capacity",
+    "label": "Operating capacity",
     "value": "18,330 MW",
-    "sub": "H1 FY27"
+    "sub": "Locked-in 23,720 MW; target 45 GW by FY32"
    },
    {
-    "label": "Continuing Revenue",
+    "label": "Q2 FY27 total continuing revenue",
     "value": "₹17,528 Cr",
-    "sub": "Q2 FY27"
+    "sub": "+28.5% YoY; H1 FY27 ₹35,464 Cr"
    },
    {
-    "label": "Consolidated PAT",
+    "label": "Q2 FY27 consolidated PAT",
     "value": "₹7,019 Cr",
-    "sub": "Q2 FY27"
+    "sub": "H1 FY27 nearly ₹12,000 Cr"
    },
    {
-    "label": "EBITDA Margin",
+    "label": "Q2 FY27 plant load factor",
+    "value": "70.1%",
+    "sub": "Power sales 26.4 billion units"
+   },
+   {
+    "label": "Total debt (Sep 30, 2026)",
+    "value": "₹61,860 Cr",
+    "sub": "Net debt about ₹45,000 Cr; peak about ₹1,00,000 Cr in FY30-31"
+   },
+   {
+    "label": "H1 FY27 EBITDA margin",
     "value": "44%",
-    "sub": "H1 FY27"
-   },
-   {
-    "label": "Net Debt",
-    "value": "₹45,000 Cr",
-    "sub": "As of Sep 30, 2026"
+    "sub": "Q2 continuing EBITDA ₹6,321 Cr"
    }
   ],
   "model": {
-   "summary": "Adani Power operates as an Independent Power Producer (IPP) generating and selling base load electricity through thermal power plants. It capitalizes on surging national power demand via long-term Power Purchase Agreements (PPAs) and merchant sales. Growth is driven by strategic capacity additions, operational excellence, and asset turnarounds.",
-   "howMoney": "Generates revenue by selling electricity produced from thermal (coal-based) power plants through long-term PPAs and short-term/merchant power markets.",
-   "customers": "State distribution companies (DISCOMs) such as Uttarakhand Power Corporation Ltd. and DISCOMs across Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh, and Karnataka.",
-   "moat": "Scale as India's largest private thermal IPP, extensive supercritical/ultra-supercritical technology footprint, locked-in capacity growth targets, and secure fuel linkages."
+   "summary": "Adani Power owns and runs supercritical and ultra-supercritical coal plants across India. It sells the power mainly to state DISCOMs under long-term PPAs, with the rest going to short-term and merchant markets. Operating capacity is 18,330 MW, and 11,720 MW is under construction across 13 projects. The company targets 45 GW by FY32, including acquisitions such as the 180 MW Churk plant and turnarounds of Mahan and Raipur assets.",
+   "howMoney": "It earns revenue from selling power. Capacity and energy charges come under long-term PPAs, with 95%+ of locked-in capacity tied up. Merchant and short-term sales add upside: Q2 FY27 short-term tariffs rose 33% per unit, though volumes fell 43% as capacity moved into medium-term contracts. Fuel is the largest cost at ₹10,229 Cr in Q2 FY27.",
+   "customers": "State DISCOMs, including Uttarakhand Power Corporation Ltd. and DISCOMs in Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh and Karnataka. Merchant buyers take the short-term volumes.",
+   "moat": "It is the largest private thermal IPP portfolio in India, with over 60% supercritical or ultra-supercritical capacity. Long-term PPAs cover over 95% of locked-in capacity. Scale, high plant availability and a record of turning around acquired assets support the position."
   },
   "segments": [
    {
-    "name": "Independent Power Producer (IPP) / Power Generation",
-    "offerings": "Generation and supply of thermal power through long-term PPAs and merchant/short-term sales.",
+    "name": "Power generation (IPP)",
+    "offerings": "Thermal power from plants at Mundra, Kawai, Udupi, Mutiara (Tuticorin), Tiroda, Butibori, Raipur, Korba, Raigarh, Godda, Mirzapur, Mahan and Dahanu, plus the 40 MWp Bitta solar plant. Sold under long-term PPAs and merchant/short-term sales.",
     "sharePct": 100,
     "trend": "up",
-    "note": "Core business driver bolstered by high plant load factors (PLF) of 70.1% in Q2 FY27."
+    "note": "Core business and the only segment reported in recent quarters. Q2 FY27 power sales were 26.4 billion units, with PLF of 70.1%."
    },
    {
-    "name": "Trading, Investment and Other Activities",
-    "offerings": "Secondary operations covering trading, investments, and related activities.",
-    "sharePct": 0,
+    "name": "Trading, investment and other activities",
+    "offerings": "Power trading and investments, shown as a secondary segment in FY24-FY25 annual reports.",
+    "sharePct": null,
     "trend": "flat",
-    "note": "Minor secondary segment contributing alongside core power generation."
+    "note": "The notes give no revenue share. It does not appear as a segment in the FY27 documents."
    }
   ],
   "valueChain": [
    {
-    "stage": "Fuel Sourcing",
-    "what": "Procurement of coal as the critical base load fuel source",
-    "role": "in-house",
-    "players": "Coal suppliers and mining partners"
-   },
-   {
-    "stage": "Power Generation",
-    "what": "Conversion of fuel into electricity using supercritical and ultra-supercritical thermal power plants",
-    "role": "in-house",
-    "players": "Adani Power (Mundra, Kawai, Mahan, Raipur, Tiroda, etc.)"
-   },
-   {
-    "stage": "Transmission & Grid Connection",
-    "what": "Evacuation of generated power through high-voltage transmission networks",
+    "stage": "Fuel sourcing",
+    "what": "Procuring coal, the base-load fuel for the plants",
     "role": "partner",
-    "players": "Central and State Transmission Utilities"
+    "players": "Coal suppliers; names not given in the notes. Fuel cost was ₹19,769 Cr in H1 FY27."
    },
    {
-    "stage": "Power Distribution & Offtake",
-    "what": "Offtake of power under long-term PPAs and merchant contracts",
+    "stage": "Project development and construction",
+    "what": "Building new units and acquiring or reviving stressed assets",
+    "role": "in-house",
+    "players": "11,720 MW under construction across 13 projects; acquisitions such as Churk (180 MW), Mahan Energen and Raipur"
+   },
+   {
+    "stage": "Power generation",
+    "what": "Running supercritical and ultra-supercritical thermal units",
+    "role": "in-house",
+    "players": "18,330 MW across Mundra, Kawai, Tiroda, Raipur, Korba, Raigarh, Mahan, Godda, Mirzapur and others"
+   },
+   {
+    "stage": "Contracting and power sales",
+    "what": "Long-term PPAs, medium-term contracts, and short-term and merchant sales",
+    "role": "in-house",
+    "players": "DISCOMs and merchant buyers; 95%+ of locked-in capacity tied up"
+   },
+   {
+    "stage": "Grid and transmission",
+    "what": "Moving power from plants to the grid and on to buyers",
     "role": "partner",
-    "players": "State DISCOMs (e.g., Uttarakhand Power Corporation Ltd.)"
+    "players": "Grid operators; not named in the notes"
    },
    {
-    "stage": "End Consumer Supply",
-    "what": "Delivery of electricity to retail, commercial, and industrial end-users",
-    "role": "outsourced",
-    "players": "State utilities and electricity distribution licensees"
+    "stage": "Distribution to end consumers",
+    "what": "DISCOMs supply electricity to homes, businesses and industry",
+    "role": "partner",
+    "players": "State DISCOMs such as Uttarakhand Power Corporation Ltd."
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Coal suppliers and fuel logistics providers"
+    "Coal suppliers (not named in the notes)"
    ],
    "customers": [
     "Uttarakhand Power Corporation Ltd.",
-    "DISCOMs of Gujarat",
-    "Maharashtra",
-    "Rajasthan",
-    "Haryana",
-    "Madhya Pradesh",
-    "Karnataka"
+    "State DISCOMs (Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh, Karnataka)",
+    "Merchant and short-term power buyers"
    ],
-   "competitors": [
-    {
-     "name": "Other private and public thermal IPPs",
-     "note": "Competing for PPA tenders and merchant market share"
-    }
-   ],
+   "competitors": [],
    "partners": [
     "EdgeConnex",
-    "Moxie Power Generation Ltd."
+    "Moxie Power Generation Ltd. (1,200 MW, 49% stake)"
    ],
-   "regulators": [
-    "Central Electricity Regulatory Commission (CERC)",
-    "State Electricity Regulatory Commissions (SERCs)",
-    "Ministry of Power"
-   ]
+   "regulators": []
   },
   "tags": [
    {
-    "t": "Base Load Power",
+    "t": "Base-load demand",
     "kind": "pos"
    },
    {
-    "t": "Surging Power Demand",
+    "t": "45 GW expansion",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "95%+ PPA tie-up",
     "kind": "pos"
    },
    {
-    "t": "Fuel Cost Inflation",
+    "t": "Record profitability",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt to peak ₹1 lakh Cr",
     "kind": "neg"
    },
    {
-    "t": "Debt Management",
+    "t": "Fuel cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Adani Group governance scrutiny",
+    "kind": "neg"
+   },
+   {
+    "t": "Monsoon and DISCOM offtake",
     "kind": "neu"
-   },
-   {
-    "t": "Group Governance Risk",
-    "kind": "neg"
    }
   ]
  },
@@ -203,9 +209,10 @@
     "pat": 19632.0,
     "ebitdaMargin": 60.5,
     "highlights": [
-     "Achieved consolidated revenue from operations of ₹50,351.25 Cr",
-     "Supported by higher power demand, increased merchant and PPA sale volumes, improved tariff realization, and lower fuel prices",
-     "EBITDA margin improved to 47% of Total Revenues"
+     "Revenue from operations rose to ₹50,351 Cr from ₹38,773 Cr in FY23. The notes credit higher demand, more merchant and PPA volumes, better tariff realisation and lower fuel prices.",
+     "EBITDA nearly doubled to ₹28,111 Cr from ₹14,312 Cr in FY23. The company states the margin was 47% of total revenues, against 33% in FY23. The 55.8% in this table is EBITDA divided by revenue from operations, so the two bases differ.",
+     "PAT was ₹20,829 Cr against ₹10,727 Cr in FY23, a PAT margin of 35%. This was a peak year and looks inflated by one-offs. Standalone PAT was ₹19,632 Cr.",
+     "Customers were DISCOMs in Gujarat, Maharashtra, Rajasthan, Haryana, Madhya Pradesh and Karnataka."
     ]
    },
    {
@@ -215,9 +222,10 @@
     "pat": 12750.0,
     "ebitdaMargin": 42.7,
     "highlights": [
-     "Consolidated revenue from operations reached ₹56,203.09 Cr compared to ₹54,240.52 Cr reported for FY26 in comparative figures",
-     "Standalone PAT stood at ₹11,559.85 Cr",
-     "Focused on thermal capacity and renewable integration"
+     "Revenue from operations rose about 11.6% to ₹56,203 Cr (the FY26 annual report's comparative for FY25). Standalone revenue was ₹49,711 Cr against ₹46,457 Cr in FY24.",
+     "EBITDA fell to ₹24,008 Cr as FY24 one-offs and merchant gains normalised.",
+     "PAT fell about 39% to ₹12,750 Cr. Standalone PAT was ₹11,560 Cr against ₹19,632 Cr.",
+     "Target capacity was 30,670 MW. Assets included the Dahanu 500 MW plant, the Bitta 40 MWp solar plant and a 49% stake in Moxie Power Generation (1,200 MW)."
     ]
    },
    {
@@ -227,100 +235,244 @@
     "pat": 12971.0,
     "ebitdaMargin": 43.2,
     "highlights": [
-     "Reported consolidated revenue from operations of ₹54,240.52 Cr",
-     "EBITDA stood at ₹23,431 Cr and PAT at ₹12,971 Cr",
-     "Operating capacity reached 18,150 MW with active expansion"
+     "Revenue from operations fell about 3.5% to ₹54,241 Cr.",
+     "EBITDA slipped about 2.4% to ₹23,431 Cr. The margin held at about 43%.",
+     "PAT rose about 1.7% to ₹12,971 Cr.",
+     "Operating capacity was 18,150 MW and target capacity was raised to 41,870 MW.",
+     "The annual report flags about 100 GW of additional coal capacity needed by FY35. It also flags Adani Group governance scrutiny as a risk to capital raising."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Low plant utilization and lower tariff realization",
-    "to": "Higher PLFs, robust medium/long-term PPA tie-ups, and scaling capacity",
-    "why": "Surging domestic power demand driven by economic growth and weak monsoons requiring reliable baseload power"
-   }
-  ],
-  "launched": [],
-  "exited": [],
-  "winners": [
-   {
-    "item": "Mahan Energen and Raipur Assets",
-    "why": "Strategic turnaround and integration of acquired assets contributed significantly to operational performance"
+    "from": "One-off-boosted FY24 profits with a large merchant and short-term sales mix",
+    "to": "Normalised earnings of about ₹12,750–12,971 Cr PAT in FY25 and FY26, plus a continuing-versus-reported split in FY27",
+    "why": "FY24 gains did not repeat. FY27 results separate continuing EBITDA from reported EBITDA, which includes prior-period items (Q2 reported ₹8,743 Cr against continuing ₹6,321 Cr)."
    },
    {
-    "item": "Long-term PPA Capacity",
-    "why": "Secured high-tariff medium and long-term contracts which cushioned against merchant market volatility"
+    "from": "Target capacity of 30,670 MW (FY25 report)",
+    "to": "41,870 MW (FY26 report), then a 45 GW target by FY32 (FY27 calls)",
+    "why": "Rising baseload demand and a build-and-acquire strategy. 42 GW is planned from new capacity and 3 GW from acquisitions. The Q2 FY27 presentation shows 11,720 MW under construction across 13 projects."
+   },
+   {
+    "from": "Open capacity sold in merchant and short-term markets",
+    "to": "Medium-term contracts and long-term PPAs, with more than 95% of locked-in capacity tied up",
+    "why": "In Q2 FY27, merchant and short-term volumes fell 43% year on year after open capacity was tied up, even though short-term tariffs rose 33% per unit."
+   },
+   {
+    "from": "Organic operations",
+    "to": "Acquisitions and turnarounds",
+    "why": "The company acquired the Churk plant (180 MW) and reported turnarounds at Mahan Energen and Raipur. It also took a stake in Moxie and took over Vidarbha (VIPL)."
+   },
+   {
+    "from": "Modest finance costs and low leverage",
+    "to": "A heavy capex cycle with debt rising towards a peak of about ₹1,00,000 Cr",
+    "why": "Expansion capex is ₹25,000 Cr in FY27 and about ₹33,000 Cr in FY28. Total debt was ₹61,860 Cr at Sep 2026."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY25",
+    "item": "Moxie Power Generation (1,200 MW, 49% stake)",
+    "detail": "Shown as a partner and asset in the FY25 and FY26 annual reports."
+   },
+   {
+    "fy": "FY26",
+    "item": "Vidarbha Industries Power Limited (VIPL) in the operating portfolio",
+    "detail": "Listed among the assets behind the 18,150 MW operating capacity in the FY26 annual report."
+   },
+   {
+    "fy": "FY27",
+    "item": "Churk power plant (180 MW), acquired",
+    "detail": "Added through acquisition in Q1 FY27. Operating capacity rose to 18,330 MW."
+   },
+   {
+    "fy": "FY27",
+    "item": "Expansion pipeline of 11,720 MW across 13 projects by FY32",
+    "detail": "The long-term target is 45 GW by FY32. The ultra-supercritical share is rising. The Kawai (3,200 MW), Raigarh (3,200 MW), Mahan (3,200 MW) and Korba (2,920 MW) expansions appear in the Q1 FY27 plant list."
+   },
+   {
+    "fy": "FY27",
+    "item": "EdgeConnex partnership",
+    "detail": "Named as a partner in the Q1 FY27 presentation. No further detail is given."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Open merchant and short-term capacity",
+    "detail": "Merchant and short-term volumes fell 43% year on year in Q2 FY27 as capacity was tied up under medium-term contracts. The company did not exit merchant sales entirely."
+   }
+  ],
+  "winners": [
+   {
+    "item": "Large thermal IPP fleet with high availability",
+    "why": "Operating capacity of 18,330 MW produced a 70.1% PLF in Q2 FY27. Q2 total continuing revenue grew 28.5% to ₹17,528 Cr and PAT was ₹7,019 Cr."
+   },
+   {
+    "item": "Asset turnarounds (Mahan Energen, Raipur)",
+    "why": "The Q1 FY27 presentation credits them for the earnings improvement. Q1 PAT was ₹4,868 Cr, up 47%."
+   },
+   {
+    "item": "Long-term PPA tie-ups",
+    "why": "More than 95% of locked-in capacity is contracted. This supports visibility on volume and margin, with an H1 FY27 EBITDA margin of about 44%."
+   },
+   {
+    "item": "Short-term merchant tariffs in a tight market",
+    "why": "Short-term tariffs rose 33% per unit in Q2 FY27 on a 11.5% rise in power demand and a weak monsoon."
    }
   ],
   "laggards": [
    {
-    "item": "Merchant and Short-term Volumes",
-    "why": "Merchant and short-term volumes were 43% lower year-on-year due to proactive tying up of capacities under medium-term contracts"
+    "item": "FY25–FY26 earnings momentum",
+    "why": "FY26 revenue (₹54,241 Cr) and EBITDA (₹23,431 Cr) were below FY25 and well below FY24. PAT was flat at about ₹12,750–12,971 Cr."
+   },
+   {
+    "item": "Fuel costs",
+    "why": "Fuel cost was up 30% in Q1 FY27 and was ₹10,229 Cr in Q2 FY27. Continuing EBITDA grew more slowly than revenue."
+   },
+   {
+    "item": "Quality of reported earnings",
+    "why": "Reported figures include large prior-period items (Q2 reported EBITDA of ₹8,743 Cr against continuing ₹6,321 Cr). H1 PAT of nearly ₹12,000 Cr is therefore not a clean run-rate."
+   },
+   {
+    "item": "Merchant volumes",
+    "why": "Down 43% year on year in Q2 FY27 because capacity was tied up. This reduces upside from spot prices."
    }
   ],
-  "concalink": null,
   "concall": [
    {
-    "theme": "Capacity Expansion",
-    "said": "Targeting 45 GW of total capacity by FY32 through both organic additions and inorganic acquisitions",
+    "theme": "Capacity expansion to 45 GW by FY32",
+    "said": "The target is 45 GW from about 18 GW, with 42 GW from new build and 3 GW from acquisitions. The Q2 presentation shows 23,720 MW locked in.",
     "status": "recurring"
    },
    {
-    "theme": "Debt Management",
-    "said": "Net debt-to-EBITDA ratio will not cross 3 times at any point despite massive expansion capex plans",
+    "theme": "Demand strength",
+    "said": "Peak demand reached 271 GW in May 2026. Q1 consumption rose 8.4% to 485 billion units. Q2 demand rose 11.5% to 502 billion units, with a peak of 270 GW.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt and leverage discipline",
+    "said": "Net debt to EBITDA will not cross 3x. Debt is expected to peak at about ₹1,00,000 Cr in FY30 or FY31. Net debt was about ₹45,000 Cr at Sep 2026.",
     "status": "new"
    },
    {
-    "theme": "Fuel Cost Inflation",
-    "said": "Fuel costs remain a critical variable, with quarterly fuel expenses moving upwards alongside high generation volumes",
+    "theme": "Fuel cost inflation",
+    "said": "Fuel cost rose 30% in Q1 and was ₹19,769 Cr in H1 FY27.",
+    "status": "new"
+   },
+   {
+    "theme": "Acquisitions and turnarounds",
+    "said": "Churk (180 MW) was added, and Mahan and Raipur were turned around.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Shift of merchant volumes to medium-term contracts",
+    "said": "Merchant and short-term volumes fell 43% as capacity was tied up. Short-term tariffs rose 33%.",
+    "status": "new"
+   },
+   {
+    "theme": "Monsoon seasonality and DISCOM offtake variability",
+    "said": "Monsoon months reduce power drawdown, and DISCOM offtake can fluctuate.",
     "status": "recurring"
    }
   ],
   "guidance": [
    {
-    "item": "Portfolio capacity expansion",
-    "target": "45 GW by FY32",
+    "item": "Capacity target",
+    "target": "45 GW by FY32 (30,670 MW in the FY25 report, 41,870 MW in the FY26 report)",
     "delivery": "pending"
    },
    {
-    "item": "Net debt-to-EBITDA ratio",
-    "target": "Will not cross 3 times at any point",
+    "item": "Net debt to EBITDA",
+    "target": "Will not cross 3x at any point",
     "delivery": "pending"
+   },
+   {
+    "item": "Expansion capex",
+    "target": "₹25,000 Cr in FY27, about ₹33,000 Cr in FY28, more than ₹35,000 Cr thereafter",
+    "delivery": "pending"
+   },
+   {
+    "item": "Peak debt",
+    "target": "About ₹1,00,000 Cr in FY30 or FY31",
+    "delivery": "pending"
+   },
+   {
+    "item": "Operating capacity growth",
+    "target": "18,150 MW (FY26) to 18,330 MW (Q1 FY27), including Churk 180 MW",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "₹25,000 Cr for FY27, around ₹33,000 Cr for FY28, and more than ₹35,000 Cr thereafter; peak debt expected around ₹1,00,000 Cr by FY30 or FY31",
-   "balanceSheet": "Total debt stood at ₹61,860 Cr and Net debt at approximately ₹45,000 Cr as of September 30, 2026",
-   "dividends": "",
-   "mna": "Acquisition of smaller plants like Churk power plant (180 MW) and ongoing evaluation of inorganic targets to add 3 GW out of the 45 GW target"
+   "capex": "Expansion capex is ₹25,000 Cr in FY27, about ₹33,000 Cr in FY28 and more than ₹35,000 Cr after that. 11,720 MW is under construction across 13 projects. Locked-in capacity is 23,720 MW and the target is 45 GW by FY32.",
+   "balanceSheet": "Total debt was ₹61,860 Cr at Sep 2026, up from ₹58,381 Cr at Jun 2026. Net debt was about ₹45,000 Cr, down from ₹47,643 Cr at Jun 2026. Cash was $1,676 Mn (about ₹16,000 Cr or more). Finance costs were ₹760 Cr in Q2 and ₹1,662 Cr in H1 FY27. Debt is expected to peak at about ₹1,00,000 Cr in FY30 or FY31, with net debt to EBITDA capped at 3x.",
+   "dividends": "Not stated in the notes.",
+   "mna": "The Churk plant (180 MW) was acquired in Q1 FY27. There is a 49% stake in Moxie Power Generation (1,200 MW) and VIPL (Vidarbha) is in the portfolio. About 3 GW of inorganic additions are planned by FY32. EdgeConnex is named as a partner."
   },
   "watch": [
    {
-    "metric": "Plant Load Factor (PLF)",
-    "why": "Directly impacts generation volumes and revenue realization amid fluctuating power demand"
+    "metric": "Plant load factor and availability",
+    "why": "The Q2 FY27 PLF of 70.1% was helped by a weak monsoon. Sustaining it in a normal monsoon is the test."
    },
    {
-    "metric": "Fuel Costs",
-    "why": "Changes in coal and freight prices heavily influence operating margins"
+    "metric": "Continuing EBITDA and margin (excluding prior-period items)",
+    "why": "Q1 was ₹6,983 Cr and Q2 was ₹6,321 Cr. This shows the real earnings run-rate."
+   },
+   {
+    "metric": "Net debt and net debt/EBITDA",
+    "why": "Debt is heading to about ₹1,00,000 Cr against a 3x cap."
+   },
+   {
+    "metric": "Fuel cost per unit and coal availability",
+    "why": "Fuel cost rose 30% in Q1 FY27. Where PPAs lack full pass-through, this squeezes margin."
+   },
+   {
+    "metric": "PPA tie-ups and merchant/short-term tariffs",
+    "why": "These decide volume visibility and the spot upside. Merchant volumes fell 43% in Q2."
+   },
+   {
+    "metric": "Construction progress on the 11,720 MW pipeline",
+    "why": "Capex of ₹25,000–33,000 Cr a year and the FY32 45 GW target depend on timely delivery."
    }
   ],
   "risks": [
    {
-    "risk": "Commodity Price Risk",
+    "risk": "Leverage rising to a peak of about ₹1,00,000 Cr, with refinancing and interest burden",
     "sev": "high"
    },
    {
-    "risk": "Legal, Regulatory and Tax Risks",
+    "risk": "Adani Group governance and reputation scrutiny affecting investor sentiment and capital raising",
     "sev": "high"
    },
    {
-    "risk": "Group-level reputation concerns regarding governance scrutiny",
+    "risk": "Legal, regulatory and tax risk",
     "sev": "med"
+   },
+   {
+    "risk": "Fuel and commodity price inflation and coal supply",
+    "sev": "med"
+   },
+   {
+    "risk": "Execution and timing risk on the 45 GW expansion",
+    "sev": "med"
+   },
+   {
+    "risk": "DISCOM offtake and payment variability, and monsoon seasonality",
+    "sev": "med"
+   },
+   {
+    "risk": "Non-recurring prior-period items flattering reported profit",
+    "sev": "med"
+   },
+   {
+    "risk": "IT and data security risk",
+    "sev": "low"
    }
   ],
-  "bull": "India is experiencing structural power demand growth driven by economic momentum and renewable intermittency, necessitating massive baseload thermal capacity. Adani Power is India's largest private thermal IPP with a clear roadmap to 45 GW by FY32, strong cash generation, and proactive PPA tie-ups.",
-  "bear": "Vulnerability to fuel cost inflation, regulatory and legal headwinds, and group-level reputation scrutiny could increase the cost of capital and constrain aggressive expansion plans requiring ₹1,00,000 Cr in peak debt.",
-  "basis": "This report was built by an AI model from 7 filings including annual reports and quarterly earnings transcripts.",
-  "confidence": "high"
+  "bull": "India's baseload demand is growing fast (Q2 up 11.5%, record peak of 271 GW), and the filings cite a need for about 100 GW of new coal capacity by FY35. Adani Power is the largest private thermal IPP at 18,330 MW, with more than 95% of locked-in capacity under PPAs. Q1 and Q2 FY27 show strong revenue and PAT growth, an H1 EBITDA margin of about 44% and turnarounds at Mahan and Raipur. The 45 GW build-out by FY32 could more than double the earnings base if executed, and net debt is falling as cash builds.",
+  "bear": "FY26 revenue, EBITDA and PAT were flat to down against FY24–FY25, and FY24 profit was a one-off peak. Part of H1 FY27 profit comes from prior-period items. Merchant volumes are falling, and fuel cost inflation (up 30% in Q1) squeezes margins. Debt is set to rise to about ₹1,00,000 Cr to fund ₹25,000–35,000 Cr a year of capex, which raises interest and execution risk. Group governance scrutiny could make funding harder or costlier, and a normal monsoon would lower PLF.",
+  "basis": "Built by an AI model from 7 filings: the FY24, FY25 and FY26 annual reports, the Q1 and Q2 FY27 transcripts and the Q1 and Q2 FY27 presentations. FY25 consolidated figures come from the FY26 annual report's comparatives. The margins in the years table are computed on revenue from operations. The company's own FY24 figure is 47% of total revenues. The presentation quotes some figures in US$ Mn, which are not converted.",
+  "confidence": "medium"
  }
 }

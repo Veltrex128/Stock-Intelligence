@@ -858,37 +858,45 @@
   "symbol": "ADANIPOWER",
   "industry": "Power",
   "name": "Adani Power Limited",
-  "oneLiner": "India's largest private thermal power producer operating supercritical power plants and supplying reliable base load electricity.",
+  "oneLiner": "India's largest private-sector thermal IPP, generating base-load coal power and selling it through long-term PPAs and merchant markets.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Base Load Power",
+    "t": "Base-load demand",
     "kind": "pos"
    },
    {
-    "t": "Surging Power Demand",
+    "t": "45 GW expansion",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "95%+ PPA tie-up",
     "kind": "pos"
    },
    {
-    "t": "Fuel Cost Inflation",
+    "t": "Record profitability",
+    "kind": "pos"
+   },
+   {
+    "t": "Debt to peak ₹1 lakh Cr",
     "kind": "neg"
    },
    {
-    "t": "Debt Management",
+    "t": "Fuel cost inflation",
+    "kind": "neg"
+   },
+   {
+    "t": "Adani Group governance scrutiny",
+    "kind": "neg"
+   },
+   {
+    "t": "Monsoon and DISCOM offtake",
     "kind": "neu"
-   },
-   {
-    "t": "Group Governance Risk",
-    "kind": "neg"
    }
   ],
-  "savedAt": 1795981569540,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796014557856,
+  "engine": "claude:sonnet",
   "file": "ADANIPOWER"
  },
  {

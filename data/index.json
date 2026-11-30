@@ -183,37 +183,45 @@
   "symbol": "AIAENG",
   "industry": "Capital Goods",
   "name": "AIA Engineering Limited",
-  "oneLiner": "Manufactures high-chrome grinding media, liners, and heavy industrial castings for mining, cement, and thermal power sectors globally.",
+  "oneLiner": "Manufactures high-chrome grinding media, liners and diaphragms for mining, cement and thermal power customers, selling mostly to mining and export markets.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Export Freight Volatility",
+    "t": "Mining conversion trials",
+    "kind": "pos"
+   },
+   {
+    "t": "NGDS plus liners",
+    "kind": "pos"
+   },
+   {
+    "t": "FY28-29 volume plan",
+    "kind": "pos"
+   },
+   {
+    "t": "Record order book",
+    "kind": "neu"
+   },
+   {
+    "t": "Export freight costs",
     "kind": "neg"
    },
    {
-    "t": "Volume Recovery Planning",
-    "kind": "pos"
-   },
-   {
-    "t": "NGDS and Liner Success",
-    "kind": "pos"
-   },
-   {
-    "t": "Tariff and Import Duties",
+    "t": "Tariff risk Mexico",
     "kind": "neg"
    },
    {
-    "t": "Mining Conversion Trials",
-    "kind": "pos"
+    "t": "Non-mining volume decline",
+    "kind": "neg"
    },
    {
-    "t": "Foreign Exchange Volatility",
+    "t": "Treasury and forex income",
     "kind": "neu"
    }
   ],
-  "savedAt": 1795979964328,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012343665,
+  "engine": "claude:sonnet",
   "file": "AIAENG"
  },
  {

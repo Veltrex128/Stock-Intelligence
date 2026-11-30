@@ -1,10 +1,10 @@
 {
  "symbol": "AIAENG",
  "industry": "Capital Goods",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795979964328,
+ "savedAt": 1796012343665,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -53,143 +53,152 @@
  "a": {
   "symbol": "AIAENG",
   "name": "AIA Engineering Limited",
-  "sector": "Capital Goods · Industrial Manufacturing",
-  "oneLiner": "Manufactures high-chrome grinding media, liners, and heavy industrial castings for mining, cement, and thermal power sectors globally.",
+  "sector": "Capital Goods · Wear-resistant castings (high chrome grinding media and liners)",
+  "oneLiner": "Manufactures high-chrome grinding media, liners and diaphragms for mining, cement and thermal power customers, selling mostly to mining and export markets.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Q2 FY27 Revenue",
-    "value": "₹1,093 Cr",
-    "sub": "Flat top-line results"
+    "label": "Q2 FY27 income from operations",
+    "value": "₹1,112.77 Cr",
+    "sub": "Consolidated; PAT ₹249.73 Cr"
    },
    {
     "label": "Q2 FY27 EBITDA",
-    "value": "₹361 Cr",
-    "sub": "Impacted by export freight"
+    "value": "₹361.65 Cr",
+    "sub": "Margin about 32.5%; export freight pressure"
    },
    {
-    "label": "Q2 FY27 PAT",
-    "value": "₹249 Cr",
-    "sub": "Net profit for the quarter"
+    "label": "Order book",
+    "value": "₹1,071 Cr",
+    "sub": "As of 1 Oct 2026, up from ₹977 Cr on 1 Jul 2026"
    },
    {
-    "label": "Order Book",
-    "value": "₹1,070 Cr",
-    "sub": "Current order backlog"
+    "label": "Q2 FY27 sales volume",
+    "value": "61,508 MT",
+    "sub": "Mining 39,728 MT; Others 21,780 MT"
    },
    {
-    "label": "Installed Capacity",
+    "label": "Installed capacity",
     "value": "4,36,000 TPA",
-    "sub": "Total installed capacity"
+    "sub": "Utilisation about 65-70%"
+   },
+   {
+    "label": "FY26 revenue / PAT",
+    "value": "₹4,419.86 Cr / ₹1,268.93 Cr",
+    "sub": "FY25 revenue ₹4,287.44 Cr, PAT ₹1,060.07 Cr"
    }
   ],
   "model": {
-   "summary": "AIA Engineering designs, develops, manufactures, installs, and services high-chrome wear, corrosion, and abrasion-resistant castings. The company primarily serves the mining, cement, and thermal power generation industries across global markets through direct supply and international subsidiaries. Its performance is driven by mill conversion solutions, NGDS, and liner-based successes, though subject to export freight and tariff volatilities.",
-   "howMoney": "By manufacturing and supplying high-chrome grinding media, liners, and diaphragms/heavy industrial castings, generating revenue through product sales and mining site solutions.",
-   "customers": "Mining companies (such as Chilean copper customers), cement manufacturers, and thermal power generation utilities.",
-   "moat": "Technical expertise in high-chrome metallurgy, specialized grinding solutions, mill conversions, and established global customer relationships spanning mining and industrial sectors."
+   "summary": "AIA Engineering designs and manufactures high-chrome wear parts: grinding media, liners and diaphragms. Mills in mining, cement and thermal power use them to crush and grind material. It also installs and services them. Mining is the largest volume segment, and the company is pushing mill conversions and site solutions such as NGDS plus liners. A large treasury portfolio adds substantial other income.",
+   "howMoney": "Money comes from selling high-chrome consumables by the ton to mine and plant operators, mostly on repeat orders, with exports a large share of sales. Gross margin is about 60-61% and operating margin guidance is 20-22%. Export freight costs about 10% of sales. Non-operating income was ₹182 Cr in H1 FY27, including treasury income and forex gains.",
+   "customers": "Mining companies (including a Chilean copper customer), cement makers and thermal power utilities. Sales are split between India and outside India.",
+   "moat": "Metallurgy and product-design capability in high-chrome castings, long qualification trials with miners, and global service reach through subsidiaries and joint ventures. Mill-conversion wins make customers sticky once a site is converted."
   },
   "segments": [
    {
     "name": "Mining",
-    "offerings": "High chrome grinding media and mill liners for mining operations",
-    "sharePct": 0,
+    "offerings": "High-chrome grinding media and liners for mining mills, including NGDS plus liner solutions",
+    "sharePct": 65,
     "trend": "up",
-    "note": "Sales stood at 39,700 tons in Q2 and 79,000 tons in H1 FY27, showing a slight year-on-year increase."
+    "note": "39,728 MT in Q2 FY27 and 78,956 MT in H1 FY27, a slight year-on-year rise. Share is of Q2 volume (39,728 of 61,508 MT)."
    },
    {
-    "name": "Non-mining / Others",
-    "offerings": "Grinding media, liners, and diaphragms for cement and thermal power sectors",
-    "sharePct": 0,
+    "name": "Non-mining (Others)",
+    "offerings": "Grinding media, liners and diaphragms for cement and thermal power, plus heavy industrial castings",
+    "sharePct": 35,
     "trend": "down",
-    "note": "Volumes fell 12% year-on-year and 14% quarter-on-quarter in Q2 FY27."
+    "note": "21,780 MT in Q2 FY27, down 12% year on year and 14% quarter on quarter. The 50% Mexico import duty hurt volumes."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of raw materials for high-chrome alloy production",
+    "stage": "Raw materials",
+    "what": "Procure ferro-alloys, chrome, scrap and other melt inputs",
     "role": "outsourced",
-    "players": "Global and domestic commodity suppliers"
+    "players": "Not named in the notes"
    },
    {
-    "stage": "Design and Development",
-    "what": "Engineering of high-chrome wear, corrosion, and abrasion-resistant castings",
+    "stage": "Design and metallurgy",
+    "what": "Alloy and product design, mill-specific engineering and trials",
     "role": "in-house",
-    "players": "AIA Engineering R&D and engineering teams"
+    "players": "AIA Engineering"
    },
    {
-    "stage": "Manufacturing and Production",
-    "what": "Production of grinding media, liners, and diaphragms at installed facilities",
+    "stage": "Casting and manufacturing",
+    "what": "Melting, casting and heat treatment of grinding media, liners and diaphragms (4,36,000 TPA capacity)",
     "role": "in-house",
-    "players": "AIA Engineering (4,36,000 TPA capacity)"
+    "players": "AIA Engineering"
    },
    {
-    "stage": "Logistics and Export",
-    "what": "Global transportation and shipping of industrial castings",
+    "stage": "Logistics and freight",
+    "what": "Export shipping to global mines and plants",
+    "role": "outsourced",
+    "players": "Shipping lines; Red Sea disruption noted"
+   },
+   {
+    "stage": "Installation and site service",
+    "what": "Mill conversions, installation and mining site solutions",
+    "role": "in-house",
+    "players": "AIA Engineering and its overseas subsidiaries"
+   },
+   {
+    "stage": "End customers",
+    "what": "Mines, cement plants and thermal power stations use the products in grinding",
     "role": "partner",
-    "players": "Shipping lines and logistics providers"
-   },
-   {
-    "stage": "Installation and Servicing",
-    "what": "On-site mill conversion, installation, and technical support",
-    "role": "in-house",
-    "players": "AIA Engineering service teams and global subsidiaries"
-   },
-   {
-    "stage": "End Customer Operations",
-    "what": "Crushing and grinding operations in mining, cement, and thermal power",
-    "role": "not present",
-    "players": "Chilean copper customers, cement plants, and utility companies"
+    "players": "Chilean copper customer, cement and power utilities"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Global and domestic alloy and raw material providers"
+    "Raw material and ferro-alloy suppliers (not named)",
+    "Shipping and freight providers"
    ],
    "customers": [
     "Chilean copper customer",
-    "Global mining operators",
+    "Mining companies in South America",
     "Cement manufacturers",
-    "Thermal power generation utilities"
+    "Thermal power utilities"
    ],
-   "competitors": [
-    {
-     "name": "Global and domestic industrial casting manufacturers",
-     "note": "Competes on technical development, pricing, and trial conversions"
-    }
-   ],
+   "competitors": [],
    "partners": [
-    "International shipping and logistics providers",
-    "Global subsidiaries and joint ventures"
+    "Overseas subsidiaries and joint ventures supporting international customers"
    ],
    "regulators": [
-    "Customs and trade authorities handling import duties and tariffs (e.g., Mexico)"
+    "Customs and import-duty authorities (for example the Mexico tariff)",
+    "Indian statutory and regulatory authorities"
    ]
   },
   "tags": [
    {
-    "t": "Export Freight Volatility",
+    "t": "Mining conversion trials",
+    "kind": "pos"
+   },
+   {
+    "t": "NGDS plus liners",
+    "kind": "pos"
+   },
+   {
+    "t": "FY28-29 volume plan",
+    "kind": "pos"
+   },
+   {
+    "t": "Record order book",
+    "kind": "neu"
+   },
+   {
+    "t": "Export freight costs",
     "kind": "neg"
    },
    {
-    "t": "Volume Recovery Planning",
-    "kind": "pos"
-   },
-   {
-    "t": "NGDS and Liner Success",
-    "kind": "pos"
-   },
-   {
-    "t": "Tariff and Import Duties",
+    "t": "Tariff risk Mexico",
     "kind": "neg"
    },
    {
-    "t": "Mining Conversion Trials",
-    "kind": "pos"
+    "t": "Non-mining volume decline",
+    "kind": "neg"
    },
    {
-    "t": "Foreign Exchange Volatility",
+    "t": "Treasury and forex income",
     "kind": "neu"
    }
   ]
@@ -204,8 +213,9 @@
     "pat": 1133.7,
     "ebitdaMargin": 38.4,
     "highlights": [
-     "Standalone revenue reported at ₹4,143.95 Cr",
-     "PAT reached ₹1,133.74 Cr"
+     "Figures are standalone, from the FY24 annual report. FY23 comparatives were revenue ₹4,044.76 Cr, EBITDA ₹1,376.69 Cr and PAT ₹963.01 Cr.",
+     "Revenue rose about 2.5% over FY23. EBITDA rose about 15.6% and PAT about 17.7%, so margins widened.",
+     "The company makes high chrome grinding media, liners and diaphragms. It sells in India and outside India."
     ]
    },
    {
@@ -215,8 +225,10 @@
     "pat": 1060.1,
     "ebitdaMargin": 30.1,
     "highlights": [
-     "Consolidated revenue from operations reached ₹4,287.44 Cr",
-     "EBITDA stood at ₹1,289.47 Cr"
+     "Consolidated figures, quoted as the FY25 comparative in the FY26 annual report. The FY25 annual report's standalone figures were revenue ₹3,486.45 Cr, EBITDA ₹1,442.16 Cr and PAT ₹1,020.94 Cr.",
+     "On a standalone basis, revenue fell about 16% from FY24's ₹4,143.95 Cr and EBITDA fell about 9%.",
+     "The FY25 report notes global subsidiaries and joint ventures serving international customers.",
+     "The FY24 (standalone) and FY25 (consolidated) figures use different bases, so the year-on-year margin drop is not like-for-like."
     ]
    },
    {
@@ -226,111 +238,169 @@
     "pat": 1268.9,
     "ebitdaMargin": 30.5,
     "highlights": [
-     "Consolidated revenue from operations increased to ₹4,419.86 Cr",
-     "Profit after tax grew to ₹1,268.93 Cr"
+     "Consolidated figures. Revenue rose about 3.1% over FY25, EBITDA about 4.4% and PAT about 19.7%.",
+     "PAT grew faster than EBITDA, which suggests a larger contribution from other income, treasury income or tax. The notes do not give the cause.",
+     "EBITDA appears to include other income. The notes do not confirm this."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Standalone financial reporting focus in annual filings",
-    "to": "Consolidated financial reporting focus covering global subsidiaries",
-    "why": "Better reflection of global operations across international clientele"
+    "from": "Revenue growth with high margins (FY24 EBITDA margin about 38%, standalone)",
+    "to": "Flat revenue with a lower margin of about 30% (FY25 and FY26, consolidated)",
+    "why": "The notes do not give a cause. The drop is partly a basis difference between standalone and consolidated figures. Later notes point to freight and raw material cost pressure."
+   },
+   {
+    "from": "Volume pressure from tariffs",
+    "to": "Management says volumes have bottomed out and expects growth from FY28",
+    "why": "Management cites tariff-related cuts such as the 50% duty on imports in Mexico. It plans for 25,000-30,000 tons of annual volume growth in FY28 and FY29, backed by NGDS plus liner wins."
+   },
+   {
+    "from": "Operating on existing capacity (4,36,000 TPA, utilisation about 65-70%)",
+    "to": "Higher FY27 capex for a new corporate house and extra land",
+    "why": "FY27 capex guidance is ₹350-400 Cr, including ₹170-200 Cr for the corporate house and ₹50-100 Cr for land."
    }
   ],
   "launched": [],
   "exited": [],
   "winners": [
    {
-    "item": "Mining Segment & NGDS/Liner Conversions",
-    "why": "Consistent volume drivers supported by mill conversions and ongoing South American mining trials."
+    "item": "Mining segment and mill conversions",
+    "why": "Mining volumes were 39,228 MT in Q1 FY27 and 39,728 MT in Q2 FY27, up slightly year on year. Management cites NGDS plus liner success and South American mining trials, including a Chilean copper customer."
    },
    {
-    "item": "Treasury and Foreign Exchange Management",
-    "why": "Generated significant non-operating other income and foreign exchange gains contributing to overall profitability."
+    "item": "Gross margin",
+    "why": "Stable at about 60-61% in Q1 FY27."
+   },
+   {
+    "item": "Balance sheet and treasury income",
+    "why": "Treasury income was ₹85.35 Cr in Q1 FY27. Non-operating other income was ₹182 Cr in H1 FY27 and supports PAT. Order backlog rose from ₹977 Cr to ₹1,071 Cr between 1 July and 1 October 2026."
    }
   ],
   "laggards": [
    {
-    "item": "Non-Mining Segment",
-    "why": "Volumes fell 12% year-on-year and 14% quarter-on-quarter in recent periods."
+    "item": "Non-mining (Others) volumes",
+    "why": "Down 12% year on year and 14% quarter on quarter in Q2 FY27. Volumes were 21,780 MT in Q2 against 25,416 MT in Q1."
    },
    {
-    "item": "Export Freight Costs & Tariffs",
-    "why": "Steep increases in export freight costs and 50% import tariffs in Mexico created margin headwinds and volume pressures."
+    "item": "Export freight cost",
+    "why": "Freight is about 10% of sales and rose over 3.5% year on year. It cut operating EBITDA by about 2.5-3% in Q2 FY27."
+   },
+   {
+    "item": "Mexico exports",
+    "why": "The 50% import tariff reduced volumes."
    }
   ],
-  "concell": [
+  "concall": [
    {
-    "theme": "Export freight volatility",
-    "said": "Operating EBITDA impacted by steep increases in export freight costs hovering around 10% of sales",
+    "theme": "Export freight and shipping volatility",
+    "said": "Steep freight increases hurt Q2 margins. In Q1 management also flagged Red Sea shipping uncertainty.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Mining conversion trials, NGDS plus liners",
+    "said": "South American trials are ongoing. Management credits NGDS plus liners for expected FY28-29 volume growth.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Tariffs (Mexico 50%)",
+    "said": "Tariffs cut volumes. Demand has bottomed out and growth is expected from next year.",
     "status": "new"
    },
    {
-    "theme": "Volume recovery planning",
-    "said": "Targeting volume growth of 25,000 to 30,000 tons annually for FY28 and FY29 supported by NGDS and liner success",
-    "status": "recurring"
+    "theme": "Capex for corporate house and land",
+    "said": "Capex guidance was raised to ₹350-400 Cr in Q1 FY27. H1 spend was ₹86 Cr, with about ₹250 Cr more expected in H2.",
+    "status": "new"
    },
    {
-    "theme": "Mining conversion trials",
-    "said": "Ongoing South American mining trials and focus on mill conversions to drive future demand",
-    "status": "recurring"
+    "theme": "Foreign exchange gains",
+    "said": "FX gains were ₹25 Cr in Q1 FY27 against ₹65 Cr in Q4 FY26, which weighed on Q1 EBITDA.",
+    "status": "new"
    }
   ],
   "guidance": [
    {
-    "item": "Internal volume growth target for FY28 and FY29",
-    "target": "25,000 to 30,000 tons each year",
-    "delivery": "pending"
-   },
-   {
     "item": "Operating margin",
-    "target": "20% to 22%",
+    "target": "20-22%",
     "delivery": "pending"
    },
    {
-    "item": "FY27 Capex",
-    "target": "₹350 Cr to ₹400 Cr",
+    "item": "FY27 capex",
+    "target": "₹350-400 Cr. H1 spend was ₹86 Cr, with about ₹250 Cr expected in H2.",
+    "delivery": "pending"
+   },
+   {
+    "item": "Volume growth in FY28 and FY29 (internal planning target)",
+    "target": "25,000-30,000 tons per year",
+    "delivery": "pending"
+   },
+   {
+    "item": "Return to growth from next year (FY28)",
+    "target": "Demand has bottomed out",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹86 Cr incurred in H1 FY27, with additional ₹250 Cr expected in H2 (including corporate house land completion and normal maintenance); FY27 full-year guidance at ₹350 Cr to ₹400 Cr",
-   "balanceSheet": "Sound balance sheet supported by strong treasury income and foreign exchange gains",
-   "dividends": "Not specified",
-   "mna": "Not specified"
+   "capex": "FY27 guidance is ₹350-400 Cr, including ₹170-200 Cr for the new corporate house and ₹50-100 Cr for extra land. H1 FY27 spend was ₹86 Cr (₹50 Cr in Q1). Management expects about ₹250 Cr in H2, plus ₹50-75 Cr of maintenance and incremental capex. Installed capacity is 4,36,000 TPA at about 65-70% utilisation.",
+   "balanceSheet": "Large treasury and other income. H1 FY27 non-operating other income was ₹182 Cr, including treasury income of ₹85.35 Cr in Q1. The notes give no debt figures.",
+   "dividends": "Not stated in the notes.",
+   "mna": "None stated. The company has global subsidiaries and joint ventures."
   },
   "watch": [
    {
-    "metric": "Mining Sales Volume and Mill Conversions",
-    "why": "Primary growth engine for high-chrome grinding media and liners"
+    "metric": "Mining sales volume (tons)",
+    "why": "Mining is the growth engine. Volumes were about 39,700 MT per quarter in Q1 and Q2 FY27."
    },
    {
-    "frequent metric": "Export Freight Costs & Shipping Uncertainties",
-    "why": "Directly impacts operating margins and profitability"
+    "metric": "Non-mining volumes",
+    "why": "The recent decline of 12% year on year needs to stop."
+   },
+   {
+    "metric": "Export freight as % of sales",
+    "why": "At about 10% of sales, it is the main driver of margin change."
+   },
+   {
+    "metric": "Order backlog",
+    "why": "Backlog rose from ₹977 Cr to ₹1,071 Cr over Q2 FY27. It signals demand."
+   },
+   {
+    "metric": "EBITDA margin and operating margin vs 20-22% guidance",
+    "why": "Reported EBITDA margin includes other income. Q2 FY27 EBITDA was ₹361 Cr on ₹1,113 Cr of income from operations, about 32.5%."
+   },
+   {
+    "metric": "Capacity utilisation and capex execution",
+    "why": "Utilisation is about 65-70%. Capex of ₹350-400 Cr must be delivered and the FY28-29 volume growth must follow."
    }
   ],
   "risks": [
    {
-    "risk": "Steep increase in export freight costs and shipping friction (Red Sea)",
+    "risk": "Export freight and shipping disruption (Red Sea)",
     "sev": "high"
    },
    {
-    "risk": "Tariff actions and import duties (e.g., 50% duty on imports in Mexico)",
+    "risk": "Tariffs and import duties, such as Mexico's 50% duty",
     "sev": "high"
    },
    {
-    "risk": "Fluctuations in currency exchange rates and foreign exchange gains",
+    "risk": "Customer risk appetite for trials and new grinding solutions can delay mining conversions",
     "sev": "med"
    },
    {
-    "risk": "Competitive pressures and customer risk appetite for new trial phases",
+    "risk": "Foreign exchange volatility. FX gains swing EBITDA, from ₹65 Cr in Q4 FY26 to ₹25 Cr in Q1 FY27",
     "sev": "med"
+   },
+   {
+    "risk": "High dependence on other income and treasury income for profit",
+    "sev": "med"
+   },
+   {
+    "risk": "Competitive pressures, regulatory changes, litigation and macro trends",
+    "sev": "low"
    }
   ],
-  "bull": "Sustained demand from global mining conversion trials, expanding high-chrome grinding media capacity (4,36,000 TPA), and targeted volume growth of 25,000-30,000 tons annually for FY28-FY29 can drive strong top-line and PAT expansion.",
-  "bear": "Vulnerability to volatile export freight costs, regulatory headwinds such as 50% import tariffs in key markets like Mexico, and potential slowdowns in non-mining segments could compress operating margins.",
-  "basis": "It was built by an AI model from 7 filings.",
-  "confidence": "high"
+  "bull": "Volumes appear to have bottomed out. Mining wins from NGDS plus liners and mill conversion trials, including a Chilean copper customer, are building. Management plans 25,000-30,000 tons of annual volume growth in FY28-29 on a base running at 65-70% utilisation. Gross margin is stable at 60-61%. Backlog is rising to about ₹1,071 Cr. Large treasury income cushions earnings, and PAT grew about 20% in FY26.",
+  "bear": "Revenue has been flat at about ₹4,100-4,400 Cr over three years. Margin fell from about 38% to about 30%, though the bases differ. Q2 FY27 revenue was flat, non-mining volumes fell 12%, and freight and tariffs squeeze exports. Earnings lean on other income and FX gains. Capex of ₹350-400 Cr on land and a corporate house does not add production capacity. The FY28-29 growth plan is only an internal target.",
+  "basis": "Built by an AI model from 7 filings: 2 earnings call transcripts, 2 investor presentations and 3 annual reports (FY24, FY25, FY26). FY24 figures are standalone. FY25 and FY26 figures are consolidated, taken from the FY26 annual report. The FY25 annual report's standalone figures differ and are noted in the highlights. Reported EBITDA appears to include other income. Launches and exits are not stated in the notes.",
+  "confidence": "medium"
  }
 }

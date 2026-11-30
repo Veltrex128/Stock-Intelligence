@@ -813,37 +813,45 @@
   "symbol": "ADANIPORTS",
   "industry": "Services",
   "name": "Adani Ports and Special Economic Zone Limited",
-  "oneLiner": "Operates and develops domestic and international port terminals, logistics, marine services, and SEZ infrastructure.",
+  "oneLiner": "India's largest private port operator, running domestic and international ports plus logistics, marine services and SEZ development.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Port Infrastructure Leader",
+    "t": "Guidance upgrade",
     "kind": "pos"
    },
    {
-    "t": "Strong Margin Profile",
+    "t": "Best-in-class port margins",
     "kind": "pos"
    },
    {
-    "t": "International Expansion",
+    "t": "International expansion",
     "kind": "pos"
    },
    {
-    "t": "Guidance Upgrade",
+    "t": "Evos acquisition",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Logistics growth",
     "kind": "pos"
    },
    {
-    "t": "Foreign Exchange Risk",
+    "t": "Episodic SEZ income",
     "kind": "neg"
    },
    {
-    "t": "Financing & Debt Risks",
-    "kind": "neu"
+    "t": "Forex and interest risk",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1795981464393,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012915140,
+  "engine": "claude:sonnet",
   "file": "ADANIPORTS"
  },
  {

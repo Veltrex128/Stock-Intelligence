@@ -1,10 +1,10 @@
 {
  "symbol": "ADANIPORTS",
  "industry": "Services",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981464393,
+ "savedAt": 1796012915140,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,169 +59,187 @@
  "a": {
   "symbol": "ADANIPORTS",
   "name": "Adani Ports and Special Economic Zone Limited",
-  "sector": "Services · Ports & Logistics",
-  "oneLiner": "Operates and develops domestic and international port terminals, logistics, marine services, and SEZ infrastructure.",
+  "sector": "Services · Ports, Logistics & SEZ",
+  "oneLiner": "India's largest private port operator, running domestic and international ports plus logistics, marine services and SEZ development.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Q2 FY27 Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹11,340 Cr",
-    "sub": "Up 24% YoY"
+    "sub": "Up 24% YoY from ₹9,167 Cr"
    },
    {
     "label": "Q2 FY27 EBITDA",
     "value": "₹6,807 Cr",
-    "sub": "Up 23% YoY"
+    "sub": "Up 23% YoY from ₹5,550 Cr"
    },
    {
     "label": "Q2 FY27 PAT",
     "value": "₹3,682 Cr",
-    "sub": "Net Profit"
+    "sub": "H1 FY27 PAT ₹7,332 Cr"
    },
    {
-    "label": "Gross Debt",
-    "value": "₹57,717 Cr",
-    "sub": "As of Q2 FY27"
+    "label": "FY26 revenue",
+    "value": "₹38,735.77 Cr",
+    "sub": "EBITDA ₹22,851 Cr; PAT ₹12,782.03 Cr"
    },
    {
-    "label": "Cash Balance",
-    "value": "₹12,502 Cr",
-    "sub": "As of Q2 FY27"
-   },
-   {
-    "label": "Net Debt / EBITDA",
+    "label": "Net debt / EBITDA",
     "value": "1.8x",
-    "sub": "Comfortably below 2.5x policy limit"
+    "sub": "Gross debt ₹57,717 Cr; cash ₹12,502 Cr; policy up to 2.5x"
+   },
+   {
+    "label": "FY27 guidance (revised)",
+    "value": "₹44,000-46,000 Cr revenue",
+    "sub": "EBITDA ₹26,000-27,000 Cr; capex ₹15,000-17,000 Cr"
    }
   ],
   "model": {
-   "summary": "Adani Ports and Special Economic Zone Limited (APSEZ) is India's largest commercial port operator, managing an extensive network of domestic and international ports, marine services, and integrated logistics infrastructure. The company derives its revenues primarily from port operations (handling dry, liquid, and containerized cargo), marine services, rail and road logistics, and SEZ development. Backed by strong structural growth drivers and strategic global expansions, APSEZ continues to deliver industry-leading EBITDA margins.",
-   "howMoney": "APSEZ generates revenue by charging tariffs and fees for port cargo handling, vessel berthing, marine services, rail container transport, bulk transport via GPWIS, warehousing storage, and agri silo leasing, alongside episodic land monetization within its Special Economic Zones.",
-   "customers": "Global shipping lines (such as MSC/TiL), industrial manufacturers, commodity traders, energy companies, agricultural processors, and importers/exporters across domestic and international markets.",
-   "moat": "An unmatched national port footprint with a domestic market share of 27%, deep integration across logistics, rail rakes, and warehousing, best-in-class operating efficiencies with domestic port EBITDA margins exceeding 72%, and strategic global terminal positions in Australia, Colombo, Tanzania, and Haifa."
+   "summary": "APSEZ develops and operates a network of ports and terminals across India, with overseas terminals in Australia, Colombo, Tanzania and Haifa. Around it sit logistics (rail, warehousing, MMLPs, agri silos, trucking), marine services (tugs and vessels) and SEZ and port land development. Domestic ports generate most revenue and EBITDA, at margins of about 72-73%. Growth comes from cargo volumes, higher realisations, international ports and capacity additions. FY26 total volume was 500.8 MMT.",
+   "howMoney": "Cargo handling and port service charges under long-term concessions, rail and logistics service fees, marine services income from tugs and vessels, and episodic SEZ land monetisation.",
+   "customers": "Shippers and cargo owners across containers, dry bulk, liquid and gas (including crude), POL, edible oil and food grains. Shipping lines, including terminal partners MSC/TiL, and industrial and agri customers also use the ports. The notes name no specific customers.",
+   "moat": "Scale and a pan-India port network (671 MMT domestic capacity planned). Long-term concessions, such as the 30-year Paradip berths. About 27% domestic market share in FY25. Best-in-class domestic EBITDA margin of 72.5%. Integrated port-to-logistics offering."
   },
   "segments": [
    {
     "name": "Domestic ports",
-    "offerings": "Port and terminal operations across Mundra, Hazira, Dahej, Tuna, Dhamra, Kattupalli, Mormugao, Krishnapatnam, Karaikal, Gangavaram, Vizhinjam, and Gopalpur handling containers, dry bulk, and liquid cargo.",
+    "offerings": "Terminals at Mundra, Hazira, Dahej, Tuna, Dhamra, Kattupalli, Mormugao, Krishnapatnam, Karaikal, Gangavaram, Vizhinjam, Gopalpur and Dighi; containers, dry bulk, liquid and gas cargo",
     "sharePct": 63,
     "trend": "up",
-    "note": "Revenue ₹7,177 Cr and EBITDA ₹5,201 Cr in Q2 FY27 with a 72.5% margin."
+    "note": "Q2 FY27 revenue ₹7,177 Cr and EBITDA ₹5,201 Cr (72.5% margin). Q1 cargo was 115.3 MMT."
    },
    {
     "name": "International ports",
-    "offerings": "Port terminal operations and cargo handling in international locations including Australia, Colombo, Tanzania, and Haifa.",
+    "offerings": "Terminals in Australia, Colombo (Phase II inaugurated, capacity doubling to 3.2 Mn TEUs), Tanzania and Haifa",
     "sharePct": 16,
     "trend": "up",
-    "note": "Driven by higher margin Australia and Colombo operations."
+    "note": "Q2 FY27 revenue ₹1,839 Cr and EBITDA ₹878 Cr, helped by higher-margin Australia and Colombo operations. Q1 revenue grew 80% YoY."
    },
    {
     "name": "Logistics",
-    "offerings": "Rail container transport, GPWIS bulk transport, trucking solutions, multi-modal logistics parks (MMLPs), warehousing, and agri silos.",
+    "offerings": "Rail container services, GPWIS bulk, trucking (TMS), warehousing, MMLPs, agri silos, international freight network",
     "sharePct": 11,
     "trend": "up",
-    "note": "Revenue of ₹1,273 Cr and EBITDA of ₹237 Cr in Q2 FY27."
+    "note": "Q2 FY27 revenue ₹1,273 Cr and EBITDA ₹237 Cr, a lower-margin business."
    },
    {
     "name": "Marine",
-    "offerings": "Vessel towage, mooring, pilotage, and harbor services operated via Adani Harbour Services Ltd.",
+    "offerings": "Tugs, vessels and harbour services through Adani Harbour Services",
     "sharePct": 9,
     "trend": "up",
-    "note": "Revenue of ₹1,007 Cr and EBITDA of ₹447 Cr in Q2 FY27."
+    "note": "Q2 FY27 revenue ₹1,007 Cr and EBITDA ₹447 Cr, driven by vessel additions."
    },
    {
     "name": "Port development & SEZ",
-    "offerings": "Special Economic Zone infrastructure development and episodic land monetization.",
-    "sharePct": 1,
-    "trend": "down",
-    "note": "Revenue stood at ₹44 Cr in Q2 FY27; land monetization is episodic by nature."
+    "offerings": "SEZ land and port development, land monetisation",
+    "sharePct": 0.4,
+    "trend": "flat",
+    "note": "Q2 FY27 revenue ₹44 Cr. Land monetisation is episodic, and Q1 revenue fell 85% YoY."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of port equipment, tugs, rail rakes, and construction materials for port expansion.",
+    "stage": "Port and land development",
+    "what": "Acquiring concessions, land and SEZ sites, and building berths and terminals",
+    "role": "in-house",
+    "players": "APSEZ; Paradip Port concession; Cochin Shipyard (tug construction)"
+   },
+   {
+    "stage": "Marine services",
+    "what": "Tugs, pilotage and harbour vessels to bring ships alongside",
+    "role": "in-house",
+    "players": "Adani Harbour Services (46 vessels in FY25)"
+   },
+   {
+    "stage": "Terminal and cargo handling",
+    "what": "Loading and unloading containers, bulk, liquid and gas cargo",
+    "role": "in-house",
+    "players": "Mundra, Hazira, Dhamra and other ports; MSC/TiL and TotalEnergies as partners"
+   },
+   {
+    "stage": "Storage and warehousing",
+    "what": "Warehouses, agri silos and the Dhamra LNG terminal",
+    "role": "in-house",
+    "players": "3.1 mn sq ft of warehousing; 1.2 MMT of silos; TotalEnergies JV at Dhamra LNG"
+   },
+   {
+    "stage": "Rail and road transport",
+    "what": "Rail container and bulk movement, and trucking to hinterland",
+    "role": "in-house",
+    "players": "132 rakes; 12 MMLPs; TMS trucking platform"
+   },
+   {
+    "stage": "Freight and international network",
+    "what": "End-to-end freight and overseas terminal links",
+    "role": "in-house",
+    "players": "International freight network; Colombo, Australia, Haifa and Tanzania terminals"
+   },
+   {
+    "stage": "End customer delivery",
+    "what": "Cargo reaches importers, exporters, industry and agri users",
     "role": "partner",
-    "players": "Cochin Shipyard and international equipment manufacturers"
-   },
-   {
-    "stage": "Port Construction & Development",
-    "what": "Building berths, terminals, breakwaters, and multi-modal logistics parks.",
-    "role": "in-house",
-    "players": "APSEZ Engineering and Infrastructure teams"
-   },
-   {
-    "stage": "Marine & Port Operations",
-    "what": "Vessel berthing, pilotage, cargo loading/unloading for containers, dry bulk, and liquid cargo.",
-    "role": "in-house",
-    "players": "Adani Harbour Services Ltd. and APSEZ Port Operations"
-   },
-   {
-    "stage": "Logistics & Warehousing",
-    "what": "Rail transportation, GPWIS rakes, trucking, warehousing, and agri silo storage.",
-    "role": "in-house",
-    "players": "APSEZ Logistics Division"
-   },
-   {
-    "stage": "End Customer Delivery",
-    "what": "Final delivery of goods to industrial plants, consumer markets, and global trade destinations.",
-    "role": "not present",
-    "players": "Global shipping lines, freight forwarders, and consignees"
+    "players": "Shipping lines, cargo owners and industrial users"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Cochin Shipyard",
-    "Equipment and machinery vendors",
-    "Construction contractors"
+    "Cochin Shipyard (tugs, ₹450 Cr order for 8 tugs)",
+    "Equipment and vessel suppliers"
    ],
    "customers": [
-    "Mediterranean Shipping Company (MSC) group",
-    "Terminal Investment Limited (TiL)",
-    "Industrial manufacturers",
-    "Commodity traders"
+    "Shipping lines",
+    "Container, bulk and energy cargo owners",
+    "Agri and edible oil importers"
    ],
    "competitors": [
     {
-     "name": "Major domestic and international port operators",
-     "note": "Competing for cargo volumes and concession bids across Indian and global coastlines."
+     "name": "Other Indian port operators",
+     "note": "Other private and major ports compete for cargo; the notes name none"
     }
    ],
    "partners": [
-    "Terminal Investment Limited (TiL)",
-    "TOTAL Energies"
+    "Mediterranean Shipping Company (MSC) / Terminal Investment Limited (TiL)",
+    "TotalEnergies (Dhamra LNG JV)",
+    "Evos B.V. (100% acquisition agreed)"
    ],
    "regulators": [
     "Ministry of Ports, Shipping and Waterways",
-    "Major Port Authorities",
-    "SEBI",
-    "Stock Exchanges (NSE, BSE)"
+    "Port authorities such as Paradip Port",
+    "SEZ authorities"
    ]
   },
   "tags": [
    {
-    "t": "Port Infrastructure Leader",
+    "t": "Guidance upgrade",
     "kind": "pos"
    },
    {
-    "t": "Strong Margin Profile",
+    "t": "Best-in-class port margins",
     "kind": "pos"
    },
    {
-    "t": "International Expansion",
+    "t": "International expansion",
     "kind": "pos"
    },
    {
-    "t": "Guidance Upgrade",
+    "t": "Evos acquisition",
+    "kind": "neu"
+   },
+   {
+    "t": "Heavy capex",
+    "kind": "neu"
+   },
+   {
+    "t": "Logistics growth",
     "kind": "pos"
    },
    {
-    "t": "Foreign Exchange Risk",
+    "t": "Episodic SEZ income",
     "kind": "neg"
    },
    {
-    "t": "Financing & Debt Risks",
-    "kind": "neu"
+    "t": "Forex and interest risk",
+    "kind": "neg"
    }
   ]
  },
@@ -235,9 +253,10 @@
     "pat": 8104.0,
     "ebitdaMargin": 59.4,
     "highlights": [
-     "Operating revenue grew 28% YoY driven by domestic ports and logistics.",
-     "Cargo volumes increased 24% YoY to 420 MMT.",
-     "Dhamra LNG Terminal commenced commercial operations."
+     "Revenue grew 28% and EBITDA grew 24%. PAT grew 50% from ₹5,391 Cr in FY23.",
+     "Cargo volume rose 24% to 420 MMT. Mundra handled 179.58 MMT and crossed 7.4 million TEUs.",
+     "The ports business had a 71% EBITDA margin. Logistics revenue rose 19% to ₹2,079 Cr at a 26% margin.",
+     "Dhamra LNG Terminal (JV with TOTAL Energies) began commercial operations. Capex was ₹7,416 Cr."
     ]
    },
    {
@@ -247,9 +266,10 @@
     "pat": 11061.3,
     "ebitdaMargin": 62.4,
     "highlights": [
-     "Achieved an unprecedented domestic market share of 27%.",
-     "Consolidated revenue, EBITDA, and net profit increased by 16%, 20%, and 37% respectively.",
-     "Warehousing capacity expanded to 3.1 million sq. ft."
+     "Revenue grew 16%, EBITDA grew 20% and PAT grew 37%, all ahead of guidance.",
+     "Domestic market share hit a record 27%. Domestic ports had revenue of ₹22,740 Cr and a 73% EBITDA margin.",
+     "Warehousing reached 3.1 million sq. ft., agri silos 1.2 MMT, 12 MMLPs, 132 rakes and 46 vessels.",
+     "Capex was ₹8,049 Cr. An order for 8 tugs from Cochin Shipyard (₹450 Cr) was placed."
     ]
    },
    {
@@ -259,125 +279,199 @@
     "pat": 12782.0,
     "ebitdaMargin": 59.0,
     "highlights": [
-     "Total cargo volume handled reached 500.8 MMT.",
-     "Capex scaled up to ₹15,320 Cr for capacity expansion.",
-     "Initiated early cash tender offers for senior notes due 2027 and 2031."
+     "Revenue grew about 27%, EBITDA 20% and PAT 16%. The EBITDA margin fell from FY25 as lower-margin international, marine and logistics revenue grew faster.",
+     "Volume handled was 500.8 MMT. Capex nearly doubled to ₹15,320 Cr.",
+     "The company set 2031 targets of revenue above ₹90,000 Cr and EBITDA above ₹50,000 Cr.",
+     "In Feb 2026 it ran cash tender offers for its 4.00% 2027 notes and 3.10% 2031 notes."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Primarily domestic port operator with selective terminals",
-    "to": "Global port and logistics powerhouse with major international hubs like Colombo and Australia",
-    "why": "Strategic international expansions, higher-margin overseas operations, and aggressive domestic market share capture."
+    "from": "A domestic-port-heavy earnings base with a 73% segment margin",
+    "to": "A broader mix of international ports (Australia, Colombo), marine and logistics",
+    "why": "International port revenue grew 80% YoY in Q1 FY27 and marine grew 67%. Consolidated EBITDA margin has settled near 59-60%, down from 62% in FY25."
+   },
+   {
+    "from": "Capex of about ₹7,400-8,000 Cr a year",
+    "to": "Capex of ₹15,000-17,000 Cr guided for FY27",
+    "why": "The company is funding Vizhinjam, Paradip, Colombo Phase II, the Evos acquisition and the 2031 targets."
+   },
+   {
+    "from": "Ports only",
+    "to": "An integrated port, logistics and marine platform",
+    "why": "The company added MMLPs, rakes, silos, warehousing, a vessel fleet, a trucking management solution and an international freight network."
    }
   ],
   "launched": [
    {
     "fy": "FY24",
     "item": "Dhamra LNG Terminal",
-    "detail": "Commenced commercial operations as a JV with TOTAL Energies."
+    "detail": "JV with TOTAL Energies, commercial operations began."
    },
    {
     "fy": "FY25",
-    "item": "Trucking Management Solution (TMS) & International Freight Network",
-    "detail": "Expanded digital and freight logistics services alongside Strategic Command Centre in Ahmedabad."
+    "item": "Trucking Management Solution and International Freight Network services",
+    "detail": "Logistics offerings. A Strategic Command Centre in Ahmedabad was also launched."
    },
    {
     "fy": "FY27",
-    "item": "Paradip Port CQ-I and CQ-II Dry Bulk Berths",
-    "detail": "Secured 30-year concession for dry bulk berths."
+    "item": "Paradip CQ-I and CQ-II dry bulk berths",
+    "detail": "30-year concession secured."
    },
    {
     "fy": "FY27",
-    "item": "Colombo Terminal Phase II Expansion",
-    "detail": "Doubled capacity to 3.2 Mn TEUs."
+    "item": "Colombo terminal Phase II",
+    "detail": "Inaugurated, doubling capacity to 3.2 Mn TEUs."
+   },
+   {
+    "fy": "FY27",
+    "item": "Evos B.V. acquisition",
+    "detail": "Agreement to acquire 100%. Terms are not given in the notes."
    }
   ],
   "exited": [],
   "winners": [
    {
-    "item": "Domestic Ports Segment",
-    "why": "Maintains best-in-class EBITDA margins around 72%-73% driven by superior product mix and high realization."
+    "item": "Domestic ports",
+    "why": "Q2 FY27 revenue was ₹7,177 Cr at a 72.5% EBITDA margin. Mundra and the other domestic ports are the profit core."
    },
    {
-    "item": "International Ports Segment",
-    "why": "Sharp jump in EBITDA and revenue driven by high-margin operations in Australia and Colombo."
+    "item": "International ports (Australia, Colombo)",
+    "why": "Q2 FY27 revenue was ₹1,839 Cr and EBITDA ₹878 Cr. FY25 EBITDA was only ₹464 Cr on ₹3,380 Cr of revenue."
+   },
+   {
+    "item": "Marine",
+    "why": "Q1 FY27 revenue grew 67% on vessel additions. Q2 EBITDA was ₹447 Cr on ₹1,007 Cr of revenue."
    }
   ],
   "laggards": [
    {
-    "item": "Port Development & SEZ Segment",
-    "why": "Revenue fluctuates significantly and can decline sharply (e.g., down 85% in Q1 FY27) as land monetization is episodic by nature."
+    "item": "Logistics",
+    "why": "Margin is low at about 19% in Q2 FY27 (EBITDA ₹237 Cr on ₹1,273 Cr), against 73% for domestic ports."
+   },
+   {
+    "item": "Port development & SEZ",
+    "why": "Revenue fell 85% YoY to ₹36 Cr in Q1 FY27 because land monetisation is episodic."
    }
   ],
   "concall": [
    {
-    "theme": "International Expansion & Acquisitions",
-    "said": "Focus on scaling operations in Australia, Tanzania, Haifa, and Colombo, alongside evaluating new buyouts like Evos B.V.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Guidance Upgrades",
-    "said": "Consistently upgrading revenue, EBITDA, and capex targets on the back of strong volume growth.",
+    "theme": "Evos B.V. acquisition",
+    "said": "A call was held on the agreement to buy 100% of Evos B.V. Details are not in the notes.",
     "status": "new"
    },
    {
-    "theme": "Debt and Liquidity Management",
-    "said": "Executing cash tender offers for senior notes and keeping Net Debt/EBITDA comfortably under 2.5x.",
+    "theme": "Guidance upgrade",
+    "said": "FY27 revenue, EBITDA and capex guidance was raised after a strong H1.",
+    "status": "new"
+   },
+   {
+    "theme": "International expansion",
+    "said": "Colombo, Australia and Haifa are driving a sharp rise in international EBITDA.",
     "status": "recurring"
+   },
+   {
+    "theme": "Logistics and marine build-out",
+    "said": "Rakes, warehousing, silos, MMLPs and vessels continue to be added.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Leverage discipline",
+    "said": "Net debt/EBITDA is capped at 2.5x. It was 1.8x in Q2 FY27.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Debt tender offers",
+    "said": "Cash tenders for the 2027 and 2031 notes ran in Q3 FY26.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "FY27 Revenue",
-    "target": "₹44,000-46,000 Cr",
+    "item": "FY25 revenue, EBITDA and PAT",
+    "target": "Guidance not quoted in the notes.",
+    "delivery": "met"
+   },
+   {
+    "item": "FY27 revenue",
+    "target": "₹43,000-45,000 Cr, raised to ₹44,000-46,000 Cr",
     "delivery": "pending"
    },
    {
     "item": "FY27 EBITDA",
-    "target": "₹26,000-27,000 Cr",
+    "target": "₹25,000-26,000 Cr, raised to ₹26,000-27,000 Cr",
     "delivery": "pending"
    },
    {
-    "item": "Net Debt / EBITDA",
+    "item": "FY27 capex",
+    "target": "₹15,000-17,000 Cr (revised)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Net debt/EBITDA",
     "target": "Up to 2.5x",
     "delivery": "met"
+   },
+   {
+    "item": "FY31 revenue and EBITDA",
+    "target": "Revenue above ₹90,000 Cr and EBITDA above ₹50,000 Cr",
+    "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "FY27 revised capex guidance at ₹15,000-17,000 Cr; FY26 capex stood at ₹15,320 Cr.",
-   "balanceSheet": "Gross debt of ₹57,717 Cr, cash balance of ₹12,502 Cr, and Net Debt / EBITDA at a healthy 1.8x as of Q2 FY27.",
+   "capex": "₹7,416 Cr in FY24, ₹8,049 Cr in FY25 and ₹15,320 Cr in FY26. FY27 guidance is ₹15,000-17,000 Cr.",
+   "balanceSheet": "At Q2 FY27, gross debt was ₹57,717 Cr, cash ₹12,502 Cr and net debt/EBITDA 1.8x. The policy cap is 2.5x. USD notes were partly bought back via tender offers in Feb 2026.",
    "dividends": "",
-   "mna": "Agreement to acquire a 100% stake in Evos B.V. and ongoing international terminal investments."
+   "mna": "The company agreed to acquire 100% of Evos B.V. Earlier it added the Colombo terminal, Australian assets and a Paradip concession. TiL (MSC group) is a partner."
   },
   "watch": [
    {
-    "metric": "Net Debt / EBITDA",
-    "why": "Ensures leverage remains within the stated threshold of up to 2.5x despite aggressive capex and M&A."
+    "metric": "Consolidated EBITDA margin",
+    "why": "It slipped from 62% in FY25 to 59-60% as the mix shifted. A recovery would support the guidance upgrade."
    },
    {
-    "metric": "Cargo Volume Growth (MMT)",
-    "why": "Core driver of port revenues across domestic and international assets."
+    "metric": "Net debt/EBITDA",
+    "why": "Capex and M&A are rising against a 2.5x cap."
+   },
+   {
+    "metric": "International port EBITDA",
+    "why": "It is the main growth driver and is exposed to Australia and Colombo."
+   },
+   {
+    "metric": "Domestic cargo volume and market share",
+    "why": "It was 115.3 MMT in Q1 FY27 and the share was 27% in FY25."
+   },
+   {
+    "metric": "Evos integration and terms",
+    "why": "Price and funding are not disclosed in the notes."
    }
   ],
   "risks": [
    {
-    "risk": "Foreign exchange and derivative risks given international expansion and foreign currency debt.",
+    "risk": "Higher leverage from heavy capex and the Evos acquisition",
     "sev": "med"
    },
    {
-    "risk": "Human rights risks across supply base and labour practices.",
+    "risk": "Foreign exchange, interest-rate and refinancing risk on USD debt",
+    "sev": "med"
+   },
+   {
+    "risk": "Execution risk on overseas assets and acquisitions",
+    "sev": "med"
+   },
+   {
+    "risk": "Lumpy SEZ land monetisation and a cyclical global trade slowdown",
     "sev": "low"
    },
    {
-    "risk": "Financing and interest rate risks.",
-    "sev": "med"
+    "risk": "Human rights and ESG supply-chain risks flagged in the annual report",
+    "sev": "low"
    }
   ],
-  "bull": "APSEZ is executing a clear multi-pillar growth strategy combining dominant Indian port market share (27%+), expanding logistics and MMLP networks, and high-margin international expansions (Colombo, Australia, Tanzania). Robust cash generation keeps leverage low (Net Debt/EBITDA at 1.8x), supporting aggressive guidance upgrades and dividend safety.",
-  "bear": "Vulnerability to global trade slowdowns, geopolitical tensions impacting international shipping routes (e.g., Haifa or regional logistics), and episodic volatility in the SEZ land monetization segment could pressure high valuations and projected compounding targets.",
-  "basis": "This company report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Revenue and EBITDA have compounded at about 20% a year. The company beat FY25 guidance and raised FY27 guidance mid-year. Domestic ports earn 72-73% margins, international EBITDA is rising fast, and leverage of 1.8x leaves room under the 2.5x cap. The FY31 targets of revenue above ₹90,000 Cr and EBITDA above ₹50,000 Cr imply continued strong growth.",
+  "bear": "The consolidated margin has fallen about 3 points since FY25. Capex has doubled to ₹15,000-17,000 Cr a year, and the Evos acquisition adds leverage and integration risk. Growth increasingly comes from lower-margin logistics, marine and overseas ports, and SEZ income is lumpy. FY26 PAT grew only 16% against 27% revenue growth.",
+  "basis": "Built by an AI model from 8 filings: 3 annual reports (FY24-FY26), 2 results presentations, 2 call transcripts and 1 press release. The FY24 to FY26 figures come from annual-report notes and the prior-year comparatives they quote. Margins are computed as EBITDA divided by revenue. The Q1 FY27 EBITDA is read as ₹6,541 Cr, not the garbled '₹1,6541 Cr'. The notes contain no dividend data and no product exits.",
+  "confidence": "medium"
  }
 }

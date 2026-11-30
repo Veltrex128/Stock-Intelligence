@@ -453,37 +453,45 @@
   "symbol": "AARTIIND",
   "industry": "Chemicals",
   "name": "Aarti Industries Limited",
-  "oneLiner": "Aarti Industries is a specialty chemicals manufacturer operating across benzene, toluene, and aromatic-based derivative value chains serving global industries.",
+  "oneLiner": "Integrated specialty chemicals maker across benzene and toluene value chains, serving agro, pharma, polymers, dyes, and energy (fuel additives) customers.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Volume Growth",
+    "t": "Record Q2 EBITDA",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Zone IV ramp-up",
     "kind": "pos"
    },
    {
-    "t": "Raw Material Inflation",
-    "kind": "neg"
-   },
-   {
-    "t": "Working Capital Expansion",
+    "t": "Energy share rising",
     "kind": "neu"
    },
    {
-    "t": "Chinese Competition",
+    "t": "Raw material inflation",
     "kind": "neg"
    },
    {
-    "t": "Sustainability and Circularity",
+    "t": "China competition",
+    "kind": "neg"
+   },
+   {
+    "t": "West Asia disruption",
+    "kind": "neg"
+   },
+   {
+    "t": "Working capital strain",
+    "kind": "neg"
+   },
+   {
+    "t": "FY28 EBITDA target",
     "kind": "pos"
    }
   ],
-  "savedAt": 1795980689518,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012608378,
+  "engine": "claude:sonnet",
   "file": "AARTIIND"
  },
  {

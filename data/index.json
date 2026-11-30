@@ -632,42 +632,46 @@
  {
   "symbol": "ACUTAAS",
   "industry": "Healthcare",
-  "name": "Acutaas Chemicals Limited",
-  "oneLiner": "Global manufacturer of advanced pharmaceutical intermediates, CDMO products, and specialty/semiconductor/battery chemicals.",
+  "name": "Acutaas Chemicals Limited (formerly Ami Organics Limited)",
+  "oneLiner": "Makes advanced pharmaceutical intermediates, CDMO products and specialty, semiconductor and battery chemicals, with export-led growth and a new South Korea plant.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "CDMO Growth",
+    "t": "CDMO growth",
     "kind": "pos"
    },
    {
-    "t": "Margin Expansion",
+    "t": "Margin expansion",
     "kind": "pos"
    },
    {
-    "t": "Semiconductor Expansion",
+    "t": "Semiconductor chemicals",
     "kind": "pos"
    },
    {
-    "t": "Battery Chemicals Pivot",
+    "t": "Battery electrolyte additives",
     "kind": "pos"
    },
    {
-    "t": "Customer Ownership Transition",
-    "kind": "neg"
+    "t": "Raised guidance",
+    "kind": "pos"
    },
    {
-    "t": "Commodity Phase-out",
+    "t": "Commodity phase-out",
     "kind": "neu"
    },
    {
-    "t": "Geopolitical Logistics Risk",
+    "t": "US customer ownership change",
+    "kind": "neg"
+   },
+   {
+    "t": "Middle East supply risk",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795981059090,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012759809,
+  "engine": "claude:sonnet",
   "file": "ACUTAAS"
  },
  {

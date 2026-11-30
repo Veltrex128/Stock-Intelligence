@@ -1,10 +1,10 @@
 {
  "symbol": "ACUTAAS",
  "industry": "Healthcare",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795981059090,
+ "savedAt": 1796012759809,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -58,150 +58,164 @@
  ],
  "a": {
   "symbol": "ACUTAAS",
-  "name": "Acutaas Chemicals Limited",
-  "sector": "Healthcare · Specialty Chemicals",
-  "oneLiner": "Global manufacturer of advanced pharmaceutical intermediates, CDMO products, and specialty/semiconductor/battery chemicals.",
+  "name": "Acutaas Chemicals Limited (formerly Ami Organics Limited)",
+  "sector": "Healthcare · Pharmaceutical Intermediates & Specialty Chemicals",
+  "oneLiner": "Makes advanced pharmaceutical intermediates, CDMO products and specialty, semiconductor and battery chemicals, with export-led growth and a new South Korea plant.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Q2 FY27 Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹436.9 Cr",
     "sub": "Up 42.7% YoY"
    },
    {
     "label": "Q2 FY27 EBITDA",
     "value": "₹176.0 Cr",
-    "sub": "Margin at 40.3%"
+    "sub": "Margin 40.3%, up 914 bps YoY"
    },
    {
     "label": "Q2 FY27 PAT",
     "value": "₹123.1 Cr",
-    "sub": "Up 71.4% YoY"
+    "sub": "Margin 28.2%; up 71.4% YoY"
    },
    {
-    "label": "H1 FY27 Revenue",
+    "label": "H1 FY27 revenue",
     "value": "₹766.6 Cr",
-    "sub": "H1 FY27 performance"
+    "sub": "H1 EBITDA ₹289.0 Cr; PAT ₹198.1 Cr"
    },
    {
-    "label": "CDMO Revenue Target",
-    "value": "₹2,000 Cr",
-    "sub": "Target by FY2030"
+    "label": "Q2 FY27 gross margin",
+    "value": "62.1%",
+    "sub": "Up 637 bps YoY; gross profit ₹271.5 Cr"
+   },
+   {
+    "label": "FY27 guidance",
+    "value": "~30% revenue growth",
+    "sub": "EBITDA margin 38-40%; FY26 revenue ₹1,339.4 Cr"
    }
   ],
   "model": {
-   "summary": "Acutaas Chemicals Limited operates as a healthcare and specialty chemicals company manufacturing advanced pharmaceutical intermediates, custom development and manufacturing (CDMO) products, and electronic-grade semiconductor and battery chemicals. The company leverages multiple manufacturing units in Gujarat and Uttar Pradesh, alongside a newly inaugurated facility in South Korea, to serve a diversified global customer base across the U.S., Europe, and Asia. Robust financial performance is driven by strong scaling in its advanced pharmaceutical and CDMO segments, supplemented by strategic expansions into electrolyte additives and semiconductor materials.",
-   "howMoney": "Revenues are generated through the manufacture and sale of advanced pharmaceutical intermediates, core pharmaceutical intermediates, CDMO services, specialty and commodity chemicals, fine chemicals (BFC), and electronic-grade specialty/battery chemicals (such as VC and FEC electrolyte additives).",
-   "customers": "Global pharmaceutical companies, U.S. customers in BFC, Korean and Japanese customers, and Bayer, spanning regions including the U.S., Finland, Italy, China, Germany, Spain, Israel, and domestic markets.",
-   "moat": "Strong technological capabilities in complex chemical synthesis, established global customer relationships across regulated markets, specialized infrastructure including dedicated pilot plants and international manufacturing presence in South Korea, and robust operating margins backed by process efficiencies and a shift toward high-value CDMO and electronic-grade products."
+   "summary": "Acutaas manufactures advanced pharmaceutical intermediates, including CDMO and core advanced intermediates, and specialty chemicals. The specialty chemicals line covers BFC, battery electrolyte additives and semiconductor chemicals. The pharma intermediates business drives growth: it made ₹402.0 Cr of Q2 FY27 revenue, which was up 53.1% YoY. Specialty chemicals is being reshaped by phasing out commodity products and adding battery and semiconductor chemicals. Management targets ₹2,000 Cr of CDMO revenue by FY2030.",
+   "howMoney": "It sells manufactured pharma intermediates and CDMO products, plus specialty chemicals, mainly to export customers. Revenue is driven by volumes from new product ramp-ups and by high gross margins (62.1% in Q2 FY27).",
+   "customers": "Pharma innovators and CDMO customers (Bayer named), U.S. customers in BFC, and new Korean and Japanese customers. FY24 exports were 56% of revenue, to countries including the US, Germany, Italy, Finland, Spain, Israel and China.",
+   "moat": "Complex multi-step chemistry and CDMO relationships, multiple plants in Gujarat, and a push into semiconductor and battery chemicals. Margins expanded from 23.0% EBITDA in FY25 to 35.9% in FY26 and 40.3% in Q2 FY27."
   },
   "segments": [
    {
-    "name": "Advanced Pharmaceutical Intermediate / CDMO",
-    "offerings": "Advanced pharmaceutical intermediates, core pharmaceutical intermediates, and custom development and manufacturing (CDMO) solutions.",
-    "sharePct": 92.0,
+    "name": "Advanced Pharmaceutical Intermediates / CDMO",
+    "offerings": "CDMO products and advanced pharma intermediates for pharma customers",
+    "sharePct": 92,
     "trend": "up",
-    "note": "Delivered robust revenue of ₹402.0 Cr in Q2 FY27, reflecting 53.1% Y-o-Y growth driven by core pharma and CDMO ramp-up."
+    "note": "Q2 FY27 revenue ₹402.0 Cr, up 53.1% YoY, from the core pharma business and new product ramp-ups. Q1 FY27 revenue was ₹292.7 Cr, up 76.5%."
    },
    {
-    "name": "Specialty Chemical",
-    "offerings": "Specialty chemicals, fine chemicals (BFC), battery chemicals (electrolyte additives VC and FEC), and electronic-grade semiconductor chemicals.",
-    "sharePct": 8.0,
+    "name": "Specialty Chemicals",
+    "offerings": "BFC, battery electrolyte additives (VC and FEC), semiconductor chemicals (photoresist, packaging and etching materials), and legacy commodity chemicals",
+    "sharePct": 8,
     "trend": "down",
-    "note": "Q2 FY27 revenue stood at ₹34.9 Cr, down 20% Y-o-Y due to intentional phasing out of old commodity products and temporary shipment pauses in BFC."
+    "note": "Q2 FY27 revenue ₹34.9 Cr, down 20% YoY as old commodity products are phased out and U.S. BFC shipments paused after an ownership change. Battery and semiconductor projects are ramping."
+   },
+   {
+    "name": "Core Pharmaceutical Intermediates",
+    "offerings": "Established pharma intermediates, reported within the pharma intermediates business",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Q1 FY27 revenue ₹37 Cr, down 10.6% YoY; the Q2 presentation describes core advanced intermediates as delivering robust growth."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procuring basic chemical feedstocks and raw materials from multiple vendors without long-term contracts.",
-    "role": "in-house",
-    "players": "Multiple third-party chemical vendors"
-   },
-   {
-    "stage": "R&D and Pilot Plant Scale-up",
-    "what": "Developing synthesis pathways and scaling processes in pilot facilities.",
-    "role": "in-house",
-    "players": "Acutaas R&D and pilot plants (Sachin unit)"
-   },
-   {
-    "stage": "Chemical Synthesis & Manufacturing",
-    "what": "Manufacturing advanced pharmaceutical intermediates, fine chemicals, and electronic-grade specialty/battery chemicals.",
-    "role": "in-house",
-    "players": "Plants in Sachin, Ankleshwar (Unit 2), Jhagadia (Unit 3), Uttar Pradesh, and South Korea"
-   },
-   {
-    "stage": "Quality Control & Packaging",
-    "what": "Testing high-purity chemicals for photoresists, semiconductor packaging, etching, and pharma compliance.",
-    "role": "in-house",
-    "players": "Acutaas internal quality assurance teams"
-   },
-   {
-    "stage": "Global Distribution & Logistics",
-    "what": "Transporting chemical products domestically and internationally to global customer hubs.",
-    "role": "partner",
-    "players": "Third-party logistics and shipping partners"
-   },
-   {
-    "stage": "End Customer Application",
-    "what": "Utilization of intermediates in APIs, medications, agrochemicals, batteries, and semiconductors.",
+    "stage": "Raw materials",
+    "what": "Chemical feedstocks and reagents",
     "role": "outsourced",
-    "players": "U.S., European, Korean, and Japanese customers (including Bayer)"
+    "players": "Multiple vendors without long-term contracts; Middle East supply risk"
+   },
+   {
+    "stage": "R&D and process development",
+    "what": "Route design, pilot-scale work and scale-up",
+    "role": "in-house",
+    "players": "Pilot plant at Sachin; R&D capex planned"
+   },
+   {
+    "stage": "Intermediate manufacturing",
+    "what": "Multi-step synthesis of pharma intermediates and CDMO products",
+    "role": "in-house",
+    "players": "Sachin, Ankleshwar (Unit 2) and Jhagadia (Unit 3) plants"
+   },
+   {
+    "stage": "Specialty chemical manufacturing",
+    "what": "Electrolyte additives, BFC and semiconductor-grade chemicals",
+    "role": "in-house",
+    "players": "Jhagadia battery site (VC and FEC, 4,000 MT total); South Korea plant"
+   },
+   {
+    "stage": "API and formulation",
+    "what": "Conversion of intermediates into APIs and finished drugs",
+    "role": "not present",
+    "players": "Pharma innovators and generic makers"
+   },
+   {
+    "stage": "Distribution and logistics",
+    "what": "Export and domestic shipments",
+    "role": "partner",
+    "players": "Freight and logistics providers"
+   },
+   {
+    "stage": "End customers",
+    "what": "Pharma, semiconductor, battery and agrochemical users",
+    "role": "partner",
+    "players": "Bayer, U.S., Korean and Japanese customers"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Multiple independent chemical and raw material vendors"
+    "Multiple raw material vendors without long-term contracts"
    ],
    "customers": [
-    "U.S. customers in BFC",
-    "Korean customers",
-    "Japanese customers",
     "Bayer",
-    "Finland, Italy, China, Germany, Spain, and Israel clients"
+    "U.S. BFC customers",
+    "Korean customers",
+    "Japanese customers"
    ],
-   "competitors": [
-    {
-     "name": "Global and domestic specialty chemical/CDMO players",
-     "note": "Competing across pharmaceutical intermediates and electronic-grade chemical markets."
-    }
-   ],
+   "competitors": [],
    "partners": [
-    "Enchem Ami Organics",
-    "Subsidiaries including Ami Organics Limited, Baba Advance Materials, Ami Organics Electrolytes, Baba Fine Chemical"
+    "Enchem Ami Organics (subsidiary and JV)"
    ],
    "regulators": [
-    "Indian Chemical Council (Responsible Care certification)",
-    "Environmental and pharmaceutical regulatory bodies in India and export jurisdictions"
+    "Indian Chemical Council (Responsible Care certification)"
    ]
   },
   "tags": [
    {
-    "t": "CDMO Growth",
+    "t": "CDMO growth",
     "kind": "pos"
    },
    {
-    "t": "Margin Expansion",
+    "t": "Margin expansion",
     "kind": "pos"
    },
    {
-    "t": "Semiconductor Expansion",
+    "t": "Semiconductor chemicals",
     "kind": "pos"
    },
    {
-    "t": "Battery Chemicals Pivot",
+    "t": "Battery electrolyte additives",
     "kind": "pos"
    },
    {
-    "t": "Customer Ownership Transition",
-    "kind": "neg"
+    "t": "Raised guidance",
+    "kind": "pos"
    },
    {
-    "t": "Commodity Phase-out",
+    "t": "Commodity phase-out",
     "kind": "neu"
    },
    {
-    "t": "Geopolitical Logistics Risk",
+    "t": "US customer ownership change",
+    "kind": "neg"
+   },
+   {
+    "t": "Middle East supply risk",
     "kind": "neg"
    }
   ]
@@ -216,8 +230,10 @@
     "pat": 43.7,
     "ebitdaMargin": null,
     "highlights": [
-     "Consolidated revenue reached ₹701.37 Cr",
-     "PAT stood at ₹43.68 Cr"
+     "Revenue of ₹701 Cr and PAT of ₹43.7 Cr, taken from the FY25 annual report's prior-year comparatives. The company was then called Ami Organics Limited.",
+     "The FY24 annual report notes list production facilities in Gujarat and Uttar Pradesh. Exports were 56% of revenue and domestic sales 44%.",
+     "The FY24 report's own revenue figures (₹3,997 Cr and ₹3,647 Cr for FY23) do not match the FY25 comparative. They are probably in a different unit, so they were not used.",
+     "EBITDA for FY24 is not in the notes."
     ]
    },
    {
@@ -227,9 +243,10 @@
     "pat": 160.4,
     "ebitdaMargin": 23.1,
     "highlights": [
-     "Revenue increased to ₹1,008.17 Cr",
-     "PAT expanded to ₹160.42 Cr",
-     "Significant debt repayment and higher turnover achieved"
+     "Revenue was about ₹1,008 Cr, up about 44% from FY24. The FY26 report quotes ₹1,006.9 Cr as its FY25 comparative.",
+     "PAT rose to ₹160.4 Cr from ₹43.7 Cr. EBITDA margin was 23.0% and PAT margin 15.9%.",
+     "The annual report credits higher turnover and debt repayment for the improvement.",
+     "The group includes subsidiaries Ami Organics Limited, Baba Advance Materials, Ami Organics Electrolytes, Baba Fine Chemical and Enchem Ami Organics."
     ]
    },
    {
@@ -239,117 +256,207 @@
     "pat": 356.4,
     "ebitdaMargin": 35.9,
     "highlights": [
-     "Revenue grew to ₹1,339.4 Cr driven by core Advance Pharma Intermediates",
-     "Operating EBITDA reached ₹480.4 Cr with margin at 35.9%",
-     "PAT surged to ₹356.4 Cr with margin at 26.6%"
+     "Revenue was ₹1,339 Cr, up about 33% from FY25. EBITDA rose to ₹480 Cr, more than double FY25.",
+     "PAT was ₹356 Cr, up about 122%. EBITDA margin was 35.9% and PAT margin 26.6%.",
+     "Advance Pharma Intermediates grew 37.5% and Specialty Chemicals grew 8.0%.",
+     "The company is now named Acutaas Chemicals."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Commodity and traditional specialty chemical reliance",
-    "to": "Advanced pharmaceutical intermediates, CDMO, and high-purity battery/semiconductor chemicals",
-    "why": "Strategic phase-out of low-margin commodity products in favor of high-value CDMO and electronic/battery-grade materials."
+    "from": "Ami Organics: a diversified intermediates and specialty chemicals maker with a 23% EBITDA margin (FY25)",
+    "to": "Acutaas: a CDMO and advanced pharma intermediates business with margins near 38-40%",
+    "why": "Advanced Pharma Intermediates and CDMO grew fast, and gross margin widened to 62.1% in Q2 FY27."
+   },
+   {
+    "from": "Commodity chemicals and legacy specialty products",
+    "to": "Battery chemicals (electrolyte additives VC and FEC), BFC and semiconductor chemicals",
+    "why": "Management is deliberately phasing out commodity products. Specialty Chemicals fell 20% YoY in Q2 FY27 while new projects ramp up."
+   },
+   {
+    "from": "India-only manufacturing (Gujarat and UP)",
+    "to": "A South Korea semiconductor chemicals plant, inaugurated in Q2 FY27",
+    "why": "The plant makes high-purity chemicals for photoresists, packaging and etching. Korean and Japanese customers have placed new orders."
    }
   ],
   "launched": [
    {
     "fy": "FY27",
-    "item": "Semiconductor chemicals plant in South Korea",
-    "detail": "Inaugurated ahead of schedule to produce high-purity chemicals for photoresists, semiconductor packaging, and etching applications."
+    "item": "South Korea semiconductor chemicals plant",
+    "detail": "Inaugurated in Q2 FY27, ahead of schedule. It makes high-purity chemicals for photoresists, semiconductor packaging materials and etching."
    },
    {
     "fy": "FY27",
-    "item": "Battery chemical project (electrolyte additives VC and FEC)",
-    "detail": "Established a total capacity of 4,000 metric tons at Jhagadia Unit 3."
+    "item": "Battery chemical electrolyte additives (VC and FEC)",
+    "detail": "Capacity is 2,000 MT of VC and 2,000 MT of FEC, 4,000 MT in total. The second phase has ₹45 Cr of capex in H1 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Electronic-grade chemicals capex",
+    "detail": "₹100 Cr was spent in H1 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "New specialty chemical products",
+    "detail": "They are meant to offset the decline in commodity chemicals."
    }
   ],
   "exited": [
    {
     "fy": "FY27",
-    "item": "Old commodity products in Specialty Chemicals",
-    "detail": "Gradually phased out legacy commodity lines to optimize product mix and margins."
+    "item": "Old commodity chemical products",
+    "detail": "Being phased out gradually as a strategy. Revenue declined in line with management's expectations."
    }
   ],
   "winners": [
    {
-    "item": "Advanced Pharmaceutical Intermediates and CDMO",
-    "why": "Delivered robust multi-quarter growth, strong order demand from U.S. customers, and high gross margins."
+    "item": "Advanced Pharmaceutical Intermediates / CDMO",
+    "why": "Q2 FY27 revenue was ₹402 Cr, up 53.1% YoY. Q1 FY27 was ₹292.7 Cr, up 76.5%. Pharma margin was about 36% in Q1."
+   },
+   {
+    "item": "Margin expansion",
+    "why": "Q2 FY27 EBITDA margin was 40.3%, up 914 bps YoY. Gross margin was 62.1%, up 637 bps."
+   },
+   {
+    "item": "BFC business (US customers)",
+    "why": "Strong order demand from US customers, although shipments paused temporarily."
    }
   ],
   "laggards": [
    {
-    "item": "Specialty/Commodity Chemicals and BFC business",
-    "why": "Impacted by the intentional phase-out of commodity products and temporary shipment pauses due to U.S. customer ownership changes."
+    "item": "Specialty Chemicals / commodity chemicals",
+    "why": "Q2 FY27 revenue was ₹34.9 Cr, down 20% YoY, because of the product phase-out and the BFC shipment pause. Margin was about 24% in Q1."
+   },
+   {
+    "item": "Core Pharmaceutical Intermediates",
+    "why": "Q1 FY27 revenue was ₹37 Cr, down 10.6% YoY."
+   },
+   {
+    "item": "Ankleshwar Unit 2 utilisation",
+    "why": "Utilisation was only 23% in Q1 FY27, with the plant expected to fill over about 3 years."
    }
   ],
   "concall": [
    {
-    "theme": "CDMO Growth & Pipeline",
-    "said": "Setting aggressive long-term targets, including ₹2,000 Cr in CDMO revenue by FY2030.",
+    "theme": "Semiconductor chemicals expansion",
+    "said": "The South Korea plant is inaugurated, with new orders from Korean and Japanese customers.",
     "status": "new"
    },
    {
-    "theme": "Semiconductor & Battery Chemicals Expansion",
-    "said": "Scaling up South Korea facility and electrolyte additives capacity (VC and FEC) at Jhagadia.",
+    "theme": "CDMO growth",
+    "said": "Strong growth, with a target of ₹2,000 Cr CDMO revenue by FY2030.",
     "status": "recurring"
    },
    {
-    "theme": "Capacity Utilization",
-    "said": "Sachin unit at 83%, Ankleshwar Unit 2 at 23% expected to fill in 3 years by FY28, and Jhagadia Unit 3 at 55%.",
+    "theme": "Margin expansion",
+    "said": "Management guides EBITDA margin to 38-40% for FY27.",
     "status": "recurring"
+   },
+   {
+    "theme": "Battery chemicals pivot",
+    "said": "Electrolyte additive capex and ramp-up are under way.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Phase-out of commodity chemicals",
+    "said": "Revenue is declining as planned, with a transition gap before new products ramp up.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Capacity and land acquisition",
+    "said": "Ankleshwar may fill up by 2028, so land acquisition is planned.",
+    "status": "new"
+   },
+   {
+    "theme": "Middle East crisis and raw material supply",
+    "said": "Raised as a risk to supply and logistics in Q1. It was not repeated in Q2.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
     "item": "FY27 revenue growth",
-    "target": "Around 30%",
+    "target": "25% (Q1), raised to around 30% (Q2)",
     "delivery": "pending"
    },
    {
     "item": "FY27 EBITDA margin",
-    "target": "38%-40%",
+    "target": "Similar to FY26's 35.9% (Q1), then 38-40% (Q2)",
     "delivery": "pending"
    },
    {
     "item": "CDMO revenue by FY2030",
     "target": "₹2,000 Cr",
     "delivery": "pending"
+   },
+   {
+    "item": "South Korea plant commissioning",
+    "target": "Inaugurated in Q2 FY27, ahead of schedule",
+    "delivery": "met"
    }
   ],
   "capital": {
-   "capex": "H1 FY27 saw ₹100 Cr for electronic-grade chemicals, ₹45 Cr for electrolyte additive phase two, plus maintenance and pilot plant capex.",
-   "balanceSheet": "Active debt repayment history in prior years; ongoing land acquisition planning for future pharma expansion as Ankleshwar utilization nears capacity.",
-   "dividends": "",
-   "mna": ""
+   "capex": "H1 FY27 capex included ₹100 Cr for electronic-grade chemicals and ₹45 Cr for electrolyte additive phase 2. Q1 capex was ₹56 Cr. Planned FY27 spend is ₹50 Cr on additives and the pilot plant plus ₹40-45 Cr maintenance, excluding R&D capex and land.",
+   "balanceSheet": "FY25 saw debt repayment. The notes give no net debt or cash figures. Market cap was ₹28,869 Cr on 30 June 2026.",
+   "dividends": "Not stated in the notes.",
+   "mna": "No acquisitions are mentioned. The group has subsidiaries including Baba Fine Chemical, Baba Advance Materials and Enchem Ami Organics. Capex is also going into the Indichem site."
   },
   "watch": [
    {
-    "metric": "CDMO segment growth rate",
-    "why": "Key driver for achieving the ₹2,000 Cr FY2030 target."
+    "metric": "Advanced pharma intermediates / CDMO growth",
+    "why": "It drives the revenue growth guidance and the ₹2,000 Cr FY2030 CDMO target."
    },
    {
-    "metric": "Ramp-up of South Korea and battery chemical facilities",
-    "why": "Determines the success of the diversification into semiconductor and EV battery ecosystems."
+    "metric": "EBITDA margin vs the 38-40% guidance",
+    "why": "H1 FY27 margin was about 37.7%. A margin above 40% in Q2 may be hard to sustain."
+   },
+   {
+    "metric": "Specialty chemicals revenue and the BFC shipment restart",
+    "why": "It shows whether the new products fill the gap left by commodity exits."
+   },
+   {
+    "metric": "Capacity utilisation at Sachin (83%), Ankleshwar Unit 2 (23%) and Jhagadia (55%)",
+    "why": "It shows the room for growth and when new land is needed."
+   },
+   {
+    "metric": "Ramp-up of the South Korea plant and electrolyte additives",
+    "why": "These are the new growth engines. Their returns on the capex are still unproven."
    }
   ],
   "risks": [
    {
-    "risk": "Ownership changes or transition pauses of key U.S. customers impacting shipments",
+    "risk": "Dependence on a few CDMO and pharma customers, such as Bayer, and on pharma cycles",
     "sev": "med"
    },
    {
-    "risk": "Geopolitical tensions and Middle East conflicts affecting raw material supply and logistics",
+    "risk": "Ownership changes at US customers can pause shipments, as with BFC",
     "sev": "med"
    },
    {
-    "risk": "Transition gaps between phasing out old commodity products and scaling new ones",
+    "risk": "Execution risk in new semiconductor and battery chemicals, with heavy capex",
+    "sev": "high"
+   },
+   {
+    "risk": "The transition gap while commodity products are phased out",
+    "sev": "med"
+   },
+   {
+    "risk": "A rich valuation, with market cap at about ₹28,869 Cr",
+    "sev": "med"
+   },
+   {
+    "risk": "Currency, tariffs and Middle East conflict affecting raw materials and logistics",
+    "sev": "med"
+   },
+   {
+    "risk": "Regulatory and competitive pressure",
     "sev": "low"
    }
   ],
-  "bull": "Strong structural tailwinds in CDMO and Advanced Pharma Intermediates combined with successful high-margin diversification into semiconductor and battery chemicals could accelerate profitability and justify premium multiples.",
-  "bear": "Customer concentration, potential delays in the adoption of newly launched electronic/battery-grade chemicals, and geopolitical headwinds could disrupt supply chains and pressure margin expansion.",
-  "basis": "This company report was built by an AI model from 8 filings.",
-  "confidence": "high"
+  "bull": "Revenue has more than doubled over two years from ₹701 Cr to a run-rate above ₹1,500 Cr. EBITDA margin has risen from 23% to about 40%. CDMO and advanced intermediates are growing at 50%-plus. Management has raised guidance, the South Korea plant opened early, and battery and semiconductor chemicals add new growth. The target is ₹2,000 Cr of CDMO revenue by FY2030.",
+  "bear": "Margins at about 40% are high and may be cyclical or tied to product mix. Growth is concentrated in a few CDMO customers and products. Specialty Chemicals is shrinking, and the BFC business is disrupted by customer ownership changes. Ankleshwar Unit 2 is only at 23% utilisation. Semiconductor and battery projects need heavy capex and are unproven. The valuation leaves little room for a miss.",
+  "basis": "Built by an AI model from 8 filings: Q2 FY27 and Q1 FY27 transcripts and presentations, a Q2 FY27 press release, and the FY24, FY25 and FY26 annual reports. FY24 EBITDA is not in the notes, and the FY24 annual report's own revenue figures conflict with the FY25 comparatives, so the comparatives were used.",
+  "confidence": "medium"
  }
 }

@@ -22,7 +22,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(18px,2.6vw,34px) max(4vw,16px);max-width:1240px;margin:0 auto}
-pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:calc(var(--hh,64px) + 58px)}
 .mono,.num{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 h1{font-size:clamp(30px,4.5vw,46px);line-height:1.05;margin:0;text-wrap:balance;font-weight:700}
 h2{font-size:20px;margin:0 0 12px;color:var(--brass);font-weight:600}
@@ -96,9 +96,11 @@ tr.click{cursor:pointer}tr.click:hover td{background:var(--chip)}
 .pager{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:10px}
 .hide{display:none!important}.err{color:var(--dn)}
 /* deep dive */
-nav.secs{display:flex;gap:4px;padding:6px max(4vw,16px);border-bottom:1px solid var(--line);max-width:1240px;margin:0 auto}
+nav.secs{display:flex;gap:4px;padding:8px max(4vw,16px);border-bottom:1px solid var(--line);margin:0;position:sticky;top:var(--hh,64px);z-index:8;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 nav.secs a{color:var(--mute);text-decoration:none;padding:7px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
 nav.secs a:hover{color:var(--ink);background:var(--chip)}
+@media(max-width:600px){header .in{gap:8px 12px;padding:8px 12px}.fresh{display:none}.brand{font-size:16px}.tabs a{padding:7px 12px;font-size:14px}}
+nav.secs a.on{color:var(--ink);background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
 .head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:start}
 .basis{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--mute);max-width:440px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:18px}
@@ -122,7 +124,7 @@ ul.b{margin:0;padding-left:18px}ul.b li{margin-bottom:6px}
 .tl{border-left:2px solid var(--line);padding-left:16px;display:grid;gap:12px}
 .tl .i{position:relative}.tl .i::before{content:"";position:absolute;left:-22px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--c,var(--brass))}
 .dwrap{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1500px;margin:0 auto}
-.picker{position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;border-right:1px solid var(--line);padding:14px 12px 24px}
+.picker{position:sticky;top:var(--hh,64px);height:calc(100vh - var(--hh,64px));overflow:auto;border-right:1px solid var(--line);padding:14px 12px 24px}
 .picker input{width:100%;min-height:40px;font-size:15px}
 .picker h3{font-size:13px;color:var(--mute);font-weight:600;margin:14px 4px 6px}
 .pi{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;width:100%;padding:7px 8px;border-radius:8px;cursor:pointer}
@@ -361,7 +363,7 @@ async function openSym(q){
   if(!IDX[s]){$('#nav').classList.add('hide');$('#rep').innerHTML=`<section class="band"><div class="sym">${esc(s)} · ${esc(USET.get(s)||'')}</div><h1>${esc(s)}</h1><p class="mute" style="margin-top:10px">Not analysed yet. The automatic update works through all ${U.length} companies, oldest first, so this one will appear after an upcoming run.</p></section>`;return}
   $('#rep').innerHTML='<section class="band"><p class="mute">Loading report…</p></section>';
   const r=await loadReport(s);if(!r){$('#rep').innerHTML='<section class="band"><p class="err">Could not load this report.</p></section>';return}
-  cur={q:s,...r};render();srcSection();
+  cur={q:s,...r};render();srcSection();watchSections();
 }
 async function save(filename,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/plain'}));a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 
@@ -380,6 +382,16 @@ $('#rep').addEventListener('click',async e=>{
   if(e.target.id==='copy'){try{await navigator.clipboard.writeText(md());e.target.textContent='Copied'}catch(_){e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy Markdown',1500)}
   if(e.target.id==='dlmd')save(`${did(cur.q)}-company-lens.md`,md())});
 
+const hdr=document.querySelector('header.top'),setHH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
+setHH();new ResizeObserver(setHH).observe(hdr);
+let spy=null,pinned=null;
+function watchSections(){
+  if(spy)spy.disconnect();const links=[...document.querySelectorAll('#nav a')],vis=new Map();
+  const mark=()=>{if(pinned&&links.includes(pinned)){links.forEach(a=>a.classList.toggle('on',a===pinned));return}let best=null;for(const a of links){const el=document.querySelector(a.getAttribute('href'));if(!el)continue;const t=el.getBoundingClientRect().top;if(t<=innerHeight*0.35)best=a}links.forEach(a=>a.classList.toggle('on',a===(best||links[0])));const on=document.querySelector('#nav a.on');if(on&&on.scrollIntoView&&$('#nav').scrollWidth>$('#nav').clientWidth){const n=$('#nav');n.scrollTo({left:on.offsetLeft-n.clientWidth/2+on.clientWidth/2})}};
+  spy={disconnect:()=>{removeEventListener('scroll',onS);['wheel','touchstart','keydown'].forEach(ev=>removeEventListener(ev,unpin))}};
+  const unpin=()=>{pinned=null};['wheel','touchstart','keydown'].forEach(ev=>addEventListener(ev,unpin,{passive:true}));let tick=false;function onS(){if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;mark()})}}
+  addEventListener('scroll',onS,{passive:true});mark()}
+$('#nav').addEventListener('click',e=>{const a=e.target.closest('a[href^="#d-"]');if(!a)return;e.preventDefault();pinned=a;document.querySelectorAll('#nav a').forEach(x=>x.classList.toggle('on',x===a));const el=document.querySelector(a.getAttribute('href'));if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
 route();
 Promise.all([fetch('data/index.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]),fetch('data/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([idx,stt])=>{
   IDX={};arr(idx).forEach(x=>{if(x?.symbol)IDX[x.symbol]=x});STATUS=stt;drawHome();

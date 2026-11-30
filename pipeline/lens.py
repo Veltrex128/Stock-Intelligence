@@ -417,6 +417,79 @@ class Unavailable(Exception):
     """No model could take the request (busy / out of quota) - not the document's fault."""
     pass
 
+# =============================================================== Claude (your Pro plan, via Claude Code)
+class ClaudeWriter:
+    """Writes reports with Claude through Claude Code (`claude -p`), authenticated with the
+    CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token`. This uses your Claude plan's normal
+    usage limits, so it is capped per run (LENS_CLAUDE_MAX companies) and steps aside for the
+    rest of the run as soon as a limit or error shows up."""
+    def __init__(self):
+        import shutil
+        self.bin = shutil.which("claude")
+        self.ok = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and self.bin)
+        self.model = os.environ.get("LENS_CLAUDE_MODEL", "sonnet")
+        self.max = int(os.environ.get("LENS_CLAUDE_MAX", "20"))
+        self.used = 0          # companies written this run
+        self.calls = 0
+        self.minimal = False   # fall back to fewer CLI flags if the full set is rejected
+        if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and not self.bin:
+            log("CLAUDE_CODE_OAUTH_TOKEN is set but the claude CLI is missing; using Google models for writing.")
+        if self.ok:
+            log(f"Claude ({self.model}) writes reports for up to {self.max} companies this run.")
+
+    def can_take(self):
+        return self.ok and self.used < self.max
+
+    def _run(self, prompt):
+        import subprocess
+        sysmsg = ("You are an Indian equity research analyst producing JSON for a research database. "
+                  "Answer with ONLY the JSON object requested in the input. No tools, no markdown, no commentary.")
+        full = ["--model", self.model, "--output-format", "json", "--max-turns", "1", "--system-prompt", sysmsg,
+                "--disallowedTools", "Bash,Edit,Write,Read,WebFetch,WebSearch,Glob,Grep,Task,NotebookEdit,TodoWrite"]
+        args = [self.bin, "-p", "Follow the instructions in the input exactly and return only the JSON object."] + \
+               (["--model", self.model, "--output-format", "json"] if self.minimal else full)
+        r = subprocess.run(args, input=prompt, capture_output=True, text=True, timeout=420, cwd="/tmp")
+        return r.returncode, r.stdout, r.stderr
+
+    def json(self, prompt):
+        code, out, err = self._run(prompt)
+        if code != 0 and not self.minimal and re.search(r"unknown option|unrecognized|invalid option", err + out, re.I):
+            self.minimal = True
+            code, out, err = self._run(prompt)
+        text = out
+        try:
+            env = json.loads(out)
+            if isinstance(env, dict):
+                if env.get("is_error") or env.get("subtype", "success") != "success":
+                    raise RuntimeError(str(env.get("result") or env.get("subtype"))[:300])
+                text = env.get("result", "")
+        except ValueError:
+            pass
+        low = (text + " " + err).lower()
+        if code != 0 or "usage limit" in low or "limit reached" in low or "rate limit" in low or "invalid api key" in low \
+                or "please run /login" in low or "oauth" in low and "error" in low:
+            raise RuntimeError(f"claude exited {code}: {(err or text)[:300]}")
+        t = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M)
+        a, b = t.find("{"), t.rfind("}")
+        self.calls += 1
+        return json.loads(t[a:b + 1])
+
+    def write(self, pa, pb):
+        """Both report parts, or None (then the caller uses the Google models)."""
+        if not self.can_take():
+            return None
+        try:
+            a = self.json(pa)
+            b = self.json(pb)
+            self.used += 1
+            return a, b
+        except Exception as e:
+            self.ok = False
+            log(f"      Claude unavailable for the rest of this run ({e}); Google models write instead")
+            return None
+
+CLAUDE = None
+
 # =============================================================== prompts
 NOTE_SHAPE = ('{"summary":"2-3 sentences","business":"what the company does","plants":"plants, capacity","numbers":[{"metric":"","value":"","period":""}],'
               '"segments":[{"name":"","comment":""}],"guidance":[{"item":"","target":""}],"launches":[""],"exits":[""],"capex":"","orderBook":"",'
@@ -635,12 +708,18 @@ def process(sym, ind, nse, ai, state, today, force=False):
     if old and old.get("engine") == "claude" and qnum(q) <= qnum(old.get("quarter", "")) and not force:
         return "kept the Claude-written report (no newer quarter yet)"
     pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
-    a = ai.json(pa, 4096, report=True)
-    b = ai.json(pb, 4096, report=True)
+    got = CLAUDE.write(pa, pb) if CLAUDE else None
+    if got:
+        a, b = got
+        engine = "claude:" + CLAUDE.model
+    else:
+        a = ai.json(pa, 4096, report=True)
+        b = ai.json(pb, 4096, report=True)
+        engine = "google:" + ai.model
     a["symbol"] = sym
     b["years"] = merge_years(b.get("years"), notes)
     a["asOfQuarter"] = b["asOfQuarter"] = q or a.get("asOfQuarter", "")
-    rep = {"symbol": sym, "industry": ind, "engine": "google:" + ai.model, "notesModel": "google", "recipe": RECIPE, "savedAt": int(time.time() * 1000),
+    rep = {"symbol": sym, "industry": ind, "engine": engine, "notesModel": "google", "recipe": RECIPE, "savedAt": int(time.time() * 1000),
            "quarter": q, "docsUsed": [{"kind": c["kind"], "q": c.get("q", ""), "filed": c.get("filed", ""), "url": c.get("url", "")} for c in use],
            "a": a, "b": b}
     dump(rpath, rep)
@@ -679,6 +758,7 @@ def save_progress(universe, state, status, ai, done, errors, stop):
     dump(os.path.join(DATA, "state.json"), state)
     n = write_index(universe)
     status.update({"lastRun": now_iso(), "model": ai.model, "checkedThisRun": done, "aiCalls": ai.calls, "aiTokens": ai.tokens,
+                   "claudeReportsThisRun": CLAUDE.used if CLAUDE else 0,
                    "analysed": n, "universe": len(universe), "neverChecked": sum(1 for s, _ in universe if not state.get(s, {}).get("checked")),
                    "stopReason": stop or "running", "recentErrors": (errors + status.get("recentErrors", []))[:25]})
     dump(os.path.join(DATA, "status.json"), status)
@@ -714,6 +794,8 @@ def main():
     ai = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000")))
     log(f"{len(todo)} companies queued | budget {a.minutes:.0f} min")
     repair_reports()
+    global CLAUDE
+    CLAUDE = ClaudeWriter()
     nse = NSE()
     status = load(os.path.join(DATA, "status.json"), {})
     done, errors, stop = 0, [], ""

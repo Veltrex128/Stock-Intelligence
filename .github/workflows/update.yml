@@ -20,6 +20,10 @@ on:
         description: "Rebuild reports even when there are no new filings"
         type: boolean
         default: false
+      claude_max:
+        description: "Max companies whose report Claude writes this run (uses your Claude plan)"
+        required: false
+        default: "20"
       report_model:
         description: "Model for writing reports: blank = same free models, auto = best Gemini Flash, or a model name"
         required: false
@@ -46,12 +50,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pypdf==5.1.0
+      - name: Install Claude Code (writes reports with your Claude plan if CLAUDE_CODE_OAUTH_TOKEN is set)
+        run: npm install -g @anthropic-ai/claude-code || echo "Claude Code install failed; Google models will write reports"
       - run: |
           git config user.name "company-lens-bot"
           git config user.email "company-lens-bot@users.noreply.github.com"
       - name: Fetch new filings and analyse
         env:
           LENS_COMMIT: "1"
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          LENS_CLAUDE_MAX: ${{ github.event.inputs.claude_max || vars.LENS_CLAUDE_MAX || '20' }}
+          LENS_CLAUDE_MODEL: ${{ vars.LENS_CLAUDE_MODEL || 'sonnet' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           IN_SYMBOLS: ${{ github.event.inputs.symbols }}

@@ -1,10 +1,10 @@
 {
  "symbol": "APLAPOLLO",
  "industry": "Capital Goods",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1795980071497,
+ "savedAt": 1796012395884,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -59,174 +59,205 @@
  "a": {
   "symbol": "APLAPOLLO",
   "name": "APL Apollo Tubes Limited",
-  "sector": "Capital Goods · Industrial Products",
-  "oneLiner": "India's leading branded structural steel tube manufacturer producing structural steel tubes, hollow sections, roofing, and value-added steel products.",
+  "sector": "Capital Goods · Structural Steel Tubes",
+  "oneLiner": "India's largest branded structural steel tube maker, producing tubes, roofing and value-added building products such as doorframes, fences, planks and hand rails.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Q2 FY27 Sales Volume",
-    "value": "963k Ton",
-    "sub": "Up 13% YoY"
+    "label": "Q2 FY27 sales volume",
+    "value": "963k tons",
+    "sub": "+13% YoY; best quarter ever"
    },
    {
-    "label": "Q2 FY27 Revenue",
+    "label": "Q2 FY27 revenue",
     "value": "₹7,002 Cr",
-    "sub": "Strong quarterly top-line"
+    "sub": "H1 FY27: ₹12,610 Cr"
    },
    {
     "label": "Q2 FY27 EBITDA",
     "value": "₹578 Cr",
-    "sub": "EBITDA per ton at ₹5,999"
+    "sub": "₹5,999/ton; H1 FY27: ₹990 Cr"
    },
    {
-    "label": "Q2 FY27 Net Profit",
+    "label": "Q2 FY27 net profit",
     "value": "₹382 Cr",
-    "sub": "Up 27% YoY"
+    "sub": "+27% YoY; H1 FY27: ₹650 Cr"
    },
    {
-    "label": "Cash on Books",
+    "label": "H1 FY27 ROCE",
+    "value": "39.7%",
+    "sub": "ROE 27.7%"
+   },
+   {
+    "label": "Cash on books",
     "value": "₹1,600 Cr",
-    "sub": "As of September 2026"
+    "sub": "Sept 2026, up from ₹1,400 Cr in June"
    }
   ],
   "model": {
-   "summary": "APL Apollo Tubes is the world's largest structural steel tube maker, leveraging a robust distribution network of over 50,000 retailers and 200,000 fabricators. The company generates revenue by manufacturing and selling high-margin branded structural steel tubes, roofing materials, and value-added products like doorframes and fences. Backed by a strong cash position and expanding manufacturing capacities across India and the UAE, the company operates an asset-light, capital-disciplined growth model.",
-   "howMoney": "The company monetizes its dominant market share (60-65%) through volume-driven sales of structural steel tubes and value-added products, sustaining healthy EBITDA per ton spreads.",
-   "customers": "200,000+ Fabricators, 50,000+ Retailers, infrastructure projects, housing, and commercial sectors.",
-   "moat": "Unmatched brand equity (APL Apollo and SG Premium brands), massive pan-India distribution footprint, scale advantages, and continuous shift toward high-margin value-added products."
+   "summary": "APL Apollo makes structural steel tubes, roofing products and value-added building products. It sells them mainly under the APL Apollo brand, with SG Premium and UAE operations as smaller lines. It runs 11 plants with 5 Mn Ton capacity and plans to reach 8 Mn Ton by FY28. Its strategy is to shift the mix to branded, value-added products and to maintain EBITDA per ton of about ₹6,000.",
+   "howMoney": "It converts steel coils into tubes and value-added products and sells them through a distribution network. Earnings come from the EBITDA spread per ton, which was ₹5,999 in Q2 FY27. Value-added and branded products carry higher margins.",
+   "customers": "Sales go through 200,000+ fabricators and 50,000+ retailers. End uses are housing (about 50%), commercial and industrial (about 25%) and other industrial applications (about 25%).",
+   "moat": "The company has the APL Apollo brand, a pan-India network of plants and distribution, and a range of over 5,000 SKUs. It has about 60-65% market share in structural tubes. It also has net cash, a ROCE of about 40%, and growth capex funded from internal accruals."
   },
   "segments": [
    {
     "name": "APL Apollo Brand",
-    "offerings": "Standard structural steel tubes and hollow sections",
+    "offerings": "Branded structural steel tubes and hollow sections",
     "sharePct": 80,
     "trend": "up",
-    "note": "Core volume driver, recorded 774,751 tons in Q2 FY27"
+    "note": "774,751 tons in Q2 FY27, about 80% of the 963k tons sold. Management says the brand and roofing together are about 92-93% of volume."
    },
    {
     "name": "Roofing Products",
-    "offerings": "Roofing sheets and allied building products",
+    "offerings": "Roofing products, including narrow and thicker colour-coated galvanised sheets",
     "sharePct": 14,
     "trend": "up",
-    "note": "Contributed 135,255 tons in Q2 FY27"
+    "note": "135,255 tons in Q2 FY27, up from 91,516 tons in Q1. Management guides 15-20% YoY volume growth for the brand and roofing."
    },
    {
     "name": "SG Premium Brand",
-    "offerings": "Premium structural steel and specialized tubes",
+    "offerings": "Premium structural tubes",
     "sharePct": 3,
-    "trend": "up",
-    "note": "Contributed 26,910 tons in Q2 FY27"
+    "trend": "down",
+    "note": "26,910 tons in Q2 FY27, down from 58,686 tons in Q1. Management has stopped non-profitable business."
    },
    {
     "name": "UAE Operations",
-    "offerings": "Structural tubes and steel products manufactured overseas",
+    "offerings": "Tubes made at the Dubai and Umm Al Quwain plants for export and the Middle East",
     "sharePct": 3,
-    "trend": "down",
-    "note": "Contributed 26,227 tons in Q2 FY27; impacted by regional disruptions"
+    "trend": "flat",
+    "note": "26,227 tons in Q2 FY27, against 25,929 tons in Q1. Disrupted by the Middle East situation."
+   },
+   {
+    "name": "Value-added building products",
+    "offerings": "Readymade doorframes, fences, planks and hand rails under the 'Steel for Green' concept; 1000x1000 structural tubes",
+    "sharePct": null,
+    "trend": "up",
+    "note": "Value-added share was about 65% in Q1 FY27, with a target of 75-80% by December 2027. Malur is expected to add to this."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procuring steel coils and raw steel",
+    "stage": "Steel coil sourcing",
+    "what": "Purchase of hot-rolled and galvanised steel coils, the main raw material",
+    "role": "outsourced",
+    "players": "Primary and secondary steel producers such as JSW, Tata, AM/NS and JSPL"
+   },
+   {
+    "stage": "Tube and section manufacturing",
+    "what": "Forming and welding of structural tubes and hollow sections in 11 plants",
+    "role": "in-house",
+    "players": "Plants at Hyderabad, Sikandarabad, Bangalore, Hosur, Raipur, Malur, Murbad and Umm Al Quwain; new plants planned at Gorakhpur and Siliguri"
+   },
+   {
+    "stage": "Coating and value-added processing",
+    "what": "Galvanising and colour coating, roofing sheets, doorframes, fences, planks and hand rails",
+    "role": "in-house",
+    "players": "APL Apollo, with subsidiaries such as APL Apollo Building Products"
+   },
+   {
+    "stage": "Branding and marketing",
+    "what": "Brand building and pricing power through the APL Apollo and SG Premium brands",
+    "role": "in-house",
+    "players": "APL Apollo"
+   },
+   {
+    "stage": "Distribution",
+    "what": "Warehousing, dealer and retailer network, exports through containers",
     "role": "partner",
-    "players": "Steel Coils suppliers, domestic primary and secondary steel mills"
+    "players": "50,000+ retailers and distributors; shipping and container lines for exports"
    },
    {
-    "stage": "Manufacturing & Processing",
-    "what": "Forming structural steel tubes, hollow sections, roofing products, and value-added items (doorframes, fences, planks, handrails)",
-    "role": "in-house",
-    "players": "APL Apollo (11 manufacturing facilities including Gorakhpur, Siliguri, New Raipur, Malur, and Dubai)"
+    "stage": "Fabrication and installation",
+    "what": "Cutting, fabrication and installation of tubes into structures",
+    "role": "outsourced",
+    "players": "200,000+ fabricators and contractors"
    },
    {
-    "stage": "Quality Control & Branding",
-    "what": "Ensuring SKU standards across 5,000+ products under APL Apollo and SG Premium brands",
-    "role": "in-house",
-    "players": "APL Apollo internal QA teams"
-   },
-   {
-    "stage": "Distribution & Warehousing",
-    "what": "Logistics and warehousing for domestic and international markets",
-    "role": "in-house",
-    "players": "APL Apollo Mart Limited, international warehouses in Liverpool, Houston, and Melbourne"
-   },
-   {
-    "stage": "Retail & Fabrication",
-    "what": "Final distribution and fabrication for construction and industrial usage",
-    "role": "partner",
-    "players": "50,000+ Retailers and 200,000+ Fabricators"
-   },
-   {
-    "stage": "End Consumer",
-    "what": "Utilization in housing (50%), commercial/industrial (25%), and infrastructure applications",
+    "stage": "End use",
+    "what": "Housing, commercial and industrial buildings, and infrastructure",
     "role": "not present",
-    "players": "Retail homeowners, infrastructure developers, commercial builders"
+    "players": "Home builders, developers, industrial parks and infrastructure projects"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Steel Coils manufacturers",
-    "Primary and secondary steel mills"
+    "Steel coil producers (primary and secondary steel makers)"
    ],
    "customers": [
-    "200,000+ Fabricators",
-    "50,000+ Retailers",
-    "Infrastructure and housing developers"
+    "200,000+ fabricators",
+    "50,000+ retailers and distributors",
+    "Housing, commercial and industrial end-users"
    ],
    "competitors": [
     {
-     "name": "Smaller & regional players",
-     "note": "Fragmented local steel tube manufacturers"
+     "name": "Lloyd Steel",
+     "note": "Named as a competitor in the Q1 FY27 call"
     },
     {
-     "name": "Sponge iron pipe manufacturers",
-     "note": "Unorganized sector competitors"
+     "name": "AM/NS",
+     "note": "Steel major named as a competitor"
     },
     {
-     "name": "Lloyd Steel, AM/NS, JSW, Tata, JSPL, JSL",
-     "note": "Large integrated steel players"
+     "name": "JSW",
+     "note": "Steel major named as a competitor"
+    },
+    {
+     "name": "Tata",
+     "note": "Steel major named as a competitor"
+    },
+    {
+     "name": "JSPL",
+     "note": "Steel major named as a competitor"
+    },
+    {
+     "name": "JSL",
+     "note": "Named as a competitor in the Q1 FY27 call"
+    },
+    {
+     "name": "Smaller and regional players and sponge iron pipe makers",
+     "note": "Unorganised competition"
     }
    ],
    "partners": [
-    "Apollo Metalex Limited",
-    "Blue Ocean Projects Private Limited",
-    "APL Apollo Building Products Limited",
-    "APL Apollo Mart Limited",
-    "A P L Apollo Tubes Company LLC"
+    "Subsidiaries: Apollo Metalex, Blue Ocean Projects, APL Apollo Building Products, APL Apollo Mart, APL Apollo Tubes Company LLC"
    ],
    "regulators": [
-    "Ministry of Steel",
-    "SEBI",
-    "National Stock Exchange (NSE)"
+    "Indian regulatory approvals (not detailed in the notes)"
    ]
   },
   "tags": [
    {
-    "t": "Volume Growth",
+    "t": "Record volumes",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Capacity to 8 Mn Ton",
     "kind": "pos"
    },
    {
-    "t": "Strong Cash Position",
+    "t": "Value-added mix shift",
     "kind": "pos"
    },
    {
-    "t": "Value-Added Products",
+    "t": "Strong net cash",
     "kind": "pos"
    },
    {
-    "t": "Raw Material Volatility",
+    "t": "UAE disruption",
     "kind": "neg"
    },
    {
-    "t": "Middle East Disruption",
+    "t": "Steel price swings",
     "kind": "neg"
    },
    {
-    "t": "Domestic Steel Shortage",
+    "t": "Domestic steel shortage",
+    "kind": "neg"
+   },
+   {
+    "t": "Export container costs",
     "kind": "neg"
    }
   ]
@@ -241,9 +272,10 @@
     "pat": 732.4,
     "ebitdaMargin": 7.0,
     "highlights": [
-     "15% increase in sales volumes driven by robust domestic and international demand",
-     "Export expansion with new warehouses established in Liverpool, Houston, and Melbourne",
-     "Capacity expansion continued across Raipur and Dubai plants"
+     "Consolidated revenue rose to ₹18,119 Cr from ₹16,166 Cr in FY23, helped by a 15% increase in sales volumes.",
+     "EBITDA rose to ₹1,267 Cr from ₹1,069 Cr, and PAT rose to ₹732 Cr from ₹642 Cr.",
+     "Export push: warehouses set up in Liverpool, Houston and Melbourne. The Dubai plant was being expanded by 0.2 Mn Ton to nearly half a Mn Ton.",
+     "Capex of ₹360 Cr (₹3.6 billion). The one risk flagged was sub-optimal EBITDA generation at the Raipur plant."
     ]
    },
    {
@@ -253,9 +285,10 @@
     "pat": 757.1,
     "ebitdaMargin": 5.8,
     "highlights": [
-     "Navigated challenging economic environment marked by moderated manufacturing growth and global trade tensions",
-     "Value-added products accounted for 56% of sales mix in Q3 FY25",
-     "Guided for 70% value-added products and blended EBITDA per ton of ₹5,000 to ₹7,000 by FY28"
+     "Revenue grew about 14% to ₹20,600 Cr (a FY26 comparative), but EBITDA fell to ₹1,200 Cr from ₹1,267 Cr. The margin dropped to about 5.8%.",
+     "Consolidated PAT was ₹757 Cr per the FY25 annual report. The FY26 report quotes ₹750 Cr as the comparative.",
+     "Value-added products were 56% of the mix in Q3 FY25. Blended EBITDA per ton was ₹4,173 in that quarter.",
+     "The environment was weak: moderated manufacturing growth, US tariff hikes and global trade tensions."
     ]
    },
    {
@@ -265,133 +298,237 @@
     "pat": 1200.0,
     "ebitdaMargin": 7.8,
     "highlights": [
-     "Achieved record sales volume of 3.5 Mn Ton",
-     "Market share expanded to 55%-65%",
-     "ROCE improved to 37.3% with zero net working capital days and growing net cash"
+     "Record volume of 3.5 Mn Ton. Revenue rose about 12% to ₹23,080 Cr.",
+     "EBITDA rose about 50% to ₹1,800 Cr and PAT rose about 60% to ₹1,200 Cr. EBITDA margin improved to 7.81% from 5.80%.",
+     "Value-added products were 61% of volume, which cushioned softness in plain structural tubes. Raipur and Dubai contributed.",
+     "ROCE improved to 37.3%. The report cites market share of 55-65%. Growth capex was funded from internal accruals, with zero net working capital days and growing net cash."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Focus on general structural steel tubes and export expansion via overseas warehouses",
-    "to": "De-commoditization and aggressive scale-up of value-added products and roofing sheets",
-    "why": "To sustain margins, cushion against plain structural steel softness, and achieve a 75%-80% value-added product share"
+    "from": "Export-led growth and capacity build-out (FY24: overseas warehouses, Dubai expansion, Raipur ramp-up)",
+    "to": "Mix-led profitability (value-added share 56% → 61% → 65%, EBITDA/ton ₹4,173 in Q3 FY25 → ₹5,999 in Q2 FY27)",
+    "why": "Management prioritised the APL Apollo brand and roofing products and exited non-profitable business. Brand and roofing are now about 92-93% of volume."
+   },
+   {
+    "from": "Value-added target of 70% by FY28 (FY25 annual)",
+    "to": "75-80% by December 2027 (Q1 FY27 call)",
+    "why": "New capacity such as the Malur plant is expected to lift the mix beyond the earlier target."
+   },
+   {
+    "from": "5 Mn Ton capacity, with the expansion plan not yet specified",
+    "to": "8 Mn Ton by FY28: 2 Mn Ton greenfield/brownfield in Gorakhpur, Siliguri, Malur and the Western coast, plus 1 Mn Ton debottlenecking",
+    "why": "To sustain 15-20% volume growth and capture the shift from commodity to branded products."
+   },
+   {
+    "from": "Thin margins and a US-tariff-driven cautious outlook (FY25)",
+    "to": "Best quarter ever in Q2 FY27, though UAE and Middle East disruption now weighs on exports",
+    "why": "Pricing power, a better mix and operating efficiencies offset the geopolitical and steel-supply disruptions."
    }
   ],
   "launched": [
    {
     "fy": "FY24",
-    "item": "Overseas Warehouses",
-    "detail": "Established warehouses in Liverpool, Houston, and Melbourne to enhance export presence"
-   },
-   {
-    "fy": "FY27",
-    "item": "Readymade Doorframe, Fence, Plank, Hand rails",
-    "detail": "Value-added products launched under the Steel for Green Concept"
-   },
-   {
-    "fy": "FY27",
-    "item": "Narrow and thicker color coated galvanized sheets",
-    "detail": "Specialized roofing and coated sheets"
+    "item": "Overseas warehouses",
+    "detail": "Warehouses established in Liverpool, Houston and Melbourne to support exports."
    },
    {
     "fy": "FY27",
     "item": "1000 by 1000 structural tubes",
-    "detail": "Heavy structural tubes for large infrastructure projects"
-   }
-  ],
-  "exited": [],
-  "winners": [
-   {
-    "item": "APL Apollo Brand and Roofing Products",
-    "why": "Contribute almost 92%-93% to total volume, driving superior volume growth and high margins"
+    "detail": "Launched, per the Q1 FY27 call."
    },
    {
-    "item": "Value-Added Products Mix",
-    "why": "Cushions demand softness in plain structural tubes and drives EBITDA per ton stability"
+    "fy": "FY27",
+    "item": "Steel for Green products",
+    "detail": "Readymade doorframes, fences, planks and hand rails, plus narrow and thicker color-coated galvanized sheets."
+   },
+   {
+    "fy": "FY27",
+    "item": "SG Premium brand",
+    "detail": "Sold 58,686 tons in Q1 FY27 and 26,910 tons in Q2 FY27."
+   }
+  ],
+  "exited": [
+   {
+    "fy": "FY27",
+    "item": "Non-profitable / low-margin business",
+    "detail": "Management cited the cessation of non-profitable business as a driver of the ₹6,000 EBITDA per ton. Export and low-margin volumes were also hit by the UAE disruption and container issues."
+   }
+  ],
+  "winners": [
+   {
+    "item": "APL Apollo brand and roofing products",
+    "why": "They are about 92-93% of volume. Q2 FY27 volume was 774,751 tons for the brand and 135,255 tons for roofing. Guidance is 15-20% volume growth."
+   },
+   {
+    "item": "Value-added mix",
+    "why": "The share rose from 56% to 61% and then to 65%. It is targeted at 75-80% by December 2027."
+   },
+   {
+    "item": "Cash generation and return ratios",
+    "why": "Cash on books reached ₹1,600 Cr in September 2026. H1 FY27 ROCE was 39.7% and ROE 27.7%."
    }
   ],
   "laggards": [
    {
-    "item": "UAE / Middle East Operations",
-    "why": "Impacted by ongoing geopolitical disruptions and regional conflict"
+    "item": "UAE / Dubai operations and exports",
+    "why": "Q1 FY27 volumes missed at 745k tons because of geopolitical issues. UAE volume was only about 26k tons per quarter. Container trade is disrupted."
    },
    {
-    "item": "Plain Structural Tubes",
-    "why": "Faced periodic demand softness and vulnerability to commodity price swings"
+    "item": "Plain structural tubes",
+    "why": "Demand was soft in FY26 and was cushioned only by the Raipur and Dubai contributions."
+   },
+   {
+    "item": "FY25 profitability",
+    "why": "EBITDA fell to ₹1,200 Cr from ₹1,267 Cr as margins compressed to about 5.8%."
    }
   ],
   "concall": [
    {
-    "theme": "Volume Growth",
-    "said": "Targeting 15% to 20% y-o-y volume growth backed by strong housing and infrastructure demand",
+    "theme": "Capacity expansion",
+    "said": "Q1: 2 Mn Ton over about 2.5 years plus 1 Mn Ton debottlenecking. Q2: 7 Mn Ton greenfield plus brownfield plus 1 Mn Ton debottlenecking within two years. The Q2 figure is stated differently from Q1, and the presentation says 8 Mn Ton by FY28.",
     "status": "recurring"
    },
    {
-    "theme": "Margin Expansion",
-    "said": "Sustaining EBITDA per ton around ₹6,000 via cessation of non-profitable business and operational efficiencies",
+    "theme": "Margin and EBITDA per ton",
+    "said": "Q1 guided ₹5,000-5,500 per ton. Q2 delivered about ₹6,000, which management calls sustainable.",
     "status": "recurring"
    },
    {
-    "theme": "Capacity Expansion",
-    "said": "Expanding total capacity to 8 Mn tons by FY28 across greenfield, brownfield (Gorakhpur, Siliguri, Malur), and debottlenecking",
-    "status": "recurring"
-   },
-   {
-    "theme": "Steel for Green / ESG",
-    "said": "Promoting decarbonization, net zero targets, and sustainable structural steel applications",
+    "theme": "Geopolitics: UAE, Middle East and container disruption",
+    "said": "UAE operations were disrupted and container prices were high. This hit volumes and exports.",
     "status": "new"
+   },
+   {
+    "theme": "Domestic steel shortage and raw material swings",
+    "said": "Domestic steel shortage and raw material price swings affected low-margin volumes. Q1 also flagged the gap between primary and secondary steel pricing.",
+    "status": "new"
+   },
+   {
+    "theme": "Free cash flow",
+    "said": "FY27 free cash flow targeted to exceed ₹1,300 Cr. Cash on books rose from ₹1,400 Cr to ₹1,600 Cr.",
+    "status": "new"
+   },
+   {
+    "theme": "Value-added share and de-commoditization",
+    "said": "The share is 65% now and targeted at 75-80% by December 2027.",
+    "status": "recurring"
+   },
+   {
+    "theme": "US tariffs and global trade tensions",
+    "said": "Raised as a risk in the FY25 annual report. It is not cited in the FY27 notes.",
+    "status": "faded"
    }
   ],
   "guidance": [
    {
-    "item": "Absolute EBITDA growth for FY27",
-    "target": "20% growth by March 2027 fiscal",
+    "item": "FY27 absolute EBITDA growth of 20%+",
+    "target": "20% or more over FY26's ₹1,800 Cr, implying about ₹2,160 Cr. H1 FY27 EBITDA is ₹990 Cr.",
     "delivery": "pending"
    },
    {
-    "item": "Volume growth for Apollo brand and roofing products",
-    "target": "15%-20% y-o-y growth",
+    "item": "FY27 volume growth",
+    "target": "15-20% overall. The Q2 call applies this to the Apollo brand and roofing products.",
     "delivery": "pending"
+   },
+   {
+    "item": "FY27 EBITDA per ton",
+    "target": "₹5,000-5,500",
+    "delivery": "met"
+   },
+   {
+    "item": "2H FY27 performance",
+    "target": "Better than 1H FY27",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY26 growth guidance (EBITDA 20-25%, PAT 25-30%, volume 15-20%)",
+    "target": "As stated in the FY26 annual report. FY26 EBITDA grew about 50% and PAT about 60%, both above the range. Volume growth versus the target cannot be checked from these notes.",
+    "delivery": "met"
+   },
+   {
+    "item": "Value-added products at 70% of volume by FY28",
+    "target": "70% by FY28. It was 61% in FY26 and 65% at Q1 FY27.",
+    "delivery": "pending"
+   },
+   {
+    "item": "Blended EBITDA per ton of ₹5,000-7,000 by FY28",
+    "target": "₹5,000-7,000 by FY28. Q2 FY27 is at about ₹6,000.",
+    "delivery": "pending"
+   },
+   {
+    "item": "Capacity of 8 Mn Ton by FY28",
+    "target": "8 Mn Ton. Current capacity is 5 Mn Ton.",
+    "delivery": "pending"
+   },
+   {
+    "item": "Enhance export presence (FY24)",
+    "target": "Over one or two years",
+    "delivery": "missed"
    }
   ],
   "capital": {
-   "capex": "₹200 Cr to ₹300 Cr planned for FY27 capacity expansions, fully funded from internal accruals",
-   "balanceSheet": "Robust net cash position with cash on books increasing to ₹1,600 Cr by September 2026 and zero net working capital days",
-   "dividends": "",
-   "mna": ""
+   "capex": "Growth capex is funded from internal accruals. The Q2 FY27 call cites ₹200-300 Cr. FY24 capex was ₹360 Cr. The plan is 3 Mn Ton of new capacity (2 Mn greenfield/brownfield plus 1 Mn debottlenecking).",
+   "balanceSheet": "Net cash was ₹1,410 Cr at Q1 FY27. Cash on books was ₹1,600 Cr at September 2026. Working capital days are near zero. H1 FY27 ROCE was 39.7% and ROE 27.7%.",
+   "dividends": "Not stated in the notes.",
+   "mna": "No acquisitions are mentioned. Subsidiaries include Apollo Metalex, Blue Ocean Projects, APL Apollo Building Products, APL Apollo Mart and APL Apollo Tubes Company LLC."
   },
   "watch": [
    {
     "metric": "EBITDA per ton",
-    "why": "Indicator of pricing power and product mix shift towards value-added SKUs (targeted around ₹5,000-₹6,000)"
+    "why": "It has to hold at about ₹6,000 against the ₹5,000-5,500 guided in Q1. It drives the 20% EBITDA growth target."
    },
    {
-    "metric": "Share of value-added products",
-    "why": "Aimed to reach 75%-80% by December 2027 to insulate against commodity volatility"
+    "metric": "Quarterly volume and brand/roofing mix",
+    "why": "H1 FY27 volumes were 745k and 963k tons. The 15-20% growth target needs steady recovery."
    },
    {
-    "metric": "Capacity expansion execution",
-    "why": "Tracking progress towards the 8 Mn Ton target by FY28 via Gorakhpur, Siliguri, and Malur plants"
+    "metric": "Value-added share",
+    "why": "It needs to move from 65% to 75-80% by December 2027."
+   },
+   {
+    "metric": "Capacity commissioning at Gorakhpur, Siliguri, Malur and the Western coast",
+    "why": "Delays would endanger the 8 Mn Ton by FY28 target."
+   },
+   {
+    "metric": "UAE volumes and export freight",
+    "why": "Volumes were only about 26k tons per quarter, and the Middle East situation is unresolved."
+   },
+   {
+    "metric": "Free cash flow and net cash",
+    "why": "FY27 free cash flow is targeted above ₹1,300 Cr. Cash on books was ₹1,600 Cr at September 2026."
    }
   ],
   "risks": [
    {
-    "risk": "Geopolitical disruptions in the UAE and Middle East affecting regional operations and exports",
+    "risk": "Middle East and UAE disruption, and container trade problems affecting exports",
     "sev": "high"
    },
    {
-    "risk": "High swings in raw material prices and domestic steel shortages",
+    "risk": "Steel supply shortage and raw material price volatility, including the primary vs secondary steel price gap",
+    "sev": "high"
+   },
+   {
+    "risk": "Execution and funding risk on the 3 Mn Ton expansion (about 60% on the 5 Mn Ton base)",
     "sev": "med"
    },
    {
-    "risk": "Disruptions in container trade impacting international shipments",
+    "risk": "Competition from JSW, Tata, JSPL, AM/NS, Lloyd Steel and sponge-iron pipe makers eroding the 60-65% market share",
     "sev": "med"
+   },
+   {
+    "risk": "Dealer destocking cycles and lumpy domestic demand",
+    "sev": "med"
+   },
+   {
+    "risk": "US tariffs and global trade tensions",
+    "sev": "low"
    }
   ],
-  "bull": "World-class market leadership with 55-65% market share, strong balance sheet with ₹1,600 Cr cash, robust ROCE (~39.7%), and a clear roadmap to 8 Mn tons capacity by FY28 driven by high-margin value-added products and government infrastructure spending.",
-  "bear": "Vulnerability to raw material price volatility, geopolitical instability in the Middle East disrupting overseas units, and potential risks from primary-secondary steel pricing gaps and container trade logjams.",
-  "basis": "This report was built by an AI model from 8 filings comprising annual reports, earnings presentations, press releases, and conference call transcripts.",
-  "confidence": "high"
+  "bull": "Record Q2 FY27 volume, EBITDA and PAT. EBITDA per ton of about ₹6,000 is above guidance. The mix is moving toward the brand and roofing, and the company has net cash of about ₹1,600 Cr. Capacity is set to grow from 5 to 8 Mn Ton by FY28, funded by internal accruals. H1 EBITDA of ₹990 Cr and the guidance for a stronger 2H FY27 support the 20%+ EBITDA growth target and the 37-40% ROCE.",
+  "bear": "Margins are volatile: EBITDA fell in FY25 despite 14% revenue growth, and steel price swings can reverse the current spread. UAE and export operations are disrupted. Domestic steel shortages and competition from large integrated steel makers could pressure volumes and share. The 8 Mn Ton expansion adds execution risk and a large capex bill. The notes are also inconsistent: Q2 volume is quoted as 960k and 963k tons, and expansion plans appear as 7 Mn Ton and 8 Mn Ton.",
+  "basis": "Built by an AI model from 8 filings: three annual reports (FY24-FY26), Q1 and Q2 FY27 presentations, a Q2 FY27 press release and two earnings-call transcripts. FY25 EBITDA and revenue are FY26 annual comparatives. FY25 PAT is ₹757 Cr per the FY25 report, while the FY26 comparative says ₹750 Cr. Some notes were inconsistent, and the FY25 margin is computed.",
+  "confidence": "medium"
  }
 }

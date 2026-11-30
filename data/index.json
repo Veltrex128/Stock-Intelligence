@@ -228,41 +228,45 @@
   "symbol": "APLAPOLLO",
   "industry": "Capital Goods",
   "name": "APL Apollo Tubes Limited",
-  "oneLiner": "India's leading branded structural steel tube manufacturer producing structural steel tubes, hollow sections, roofing, and value-added steel products.",
+  "oneLiner": "India's largest branded structural steel tube maker, producing tubes, roofing and value-added building products such as doorframes, fences, planks and hand rails.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Volume Growth",
+    "t": "Record volumes",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Capacity to 8 Mn Ton",
     "kind": "pos"
    },
    {
-    "t": "Strong Cash Position",
+    "t": "Value-added mix shift",
     "kind": "pos"
    },
    {
-    "t": "Value-Added Products",
+    "t": "Strong net cash",
     "kind": "pos"
    },
    {
-    "t": "Raw Material Volatility",
+    "t": "UAE disruption",
     "kind": "neg"
    },
    {
-    "t": "Middle East Disruption",
+    "t": "Steel price swings",
     "kind": "neg"
    },
    {
-    "t": "Domestic Steel Shortage",
+    "t": "Domestic steel shortage",
+    "kind": "neg"
+   },
+   {
+    "t": "Export container costs",
     "kind": "neg"
    }
   ],
-  "savedAt": 1795980071497,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796012395884,
+  "engine": "claude:sonnet",
   "file": "APLAPOLLO"
  },
  {

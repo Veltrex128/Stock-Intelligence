@@ -425,6 +425,9 @@ class ClaudeWriter:
     rest of the run as soon as a limit or error shows up."""
     def __init__(self):
         import shutil
+        tok = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "")
+        if tok:  # a token copied from a wrapped terminal line can contain line breaks or spaces
+            os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = re.sub(r"\s+", "", tok)
         self.bin = shutil.which("claude")
         self.ok = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and self.bin)
         self.model = os.environ.get("LENS_CLAUDE_MODEL", "sonnet")

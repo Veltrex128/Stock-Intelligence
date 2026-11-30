@@ -3907,20 +3907,12 @@
   "symbol": "TRENT",
   "industry": "Consumer Services",
   "name": "Trent Limited",
-  "oneLiner": "Trent Limited operates extensive fashion and grocery retail concepts including Westside, Zudio, and Star.",
+  "oneLiner": "Tata group retailer running Westside, Zudio and Star, selling fashion, lifestyle products and groceries through 1,300+ large-box stores across India.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Organised fashion retail formalisation",
-    "kind": "pos"
-   },
-   {
-    "t": "Consumer aspirations consumption propensity",
-    "kind": "pos"
-   },
-   {
-    "t": "Store footprint growth",
+    "t": "Zudio store rollout",
     "kind": "pos"
    },
    {
@@ -3928,16 +3920,32 @@
     "kind": "pos"
    },
    {
-    "t": "Economic supply demand conditions",
+    "t": "Emerging categories",
+    "kind": "pos"
+   },
+   {
+    "t": "Star grocery growth",
+    "kind": "pos"
+   },
+   {
+    "t": "Formalisation of fashion retail",
+    "kind": "pos"
+   },
+   {
+    "t": "Mid-single-digit LFL",
+    "kind": "neu"
+   },
+   {
+    "t": "Middle East supply risk",
     "kind": "neg"
    },
    {
-    "t": "Geopolitical commodity price risks",
+    "t": "Input cost inflation",
     "kind": "neg"
    }
   ],
-  "savedAt": 1796011444360,
-  "engine": "google:gemini-3.1-flash-lite",
+  "savedAt": 1796011597365,
+  "engine": "claude:sonnet",
   "file": "TRENT"
  }
 ]

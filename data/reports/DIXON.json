@@ -1,10 +1,10 @@
 {
  "symbol": "DIXON",
  "industry": "Consumer Durables",
- "engine": "google:gemini-3.5-flash-lite",
+ "engine": "claude:sonnet",
  "notesModel": "google",
  "recipe": "lean-v2",
- "savedAt": 1796011431641,
+ "savedAt": 1796011557543,
  "quarter": "Q2 FY27",
  "docsUsed": [
   {
@@ -54,180 +54,196 @@
   "symbol": "DIXON",
   "name": "Dixon Technologies (India) Limited",
   "sector": "Consumer Durables · Electronic Manufacturing Services",
-  "oneLiner": "Leading Indian design-focused electronic manufacturing services provider for consumer durables, mobile phones, lighting, and home appliances.",
+  "oneLiner": "Design-focused Indian EMS provider making mobile phones, IT hardware, telecom gear, home appliances, TVs, lighting and components for global and Indian brands.",
   "asOfQuarter": "Q2 FY27",
   "kpis": [
    {
-    "label": "Revenue from Operations (Q2 FY27)",
-    "value": "₹21,863 Cr",
-    "sub": "Including other income"
+    "label": "FY26 revenue",
+    "value": "₹48,873 Cr",
+    "sub": "vs ₹38,860 Cr in FY25"
    },
    {
-    "label": "EBITDA (Q2 FY27)",
-    "value": "₹666 Cr",
-    "sub": "Consolidated"
+    "label": "FY26 EBITDA",
+    "value": "₹2,049 Cr",
+    "sub": "vs ₹1,092 Cr in FY25"
    },
    {
-    "label": "PAT (Q2 FY27)",
+    "label": "FY26 PAT",
+    "value": "₹1,644 Cr",
+    "sub": "vs ₹1,233 Cr in FY25"
+   },
+   {
+    "label": "Q2 FY27 PAT",
     "value": "₹411 Cr",
-    "sub": "Net profit"
+    "sub": "Q2 revenue ₹21,863 Cr; EBITDA ₹666 Cr"
    },
    {
-    "label": "Full Year Capex Expected (FY27)",
+    "label": "H1 FY27 PAT",
+    "value": "₹1,129 Cr",
+    "sub": "H1 revenue ₹37,938 Cr; EBITDA ₹1,657 Cr"
+   },
+   {
+    "label": "FY27 capex plan",
     "value": "₹1,200 Cr",
-    "sub": "₹700 Cr in H1, ₹500 Cr in H2"
-   },
-   {
-    "label": "Operating Profit (Q2 FY27)",
-    "value": "₹509 Cr",
-    "sub": "Consolidated operating profit"
+    "sub": "₹700 Cr in H1, ₹500 Cr expected in H2"
    }
   ],
   "model": {
-   "summary": "Dixon Technologies operates as a premier Electronic Manufacturing Services (EMS) provider on an OEM/ODM basis, catering to domestic and global brands. The company manufactures products across consumer electronics, home appliances, lighting, mobile phones, IT hardware, and telecom equipment. Growth is anchored by large-scale mobile phone manufacturing, export volume expansion, and strategic joint ventures.",
-   "howMoney": "Dixon earns revenue by manufacturing and assembling electronic products, mobile phones, lighting, and home appliances on behalf of major global and Indian brands, capturing margins through value-added assembly, design services, and component backward integration.",
-   "customers": "Transsion Group, Vivo, Asus, HP, Panasonic, Lloyd, Voltbeko, Godrej, Reliance, and Signify.",
-   "moat": "Scale-driven manufacturing efficiency, early mover advantage in Government PLI schemes, deep customer relationships with global brands, and expanding capabilities in component backward integration and design."
+   "summary": "Dixon is an EMS company that makes products on OEM/ODM basis for brands across mobile phones, IT hardware, telecom, home appliances, consumer electronics and lighting. It is moving from volume-led growth to value-led growth through backward integration into camera modules, displays, mechanicals and components. It uses joint ventures with Signify, Inventec, Vivo, Rexxam, Longcheer and others to add technology and customers. PLI schemes and exports support growth, but margins are sensitive to input costs and policy expiry.",
+   "howMoney": "Contract manufacturing fees and product sales to brand customers on OEM/ODM terms, with costs largely passed through. Margins are thin, at about 3.9% operating margin in FY24. Backward integration into components and PLI incentives are the levers for improving them.",
+   "customers": "Global and Indian brands, including Transsion Group, Vivo, Asus, HP, Signify, Panasonic, Lloyd, Godrej and Reliance. Also an anchor mobile customer in Noida and a large global brand for microwave backhaul radios.",
+   "moat": "Scale in Indian EMS, long-term anchor-customer relationships, PLI eligibility, backward integration (Q Tech cameras, displays, mechanicals) and JV partnerships. Tech partners include Inventec, Signify and Vivo."
   },
   "segments": [
    {
-    "name": "Mobile Phone and EMS",
-    "offerings": "Feature phones, smartphones, IT hardware, telecom products, hearables, wearables, and security surveillance systems",
-    "sharePct": 0,
+    "name": "Mobile Phones and other EMS",
+    "offerings": "Smartphones and feature phones, telecom equipment (microwave backhaul radios), IT hardware (laptops, desktops, tablets, SSDs), hearables and wearables, camera modules",
+    "sharePct": null,
     "trend": "up",
-    "note": "Key pillar of growth, scaling volumes and deepening relationships with global and Indian customers."
+    "note": "₹14,179 Cr in Q1 FY27 with ₹373 Cr operating profit. Q1 FY27 shipments were 7.5 million smartphones. FY27 volume target is 33-34 million, and Q2 FY27 revenue included ₹2,160 Cr from Q Tech. The FY27 export target is 3.5-4 million units."
    },
    {
-    "name": "Consumer Electronics & Appliances",
-    "offerings": "LED TVs, AC PCBs, and refrigerators",
-    "sharePct": 0,
+    "name": "Consumer Electronics",
+    "offerings": "LED TVs, refrigerators, AC PCBs",
+    "sharePct": null,
     "trend": "flat",
-    "note": "Delivering steady revenues with operating profitability despite soft industry demand in certain segments."
+    "note": "₹987 Cr in Q1 FY27 with ₹58 Cr operating profit. LED TV demand is soft because of high memory prices."
    },
    {
     "name": "Home Appliances",
-    "offerings": "Semi-automatic and fully automatic top load washing machines",
-    "sharePct": 0,
-    "trend": "down",
-    "note": "Generated ₹586 crore revenue in Q2 FY27 with margins temporarily compressed by polymer prices and forex."
+    "offerings": "Semi-automatic and fully automatic top-load washing machines, refrigerators",
+    "sharePct": null,
+    "trend": "up",
+    "note": "₹586 Cr in Q2 FY27 with ₹48 Cr operating profit. Washing machine EBITDA margin was 8.3% because of polymer prices, freight and forex."
    },
    {
-    "name": "Lighting Products",
-    "offerings": "LED bulbs, battens, downlighters, professional, solar, flood, and decorative lighting",
-    "sharePct": 0,
+    "name": "Lighting",
+    "offerings": "LED bulbs, battens, downlighters, premium, solar, flood, desk and decorative lights; Signify JV",
+    "sharePct": null,
     "trend": "down",
-    "note": "Faced challenging operating environment with subdued demand and pricing pressures."
+    "note": "The industry has subdued demand and pricing pressure, though the Signify JV grew in indoor lighting."
+   },
+   {
+    "name": "Security Systems",
+    "offerings": "CCTV cameras, DVRs",
+    "sharePct": null,
+    "trend": "flat",
+    "note": "Reported as a segment in FY24 notes. Capacity was 21.6 million units a year for security surveillance systems and 2.15 million units for CCTV cameras."
    }
   ],
   "valueChain": [
    {
-    "stage": "Raw Material Sourcing",
-    "what": "Procurement of semiconductors, active/passive components, polymers, and metals globally and locally",
+    "stage": "Raw materials and components",
+    "what": "Polymers, metals, memory, displays, semiconductors and other components",
     "role": "partner",
-    "players": "Global and domestic component suppliers"
+    "players": "Imported and domestic suppliers; Q Tech camera plant and Longcheer for localisation"
    },
    {
-    "stage": "Component Backward Integration",
-    "what": "Manufacturing of mechanical parts, polymers, and display modules",
+    "stage": "Component manufacturing",
+    "what": "Camera modules, displays, mechanicals (polymers/metals), PCBs",
     "role": "in-house",
-    "players": "Dixon internal facilities and joint ventures"
+    "players": "Q Tech (120 million units a year, expanding to 180-190 million), display project, Vivo JV"
    },
    {
-    "stage": "Design and Engineering",
-    "what": "ODM product design, PCB layout, and feature customization",
+    "stage": "Design and engineering",
+    "what": "ODM design of products and smart lighting",
     "role": "in-house",
-    "players": "Dixon R&D teams"
+    "players": "Dixon with Inventec, Signify, Rexxam, Gemtek"
    },
    {
-    "stage": "EMS Assembly and Manufacturing",
-    "what": "Surface-mount technology (SMT) placement, box-build assembly, and quality testing across plants in Noida, Tirupati, and Chennai",
+    "stage": "Assembly and manufacturing",
+    "what": "Mobile, IT hardware, appliances, TVs and lighting production",
     "role": "in-house",
-    "players": "Dixon manufacturing plants and joint venture facilities"
+    "players": "Noida, Chennai, Tirupati plants"
    },
    {
-    "stage": "Logistics and Distribution",
-    "what": "Packaging, warehousing, and dispatch to brand customers or direct export channels",
+    "stage": "Quality and certification",
+    "what": "Testing and compliance",
+    "role": "in-house",
+    "players": "Dixon plants"
+   },
+   {
+    "stage": "Logistics and exports",
+    "what": "Delivery to brand customers and export shipments",
     "role": "partner",
-    "players": "Logistics partners and anchor brand customers"
+    "players": "Export customers; freight costs rising"
    },
    {
-    "stage": "After-Sales Support",
-    "what": "Warranty servicing, repairs, and technical support",
-    "role": "outsourced",
-    "players": "Third-party service providers and brand partners"
+    "stage": "Brands, distribution and end customer",
+    "what": "Brand ownership, retail and after-sales",
+    "role": "not present",
+    "players": "Transsion, Vivo, Asus, HP, Signify, Panasonic, Godrej, Reliance"
    }
   ],
   "ecosystem": {
    "suppliers": [
-    "Global semiconductor foundries",
-    "Polymer resin suppliers",
-    "PCB component vendors"
+    "Polymer suppliers",
+    "Memory and component suppliers",
+    "Q Tech (camera modules)",
+    "Display suppliers"
    ],
    "customers": [
     "Transsion Group",
     "Vivo",
     "Asus",
     "HP",
+    "Signify",
     "Panasonic",
     "Lloyd",
-    "Voltbeko",
     "Godrej",
     "Reliance",
-    "Signify"
+    "Voltbeko"
    ],
-   "competitors": [
-    {
-     "name": "Amber Enterprises",
-     "note": "Competes in consumer durables and AC component EMS."
-    },
-    {
-     "name": "Bharat FIH",
-     "note": "Competes in mobile phone manufacturing and EMS."
-    },
-    {
-     "name": "Kaynes Technology",
-     "note": "Competes in electronics manufacturing services."
-    }
-   ],
+   "competitors": [],
    "partners": [
-    "Inventec Corporation",
+    "Inventec Corporation (60:40 JV)",
+    "Signify Innovations India Limited (JV)",
+    "Vivo (JV)",
     "Transsion Group",
-    "Signify Innovations India Limited",
-    "Bharti group",
-    "Aditya Infotech Limited",
+    "Rexxam (JV)",
+    "Longcheer",
     "Gemtek",
-    "Rexxam"
+    "Aditya Infotech Limited",
+    "HKC",
+    "Bharti group (telecom JV)"
    ],
    "regulators": [
-    "Ministry of Electronics and Information Technology (MeitY)",
-    "Bureau of Indian Standards (BIS)",
-    "Reserve Bank of India (RBI)"
+    "Government of India (PLI schemes: Mobile PLI 1 expired, IT PLI 2)",
+    "UP government (tablet scheme)"
    ]
   },
   "tags": [
    {
-    "t": "Export Ramp Up",
+    "t": "Export ramp-up",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Backward integration",
     "kind": "pos"
    },
    {
-    "t": "PLI Scheme Benefits",
+    "t": "IT hardware expansion",
     "kind": "pos"
    },
    {
-    "t": "Polymer Price Volatility",
-    "kind": "neg"
-   },
-   {
-    "t": "Subdued Consumer Demand",
-    "kind": "neg"
-   },
-   {
-    "t": "Forex Fluctuations",
+    "t": "PLI dependence",
     "kind": "neu"
+   },
+   {
+    "t": "Capex-heavy phase",
+    "kind": "neu"
+   },
+   {
+    "t": "Polymer and forex pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Thin EMS margins",
+    "kind": "neg"
+   },
+   {
+    "t": "Memory price inflation",
+    "kind": "neg"
    }
   ]
  },
@@ -241,8 +257,10 @@
     "pat": 375.0,
     "ebitdaMargin": 4.1,
     "highlights": [
-     "Consolidated total income reached ₹17,713 Cr with strong growth in mobile and EMS division",
-     "Mobile phones and EMS revenue grew 109% to ₹10,919 Crores"
+     "Mobile Phones and EMS revenue grew 109% to ₹10,919 Cr with operating profit of ₹355 Cr.",
+     "Consolidated EBITDA was ₹720 Cr, up from ₹518 Cr in FY23. PAT was ₹375 Cr, up from ₹255 Cr.",
+     "Very strong order book in telecom devices. The Bharti group JV was set up for telecom products.",
+     "Capacity: 50 million smartphones and 40 million feature phones a year. Washing machines 2.4 million units a year. Security surveillance systems 21.6 million units a year."
     ]
    },
    {
@@ -252,8 +270,10 @@
     "pat": 1233.0,
     "ebitdaMargin": 3.9,
     "highlights": [
-     "Strong revenue acceleration driven by mobile phones and EMS segment",
-     "Significant expansion in Tirupati factory and washing machine capacities"
+     "Revenue grew about 120% from ₹17,691 Cr. PAT grew from ₹375 Cr to ₹1,233 Cr.",
+     "Segment revenue: Mobile Phones and EMS ₹33,043 Cr, Consumer Electronics ₹3,590 Cr, Home Appliances ₹1,366 Cr, Lighting ₹861 Cr.",
+     "Launched premium, solar, flood, desk and decorative lighting. The Tirupati plant was being expanded from 0.6 to 1 million units a year.",
+     "Themes were backward integration in polymers and metals, smart lighting, exports and factory automation."
     ]
    },
    {
@@ -263,119 +283,245 @@
     "pat": 1644.0,
     "ebitdaMargin": 4.2,
     "highlights": [
-     "Consolidated revenue from operations grew to ₹48,873 Cr",
-     "Robust growth in profit after tax to ₹1,644 Cr"
+     "Revenue grew about 26% from ₹38,860 Cr. PAT grew about 33% from ₹1,233 Cr.",
+     "The note's ₹2,049 Cr 'operating profit' is profit before JV share and tax (FY25: ₹1,092 Cr). It is not comparable to EBITDA, so EBITDA is left null.",
+     "No segment or plant detail was extracted from the FY26 annual report."
     ]
    }
   ],
   "shifts": [
    {
-    "from": "Volume-led expansion in mobile manufacturing",
-    "to": "Value-driven growth, component backward integration, and export scale-up",
-    "why": "Maturing mobile PLI framework and strategic push into component localization and high-end IT hardware"
+    "from": "Consumer durables and lighting led by LED TVs, washing machines and lighting",
+    "to": "Mobile and other EMS made up about 85% of FY25 revenue, with IT hardware, telecom and components growing",
+    "why": "Mobile PLI-led volume growth, new global brand customers and telecom and IT hardware orders."
+   },
+   {
+    "from": "Volume-led expansion in mobiles",
+    "to": "Value-driven growth through backward integration (Q Tech cameras, display, JVs)",
+    "why": "Mobile PLI 1 expired and margins compressed. Management expects margin restoration from FY27-28 through component localisation."
+   },
+   {
+    "from": "Own-built businesses",
+    "to": "Joint ventures with Signify, Inventec (60/40), Rexxam, Vivo, Q Tech and Bharti",
+    "why": "Faster access to technology, customers and PLI-linked capacity in IT hardware, components and display."
    }
   ],
   "launched": [
    {
+    "fy": "FY24",
+    "item": "New brand launches in mobile EMS",
+    "detail": "Mobile and telecom devices for new brands, with a Bharti group JV for telecom products."
+   },
+   {
     "fy": "FY25",
-    "item": "Premium lighting, solar lights, flood lights, desk lights, and decorative lighting range",
-    "detail": "Expanded product offerings in the lighting segment"
+    "item": "Premium, solar, flood, desk and decorative lighting",
+    "detail": "Range extension in lighting products."
    },
    {
     "fy": "FY27",
-    "item": "Desktops, tablets under UP government scheme, and microwave backhaul radios",
-    "detail": "New production lines in Chennai and Noida facilities starting through Q3"
-   }
-  ],
-  "exited": [
-   {
-    "fy": "",
-    "item": "",
-    "detail": ""
-   }
-  ],
-  "winners": [
-   {
-    "item": "Mobile Phone Manufacturing & EMS",
-    "why": "Scaling volumes rapidly, deepening customer relationships, and driving top-line expansion"
+    "item": "Microwave backhaul radios",
+    "detail": "Telecom product for a large global brand."
    },
    {
-    "item": "IT Hardware",
-    "why": "Strong order pipeline, new facility in Chennai, and expansion into high-end gaming notebooks"
+    "fy": "FY27",
+    "item": "Tablets",
+    "detail": "For an existing customer in Noida, and under a UP government scheme."
+   },
+   {
+    "fy": "FY27",
+    "item": "Solid State Drives (SSD)",
+    "detail": "Starting in Q3 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Desktops at the Chennai facility",
+    "detail": "Production to start in Q3 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Inventec 60/40 JV facility in Chennai",
+    "detail": "Operational from Q4 FY27."
+   },
+   {
+    "fy": "FY27",
+    "item": "Rexxam JV facility in Chennai",
+    "detail": "Operational from August 2026."
+   },
+   {
+    "fy": "FY27",
+    "item": "Display business",
+    "detail": "Potential revenue of ₹6,000-7,000 Cr in the next couple of years."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Mobile and other EMS",
+    "why": "₹14,179 Cr revenue in Q1 FY27 and about 85% of FY25 revenue. Management targets 33-34 million mobile units and 3.5-4 million exports in FY27."
+   },
+   {
+    "item": "IT hardware",
+    "why": "Very healthy order book across customers (Asus, HP). Expanding into high-end gaming laptops, desktops and tablets, with ₹500 Cr of capex under IT PLI 2."
+   },
+   {
+    "item": "Q Tech camera modules",
+    "why": "₹2,160 Cr revenue in Q2 FY27. Capacity of 120 million units a year is to rise to 180-190 million."
+   },
+   {
+    "item": "Telecom",
+    "why": "5.1% operating margin in Q1 FY27 and a strong order book. The company guides to ₹6,700-7,000 Cr of revenue in FY27."
    }
   ],
   "laggards": [
    {
-    "item": "Lighting Products",
-    "why": "Challenging operating environment with subdued demand and pricing pressures"
+    "item": "Washing machines and refrigerators",
+    "why": "Washing machine EBITDA margin fell to 8.3% in Q2 FY27 on polymer prices, freight and forex. Home appliances earned ₹48 Cr on ₹586 Cr revenue."
    },
    {
-    "item": "Washing Machines & Refrigerators",
-    "why": "Temporary margin compression due to rising polymer prices, freight costs, and forex movements"
+    "item": "Lighting",
+    "why": "Subdued demand and pricing pressure."
+   },
+   {
+    "item": "LED TVs",
+    "why": "Soft demand in value and mid-range segments because of high memory prices."
    }
   ],
   "concall": [
    {
-    "theme": "Export ramp-up",
-    "said": "Ramping up export volumes for anchor customers to capture global demand.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Component backward integration",
-    "said": "Deepening localization in mechanicals, polymers, and metals to protect margins.",
-    "status": "recurring"
-   },
-   {
-    "theme": "Display business expansion",
-    "said": "Investing in display module capacity with potential revenues of ₹6,000 Cr to ₹7,000 Cr in next couple of years.",
+    "theme": "Mobile PLI 1 expiry and margin compression",
+    "said": "Margins are temporarily compressed by the PLI expiry and pass-through of input costs. Restoration is expected from FY27-28.",
     "status": "new"
+   },
+   {
+    "theme": "Backward integration and component localisation",
+    "said": "Camera modules, display and IT hardware components are being localised.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Exports and China Plus One",
+    "said": "Q1 FY27 exports were ₹1,100 Cr. The FY27 target is 3.5-4 million units.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Polymer, freight and forex pressure on appliances",
+    "said": "Pressures are expected to ease.",
+    "status": "new"
+   },
+   {
+    "theme": "Memory and component price inflation",
+    "said": "Global memory prices are hurting LED TV demand and raising costs.",
+    "status": "new"
+   },
+   {
+    "theme": "Joint ventures",
+    "said": "Signify, Inventec, Rexxam, Vivo, Gemtek and Longcheer partnerships.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Order book for telecom",
+    "said": "Strong in FY24 and again in Q1 FY27.",
+    "status": "recurring"
    }
   ],
   "guidance": [
    {
-    "item": "Mobile volume target",
-    "target": "33 to 34 million for FY27",
+    "item": "Mobile volumes FY27",
+    "target": "33-34 million units",
     "delivery": "pending"
    },
    {
-    "item": "Export volume target",
-    "target": "3.5 to 4 million for FY27",
+    "item": "Export volumes FY27",
+    "target": "3.5-4 million units",
+    "delivery": "pending"
+   },
+   {
+    "item": "Telecom revenue FY27",
+    "target": "₹6,700-7,000 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "Mobile volume growth",
+    "target": "20-25% quarter-on-quarter growth",
+    "delivery": "pending"
+   },
+   {
+    "item": "Margin restoration",
+    "target": "From FY27-28",
+    "delivery": "pending"
+   },
+   {
+    "item": "FY27 capex",
+    "target": "₹1,200 Cr (₹700 Cr in H1, ₹500 Cr in H2)",
+    "delivery": "pending"
+   },
+   {
+    "item": "Display segment capex",
+    "target": "₹1,000 Cr",
+    "delivery": "pending"
+   },
+   {
+    "item": "IT hardware capex under IT PLI 2",
+    "target": "₹500 Cr",
     "delivery": "pending"
    }
   ],
   "capital": {
-   "capex": "₹1,200 Cr expected for FY27 (₹700 Cr incurred in H1, ₹500 Cr expected in H2), including ₹500 Cr for IT hardware under IT PLI 2, ₹1,000 Cr for display segment, and ₹300-350 Cr for Vivo JV",
-   "balanceSheet": "Cash burn of ₹280 Cr in H1 FY27, funded through available cash and internal accruals",
-   "dividends": "Not specified",
-   "mna": "Setting up 60/40 JV with Inventec Corporation and JV with Vivo / Rexxam"
+   "capex": "₹1,200 Cr expected in FY27 (₹700 Cr in H1). It covers IT hardware (₹500 Cr under IT PLI 2), display (₹1,000 Cr) and the Vivo JV (₹300-350 Cr). Q1 FY27 capex was ₹335 Cr.",
+   "balanceSheet": "H1 FY27 cash burn was ₹280 Cr. Adjusted ROCE was 34.1% and adjusted ROE 23.4% in Q1 FY27. The ₹519 Cr fair value gain on the Aditya Infotech stake was a Q1 FY27 non-operating item.",
+   "dividends": "Not stated in the notes.",
+   "mna": "JVs and stake deals: Signify lighting JV, Inventec 60/40 JV, Rexxam JV, Vivo JV, Q Tech, Bharti telecom JV and a stake in Aditya Infotech."
   },
   "watch": [
    {
-    "metric": "Polymer and input prices",
-    "why": "Directly impacts margins in home appliances and consumer electronics"
+    "metric": "EBITDA margin after Mobile PLI 1 expiry",
+    "why": "Q1 FY27 adjusted EBITDA margin was about 3.0% (₹472 Cr on ₹15,557 Cr), below FY25's 3.9%. Recovery is the key test."
    },
    {
-    "metric": "Export volume execution",
-    "why": "Key driver for scaling high-value EMS operations"
+    "metric": "Mobile volumes and exports",
+    "why": "Against the targets of 33-34 million and 3.5-4 million units."
+   },
+   {
+    "metric": "Capex and cash burn",
+    "why": "H1 cash burn of ₹280 Cr alongside ₹1,200 Cr of capex."
+   },
+   {
+    "metric": "Q Tech and display ramp-up",
+    "why": "Backward integration should drive margin."
+   },
+   {
+    "metric": "Home appliance margins",
+    "why": "Polymer and forex pressure."
    }
   ],
   "risks": [
    {
-    "risk": "Fluctuations in polymer prices and foreign exchange movements",
+    "risk": "Margin compression after Mobile PLI 1 expiry",
+    "sev": "high"
+   },
+   {
+    "risk": "Customer concentration in mobiles and dependence on anchor customers",
+    "sev": "high"
+   },
+   {
+    "risk": "Polymer, memory and component price inflation and forex",
     "sev": "med"
    },
    {
-    "risk": "Subdued consumer demand and pricing pressures in lighting",
+    "risk": "Execution on large capex and JVs (display, IT hardware)",
     "sev": "med"
    },
    {
-    "risk": "Rising freight costs and transit times",
+    "risk": "Subdued consumer demand in lighting and LED TV",
+    "sev": "med"
+   },
+   {
+    "risk": "Geopolitics, tech disruption and competition",
     "sev": "low"
    }
   ],
-  "bull": "Dixon is rapidly solidifying its position as India's premier EMS champion, benefiting from aggressive capacity expansions in mobile phones, IT hardware, and a massive upcoming display manufacturing push. Backward integration and robust export orders provide strong earnings visibility.",
-  "bear": "Margin volatility from raw material input cost spikes (polymer, memory), expiry of initial PLI phases, and subdued demand in certain segments like lighting and consumer electronics could pressure near-term return metrics and cash flows.",
-  "basis": "This report was built by an AI model from 7 filings.",
-  "confidence": "high"
+  "bull": "Revenue grew from ₹17,691 Cr in FY24 to ₹48,873 Cr in FY26, and PAT from ₹375 Cr to ₹1,644 Cr. Backward integration (Q Tech, display), IT hardware PLI 2, exports and telecom orders could restore margins from FY27-28 and lift return ratios.",
+  "bear": "Margins are thin and already fell after Mobile PLI 1 expired. Heavy capex (₹1,200 Cr) and cash burn are rising, and profit leans on mobile anchor customers. Appliances, lighting and TV are weak, and Q1 FY27 reported profit was inflated by a ₹519 Cr fair value gain.",
+  "basis": "Built by an AI model from 7 filings: 3 annual reports (FY24-FY26), 2 presentations and 2 con-call transcripts (Q1-Q2 FY27). FY24 figures come from comparatives in the FY25 report. FY26 EBITDA is not reliably available.",
+  "confidence": "medium"
  }
 }

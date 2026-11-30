@@ -3784,37 +3784,45 @@
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",
-  "oneLiner": "Leading Indian design-focused electronic manufacturing services provider for consumer durables, mobile phones, lighting, and home appliances.",
+  "oneLiner": "Design-focused Indian EMS provider making mobile phones, IT hardware, telecom gear, home appliances, TVs, lighting and components for global and Indian brands.",
   "quarter": "Q2 FY27",
   "qn": 8110,
   "tags": [
    {
-    "t": "Export Ramp Up",
+    "t": "Export ramp-up",
     "kind": "pos"
    },
    {
-    "t": "Capacity Expansion",
+    "t": "Backward integration",
     "kind": "pos"
    },
    {
-    "t": "PLI Scheme Benefits",
+    "t": "IT hardware expansion",
     "kind": "pos"
    },
    {
-    "t": "Polymer Price Volatility",
-    "kind": "neg"
-   },
-   {
-    "t": "Subdued Consumer Demand",
-    "kind": "neg"
-   },
-   {
-    "t": "Forex Fluctuations",
+    "t": "PLI dependence",
     "kind": "neu"
+   },
+   {
+    "t": "Capex-heavy phase",
+    "kind": "neu"
+   },
+   {
+    "t": "Polymer and forex pressure",
+    "kind": "neg"
+   },
+   {
+    "t": "Thin EMS margins",
+    "kind": "neg"
+   },
+   {
+    "t": "Memory price inflation",
+    "kind": "neg"
    }
   ],
-  "savedAt": 1796011431641,
-  "engine": "google:gemini-3.5-flash-lite",
+  "savedAt": 1796011557543,
+  "engine": "claude:sonnet",
   "file": "DIXON"
  },
  {

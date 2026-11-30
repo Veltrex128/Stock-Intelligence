@@ -754,10 +754,12 @@ RULES = ("Use ONLY the information given. Indian fiscal years (Apr-Mar). Express
          "Respond with ONLY one valid JSON object, no markdown.")
 
 def note_prompt(sym, ind, d, text):
+    text = (text or "").replace("\x00", "")
     return (f"You extract facts from filings of Indian listed companies. {RULES}\n\nCompany: {sym} ({ind}). Document: {d['kind']}, "
             f"period {d.get('q') or 'unknown'}, filed {d['filed']}.\n{FOCUS.get(d['kind'], '')}\n\nJSON shape:\n{NOTE_SHAPE}\n\nTEXT:\n{text}")
 
 def company_read_prompt(sym, ind, docs):
+    docs = [{**d, "text": (d.get("text") or "").replace("\x00", "")} for d in docs]
     """One request that turns all of a company's new documents into notes (saves the per-request overhead)."""
     parts = []
     for i, d in enumerate(docs, 1):

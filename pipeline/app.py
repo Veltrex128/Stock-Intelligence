@@ -108,6 +108,23 @@ def plan(c):
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).isoformat(timespec="seconds")
     return [s for s in syms if STATE.get(s, {}).get("checked", "") < cutoff]
 
+def unwritten():
+    """Companies whose newest notes are not in their report yet (e.g. a run stopped between reading and
+    writing). Compares the filings the report was built from with the ones it would use now."""
+    out = []
+    ndir = os.path.join(DATA, "notes")
+    for sym, _ in universe():
+        if not os.path.isdir(os.path.join(ndir, lens.sym_dir(sym))):
+            continue
+        use = lens.pick_notes(lens.load_notes(sym))[0]
+        if not use:
+            continue
+        r = load(os.path.join(DATA, "reports", lens.sym_dir(sym) + ".json"), None)
+        have = {d.get("url") for d in (r or {}).get("docsUsed", [])}
+        if not r or any(n.get("url") not in have for n in use):
+            out.append(sym)
+    return out
+
 def waiting_pause(name, what):
     """Paused or stopping? Returns False when the stage should exit."""
     while not GO.is_set():
@@ -363,12 +380,17 @@ def start():
         STATE = load(os.path.join(DATA, "state.json"), {})
         lens.CLAUDE = lens.ClaudeWriter()
         todo = plan(c)
+        sel = {x.strip().upper() for x in (c.get("symbols") or "").split(",") if x.strip()}
+        pending = [x for x in unwritten() if not sel or x in sel]  # read earlier but report not written yet
+        todo = pending + [x for x in todo if x not in pending]
         RUN.update(state="running", startedAt=time.time(), plan=todo, doneTimes=[], error="")
         ROWS.clear()
         for k in STAGE:
             STAGE[k].update(done=0, sym="", what="starting")
         for s in todo:
             row(s)
+        for s in pending:
+            row(s, stage="read", msg="read earlier, report still to write")
         # companies downloaded earlier but never read: read them first
         STOP.clear()
         GO.set()
@@ -377,6 +399,10 @@ def start():
     if int(c.get("readers_parallel") or 1) > 1:
         log(f"Reading {int(c.get('readers_parallel'))} companies at a time")
     to_write = queue.Queue()
+    for s in pending:
+        to_write.put((s, 1))
+    if pending:
+        log(f"{len(pending)} companies were read earlier but not written yet; writing them first")
     leftovers = [f[:-5] for f in os.listdir(os.path.join(WORK, "text"))] if os.path.isdir(os.path.join(WORK, "text")) else []
     def dl():
         try:
@@ -384,7 +410,7 @@ def start():
                 sym = load(os.path.join(WORK, "text", s + ".json"), {}).get("sym")
                 if sym and sym in todo:
                     to_read.put(sym)
-            downloader([s for s in todo if lens.sym_dir(s) not in leftovers], to_read)
+            downloader([s for s in todo if lens.sym_dir(s) not in leftovers and s not in pending], to_read)
         except Exception as e:
             RUN["error"] = f"download: {e}"
             log(traceback.format_exc())
@@ -417,6 +443,9 @@ def start():
             t.join()
         with LOCK:
             RUN["state"] = "stopped"
+            SLOTS.clear()
+            for k in STAGE:
+                STAGE[k].update(sym="", what="stopped" if STOP.is_set() else "finished", waitUntil=0)
             st = load(os.path.join(DATA, "status.json"), {})
             st["local"] = {"active": False, "heartbeat": now_iso()}
             st["stopReason"] = "stopped" if STOP.is_set() else "finished"

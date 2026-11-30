@@ -1,0 +1,86 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf",
+ "kind": "annual",
+ "q": "FY26",
+ "filed": "2026-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf",
+ "note": {
+  "summary": "Bharat Electronics Limited (BEL) is a leading Indian state-owned aerospace and defence electronics company. The company achieved record financial performance in FY26, driven by strong demand in the defence sector and significant growth in exports.",
+  "business": "BEL manufactures advanced electronic equipment and systems for defence and civilian applications, including radars, missile systems, network security, and medical electronics.",
+  "plants": "The company operates an extensive manufacturing infrastructure across India, though specific plant locations and individual capacities are not detailed in the report.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹27,480 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹23,658 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹8,015 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,768 Cr",
+    "period": "FY25"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹6,048 Cr",
+    "period": "FY26"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,288 Cr",
+    "period": "FY25"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Mainstay of the business, contributing 88.13% to total revenue."
+   },
+   {
+    "name": "Non-Defence",
+    "comment": "Includes civilian applications like medical electronics, cyber security, and rail solutions, contributing 6.20% to revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Non-defence revenue share",
+    "target": "20% of total turnover"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹890 Cr",
+  "orderBook": "₹73,882 Cr",
+  "demand": "Strong demand from defence forces and increasing export opportunities.",
+  "margins": "EBITDA margin of 29.17% in FY26.",
+  "customers": [
+   "Indian Defence Forces",
+   "DPSUs",
+   "Private sector entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "ESG risks",
+   "Market competition",
+   "Dependency on defence sector"
+  ],
+  "themes": [
+   "Indigenisation",
+   "Export growth",
+   "Sustainability",
+   "Digital transformation"
+  ]
+ }
+}

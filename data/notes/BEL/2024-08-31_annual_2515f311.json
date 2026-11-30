@@ -1,0 +1,96 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_24820_BEL_2023_2024_05082024192715.pdf",
+ "kind": "annual",
+ "q": "FY24",
+ "filed": "2024-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_24820_BEL_2023_2024_05082024192715.pdf",
+ "note": {
+  "summary": "Bharat Electronics Limited (BEL) is a leading Indian defence electronics company that provides advanced electronic solutions for both defence and non-defence segments. The company achieved record-breaking performance in FY24, driven by a strong product mix and significant order inflows, while maintaining a focus on indigenous technology development.",
+  "business": "BEL develops and manufactures electronic solutions for defence and non-defence sectors, including strategic electronics, communication systems, radar, sonar, and electronic warfare systems.",
+  "plants": "9 state-of-the-art manufacturing facilities.",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹20,268 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹17,734 Cr",
+    "period": "FY23 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,998 Cr",
+    "period": "FY24 (Standalone)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,048 Cr",
+    "period": "FY23 (Standalone)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹4,020 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,007 Cr",
+    "period": "FY23 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Accounts for 80.70% of turnover, focusing on strategic electronics for the Indian Armed Forces."
+   },
+   {
+    "name": "Non-Defence",
+    "comment": "Expanding segment focusing on civilian and commercial electronic applications."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Order acquisition",
+    "target": "₹25,000 Cr for FY25"
+   },
+   {
+    "item": "Revenue growth",
+    "target": "15-17% for FY25"
+   }
+  ],
+  "launches": [
+   "40 new products introduced in FY24"
+  ],
+  "exits": [],
+  "capex": "₹650 Cr",
+  "orderBook": "₹75,934 Cr",
+  "demand": "High industry optimism with strong demand from defence and non-defence sectors.",
+  "margins": "EBITDA margin of 25.22% in FY24 compared to 23.35% in FY23.",
+  "customers": [
+   "Indian Armed Forces",
+   "Government and government-related entities"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "BEL-THALES Systems Limited (BTSL)",
+   "GE BE Pvt. Ltd.",
+   "Defence Innovation Organisation (DIO)",
+   "HAL"
+  ],
+  "risks": [
+   "Foreign exchange rate fluctuations (USD, EURO, GBP, CHF)",
+   "Interest rate risk",
+   "Dependency on government-related entities for revenue"
+  ],
+  "themes": [
+   "Make in India",
+   "Indigenization",
+   "Digital Transformation",
+   "Sustainability"
+  ]
+ }
+}

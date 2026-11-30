@@ -1,0 +1,100 @@
+{
+ "v": 3,
+ "key": "seq:106713466",
+ "kind": "transcript",
+ "q": "Q1 FY27",
+ "filed": "2026-07-28",
+ "url": "https://nsearchives.nseindia.in/corporate/BEL_28072026140315_Lettersigned.pdf",
+ "note": {
+  "summary": "Bharat Electronics Limited reported a strong Q1 FY27 with a 25.27% revenue growth and maintained its annual guidance of 15% revenue growth and 28% EBITDA margin. The company continues to focus on indigenous defense technology, with a robust order book of ₹72,258 Cr and significant contributions from programs like LRSAM and Akash Army.",
+  "business": "Manufacturer of defense and non-defense electronic products, systems, and equipment for the Army, Navy, and Air Force.",
+  "plants": null,
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹5,533 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit before tax",
+    "value": "₹1,403 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹1,048 Cr",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "25.83%",
+    "period": "Q1 FY27"
+   },
+   {
+    "metric": "Order book",
+    "value": "₹72,258 Cr",
+    "period": "as of 2026-07-01"
+   },
+   {
+    "metric": "Orders acquired",
+    "value": "₹3,754 Cr",
+    "period": "Q1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "Accounts for 90% of total business, split roughly equally (30% each) between Army, Navy, and Air Force."
+   },
+   {
+    "name": "Non-defense",
+    "comment": "Accounts for 10% of total business."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "15%"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "28%"
+   },
+   {
+    "item": "Order inflow",
+    "target": ">₹20,000 Cr"
+   },
+   {
+    "item": "R&D investment",
+    "target": ">₹2,200 Cr"
+   },
+   {
+    "item": "Capex",
+    "target": ">₹1,200 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "Targeting >₹1,200 Cr for the year.",
+  "orderBook": "₹72,258 Cr as of 2026-07-01.",
+  "demand": "Strong demand across Army, Navy, and Air Force segments; order inflows are consistent with the 90:10 defense-to-non-defense split.",
+  "margins": "Maintained annual EBITDA margin guidance of 28% despite quarterly fluctuations due to product mix.",
+  "customers": [
+   "Indian Army",
+   "Indian Navy",
+   "Indian Air Force"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [],
+  "risks": [
+   "Quarterly margin volatility due to product mix",
+   "Potential minor shifts in delivery schedules"
+  ],
+  "themes": [
+   "Indigenization",
+   "R&D investment",
+   "Defense sector growth"
+  ]
+ }
+}

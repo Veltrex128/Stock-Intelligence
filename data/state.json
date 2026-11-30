@@ -1348,5 +1348,16 @@
   },
   "fails": {},
   "checked": "2026-11-30T01:35:57+00:00"
+ },
+ "BEL": {
+  "seen": {
+   "seq:106850289": "2026-11-06_transcript_51e58300.json",
+   "seq:106713466": "2026-07-28_transcript_78f772b0.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf": "2026-08-31_annual_2d63f04e.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_27292_BEL_2024_2025_A_05082025205207.pdf": "2025-08-31_annual_24902df9.json",
+   "https://nsearchives.nseindia.in/annual_reports/AR_24820_BEL_2023_2024_05082024192715.pdf": "2024-08-31_annual_2515f311.json"
+  },
+  "fails": {},
+  "checked": "2026-11-30T01:37:46+00:00"
  }
 }

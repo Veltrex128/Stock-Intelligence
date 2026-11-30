@@ -1,0 +1,314 @@
+{
+ "symbol": "BEL",
+ "industry": "Capital Goods",
+ "engine": "google:gemini-3.1-flash-lite",
+ "notesModel": "google",
+ "recipe": "lean-v2",
+ "savedAt": 1796002673911,
+ "quarter": "Q2 FY27",
+ "docsUsed": [
+  {
+   "kind": "transcript",
+   "q": "Q2 FY27",
+   "filed": "2026-11-06",
+   "url": "https://nsearchives.nseindia.in/corporate/BEL_06112026145908_Lettersigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY26",
+   "filed": "2026-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_30214_BEL_2025_2026_A_16199415_05082026205636.pdf"
+  },
+  {
+   "kind": "transcript",
+   "q": "Q1 FY27",
+   "filed": "2026-07-28",
+   "url": "https://nsearchives.nseindia.in/corporate/BEL_28072026140315_Lettersigned.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY25",
+   "filed": "2025-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_27292_BEL_2024_2025_A_05082025205207.pdf"
+  },
+  {
+   "kind": "annual",
+   "q": "FY24",
+   "filed": "2024-08-31",
+   "url": "https://nsearchives.nseindia.in/annual_reports/AR_24820_BEL_2023_2024_05082024192715.pdf"
+  }
+ ],
+ "a": {
+  "symbol": "BEL",
+  "name": "Bharat Electronics Limited",
+  "sector": "Capital Goods · Aerospace & Defense",
+  "oneLiner": "Leading Indian state-owned manufacturer of advanced electronic equipment and systems for defense and civilian applications.",
+  "asOfQuarter": "Q2 FY27",
+  "kpis": [
+   {
+    "label": "Revenue (H1 FY27)",
+    "value": "₹12,824 Cr",
+    "sub": "25.97% growth"
+   },
+   {
+    "label": "Order Book",
+    "value": "₹68,717 Cr",
+    "sub": "As of Q2 FY27"
+   },
+   {
+    "label": "EBITDA Margin (H1 FY27)",
+    "value": "27.43%",
+    "sub": "Targeting 28%"
+   },
+   {
+    "label": "Profit After Tax (H1 FY27)",
+    "value": "₹2,589 Cr",
+    "sub": "H1 FY27"
+   }
+  ],
+  "model": {
+   "summary": "BEL is a premier defense electronics manufacturer providing critical systems like radars, missile electronics, and electronic warfare suites to the Indian Armed Forces. The company leverages a robust order book and strong R&D capabilities to drive indigenization under the AtmaNirbhar Bharat initiative. It maintains high margins through a mix of nomination and competitive bidding while expanding into non-defense sectors like cybersecurity and medical electronics.",
+   "howMoney": "Revenue is generated primarily through the design, development, and manufacturing of defense electronic systems for the Army, Navy, and Air Force, supplemented by non-defense projects and exports.",
+   "customers": "Indian Armed Forces (Army, Navy, Air Force), DPSUs, and various government entities.",
+   "moat": "Strong competitive advantage through deep-rooted relationships with the Indian Ministry of Defence, extensive indigenous R&D capabilities, and a massive, high-barrier-to-entry order book."
+  },
+  "segments": [
+   {
+    "name": "Defense",
+    "offerings": "Radars, missile systems, electronic warfare suites, communication equipment, and strategic electronics.",
+    "sharePct": 90,
+    "trend": "up",
+    "note": "Core segment serving all three wings of the Indian Armed Forces."
+   },
+   {
+    "name": "Non-defense",
+    "offerings": "Cybersecurity solutions, medical electronics, smart city solutions, and rail/metro solutions.",
+    "sharePct": 10,
+    "trend": "up",
+    "note": "Strategic growth area with a target to reach 20% of total turnover."
+   }
+  ],
+  "valueChain": [
+   {
+    "stage": "R&D and Design",
+    "what": "Product development and indigenous technology creation",
+    "role": "in-house",
+    "players": "BEL R&D centers"
+   },
+   {
+    "stage": "Raw Material Sourcing",
+    "what": "Electronic components and specialized materials",
+    "role": "partner",
+    "players": "Global and domestic suppliers"
+   },
+   {
+    "stage": "Manufacturing",
+    "what": "Assembly and production of electronic systems",
+    "role": "in-house",
+    "players": "9 manufacturing units"
+   },
+   {
+    "stage": "Testing and Integration",
+    "what": "Quality assurance and system integration",
+    "role": "in-house",
+    "players": "BEL facilities"
+   },
+   {
+    "stage": "End Customer Delivery",
+    "what": "Supply to defense and civilian sectors",
+    "role": "in-house",
+    "players": "Indian Armed Forces"
+   }
+  ],
+  "ecosystem": {
+   "suppliers": [
+    "Start-up community",
+    "Domestic electronic component vendors"
+   ],
+   "customers": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force"
+   ],
+   "competitors": [
+    {
+     "name": "Adani Defense",
+     "note": "Emerging private sector competitor in defense manufacturing."
+    }
+   ],
+   "partners": [
+    "BEL-THALES Systems Limited (BTSL)",
+    "GE BE Private Limited (GEBEL)",
+    "BEL Optronic Devices Limited (BELOP)",
+    "BEL IAI Aerosystems Private Limited",
+    "Defence Innovation Organisation (DIO)",
+    "HAL"
+   ],
+   "regulators": [
+    "Ministry of Defence (India)"
+   ]
+  },
+  "tags": [
+   {
+    "t": "Indigenization focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong order book",
+    "kind": "pos"
+   },
+   {
+    "t": "Missile electronics demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Project execution risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Margin volatility",
+    "kind": "neu"
+   },
+   {
+    "t": "Government dependency",
+    "kind": "neu"
+   }
+  ]
+ },
+ "b": {
+  "asOfQuarter": "Q2 FY27",
+  "years": [
+   {
+    "fy": "FY24",
+    "revenue": 20268.0,
+    "ebitda": 4998.0,
+    "pat": 3985.0,
+    "ebitdaMargin": 24.7,
+    "highlights": [
+     "Record-breaking performance",
+     "Strong product mix",
+     "40 new products introduced"
+    ]
+   },
+   {
+    "fy": "FY25",
+    "revenue": 23769.0,
+    "ebitda": 6768.0,
+    "pat": 5323.0,
+    "ebitdaMargin": 28.5,
+    "highlights": [
+     "297 new products/systems introduced",
+     "Strong growth in electronic warfare",
+     "Strategic focus on exports"
+    ]
+   },
+   {
+    "fy": "FY26",
+    "revenue": 27480.0,
+    "ebitda": 8015.0,
+    "pat": 6048.0,
+    "ebitdaMargin": 29.2,
+    "highlights": [
+     "Record financial performance",
+     "Significant growth in exports",
+     "Maintained focus on indigenisation"
+    ]
+   }
+  ],
+  "shifts": [
+   {
+    "from": "Defense-heavy reliance",
+    "to": "Diversified growth including exports and non-defense",
+    "why": "Strategic push to reduce dependency on domestic defense procurement and capture global market share."
+   }
+  ],
+  "launched": [
+   {
+    "fy": "FY24",
+    "item": "40 new products",
+    "detail": "General electronic solutions for defense and non-defense."
+   },
+   {
+    "fy": "FY25",
+    "item": "297 new products/systems",
+    "detail": "Advanced electronic products and systems for defense and non-defense."
+   }
+  ],
+  "exited": [],
+  "winners": [
+   {
+    "item": "Electronic Warfare and Missile Systems",
+    "why": "High demand and core competency in indigenization."
+   },
+   {
+    "item": "Exports",
+    "why": "Strategic growth area showing consistent expansion."
+   }
+  ],
+  "laggards": [
+   {
+    "item": "Non-defense segment",
+    "why": "Struggling to reach the 20% revenue share target."
+   }
+  ],
+  "concall": [
+   {
+    "theme": "Indigenization",
+    "said": "Core driver of business and government mandate.",
+    "status": "recurring"
+   },
+   {
+    "theme": "Competitive bidding",
+    "said": "Transitioning from nomination to competitive bidding.",
+    "status": "new"
+   },
+   {
+    "theme": "Cybersecurity",
+    "said": "Emerging growth area within non-defense.",
+    "status": "new"
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "15-20%",
+    "delivery": "pending"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "28%",
+    "delivery": "met"
+   }
+  ],
+  "capital": {
+   "capex": "₹1,200 Cr for FY27",
+   "balanceSheet": "Strong, supported by robust order book of ₹68,717 Cr",
+   "dividends": "Not specified",
+   "mna": "Partnerships with start-ups and joint ventures like BTSL and GEBE"
+  },
+  "watch": [
+   {
+    "metric": "Order inflow",
+    "why": "Critical for sustaining 15-20% growth."
+   },
+   {
+    "metric": "EBITDA margin",
+    "why": "Volatility observed due to product mix."
+   }
+  ],
+  "risks": [
+   {
+    "risk": "Procedural delays in order finalization",
+    "sev": "high"
+   },
+   {
+    "risk": "Dependency on defense sector",
+    "sev": "med"
+   }
+  ],
+  "bull": "Strong order book and government mandate for indigenization provide high revenue visibility and margin stability.",
+  "bear": "High dependency on government procurement and potential for procedural delays in large projects like QRSAM.",
+  "basis": "Built by an AI model from 5 filings (Q2 FY27, Q1 FY27, FY26, FY25, FY24).",
+  "confidence": "high"
+ }
+}

@@ -3744,6 +3744,43 @@
   "file": "BDL"
  },
  {
+  "symbol": "BEL",
+  "industry": "Capital Goods",
+  "name": "Bharat Electronics Limited",
+  "oneLiner": "Leading Indian state-owned manufacturer of advanced electronic equipment and systems for defense and civilian applications.",
+  "quarter": "Q2 FY27",
+  "qn": 8110,
+  "tags": [
+   {
+    "t": "Indigenization focus",
+    "kind": "pos"
+   },
+   {
+    "t": "Strong order book",
+    "kind": "pos"
+   },
+   {
+    "t": "Missile electronics demand",
+    "kind": "pos"
+   },
+   {
+    "t": "Project execution risk",
+    "kind": "neg"
+   },
+   {
+    "t": "Margin volatility",
+    "kind": "neu"
+   },
+   {
+    "t": "Government dependency",
+    "kind": "neu"
+   }
+  ],
+  "savedAt": 1796002673911,
+  "engine": "google:gemini-3.1-flash-lite",
+  "file": "BEL"
+ },
+ {
   "symbol": "DIXON",
   "industry": "Consumer Durables",
   "name": "Dixon Technologies (India) Limited",

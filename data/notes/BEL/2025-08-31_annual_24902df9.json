@@ -1,0 +1,95 @@
+{
+ "v": 3,
+ "key": "https://nsearchives.nseindia.in/annual_reports/AR_27292_BEL_2024_2025_A_05082025205207.pdf",
+ "kind": "annual",
+ "q": "FY25",
+ "filed": "2025-08-31",
+ "url": "https://nsearchives.nseindia.in/annual_reports/AR_27292_BEL_2024_2025_A_05082025205207.pdf",
+ "note": {
+  "summary": "Bharat Electronics Limited (BEL) is a leading Indian state-run defence electronics manufacturer focused on indigenisation and self-reliance. The company reported strong financial growth in FY25, driven by robust order inflows and increased execution in defence and electronic warfare sectors.",
+  "business": "BEL designs, develops, and manufactures advanced electronic products and systems for defence and non-defence applications, including radar, missile systems, electronic warfare, and communication equipment.",
+  "plants": "The company operates nine manufacturing units across India and maintains 21.3 MW of renewable energy capacity (13.9 MW wind and 7.4 MWp solar).",
+  "numbers": [
+   {
+    "metric": "Revenue from operations",
+    "value": "₹23,769 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Revenue from operations",
+    "value": "₹20,268 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹6,768 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "EBITDA",
+    "value": "₹4,998 Cr",
+    "period": "FY24 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹5,323 Cr",
+    "period": "FY25 (Consolidated)"
+   },
+   {
+    "metric": "Profit after tax",
+    "value": "₹3,985 Cr",
+    "period": "FY24 (Consolidated)"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defence",
+    "comment": "Primary segment contributing 89.75% of turnover."
+   },
+   {
+    "name": "Non-Defence",
+    "comment": "Includes healthcare, smart city solutions, and railway/metro solutions."
+   },
+   {
+    "name": "Exports",
+    "comment": "Strategic growth area contributing 3.87% of turnover."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Growth",
+    "target": "Confident of achieving similar growth in coming years led by defence, exports, and services."
+   }
+  ],
+  "launches": [
+   "297 new products/systems introduced in FY25"
+  ],
+  "exits": [],
+  "capex": "₹908 Cr invested in FY25 for capacity expansion",
+  "orderBook": "₹71,650 Cr as of 1 April 2025",
+  "demand": "Sustained demand for indigenous equipment and strong growth in defence production and exports",
+  "margins": "EBITDA margin of 29% in FY25",
+  "customers": [
+   "Indian Defence Forces"
+  ],
+  "competitors": [],
+  "suppliers": [],
+  "partners": [
+   "BEL Optronic Devices Limited (BELOP)",
+   "BEL-THALES Systems Limited (BTSL)",
+   "GE BE Private Limited (GEBEL)",
+   "BEL IAI Aerosystems Private Limited",
+   "Defence Innovation Organisation (DIO)"
+  ],
+  "risks": [
+   "Non-compliance with safety measures by employees"
+  ],
+  "themes": [
+   "AtmaNirbhar Bharat",
+   "Indigenisation",
+   "Electronic Warfare",
+   "ESG",
+   "Renewable Energy"
+  ]
+ }
+}

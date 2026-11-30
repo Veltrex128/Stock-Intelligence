@@ -1,0 +1,94 @@
+{
+ "v": 3,
+ "key": "seq:106850289",
+ "kind": "transcript",
+ "q": "Q2 FY27",
+ "filed": "2026-11-06",
+ "url": "https://nsearchives.nseindia.in/corporate/BEL_06112026145908_Lettersigned.pdf",
+ "note": {
+  "summary": "Bharat Electronics Limited reported strong H1 FY27 performance with 25.97% revenue growth and maintained its full-year guidance of 15-20% top-line growth. The company holds a robust order book of ₹68,717 Cr and expects significant order inflows, including major projects like QRSAM and Next Generation Corvettes.",
+  "business": "Manufacturer of defense electronics, radars, missile systems, electronic warfare suites, and cybersecurity solutions.",
+  "plants": "Not specified",
+  "numbers": [
+   {
+    "metric": "Revenue from operations (H1 FY27)",
+    "value": "₹12,824 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit before tax (H1 FY27)",
+    "value": "₹3,467 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Profit after tax (H1 FY27)",
+    "value": "₹2,589 Cr",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "EBITDA margin",
+    "value": "27.43%",
+    "period": "H1 FY27"
+   },
+   {
+    "metric": "Earnings per share",
+    "value": "₹3.54",
+    "period": "H1 FY27"
+   }
+  ],
+  "segments": [
+   {
+    "name": "Defense",
+    "comment": "Core business segment, typically 90% of revenue."
+   },
+   {
+    "name": "Non-defense",
+    "comment": "Includes cybersecurity and civilian domain projects, typically 10% of revenue."
+   }
+  ],
+  "guidance": [
+   {
+    "item": "Revenue growth",
+    "target": "15% to 20%"
+   },
+   {
+    "item": "EBITDA margin",
+    "target": "28%"
+   },
+   {
+    "item": "Order inflow (excluding QRSAM)",
+    "target": "₹25,000 Cr"
+   },
+   {
+    "item": "Order inflow (including QRSAM)",
+    "target": "₹55,000 Cr"
+   }
+  ],
+  "launches": [],
+  "exits": [],
+  "capex": "₹1,200 Cr",
+  "orderBook": "₹68,717 Cr",
+  "demand": "Strong demand for missile electronics, seekers, drones, and cybersecurity solutions.",
+  "margins": "Targeting 28% EBITDA margin; management noted similar margins for both nomination and competitive bidding.",
+  "customers": [
+   "Indian Armed Forces"
+  ],
+  "competitors": [
+   "Adani Defense"
+  ],
+  "suppliers": [],
+  "partners": [
+   "Start-up community"
+  ],
+  "risks": [
+   "Procedural delays in order finalization",
+   "Potential slippages in large-scale projects like QRSAM"
+  ],
+  "themes": [
+   "Indigenization",
+   "Missile electronics",
+   "Cybersecurity",
+   "Competitive bidding transition"
+  ]
+ }
+}

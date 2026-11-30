@@ -429,9 +429,10 @@ class ClaudeWriter:
         if tok:  # a token copied from a wrapped terminal line can contain line breaks or spaces
             os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = re.sub(r"\s+", "", tok)
         self.bin = shutil.which("claude")
-        self.ok = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and self.bin)
+        self.local = os.environ.get("LENS_LOCAL") == "1"
+        self.ok = bool(self.bin and (os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or self.local))
         self.model = os.environ.get("LENS_CLAUDE_MODEL", "sonnet")
-        self.max = int(os.environ.get("LENS_CLAUDE_MAX", "20"))
+        self.max = int(os.environ.get("LENS_CLAUDE_MAX", "100000" if os.environ.get("LENS_LOCAL") == "1" else "20"))
         self.used = 0          # companies written this run
         self.calls = 0
         self.minimal = False   # fall back to fewer CLI flags if the full set is rejected
@@ -492,6 +493,216 @@ class ClaudeWriter:
             return None
 
 CLAUDE = None
+
+# =============================================================== other subscription CLIs (local runs)
+class Limit(Exception):
+    """An engine hit its plan's usage limit; it sits out the rest of the run."""
+
+LIMIT_RE = re.compile(r"usage limit|rate.?limit|quota|resource.?exhausted|limit reached|too many requests|\b429\b|"
+                      r"please (?:run /login|log ?in|sign ?in)|not (?:logged|signed) in|unauthori[sz]ed|\b401\b", re.I)
+
+def _jsonish(text):
+    t = re.sub(r"^```(?:json)?|```$", "", (text or "").strip(), flags=re.M)
+    a, b = t.find("{"), t.rfind("}")
+    if a < 0 or b <= a:
+        raise ValueError("no JSON object in the answer")
+    return json.loads(t[a:b + 1])
+
+class CLIEngine:
+    """One subscription CLI run as `<tool> <prompt>` in an empty folder, no tools, answer = one JSON object."""
+    name = "?"
+    def __init__(self, binname, env_model):
+        import shutil
+        self.bin = shutil.which(binname)
+        self.model = os.environ.get(env_model, "").strip()
+        self.ok = bool(self.bin)
+        self.calls = 0
+        self.cwd = os.path.join(ROOT, "work", "cli")
+
+    def _call(self, args, prompt_stdin=None, timeout=600):
+        import subprocess
+        os.makedirs(self.cwd, exist_ok=True)
+        r = subprocess.run(args, input=prompt_stdin, capture_output=True, text=True, timeout=timeout, cwd=self.cwd)
+        return r.returncode, r.stdout or "", r.stderr or ""
+
+    def ask(self, prompt):
+        code, text, err = self.run(prompt)
+        if code != 0 or not text.strip():
+            if LIMIT_RE.search(err + " " + text):
+                raise Limit(f"{self.name}: {(err or text).strip()[-200:]}")
+            raise RuntimeError(f"{self.name} exited {code}: {(err or text).strip()[-200:]}")
+        try:
+            out = _jsonish(text)
+        except ValueError:
+            if LIMIT_RE.search(text[:400]):
+                raise Limit(f"{self.name}: {text.strip()[:200]}")
+            raise
+        self.calls += 1
+        return out
+
+class CodexCLI(CLIEngine):
+    """ChatGPT plan via the Codex CLI (`codex login` once on this computer)."""
+    name = "codex"
+    def __init__(self):
+        super().__init__("codex", "LENS_CODEX_MODEL")
+        import shlex
+        self.extra = shlex.split(os.environ.get("LENS_CODEX_ARGS", ""))
+        self.basic = False
+
+    def run(self, prompt):
+        outf = os.path.join(self.cwd, "codex_last.txt")
+        os.makedirs(self.cwd, exist_ok=True)
+        if os.path.exists(outf):
+            os.remove(outf)
+        args = [self.bin, "exec", "--skip-git-repo-check", "--sandbox", "read-only", "-o", outf]
+        if not self.basic:
+            args += ["--ephemeral", "--color", "never"]
+        args += (["-m", self.model] if self.model else []) + self.extra + ["-"]
+        code, out, err = self._call(args, prompt)
+        if code != 0 and not self.basic and re.search(r"unexpected argument|unknown option|unrecognized", err, re.I):
+            self.basic = True
+            return self.run(prompt)
+        text = open(outf).read() if os.path.exists(outf) else out
+        return code, text, err
+
+class AgyCLI(CLIEngine):
+    """Google AI Pro via Antigravity CLI (`agy` once interactively to sign in). Gemini CLI no longer
+    serves AI Pro accounts (since 18 Jun 2026). Always runs sandboxed; skipped if --sandbox is refused."""
+    name = "agy"
+    def __init__(self):
+        super().__init__("agy", "LENS_AGY_MODEL")
+
+    def run(self, prompt):
+        args = [self.bin, "-p", prompt, "--output-format", "json", "--sandbox"] + (["--model", self.model] if self.model else [])
+        code, out, err = self._call(args)
+        if code != 0 and re.search(r"unknown (?:flag|option).*sandbox|sandbox.*(?:unknown|not supported)", err, re.I):
+            self.ok = False
+            raise Limit("agy does not support --sandbox here, so it is not used")
+        try:
+            env = json.loads(out)
+            if isinstance(env, dict) and "response" in env:
+                if env.get("error"):
+                    err += " " + json.dumps(env["error"])[:300]
+                out = env.get("response") or ""
+        except ValueError:
+            pass
+        return code, out, err
+
+class ClaudeEngine:
+    name = "claude"
+    def __init__(self, w):
+        self.w = w
+    @property
+    def ok(self):
+        return bool(self.w and self.w.can_take())
+    @property
+    def calls(self):
+        return self.w.calls if self.w else 0
+    def ask(self, prompt):
+        try:
+            return self.w.json(prompt)
+        except RuntimeError as e:
+            if LIMIT_RE.search(str(e)) or "exited" in str(e):
+                raise Limit(f"claude: {e}")
+            raise
+
+class APIEngine:
+    """The Gemini API key (free tier), as before."""
+    name = "api"
+    def __init__(self, ai):
+        self.ai, self.ok = ai, ai is not None
+    @property
+    def calls(self):
+        return self.ai.calls if self.ai else 0
+    def ask(self, prompt, max_out=4096, report=False):
+        try:
+            return self.ai.json(prompt, max_out, report=report)
+        except (DailyLimit, Unavailable) as e:
+            raise Limit(f"api: {e}")
+
+class Router:
+    """Sends each job to the first engine in its list that still has room:
+    LENS_READERS for reading filings, LENS_WRITERS for writing reports."""
+    def __init__(self, api_ai):
+        local = os.environ.get("LENS_LOCAL") == "1"
+        self.eng = {"claude": ClaudeEngine(CLAUDE), "api": APIEngine(api_ai)}
+        if local:
+            self.eng["codex"], self.eng["agy"] = CodexCLI(), AgyCLI()
+        dr, dw = ("agy,codex,api", "claude,codex,agy,api") if local else ("api", "claude,api")
+        names = lambda v, d: [n.strip() for n in (os.environ.get(v) or d).split(",") if n.strip() in self.eng]
+        self.readers, self.writers = names("LENS_READERS", dr), names("LENS_WRITERS", dw)
+        self.fails = {}
+        self.model = "?"
+        self.api = api_ai
+        avail = lambda L: ", ".join(n for n in L if self.eng[n].ok) or "none"
+        log(f"Reading filings with: {avail(self.readers)} | writing reports with: {avail(self.writers)}")
+
+    @property
+    def calls(self):
+        return sum(e.calls for e in self.eng.values())
+    @property
+    def tokens(self):
+        return self.api.tokens if self.api else 0
+    def usage(self):
+        return {n: e.calls for n, e in self.eng.items() if e.calls}
+
+    def _ask(self, name, prompt, max_out, report):
+        e = self.eng[name]
+        return e.ask(prompt, max_out, report) if name == "api" else e.ask(prompt)
+
+    def _label(self, name):
+        if name == "api":
+            return "google:" + self.api.model
+        if name == "claude":
+            return "claude:" + CLAUDE.model
+        m = self.eng[name].model
+        return name + (":" + m if m else "")
+
+    def _try(self, order, fn):
+        last = None
+        for n in order:
+            e = self.eng[n]
+            while e.ok:
+                try:
+                    out = fn(n)
+                    self.fails[n] = 0
+                    self.model = self._label(n)
+                    return out
+                except Limit as x:
+                    if n != "claude":
+                        e.ok = False
+                    elif CLAUDE:
+                        CLAUDE.ok = False
+                    log(f"      {n} is out for this run ({str(x)[:160]}); next engine")
+                    last = str(x)
+                except Exception as x:  # bad JSON, crash, timeout: retry once, then give up on this engine for the run
+                    self.fails[n] = self.fails.get(n, 0) + 1
+                    last = f"{n}: {x}"
+                    log(f"      {n} failed ({str(x)[:160]})")
+                    if self.fails[n] >= 3:
+                        if n == "claude" and CLAUDE:
+                            CLAUDE.ok = False
+                        else:
+                            e.ok = False
+                        log(f"      {n} failed 3 times in a row; not used for the rest of this run")
+                    break
+        if any(self.eng[n].ok for n in order):
+            raise RuntimeError(f"no usable answer ({last})")  # the document's problem, not the engines'
+        raise Unavailable(f"no engine could take the job ({last})")
+
+    def json(self, prompt, max_out=4096, report=False):
+        return self._try(self.writers if report else self.readers, lambda n: self._ask(n, prompt, max_out, report))
+
+    def pair(self, pa, pb, only=None):
+        """Both report parts from the same engine. Returns (a, b, label)."""
+        def both(n):
+            a = self._ask(n, pa, 4096, True)
+            b = self._ask(n, pb, 4096, True)
+            if n == "claude":
+                CLAUDE.used += 1
+            return a, b
+        a, b = self._try(only or self.writers, both)
+        return a, b, self.model
 
 # =============================================================== prompts
 NOTE_SHAPE = ('{"summary":"2-3 sentences","business":"what the company does","plants":"plants, capacity","numbers":[{"metric":"","value":"","period":""}],'
@@ -659,6 +870,15 @@ def sym_dir(sym):
     return safe(sym.replace("&", "_and_"))
 
 def process(sym, ind, nse, ai, state, today, force=False):
+    """Downloads go to work/pdfs/<SYMBOL>/ and are deleted when the company is done."""
+    import shutil
+    pdir = os.path.join(ROOT, "work", "pdfs", sym_dir(sym))
+    try:
+        return _process(sym, ind, nse, ai, state, today, force, pdir)
+    finally:
+        shutil.rmtree(pdir, ignore_errors=True)
+
+def _process(sym, ind, nse, ai, state, today, force, pdir):
     st = state.setdefault(sym, {"seen": {}, "fails": {}})
     ndir = os.path.join(DATA, "notes", sym_dir(sym))
     items = discover(nse, sym, today)
@@ -671,7 +891,14 @@ def process(sym, ind, nse, ai, state, today, force=False):
         if d["key"] in st["seen"] or st["fails"].get(d["key"], 0) >= 3:
             continue
         try:
-            pages = pdf_pages(nse.pdf(d["url"], d["ref"]))
+            os.makedirs(pdir, exist_ok=True)
+            fpdf = os.path.join(pdir, hashlib.md5(d["key"].encode()).hexdigest()[:10] + ".pdf")
+            blob = nse.pdf(d["url"], d["ref"])
+            with open(fpdf, "wb") as fh:
+                fh.write(blob)
+            del blob
+            with open(fpdf, "rb") as fh:
+                pages = pdf_pages(fh.read())
             if d["kind"] == "annual":
                 story, pl = annual_sections(pages)
                 text = (("PROFIT AND LOSS STATEMENT (amounts as printed; note the unit, e.g. ₹ lakh / million / crore): " + pl[:5000] + "\n\nNARRATIVE: ") if pl else "") + condense(story, 12000)
@@ -723,16 +950,12 @@ def write_report(sym, ind, ai, old=None, claude_only=False):
         return "no readable filings"
     q = qtext_max(use)
     pa, pb = report_prompts(sym, ind, q, compact(use, 20000), len(use))
-    got = CLAUDE.write(pa, pb) if CLAUDE else None
-    if got:
-        a, b = got
-        engine = "claude:" + CLAUDE.model
-    elif claude_only:
-        return None
-    else:
-        a = ai.json(pa, 4096, report=True)
-        b = ai.json(pb, 4096, report=True)
-        engine = "google:" + ai.model
+    try:
+        a, b, engine = ai.pair(pa, pb, only=["claude"] if claude_only else None)
+    except Unavailable:
+        if claude_only:
+            return None
+        raise
     a["symbol"] = sym
     b["years"] = merge_years(b.get("years"), notes)
     a["asOfQuarter"] = b["asOfQuarter"] = q or a.get("asOfQuarter", "")
@@ -790,6 +1013,11 @@ def commit_push(msg):
     """Save progress to GitHub after each company (only inside GitHub Actions)."""
     if os.environ.get("LENS_COMMIT") != "1":
         return
+    if os.environ.get("LENS_LOCAL") == "1":  # tell the cloud runs a local run is busy
+        stp = os.path.join(DATA, "status.json")
+        st = load(stp, {})
+        st["local"] = {"active": True, "heartbeat": now_iso()}
+        dump(stp, st)
     import subprocess
     run = lambda *c: subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
     run("git", "add", "data")
@@ -806,9 +1034,11 @@ def save_progress(universe, state, status, ai, done, errors, stop):
     dump(os.path.join(DATA, "state.json"), state)
     n = write_index(universe)
     status.update({"lastRun": now_iso(), "model": ai.model, "checkedThisRun": done, "aiCalls": ai.calls, "aiTokens": ai.tokens,
-                   "claudeReportsThisRun": CLAUDE.used if CLAUDE else 0,
+                   "claudeReportsThisRun": CLAUDE.used if CLAUDE else 0, "engineCalls": ai.usage(),
                    "analysed": n, "universe": len(universe), "neverChecked": sum(1 for s, _ in universe if not state.get(s, {}).get("checked")),
                    "stopReason": stop or "running", "recentErrors": (errors + status.get("recentErrors", []))[:25]})
+    if os.environ.get("LENS_LOCAL") == "1":
+        status["local"] = {"active": stop is None or stop == "", "heartbeat": now_iso()}
     dump(os.path.join(DATA, "status.json"), status)
     return n
 
@@ -818,10 +1048,24 @@ def main():
     ap.add_argument("--symbols", default="", help="comma separated symbols (default: whole universe, oldest-checked first)")
     ap.add_argument("--sector", default="", help="only this sector, e.g. Telecommunication")
     ap.add_argument("--force", action="store_true", help="rebuild reports even when nothing is new")
+    ap.add_argument("--local", action="store_true", help="running on your own computer: use the Claude, Codex and Antigravity logins there")
     a = ap.parse_args()
+    if a.local:
+        os.environ["LENS_LOCAL"] = "1"
+    local = os.environ.get("LENS_LOCAL") == "1"
     key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not key:
+    if not key and not local:
         sys.exit("GEMINI_API_KEY is not set (add it under Settings > Secrets and variables > Actions).")
+    if not local:  # let a local run on your computer have the work to itself
+        lo = (load(os.path.join(DATA, "status.json"), {}) or {}).get("local") or {}
+        hrs = float(os.environ.get("LENS_SKIP_IF_LOCAL_HOURS", "3"))
+        try:
+            age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(lo.get("heartbeat", ""))).total_seconds() / 3600
+        except ValueError:
+            age = 1e9
+        if lo.get("active") and age < hrs:
+            log(f"A run on your computer was active {age * 60:.0f} min ago; skipping this cloud run.")
+            return
     t0, today = time.time(), dt.date.today()
     universe = load(os.path.join(DATA, "universe.json"), [])
     inds = dict(universe)
@@ -839,12 +1083,18 @@ def main():
         if not due:
             log(f"Nothing due: all {len(todo)} companies were checked within the last {days:g} days.")
         todo = due
-    ai = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000")))
+    api = AI(key, os.environ.get("GEMINI_MODEL") or None, int(os.environ.get("LENS_TPM", "14000"))) if key else None
     log(f"{len(todo)} companies queued | budget {a.minutes:.0f} min")
     repair_reports()
     global CLAUDE
     CLAUDE = ClaudeWriter()
+    ai = Router(api)
+    if not any(ai.eng[n].ok for n in ai.readers):
+        sys.exit("No engine can read filings: log in to agy / codex (or set GEMINI_API_KEY).")
     status = load(os.path.join(DATA, "status.json"), {})
+    if local:
+        commit_push("Local run started")
+        status = load(os.path.join(DATA, "status.json"), {})
     rw_limit = int(os.environ.get("LENS_REWRITE_MAX", str(CLAUDE.max)))
     rewritten, waiting = rewrite_old_reports(universe, ai, rw_limit)
     status.update({"claudeRewritesThisRun": rewritten, "oldReportsWaiting": waiting})
